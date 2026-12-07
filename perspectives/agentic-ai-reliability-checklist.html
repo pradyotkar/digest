@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A reliability checklist for agentic AI in regulated industries | Pradyot Kar</title>
+  <meta name="description" content="Twelve questions to answer before an AI agent touches money, customer data or a compliance decision.">
+  <meta name="author" content="Pradyot Kar">
+  <link rel="canonical" href="https://pradykar.com/perspectives/agentic-ai-reliability-checklist">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pradyot Kar">
+  <meta property="og:title" content="A reliability checklist for agentic AI in regulated industries | Pradyot Kar">
+  <meta property="og:description" content="Twelve questions to answer before an AI agent touches money, customer data or a compliance decision.">
+  <meta property="og:url" content="https://pradykar.com/perspectives/agentic-ai-reliability-checklist">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pradyot Kar, CEO, Bayshore Intelligence Solutions">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14354a">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://pradykar.com/perspectives/agentic-ai-reliability-checklist#article","headline":"A reliability checklist for agentic AI in regulated industries","description":"Twelve questions to answer before an AI agent touches money, customer data or a compliance decision.","datePublished":"2026-12-06","dateModified":"2026-12-06","author":{"@id":"https://pradykar.com/#person"},"publisher":{"@id":"https://pradykar.com/#person"},"mainEntityOfPage":"https://pradykar.com/perspectives/agentic-ai-reliability-checklist","image":"https://pradykar.com/assets/img/og-card.png","inLanguage":"en-US","wordCount":510},{"@type":"Person","@id":"https://pradykar.com/#person","name":"Pradyot Kar","url":"https://pradykar.com/","image":"https://pradykar.com/assets/img/headshot.jpg","jobTitle":"CEO","worksFor":{"@id":"https://www.bayshoreintel.com/#organization"},"alumniOf":{"@type":"Organization","name":"Visa Inc.","url":"https://www.visa.com/"},"description":"CEO of Bayshore Intelligence Solutions and former Senior Director at Visa, where he led testing, reliability and release certification for Visa’s core global payment authorization platform.","knowsAbout":["Enterprise AI","Agentic AI","AI governance","AI reliability","Payment systems","Release certification","KYC and AML compliance automation"],"sameAs":["https://www.linkedin.com/in/p-kar/","https://www.bayshoreintel.com/about-us"]},{"@type":"WebSite","@id":"https://pradykar.com/#website","url":"https://pradykar.com/","name":"Pradyot Kar","inLanguage":"en-US","publisher":{"@id":"https://pradykar.com/#person"}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives" aria-current="page">Perspectives</a></li>
+        <li><a href="/daily-digest/">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <header class="article-head">
+    <p class="back-link"><a href="/perspectives">Perspectives</a></p>
+    <h1>A reliability checklist for agentic AI in regulated industries</h1>
+    <p class="article-dek">Twelve questions to answer before an AI agent touches money, customer data or a compliance decision.</p>
+    <p class="byline"><strong>Pradyot Kar</strong>, CEO of Bayshore Intelligence Solutions<br><time datetime="2026-12-06">December 2026</time>, 3 minute read</p>
+  </header>
+  <figure class="article-figure"><img src="/assets/img/art/essay-agentic-ai-reliability-checklist.svg" width="1200" height="630" alt=""></figure>
+  <div class="article-body">
+<p>Agents are crossing a line that chat assistants never did. They don’t just suggest; they act. They open the case, move the funds, update the customer record, send the notice. In a regulated business, that changes the question from “is the answer good?” to “can we stand behind what it did?”</p>
+
+<p>These are the questions I ask when deciding whether an agent is ready for production. Every one of them has an equivalent in payments, where I spent most of my career. If a team can answer all twelve clearly, the agent is probably ready. If it can’t, the gaps show where the work is.</p>
+
+<h2>Scope and authority</h2>
+
+<ol>
+  <li><strong>What is the agent allowed to do, and what is it never allowed to do?</strong> Write both lists. Enforce the second one with permissions and code, not only with instructions in a prompt.</li>
+  <li><strong>Which actions need human approval, and who is that human?</strong> “A person reviews it” isn’t an answer until you can name the role, the queue and the expected response time.</li>
+  <li><strong>What is the worst plausible result of a wrong action?</strong> Size the blast radius: one customer, one account, a whole batch, a regulatory filing.</li>
+</ol>
+
+<h2>Evidence before release</h2>
+
+<ol start="4">
+  <li><strong>What evaluation suite must pass before every release?</strong> It should cover representative cases, known risks and the thresholds the business signed off.</li>
+  <li><strong>How have you tested failure?</strong> Include tool outages, slow responses, malformed data, contradictory documents and inputs designed to manipulate the agent.</li>
+  <li><strong>Is every change versioned and regression-tested?</strong> Models, prompts, tools and data all count as changes.</li>
+</ol>
+
+<h2>Runtime controls</h2>
+
+<ol start="7">
+  <li><strong>What trips the circuit breaker?</strong> Define the error rates, costs, action volumes or unusual patterns that pause the agent automatically.</li>
+  <li><strong>Can one accountable person stop it in one step?</strong> Test the kill switch before you need it.</li>
+  <li><strong>What happens when it stops?</strong> A fallback path, usually a human queue, keeps the business running while you investigate.</li>
+</ol>
+
+<h2>Accountability</h2>
+
+<ol start="10">
+  <li><strong>Can you reconstruct any decision after the fact?</strong> You should be able to see the request, the context the agent used, the tools it called, its output and who approved it.</li>
+  <li><strong>Who owns the agent in production?</strong> Name an owner, an on-call rotation and an incident process, exactly as you would for any other critical system.</li>
+  <li><strong>How does it map to the controls you already have?</strong> SOX, PCI DSS, model risk management under SR 11-7 and your own policies didn’t stop applying because a system uses a language model. Map the agent to them explicitly.</li>
+</ol>
+
+<h2>Using the checklist</h2>
+
+<p>None of these questions is exotic. Each has a long history in payments, banking and other industries where systems are expected to work every time. What’s new is applying them to software that reasons probabilistically and acts on its own.</p>
+
+<p>Start with the agent closest to production. Answer the twelve questions honestly, close the gaps, and only then widen its permissions. It’s slower for the first agent and much faster for every one after it.</p>
+
+<p>If you’d like a second opinion on an agent you’re about to launch, my team at <a href="https://www.bayshoreintel.com/">Bayshore</a> runs this review with clients.</p>
+  </div>
+  <aside class="author-box" aria-label="About the author">
+    <img src="/assets/img/headshot.jpg" width="1000" height="1250" alt="" loading="lazy">
+    <div>
+      <p>Pradyot Kar is CEO of Bayshore Intelligence Solutions. He spent more than 13 years at Visa, most recently leading release certification for its core authorization platform.</p>
+      <p><a href="/about">About Pradyot</a> or <a href="/contact">start a conversation</a>.</p>
+    </div>
+  </aside>
+  <section class="more" aria-labelledby="more-title">
+    <h2 id="more-title">More perspectives</h2>
+    <ul class="essay-list">
+<li>
+  <a class="essay-link" href="/perspectives/what-visa-taught-me-about-shipping-ai-agents">
+    <span class="essay-title">What certifying Visa’s core platform taught me about shipping AI agents</span>
+    <span class="essay-meta">December 2026, 4 minute read</span>
+  </a>
+</li>
+<li>
+  <a class="essay-link" href="/perspectives/ai-center-of-excellence-release-process">
+    <span class="essay-title">Your AI Center of Excellence needs a release process, not just a model team</span>
+    <span class="essay-meta">December 2026, 3 minute read</span>
+  </a>
+</li>
+</ul>
+  </section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO, Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=6" defer></script>
+</body>
+</html>

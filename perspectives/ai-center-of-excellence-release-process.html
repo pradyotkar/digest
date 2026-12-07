@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your AI Center of Excellence needs a release process, not just a model team | Pradyot Kar</title>
+  <meta name="description" content="Most AI Centers of Excellence are staffed to build. Few are staffed to decide what is safe to ship. That gap is where promising pilots stall.">
+  <meta name="author" content="Pradyot Kar">
+  <link rel="canonical" href="https://pradykar.com/perspectives/ai-center-of-excellence-release-process">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pradyot Kar">
+  <meta property="og:title" content="Your AI Center of Excellence needs a release process, not just a model team | Pradyot Kar">
+  <meta property="og:description" content="Most AI Centers of Excellence are staffed to build. Few are staffed to decide what is safe to ship. That gap is where promising pilots stall.">
+  <meta property="og:url" content="https://pradykar.com/perspectives/ai-center-of-excellence-release-process">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pradyot Kar, CEO, Bayshore Intelligence Solutions">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14354a">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://pradykar.com/perspectives/ai-center-of-excellence-release-process#article","headline":"Your AI Center of Excellence needs a release process, not just a model team","description":"Most AI Centers of Excellence are staffed to build. Few are staffed to decide what is safe to ship. That gap is where promising pilots stall.","datePublished":"2026-12-06","dateModified":"2026-12-06","author":{"@id":"https://pradykar.com/#person"},"publisher":{"@id":"https://pradykar.com/#person"},"mainEntityOfPage":"https://pradykar.com/perspectives/ai-center-of-excellence-release-process","image":"https://pradykar.com/assets/img/og-card.png","inLanguage":"en-US","wordCount":604},{"@type":"Person","@id":"https://pradykar.com/#person","name":"Pradyot Kar","url":"https://pradykar.com/","image":"https://pradykar.com/assets/img/headshot.jpg","jobTitle":"CEO","worksFor":{"@id":"https://www.bayshoreintel.com/#organization"},"alumniOf":{"@type":"Organization","name":"Visa Inc.","url":"https://www.visa.com/"},"description":"CEO of Bayshore Intelligence Solutions and former Senior Director at Visa, where he led testing, reliability and release certification for Visa’s core global payment authorization platform.","knowsAbout":["Enterprise AI","Agentic AI","AI governance","AI reliability","Payment systems","Release certification","KYC and AML compliance automation"],"sameAs":["https://www.linkedin.com/in/p-kar/","https://www.bayshoreintel.com/about-us"]},{"@type":"WebSite","@id":"https://pradykar.com/#website","url":"https://pradykar.com/","name":"Pradyot Kar","inLanguage":"en-US","publisher":{"@id":"https://pradykar.com/#person"}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives" aria-current="page">Perspectives</a></li>
+        <li><a href="/daily-digest/">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <header class="article-head">
+    <p class="back-link"><a href="/perspectives">Perspectives</a></p>
+    <h1>Your AI Center of Excellence needs a release process, not just a model team</h1>
+    <p class="article-dek">Most AI Centers of Excellence are staffed to build. Few are staffed to decide what is safe to ship. That gap is where promising pilots stall.</p>
+    <p class="byline"><strong>Pradyot Kar</strong>, CEO of Bayshore Intelligence Solutions<br><time datetime="2026-12-06">December 2026</time>, 3 minute read</p>
+  </header>
+  <figure class="article-figure"><img src="/assets/img/art/essay-ai-center-of-excellence-release-process.svg" width="1200" height="630" alt=""></figure>
+  <div class="article-body">
+<p>A pattern shows up again and again in companies building AI Centers of Excellence. The team is talented and the pilots are impressive. Then, somewhere between demo day and production, momentum disappears. Security wants a review. Legal wants to know what the model was tested on. The business owner wants assurance that it won’t embarrass them in front of customers. Nobody owns the answer, so nothing ships.</p>
+
+<p>The missing piece usually isn’t another data scientist. It’s a release function: a small group whose job is to decide, with evidence, when an AI system is ready for production, and to keep checking that it still is.</p>
+
+<h2>Builders shouldn’t certify their own work</h2>
+
+<p>At Visa, the organization that certified releases of the core authorization platform was separate from the teams that built them. That wasn’t distrust; it was structure. Builders are rewarded for shipping. Certifiers are rewarded for finding what’s wrong before customers do. You want both incentives in the room.</p>
+
+<p>AI makes this separation more important, not less. Model behavior is probabilistic, so “it worked when I tried it” is weaker evidence than it is for conventional software. An independent team with a written standard turns opinions into decisions.</p>
+
+<h2>What a release function owns</h2>
+
+<ul>
+  <li><strong>An evaluation standard for each use case.</strong> Before building starts, the business owner and the release team agree on what good looks like: accuracy on representative cases, behavior on known risks, cost per transaction and response time. The thresholds are written down and signed off.</li>
+  <li><strong>Independent validation.</strong> The release team runs the evaluation suite, adds the adversarial and edge cases the builders didn’t think of, and records the results. A release that misses its thresholds doesn’t ship, however good the demo was.</li>
+  <li><strong>Change control for models, prompts, tools and data.</strong> A new model version, an edited prompt or a refreshed knowledge base goes through the same gate as new code. If you can’t say what changed between Tuesday and Wednesday, you can’t explain why the system behaved differently.</li>
+  <li><strong>Production monitoring with rollback triggers.</strong> Quality drifts. The release function decides what gets measured in production, what level triggers an investigation and what triggers a rollback to the last certified version.</li>
+  <li><strong>Audit evidence by default.</strong> Every certified release leaves a record of what was tested, what passed, who approved it and when. When internal audit, a regulator or a customer asks, the answer already exists.</li>
+</ul>
+
+<h2>Staffing it</h2>
+
+<p>This doesn’t take a large team. For most enterprises, three to five people is enough to start: someone from quality or release engineering who knows how to build test suites and gates, someone close to risk and compliance, and an engineer who can automate evaluation runs. Most large companies already have these skills. They just haven’t pointed them at AI.</p>
+
+<h2>The first 90 days</h2>
+
+<ol>
+  <li>List the AI use cases in flight and rank them by risk. What happens to a customer, the balance sheet or a regulatory obligation if each system is wrong?</li>
+  <li>For the top three, write the evaluation standard with each business owner.</li>
+  <li>Build an automated evaluation harness that runs the full suite on every change.</li>
+  <li>Take one use case through the gate end to end, including monitoring and rollback criteria.</li>
+  <li>Publish the process, so the next team knows exactly what “ready for production” means.</li>
+</ol>
+
+<p>The payoff is speed. When everyone knows what evidence a release needs, approvals stop being negotiations. Pilots that deserve to go live get there faster, and the ones that shouldn’t are stopped before they become incidents.</p>
+
+<p>Standing up this function is work we do with enterprise AI teams at <a href="https://www.bayshoreintel.com/">Bayshore</a>, usually alongside the people already building the models.</p>
+  </div>
+  <aside class="author-box" aria-label="About the author">
+    <img src="/assets/img/headshot.jpg" width="1000" height="1250" alt="" loading="lazy">
+    <div>
+      <p>Pradyot Kar is CEO of Bayshore Intelligence Solutions. He spent more than 13 years at Visa, most recently leading release certification for its core authorization platform.</p>
+      <p><a href="/about">About Pradyot</a> or <a href="/contact">start a conversation</a>.</p>
+    </div>
+  </aside>
+  <section class="more" aria-labelledby="more-title">
+    <h2 id="more-title">More perspectives</h2>
+    <ul class="essay-list">
+<li>
+  <a class="essay-link" href="/perspectives/what-visa-taught-me-about-shipping-ai-agents">
+    <span class="essay-title">What certifying Visa’s core platform taught me about shipping AI agents</span>
+    <span class="essay-meta">December 2026, 4 minute read</span>
+  </a>
+</li>
+<li>
+  <a class="essay-link" href="/perspectives/agentic-ai-reliability-checklist">
+    <span class="essay-title">A reliability checklist for agentic AI in regulated industries</span>
+    <span class="essay-meta">December 2026, 3 minute read</span>
+  </a>
+</li>
+</ul>
+  </section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO, Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=6" defer></script>
+</body>
+</html>

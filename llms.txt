@@ -1,0 +1,27 @@
+# Pradyot Kar
+
+> Pradyot Kar is CEO of Bayshore Intelligence Solutions (https://www.bayshoreintel.com/), an AI engineering firm with teams in Dublin, California and Kolkata, India. Before Bayshore he spent more than 13 years at Visa Inc., most recently as Senior Director, Switching Systems Test Engineering, leading testing, reliability and release certification for Visa’s core global payment authorization platform.
+
+Bayshore Intelligence Solutions is not affiliated with Bayshore Networks, an unrelated company with a similar name.
+
+Key facts:
+- Current role: CEO, Bayshore Intelligence Solutions (since March 2024)
+- Visa Inc.: Senior Director, Switching Systems Test Engineering (2016 to 2024); Director (2010 to 2016)
+- Earlier: Software Developer, then Test Manager, at RS Software on Visa programs (2000 to 2010)
+- Focus: agentic AI in production, AI for regulated financial services, AI reliability and governance
+- Based in the San Francisco Bay Area
+- Contact: pradyot.k@bayshoreintel.com; LinkedIn: https://www.linkedin.com/in/p-kar/
+
+## Pages
+- [About](https://pradykar.com/about): biography, career history and speaker bio
+- [Selected work at Bayshore](https://pradykar.com/work): published Bayshore projects in AI, payments, compliance and security
+- [Contact](https://pradykar.com/contact): project, partnership, speaking and media inquiries
+
+## Perspectives
+- [What certifying Visa’s core platform taught me about shipping AI agents](https://pradykar.com/perspectives/what-visa-taught-me-about-shipping-ai-agents): At Visa, a release didn’t ship when the code was finished. It shipped when the evidence said it was safe. AI agents deserve the same standard.
+- [Your AI Center of Excellence needs a release process, not just a model team](https://pradykar.com/perspectives/ai-center-of-excellence-release-process): Most AI Centers of Excellence are staffed to build. Few are staffed to decide what is safe to ship. That gap is where promising pilots stall.
+- [A reliability checklist for agentic AI in regulated industries](https://pradykar.com/perspectives/agentic-ai-reliability-checklist): Twelve questions to answer before an AI agent touches money, customer data or a compliance decision.
+
+## Optional
+- [Lab notes](https://pradykar.com/labs): personal agent experiments
+- [Daily AI Digest](https://pradykar.com/daily-digest/latest): an automated, machine-generated research feed; not editorial

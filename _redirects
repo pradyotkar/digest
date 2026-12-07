@@ -1,7 +1,10 @@
-# Cloudflare Pages
-# Preserve old URLs
-/bayshore-visa    /experience     301
-# Digest and MarketPulse
-/daily-digest/* /daily-digest/:splat 200
-/marketpulse /marketpulse/latest 302
-/marketpulse/latest  /marketpulse/latest.html 302
+# pradykar.com redirects (Cloudflare Pages / Workers static assets format).
+# Old pages from the 2025-2026 site point to their new homes.
+
+/experience          /about#career        301
+/experience.html     /about#career        301
+/travel              /about#beyond-work   301
+/travel/*            /about#beyond-work   301
+/marketpulse         /labs                301
+/marketpulse/*       /labs                301
+/insights            /perspectives        301

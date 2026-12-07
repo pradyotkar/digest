@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What certifying Visa’s core platform taught me about shipping AI agents | Pradyot Kar</title>
+  <meta name="description" content="At Visa, a release didn’t ship when the code was finished. It shipped when the evidence said it was safe. AI agents deserve the same standard.">
+  <meta name="author" content="Pradyot Kar">
+  <link rel="canonical" href="https://pradykar.com/perspectives/what-visa-taught-me-about-shipping-ai-agents">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pradyot Kar">
+  <meta property="og:title" content="What certifying Visa’s core platform taught me about shipping AI agents | Pradyot Kar">
+  <meta property="og:description" content="At Visa, a release didn’t ship when the code was finished. It shipped when the evidence said it was safe. AI agents deserve the same standard.">
+  <meta property="og:url" content="https://pradykar.com/perspectives/what-visa-taught-me-about-shipping-ai-agents">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pradyot Kar, CEO, Bayshore Intelligence Solutions">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14354a">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://pradykar.com/perspectives/what-visa-taught-me-about-shipping-ai-agents#article","headline":"What certifying Visa’s core platform taught me about shipping AI agents","description":"At Visa, a release didn’t ship when the code was finished. It shipped when the evidence said it was safe. AI agents deserve the same standard.","datePublished":"2026-12-06","dateModified":"2026-12-06","author":{"@id":"https://pradykar.com/#person"},"publisher":{"@id":"https://pradykar.com/#person"},"mainEntityOfPage":"https://pradykar.com/perspectives/what-visa-taught-me-about-shipping-ai-agents","image":"https://pradykar.com/assets/img/og-card.png","inLanguage":"en-US","wordCount":678},{"@type":"Person","@id":"https://pradykar.com/#person","name":"Pradyot Kar","url":"https://pradykar.com/","image":"https://pradykar.com/assets/img/headshot.jpg","jobTitle":"CEO","worksFor":{"@id":"https://www.bayshoreintel.com/#organization"},"alumniOf":{"@type":"Organization","name":"Visa Inc.","url":"https://www.visa.com/"},"description":"CEO of Bayshore Intelligence Solutions and former Senior Director at Visa, where he led testing, reliability and release certification for Visa’s core global payment authorization platform.","knowsAbout":["Enterprise AI","Agentic AI","AI governance","AI reliability","Payment systems","Release certification","KYC and AML compliance automation"],"sameAs":["https://www.linkedin.com/in/p-kar/","https://www.bayshoreintel.com/about-us"]},{"@type":"WebSite","@id":"https://pradykar.com/#website","url":"https://pradykar.com/","name":"Pradyot Kar","inLanguage":"en-US","publisher":{"@id":"https://pradykar.com/#person"}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives" aria-current="page">Perspectives</a></li>
+        <li><a href="/daily-digest/">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+  <header class="article-head">
+    <p class="back-link"><a href="/perspectives">Perspectives</a></p>
+    <h1>What certifying Visa’s core platform taught me about shipping AI agents</h1>
+    <p class="article-dek">At Visa, a release didn’t ship when the code was finished. It shipped when the evidence said it was safe. AI agents deserve the same standard.</p>
+    <p class="byline"><strong>Pradyot Kar</strong>, CEO of Bayshore Intelligence Solutions<br><time datetime="2026-12-06">December 2026</time>, 4 minute read</p>
+  </header>
+  <figure class="article-figure"><img src="/assets/img/art/essay-what-visa-taught-me-about-shipping-ai-agents.svg" width="1200" height="630" alt=""></figure>
+  <div class="article-body">
+<p>For more than a decade, my teams at Visa answered one question before every release of the core authorization platform: how do we know this is safe? Not whether it worked in a demo. Not whether the developers felt confident. Whether we had evidence.</p>
+
+<p>That question is now the most important one in enterprise AI, and most teams aren’t asking it yet. Agents are moving out of chat windows and into workflows that touch money, customers and compliance decisions. The technology is new. The discipline needed to run it isn’t. Here is what payments taught me that applies directly.</p>
+
+<h2>“Done” means evidence, not a demo</h2>
+
+<p>A payment release was never done when the code compiled. It was done when it had passed a defined body of tests, each tied to a requirement, a risk or a rule we answered to. Certification was a gate, and the criteria for passing it were written down before anyone saw the build.</p>
+
+<p>Most agent projects run the other way. Someone builds a prototype, it performs well on a dozen hand-picked prompts, and the conversation turns to rollout. Before you build, write down what the agent must get right, what it must never do, and the measurable threshold for each. That list becomes your evaluation suite, and the suite becomes your gate.</p>
+
+<h2>Test how it fails, not just how it works</h2>
+
+<p>Our most valuable test cases were the unhappy paths: malformed messages, timeouts, a downstream system that answered slowly or not at all, the same request arriving twice. Production failures rarely come from the main path. They come from the edges.</p>
+
+<p>Agents have more edges than any system I have certified. Tools fail. Instructions are ambiguous. Retrieved documents contradict each other. A user, or a document the agent reads, tries to steer it somewhere it shouldn’t go. An agent that hasn’t been tested against those conditions hasn’t really been tested.</p>
+
+<h2>Every change is a release</h2>
+
+<p>Nobody would push a configuration change to a payment platform without regression testing, even when no code changed. A parameter can break a system as thoroughly as a bug.</p>
+
+<p>AI systems change constantly and quietly. The model provider ships a new version. Someone edits a prompt. A tool’s API changes. The retrieval index is rebuilt with new documents. Each of those is a release, and each should run against the same evaluation suite before it reaches production. That means versioning prompts, tools and data the way you version code.</p>
+
+<h2>Design for the bad day</h2>
+
+<p>Business continuity and disaster recovery were part of my remit at Visa, and the habit they build is simple: assume something will go wrong, and decide in advance what happens next.</p>
+
+<p>For agents, that means circuit breakers that pause an agent when errors, costs or unusual actions cross a threshold. It means a fallback, often a human queue, for when the agent stops. It means a kill switch that one accountable person can use without convening a meeting. And it means people in the loop at the decisions that matter, with real authority to say no.</p>
+
+<h2>If you can’t show it, it didn’t happen</h2>
+
+<p>Years of SOX, PCI DSS and federal audit work teach you that a control only counts if you can demonstrate it. Logs, approvals and test evidence aren’t paperwork. They are how you prove a system did what you claim.</p>
+
+<p>An agent that makes decisions should leave a trail anyone can follow: what it was asked, what it read, which tools it used, what it decided and who approved it. Build that trail from the first day. Adding auditability to a system that is already in production is far harder.</p>
+
+<h2>The technology is new. The discipline isn’t.</h2>
+
+<p>None of this slows a good team down. In payments, discipline is what lets you release with confidence into a system that can’t afford to fail. Enterprises adopting agents need the same thing: a way to say yes to production with evidence behind the decision.</p>
+
+<p>It’s the standard we hold ourselves to at <a href="https://www.bayshoreintel.com/">Bayshore</a> when we take an agent system from pilot to production.</p>
+  </div>
+  <aside class="author-box" aria-label="About the author">
+    <img src="/assets/img/headshot.jpg" width="1000" height="1250" alt="" loading="lazy">
+    <div>
+      <p>Pradyot Kar is CEO of Bayshore Intelligence Solutions. He spent more than 13 years at Visa, most recently leading release certification for its core authorization platform.</p>
+      <p><a href="/about">About Pradyot</a> or <a href="/contact">start a conversation</a>.</p>
+    </div>
+  </aside>
+  <section class="more" aria-labelledby="more-title">
+    <h2 id="more-title">More perspectives</h2>
+    <ul class="essay-list">
+<li>
+  <a class="essay-link" href="/perspectives/ai-center-of-excellence-release-process">
+    <span class="essay-title">Your AI Center of Excellence needs a release process, not just a model team</span>
+    <span class="essay-meta">December 2026, 3 minute read</span>
+  </a>
+</li>
+<li>
+  <a class="essay-link" href="/perspectives/agentic-ai-reliability-checklist">
+    <span class="essay-title">A reliability checklist for agentic AI in regulated industries</span>
+    <span class="essay-meta">December 2026, 3 minute read</span>
+  </a>
+</li>
+</ul>
+  </section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO, Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=6" defer></script>
+</body>
+</html>

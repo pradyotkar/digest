@@ -1,393 +1,323 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pradyot Kar — Enterprise AI &amp; Payment Infrastructure</title>
-    <meta name="description" content="Former Visa Senior Director with 24 years in global payment infrastructure. Building reliable AI and payment systems for enterprises and startups.">
-    <meta property="og:title" content="Pradyot Kar — Enterprise AI &amp; Payment Infrastructure">
-    <meta property="og:description" content="Former Visa Senior Director. 24 years in global payment infrastructure. Agentic AI, compliance automation, and high-reliability financial platforms.">
-    <meta property="og:image" content="/logo.png">
-    <meta property="og:url" content="https://pradykar.com">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="canonical" href="https://pradykar.com/">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --ink: #0b1220;
-            --navy: #13233a;
-            --blue: #245eea;
-            --blue-dark: #1744b5;
-            --gold: #c59a45;
-            --gold-dark: #a87f33;
-            --slate: #5f6b7a;
-            --muted: #7b8796;
-            --border: #dfe5ec;
-            --surface: #f5f7fa;
-            --white: #ffffff;
-            --max-width: 1200px;
-            --radius: 8px;
-            --radius-lg: 14px;
-            --shadow: 0 1px 3px rgba(0,0,0,0.06);
-            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
-            --shadow-lg: 0 12px 32px rgba(11,18,32,0.12);
-            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-        }
-        *{margin:0;padding:0;box-sizing:border-box}
-        html{scroll-behavior:smooth}
-        body{font-family:var(--font-sans);background:var(--white);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
-
-        a{color:var(--blue);text-decoration:none}
-        a:hover{color:var(--blue-dark)}
-        img{max-width:100%;height:auto}
-        .container{max-width:var(--max-width);margin:0 auto;padding:0 24px}
-        @media(min-width:768px){.container{padding:0 40px}}
-        :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
-
-        /* ── Scroll reveal ─────────────────────── */
-        .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-        .reveal.visible{opacity:1;transform:none}
-
-        /* ── Navbar ─────────────────────────────── */
-        .navbar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,0.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border);height:64px}
-        .navbar .inner{max-width:var(--max-width);margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:100%}
-        .navbar .logo{font-family:var(--font-serif);font-weight:700;font-size:20px;color:var(--ink);letter-spacing:-0.3px}
-        .navbar .logo:hover{color:var(--blue)}
-        .nav-links{display:flex;align-items:center;gap:2px}
-        .nav-links a{color:var(--slate);font-size:14px;font-weight:500;padding:8px 14px;border-radius:var(--radius);transition:all 0.15s}
-        .nav-links a:hover{color:var(--ink);background:var(--surface)}
-        .nav-links a.active{color:var(--ink);font-weight:600}
-        .nav-cta{background:var(--navy);color:var(--white)!important;padding:8px 20px!important;border-radius:var(--radius);font-weight:600;box-shadow:0 2px 8px rgba(19,35,58,.25)}
-        .nav-cta:hover{background:var(--blue)!important;color:var(--white)!important}
-        .nav-toggle{display:none;background:none;border:none;font-size:22px;color:var(--ink);cursor:pointer;padding:4px}
-        @media(max-width:768px){
-            .nav-toggle{display:block}
-            .nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--white);flex-direction:column;padding:12px 24px 20px;border-bottom:1px solid var(--border);box-shadow:var(--shadow-md)}
-            .nav-links.open{display:flex}
-            .nav-links a{padding:10px 8px;font-size:15px}
-            .nav-cta{margin-top:8px;text-align:center}
-        }
-
-        /* ── Hero ──────────────────────────────── */
-        .hero{position:relative;padding:150px 0 90px;background:
-            radial-gradient(900px 480px at 85% -10%, rgba(36,94,234,0.10), transparent 60%),
-            radial-gradient(700px 420px at -10% 30%, rgba(197,154,69,0.10), transparent 55%),
-            linear-gradient(180deg,#eef2fb 0%,var(--white) 100%);
-            overflow:hidden}
-        .hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(19,35,58,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(19,35,58,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(700px 500px at 70% 20%,black,transparent 75%);-webkit-mask-image:radial-gradient(700px 500px at 70% 20%,black,transparent 75%);pointer-events:none}
-        .hero .container{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-        .hero-content .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:18px;background:rgba(36,94,234,.07);border:1px solid rgba(36,94,234,.18);padding:6px 14px;border-radius:100px}
-        .hero-content .eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold)}
-        .hero-content h1{font-family:var(--font-serif);font-size:48px;font-weight:600;line-height:1.15;letter-spacing:-0.5px;margin-bottom:18px;color:var(--ink)}
-        .hero-content h1 .accent{background:linear-gradient(transparent 62%, rgba(197,154,69,.35) 62%, rgba(197,154,69,.35) 92%, transparent 92%)}
-        .hero-content p{font-size:18px;color:var(--slate);line-height:1.7;margin-bottom:34px;max-width:540px}
-        .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-        .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:var(--radius);font-size:15px;font-weight:600;text-decoration:none;transition:all 0.2s;border:none;cursor:pointer}
-        .btn-primary{background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:var(--white);box-shadow:0 4px 14px rgba(36,94,234,.3)}
-        .btn-primary:hover{color:var(--white);box-shadow:0 8px 22px rgba(36,94,234,.38);transform:translateY(-1px)}
-        .btn-outline{background:rgba(255,255,255,.7);color:var(--ink);border:1.5px solid var(--border);backdrop-filter:blur(4px)}
-        .btn-outline:hover{border-color:var(--ink);color:var(--ink)}
-        .hero-image{display:flex;justify-content:center;align-items:center;position:relative}
-        .portrait-ring{position:relative;padding:10px;border-radius:50%;background:conic-gradient(from 210deg, var(--blue), var(--gold), var(--blue));box-shadow:0 24px 64px rgba(11,18,32,.18)}
-        .portrait-ring img{width:300px;height:300px;border-radius:50%;object-fit:cover;display:block;border:5px solid var(--white)}
-        .portrait-chip{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);background:var(--white);border:1px solid var(--border);border-radius:100px;padding:7px 18px;font-size:12.5px;font-weight:600;color:var(--navy);box-shadow:var(--shadow-md);white-space:nowrap}
-        .portrait-chip span{color:var(--gold-dark)}
-        @media(max-width:768px){
-            .hero{padding:120px 0 60px}
-            .hero .container{grid-template-columns:1fr;gap:44px;text-align:center}
-            .hero-content p{margin:0 auto 32px}
-            .hero-actions{justify-content:center}
-            .hero-content h1{font-size:34px}
-            .hero-image{order:-1}
-            .portrait-ring img{width:200px;height:200px}
-        }
-
-        /* ── Sections ──────────────────────────── */
-        section{padding:84px 0}
-        @media(max-width:768px){section{padding:60px 0}}
-        .section-header{text-align:center;margin-bottom:52px}
-        .section-header .eyebrow{display:inline-block;font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:1.8px;margin-bottom:10px}
-        .section-header h2{font-family:var(--font-serif);font-size:34px;font-weight:600;margin-bottom:10px;letter-spacing:-0.5px}
-        .section-header .rule{width:48px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--gold-dark));margin:14px auto 16px}
-        .section-header p{color:var(--slate);font-size:17px;max-width:620px;margin:0 auto}
-
-        /* ── Credibility Strip ──────────────────── */
-        .cred-strip{background:var(--navy);padding:46px 0;position:relative;overflow:hidden}
-        .cred-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(600px 200px at 20% 0%, rgba(36,94,234,.25), transparent 60%),radial-gradient(500px 200px at 85% 100%, rgba(197,154,69,.14), transparent 55%)}
-        .cred-grid{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;text-align:center}
-        .cred-item{padding:16px;position:relative}
-        .cred-item + .cred-item::before{content:'';position:absolute;left:0;top:22%;bottom:22%;width:1px;background:rgba(255,255,255,.12)}
-        .cred-item .num{font-family:var(--font-serif);font-size:34px;font-weight:700;color:var(--white);line-height:1.15;letter-spacing:-0.5px}
-        .cred-item .num em{font-style:normal;color:var(--gold)}
-        .cred-item .label{font-size:13px;color:#b9c4d4;margin-top:6px;line-height:1.4;font-weight:500}
-        .cred-item .context{font-size:11px;color:#7d8aa0;margin-top:3px}
-        @media(max-width:640px){.cred-item + .cred-item::before{display:none}}
-
-        /* ── Content Grids ──────────────────────── */
-        .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-        .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-        @media(max-width:768px){.grid-3,.grid-2{grid-template-columns:1fr}}
-
-        .card{border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px;transition:all 0.25s ease;background:var(--white);position:relative}
-        .card:hover{box-shadow:var(--shadow-lg);border-color:#c3cdd9;transform:translateY(-3px)}
-        .card .icon{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,#eaf0fe,#dde7fc);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px;border:1px solid rgba(36,94,234,.12)}
-        .card h3{font-size:18px;font-weight:700;margin-bottom:8px;letter-spacing:-0.2px}
-        .card p{font-size:14px;color:var(--slate);line-height:1.65}
-        .card .tag{display:inline-block;font-size:12px;color:var(--muted);margin-top:8px}
-
-        /* ── Timeline ───────────────────────────── */
-        .timeline{position:relative;padding-left:32px;max-width:760px;margin:0 auto}
-        .timeline::before{content:'';position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--border) 22%,var(--border))}
-        .tl-item{position:relative;margin-bottom:20px;padding:22px 26px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);transition:all .25s ease}
-        .tl-item:hover{box-shadow:var(--shadow-md);border-color:#c3cdd9}
-        .tl-item::before{content:'';position:absolute;left:-30px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--blue);border:3px solid var(--white);box-shadow:0 0 0 2px var(--border)}
-        .tl-item.current::before{background:var(--gold);box-shadow:0 0 0 2px rgba(197,154,69,.4)}
-        .tl-item .date{font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:4px}
-        .tl-item.current .date{color:var(--gold-dark)}
-        .tl-item h3{font-family:var(--font-serif);font-size:19px;font-weight:600;margin-bottom:2px;letter-spacing:-0.2px}
-        .tl-item .company{font-size:14px;color:var(--slate);font-weight:500;margin-bottom:8px}
-        .tl-item p{font-size:14px;color:var(--muted);line-height:1.65}
-
-        /* ── Selected Work ──────────────────────── */
-        .case-card{border:1px solid var(--border);border-left:3px solid var(--blue);border-radius:var(--radius-lg);padding:32px;margin-bottom:20px;background:var(--white);transition:all .25s ease;position:relative}
-        .case-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-left-color:var(--gold)}
-        .case-card .meta{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);margin-bottom:10px;text-transform:uppercase;letter-spacing:0.8px;font-weight:600}
-        .case-card .meta::before{content:attr(data-num);font-family:var(--font-serif);font-size:15px;color:var(--gold-dark);letter-spacing:0}
-        .case-card h3{font-family:var(--font-serif);font-size:20px;font-weight:600;margin-bottom:10px;letter-spacing:-0.2px}
-        .case-card p{font-size:14.5px;color:var(--slate);line-height:1.7;margin-bottom:6px}
-        .case-card .conf{font-size:12px;color:var(--gold-dark);font-style:italic;margin-top:8px}
-
-        /* ── Labs / Insights ───────────────────── */
-        .live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2fbf71;margin-right:6px;animation:pulse 2.4s ease infinite}
-        @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(47,191,113,.45)}50%{box-shadow:0 0 0 6px rgba(47,191,113,0)}}
-        .pause-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--muted);margin-right:6px}
-
-        /* ── Footer / CTA ───────────────────────── */
-        .cta-section{position:relative;background:linear-gradient(160deg,var(--ink) 0%,var(--navy) 60%,#1a2f52 100%);color:var(--white);text-align:center;padding:90px 0;overflow:hidden}
-        .cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(700px 300px at 50% 120%, rgba(197,154,69,.18), transparent 60%)}
-        .cta-section .container{position:relative}
-        .cta-section h2{font-family:var(--font-serif);font-size:34px;font-weight:600;margin-bottom:14px;letter-spacing:-0.5px}
-        .cta-section p{color:#9aa7b8;font-size:17px;margin-bottom:34px;max-width:520px;margin-left:auto;margin-right:auto}
-        .cta-section .btn-white{background:var(--white);color:var(--ink)}
-        .cta-section .btn-white:hover{color:var(--ink);box-shadow:0 8px 28px rgba(255,255,255,0.2);transform:translateY(-1px)}
-        .cta-section .btn-outline-white{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,0.3)}
-        .cta-section .btn-outline-white:hover{border-color:var(--white);color:var(--white)}
-
-        footer{padding:48px 0;border-top:1px solid var(--border)}
-        footer .inner{max-width:var(--max-width);margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-        footer .links{display:flex;gap:20px;flex-wrap:wrap}
-        footer a{color:var(--slate);font-size:14px}
-        footer a:hover{color:var(--gold-dark)}
-        footer .copy{color:var(--muted);font-size:13px}
-        @media(max-width:640px){footer .inner{flex-direction:column;text-align:center}}
-
-        .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
-        @media(prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pradyot Kar | CEO, Bayshore Intelligence Solutions</title>
+  <meta name="description" content="Pradyot Kar is CEO of Bayshore Intelligence Solutions and a former Visa Senior Director. He helps enterprises take agentic AI from pilot to production.">
+  <meta name="author" content="Pradyot Kar">
+  <link rel="canonical" href="https://pradykar.com/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Pradyot Kar">
+  <meta property="og:title" content="Pradyot Kar | CEO, Bayshore Intelligence Solutions">
+  <meta property="og:description" content="Pradyot Kar is CEO of Bayshore Intelligence Solutions and a former Visa Senior Director. He helps enterprises take agentic AI from pilot to production.">
+  <meta property="og:url" content="https://pradykar.com/">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pradyot Kar, CEO, Bayshore Intelligence Solutions">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14354a">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://pradykar.com/#person","name":"Pradyot Kar","url":"https://pradykar.com/","image":"https://pradykar.com/assets/img/headshot.jpg","jobTitle":"CEO","worksFor":{"@id":"https://www.bayshoreintel.com/#organization"},"alumniOf":{"@type":"Organization","name":"Visa Inc.","url":"https://www.visa.com/"},"description":"CEO of Bayshore Intelligence Solutions and former Senior Director at Visa, where he led testing, reliability and release certification for Visa’s core global payment authorization platform.","knowsAbout":["Enterprise AI","Agentic AI","AI governance","AI reliability","Payment systems","Release certification","KYC and AML compliance automation"],"sameAs":["https://www.linkedin.com/in/p-kar/","https://www.bayshoreintel.com/about-us"]},{"@type":"Organization","@id":"https://www.bayshoreintel.com/#organization","name":"Bayshore Intelligence Solutions","url":"https://www.bayshoreintel.com/","location":[{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Dublin","addressRegion":"CA","addressCountry":"US"}},{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Kolkata","addressRegion":"West Bengal","addressCountry":"IN"}}]},{"@type":"WebSite","@id":"https://pradykar.com/#website","url":"https://pradykar.com/","name":"Pradyot Kar","inLanguage":"en-US","publisher":{"@id":"https://pradykar.com/#person"}},{"@type":"WebPage","@id":"https://pradykar.com/#page","url":"https://pradykar.com/","name":"Pradyot Kar, CEO, Bayshore Intelligence Solutions","isPartOf":{"@id":"https://pradykar.com/#website"},"about":{"@id":"https://pradykar.com/#person"},"dateModified":"2026-12-06","inLanguage":"en-US"}]}</script>
 </head>
 <body>
-
-<nav class="navbar" role="navigation" aria-label="Main navigation">
-    <div class="inner">
-        <a href="/" class="logo" aria-label="Pradyot Kar home">Pradyot Kar</a>
-        <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-        <div class="nav-links">
-            <a href="/" class="active">Home</a>
-            <a href="/experience">Experience</a>
-            <a href="/labs">Labs</a>
-            <a href="/about">About</a>
-            <a href="/travel">Travel</a>
-            <a href="/contact" class="nav-cta">Discuss a Project</a>
-        </div>
-    </div>
-</nav>
-
-<!-- Hero -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
 <section class="hero">
-    <div class="container">
-        <div class="hero-content">
-            <div class="eyebrow">Enterprise AI · Payments · Infrastructure Reliability</div>
-            <h1>Building <span class="accent">reliable</span> AI and payment systems for enterprises and startups</h1>
-            <p>Former Visa Senior Director with 24 years in global payment infrastructure. Today, I help organizations design and deploy agentic AI, compliance automation, and high-reliability financial platforms.</p>
-            <div class="hero-actions">
-                <a href="/contact" class="btn btn-primary">Discuss a Project</a>
-                <a href="https://calendly.com/-pk/30min" class="btn btn-outline" target="_blank" rel="noopener">Book a 30-min Call →</a>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="portrait-ring">
-                <img src="/logo.png" alt="Pradyot Kar" width="300" height="300">
-                <div class="portrait-chip">24 years in payments <span>·</span> now building AI</div>
-            </div>
-        </div>
+  <div class="hero-art" aria-hidden="true"><img src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt=""></div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Enterprise AI, held to the standard of a payment network.</h1>
+      <p class="lede">I’m the CEO of Bayshore Intelligence Solutions. Our teams in California and Kolkata help enterprises take agentic AI from pilot to production, with the controls regulated businesses need. Before Bayshore, I spent 13 years at Visa, most recently leading release certification for its core authorization platform.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="/contact">Work with Bayshore</a>
+        <a class="btn btn-outline-light" href="/perspectives">Read my perspectives</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>25+ years</strong> on systems that can’t fail</li>
+        <li><strong>13 years</strong> at Visa</li>
+        <li><strong>100+ engineers</strong> led</li>
+      </ul>
     </div>
+    <figure class="portrait">
+  <img src="/assets/img/headshot.jpg" width="1000" height="1250" alt="Portrait of Pradyot Kar" loading="eager">
+  <figcaption><strong>Pradyot Kar</strong>CEO, Bayshore Intelligence Solutions</figcaption>
+</figure>
+  </div>
 </section>
 
-<!-- Credibility Strip -->
-<div class="cred-strip" aria-label="Key metrics">
-    <div class="container">
-        <div class="cred-grid">
-            <div class="cred-item reveal"><div class="num">24</div><div class="label">Years in Payments &amp; Technology</div><div class="context">Visa infrastructure and AI consulting</div></div>
-            <div class="cred-item reveal"><div class="num">13<em>+</em></div><div class="label">Years at Visa Inc.</div><div class="context">Director → Senior Director</div></div>
-            <div class="cred-item reveal"><div class="num"><em>~</em>50K</div><div class="label">Platform Transaction Scale</div><div class="context">Authorizations per second</div></div>
-            <div class="cred-item reveal"><div class="num">99.9999<em>%</em></div><div class="label">High-Availability Operating Environment</div><div class="context">Core payment platform uptime</div></div>
-        </div>
+<section class="section" aria-labelledby="focus-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="focus-title">Where I focus</h2>
+      <p>At Bayshore we take on three kinds of work. Each draws on what payments taught me.</p>
     </div>
-</div>
-
-<!-- Expertise -->
-<section id="expertise">
-    <div class="container">
-        <div class="section-header reveal">
-            <div class="eyebrow">What I Do</div>
-            <h2>Expertise</h2>
-            <div class="rule"></div>
-            <p>Enterprise-grade engineering discipline applied to AI, payments, and compliance.</p>
-        </div>
-        <div class="grid-3">
-            <div class="card reveal"><div class="icon">🤖</div><h3>Enterprise AI &amp; Agentic Systems</h3><p>Autonomous AI agents, multi-agent orchestration, and LLM-powered automation for trading, compliance monitoring, and business process optimization. Built with circuit breakers, audit trails, and human oversight.</p></div>
-            <div class="card reveal"><div class="icon">💳</div><h3>Payment Infrastructure</h3><p>High-volume transaction processing architecture — ISO 8583, ISO 20022, real-time payment rails, authorization switching, and settlement systems. Proven at global scale.</p></div>
-            <div class="card reveal"><div class="icon">🔐</div><h3>Compliance Automation</h3><p>AI-powered KYC/AML, transaction monitoring, and regulatory compliance systems. SOX, PCI DSS, and FFIEC-ready architecture built by someone who led federal audits at Visa.</p></div>
-            <div class="card reveal"><div class="icon">🚀</div><h3>AI Product &amp; Startup Advisory</h3><p>Product strategy, AI architecture, MVP development, and go-to-market execution for early-stage startups in fintech, compliance, and enterprise AI.</p></div>
-            <div class="card reveal"><div class="icon">🏗️</div><h3>Reliability &amp; Operational Readiness</h3><p>Infrastructure-grade engineering practices — risk-based testing, capacity planning, disaster recovery, and observability for systems where failure is not an option.</p></div>
-            <div class="card reveal"><div class="icon">📊</div><h3>Automated Trading Infrastructure</h3><p>Multi-agent trading systems with real-time market data, risk management, and execution. Same operational rigor as payments infrastructure — circuit breakers, stops, and full audit trails.</p></div>
-        </div>
-    </div>
+    <dl class="focus-grid">
+      <div class="focus-card">
+        <img src="/assets/img/art/icon-agents.svg" width="96" height="96" alt="">
+        <dt>Agentic AI in production</dt>
+        <dd>Most enterprise AI stalls between a good demo and a system the business can rely on. We build agent systems with the controls production demands: scoped permissions, circuit breakers, audit trails and a person who can always step in.</dd>
+      </div>
+      <div class="focus-card">
+        <img src="/assets/img/art/icon-regulated.svg" width="96" height="96" alt="">
+        <dt>AI for regulated financial services</dt>
+        <dd>Payments, KYC/AML and compliance automation, designed by people who know ISO 8583, ISO 20022, SOX, PCI DSS and FFIEC from the inside. I directed SOX and federal audit readiness at Visa, and it shapes how we build.</dd>
+      </div>
+      <div class="focus-card">
+        <img src="/assets/img/art/icon-reliability.svg" width="96" height="96" alt="">
+        <dt>AI reliability and governance</dt>
+        <dd>Release certification for AI: evaluation suites, change control, monitoring and rollback, so an AI Center of Excellence can ship with evidence instead of hope.</dd>
+      </div>
+    </dl>
+    <p class="section-foot"><a href="https://www.bayshoreintel.com/services">Bayshore’s full list of services</a></p>
+  </div>
 </section>
 
-<!-- Experience Preview -->
-<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
-    <div class="container">
-        <div class="section-header reveal">
-            <div class="eyebrow">Career</div>
-            <h2>Experience</h2>
-            <div class="rule"></div>
-            <p>24 years building and leading infrastructure that processes billions of transactions.</p>
-        </div>
-        <div class="timeline">
-            <div class="tl-item current reveal"><div class="date">March 2024 — Present</div><h3>CEO (US)</h3><div class="company">Bayshore Intelligence Solutions</div><p>Boutique AI consulting and software development. Agentic AI, intelligent compliance automation, KYC/AML systems, and startup advisory.</p></div>
-            <div class="tl-item reveal"><div class="date">Nov 2016 — March 2024</div><h3>Senior Director, Switching Systems Test Engineering</h3><div class="company">Visa Inc.</div><p>Led testing, reliability, and release certification for Visa's core global payment authorization platform. Managed 100+ engineers across geographies. Directed SOX/federal audit readiness, BCP/DR strategies, and AI-driven SDLC automation.</p></div>
-            <div class="tl-item reveal"><div class="date">Nov 2010 — Oct 2016</div><h3>Director, Switching Systems Test Engineering</h3><div class="company">Visa Inc.</div><p>Risk-based testing for global payments compliance. Built AI-powered test automation reducing production defects by 50% in our domain. Liaised with financial audit on SOX, PCI DSS, and FFIEC.</p></div>
-            <div class="tl-item reveal"><div class="date">2000 — 2010</div><h3>Software Developer → Test Manager</h3><div class="company">RS Software, supporting Visa Inc.</div><p>Developed on Visa's mainframe (S/390 Assembler, TPF). Managed QA for Visa's global payments infrastructure.</p></div>
-        </div>
-        <div style="text-align:center;margin-top:44px" class="reveal">
-            <a href="/experience" class="btn btn-primary">Full Experience →</a>
-        </div>
+<section class="uptime" aria-labelledby="uptime-title">
+  <div class="wrap">
+    <div class="uptime-head">
+      <h2 id="uptime-title">Operational since 2000</h2>
+      <p>One bar per year, on systems that aren’t allowed to fail.</p>
     </div>
+    <div class="bars" style="--bars:27" aria-hidden="true">
+      <span class="bar e1" style="--i:0" title="2000"></span>
+      <span class="bar e1" style="--i:1" title="2001"></span>
+      <span class="bar e1" style="--i:2" title="2002"></span>
+      <span class="bar e1" style="--i:3" title="2003"></span>
+      <span class="bar e1" style="--i:4" title="2004"></span>
+      <span class="bar e1" style="--i:5" title="2005"></span>
+      <span class="bar e1" style="--i:6" title="2006"></span>
+      <span class="bar e1" style="--i:7" title="2007"></span>
+      <span class="bar e1" style="--i:8" title="2008"></span>
+      <span class="bar e1" style="--i:9" title="2009"></span>
+      <span class="bar e2" style="--i:10" title="2010"></span>
+      <span class="bar e2" style="--i:11" title="2011"></span>
+      <span class="bar e2" style="--i:12" title="2012"></span>
+      <span class="bar e2" style="--i:13" title="2013"></span>
+      <span class="bar e2" style="--i:14" title="2014"></span>
+      <span class="bar e2" style="--i:15" title="2015"></span>
+      <span class="bar e2" style="--i:16" title="2016"></span>
+      <span class="bar e2" style="--i:17" title="2017"></span>
+      <span class="bar e2" style="--i:18" title="2018"></span>
+      <span class="bar e2" style="--i:19" title="2019"></span>
+      <span class="bar e2" style="--i:20" title="2020"></span>
+      <span class="bar e2" style="--i:21" title="2021"></span>
+      <span class="bar e2" style="--i:22" title="2022"></span>
+      <span class="bar e2" style="--i:23" title="2023"></span>
+      <span class="bar e3" style="--i:24" title="2024"></span>
+      <span class="bar e3" style="--i:25" title="2025"></span>
+      <span class="bar e3" style="--i:26" title="2026"></span>
+    </div>
+    <div class="bar-years" style="--bars:27" aria-hidden="true">
+      <span class="y2000">2000</span><span class="y2010">2010</span><span class="y2024">2024</span><span class="y-now">Today</span>
+    </div>
+    <ol class="eras">
+      <li class="era e1">
+        <p class="era-years">2000 to 2010</p>
+        <h3>RS Software, on Visa programs</h3>
+        <p class="era-text">Wrote S/390 Assembler and TPF code for Visa’s mainframe, then managed QA for its global payments infrastructure.</p>
+      </li>
+      <li class="era e2">
+        <p class="era-years">2010 to 2024</p>
+        <h3>Visa</h3>
+        <p class="era-text">Director, then Senior Director, Switching Systems Test Engineering. Led testing, reliability and release certification for the core authorization platform, with more than 100 engineers.</p>
+      </li>
+      <li class="era e3">
+        <p class="era-years">2024 to today</p>
+        <h3>Bayshore Intelligence Solutions</h3>
+        <p class="era-text">CEO. Agentic AI, AI for regulated industries and AI reliability for enterprise clients.</p>
+      </li>
+    </ol>
+  </div>
 </section>
 
-<!-- Selected Work -->
-<section>
-    <div class="container">
-        <div class="section-header reveal">
-            <div class="eyebrow">Selected Work</div>
-            <h2>Case Studies &amp; Engagements</h2>
-            <div class="rule"></div>
-        </div>
-        <div class="case-card reveal">
-            <div class="meta" data-num="01">Payment Infrastructure</div>
-            <h3>Global Payment Platform Reliability Leadership</h3>
-            <p>Led testing, certification, and release engineering for Visa's core authorization platform — the system processing billions of transactions annually across 200+ countries. Established risk-based testing frameworks mapped to SOX, PCI DSS, and FFIEC requirements. Drove AI-driven SDLC automation that cut production defects by half while maintaining 99.9999% availability.</p>
-            <div class="conf">Client confidentiality applies. Details available under NDA.</div>
-        </div>
-        <div class="case-card reveal">
-            <div class="meta" data-num="02">Enterprise AI</div>
-            <h3>Multi-Agent Trading and Intelligence Infrastructure</h3>
-            <p>Architected and deployed a multi-agent AI system combining real-time market data processing, sentiment analysis, automated risk management, and trade execution. System operates 24x7 with circuit breakers, audit trails, and human-in-the-loop overrides — applying the same operational rigor as payments infrastructure to AI agent orchestration.</p>
-        </div>
-        <div class="case-card reveal">
-            <div class="meta" data-num="03">Compliance &amp; Product Advisory</div>
-            <h3>KYC/AML Automation and Startup Advisory</h3>
-            <p>Advising on AI-powered identity verification and regulatory compliance automation. Providing product strategy and AI architecture guidance to early-stage fintech and compliance startups, drawing on 13+ years of direct experience with financial audit and regulatory requirements at Visa.</p>
-            <div class="conf">Client confidentiality applies.</div>
-        </div>
+<section class="section section-alt" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="work-title">Recent work at Bayshore</h2>
+      <p>A few of the systems our teams have built. The full case studies are on bayshoreintel.com.</p>
     </div>
+    <ul class="work-list cols-3">
+      <li class="work-item">
+  <img class="work-cover" src="/assets/img/art/case-disaster.svg" width="800" height="450" alt="" loading="lazy">
+  <p class="work-sector">Emergency management</p>
+  <h3>Natural disaster management and recovery</h3>
+  <p class="work-summary">A platform that helps organizations and communities plan preparedness exercises, coordinate a live response and anticipate incoming crises. It combines geodata analysis and predictive models with incident action planning, alerting and reporting, and works inside Microsoft Teams.</p>
+  <p class="work-link"><a href="https://www.bayshoreintel.com/case-studies/natural-disaster">Case study<span class="visually-hidden">: Natural disaster management and recovery,</span> on bayshoreintel.com</a></p>
+</li>
+      <li class="work-item">
+  <img class="work-cover" src="/assets/img/art/case-aml.svg" width="800" height="450" alt="" loading="lazy">
+  <p class="work-sector">Financial crime compliance</p>
+  <h3>Anti-money laundering for cryptocurrency</h3>
+  <p class="work-summary">A web application for investigators that pairs case management with machine-learning risk scoring of crypto wallets, transaction-pattern analysis and a graph interface for tracing money between wallets without writing queries.</p>
+  <p class="work-link"><a href="https://www.bayshoreintel.com/case-studies/aml-cryptocurrency">Case study<span class="visually-hidden">: Anti-money laundering for cryptocurrency,</span> on bayshoreintel.com</a></p>
+</li>
+      <li class="work-item">
+  <img class="work-cover" src="/assets/img/art/case-cyber.svg" width="800" height="450" alt="" loading="lazy">
+  <p class="work-sector">Software security</p>
+  <h3>Intelligent cyber security monitoring</h3>
+  <p class="work-summary">A system that embeds cryptographic signatures in source code, checks every change against them and alerts authorized people in near real time when code is altered without permission. AI-driven insights flag suspicious activity such as injected code.</p>
+  <p class="work-link"><a href="https://www.bayshoreintel.com/case-studies/intelligent-cyber-security-monitoring-system">Case study<span class="visually-hidden">: Intelligent cyber security monitoring,</span> on bayshoreintel.com</a></p>
+</li>
+    </ul>
+    <p class="clients"><strong>Bayshore’s clients include</strong> Western Digital, LG Electronics, CapLinked, Sparkflows, AC Disaster Consulting, Disaster Tech, FreeFuse, Adited Motion Pictures and Tomsk State University.</p>
+    <p class="section-foot"><a href="/work">All selected work</a></p>
+  </div>
 </section>
 
-<!-- Labs / Insights -->
-<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
-    <div class="container">
-        <div class="section-header reveal">
-            <div class="eyebrow">Automated Research &amp; Experiments</div>
-            <h2>Insights &amp; Labs</h2>
-            <div class="rule"></div>
-            <p>AI-curated daily research and experimental trading systems — clearly separated from professional services.</p>
-        </div>
-        <div class="grid-2">
-            <div class="card reveal">
-                <div class="icon">🧠</div>
-                <h3>Daily AI Digest</h3>
-                <p>Curated daily research on LLM pricing, model releases, and AI agent ecosystem developments. Generated automatically at 5 AM Pacific from verified sources.</p>
-                <div class="tag"><span class="live-dot" aria-hidden="true"></span>Automated · Updated daily at 5 AM PT</div>
-                <br>
-                <a href="/daily-digest/latest" style="font-size:14px;font-weight:600">View Latest Digest →</a>
-            </div>
-            <div class="card reveal">
-                <div class="icon">📈</div>
-                <h3>MarketPulse <span style="font-size:12px;color:#7b8796;font-weight:400">(Paused)</span></h3>
-                <p>Automated pre-market stock scanning system. Currently paused — historical reports available.</p>
-                <div class="tag"><span class="pause-dot" aria-hidden="true"></span>Experimental · Not financial advice</div>
-                <br>
-                <a href="/marketpulse/latest" style="font-size:14px;font-weight:600">View Reports →</a>
-            </div>
-        </div>
+<section class="section" aria-labelledby="perspectives-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="perspectives-title">Perspectives</h2>
+      <p>Notes on putting AI to work where failure is expensive.</p>
     </div>
+    <ul class="essay-list essay-cards">
+<li>
+  <a class="essay-link" href="/perspectives/what-visa-taught-me-about-shipping-ai-agents">
+    <img class="essay-cover" src="/assets/img/art/essay-what-visa-taught-me-about-shipping-ai-agents.svg" width="1200" height="630" alt="" loading="lazy">
+    <span class="essay-title">What certifying Visa’s core platform taught me about shipping AI agents</span>
+    <span class="essay-dek">At Visa, a release didn’t ship when the code was finished. It shipped when the evidence said it was safe. AI agents deserve the same standard.</span>
+    <span class="essay-meta">December 2026, 4 minute read</span>
+  </a>
+</li>
+<li>
+  <a class="essay-link" href="/perspectives/ai-center-of-excellence-release-process">
+    <img class="essay-cover" src="/assets/img/art/essay-ai-center-of-excellence-release-process.svg" width="1200" height="630" alt="" loading="lazy">
+    <span class="essay-title">Your AI Center of Excellence needs a release process, not just a model team</span>
+    <span class="essay-dek">Most AI Centers of Excellence are staffed to build. Few are staffed to decide what is safe to ship. That gap is where promising pilots stall.</span>
+    <span class="essay-meta">December 2026, 3 minute read</span>
+  </a>
+</li>
+<li>
+  <a class="essay-link" href="/perspectives/agentic-ai-reliability-checklist">
+    <img class="essay-cover" src="/assets/img/art/essay-agentic-ai-reliability-checklist.svg" width="1200" height="630" alt="" loading="lazy">
+    <span class="essay-title">A reliability checklist for agentic AI in regulated industries</span>
+    <span class="essay-dek">Twelve questions to answer before an AI agent touches money, customer data or a compliance decision.</span>
+    <span class="essay-meta">December 2026, 3 minute read</span>
+  </a>
+</li>
+</ul>
+    <p class="section-foot"><a href="/perspectives">All perspectives</a></p>
+  </div>
 </section>
 
-<!-- Final CTA -->
-<section class="cta-section">
-    <div class="container reveal">
-        <h2>Have a complex AI, payments, or infrastructure challenge?</h2>
-        <p>I work with enterprise teams and startups to design, build, and deploy reliable AI-powered systems.</p>
-        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-            <a href="/contact" class="btn btn-white">Discuss a Project</a>
-            <a href="https://linkedin.com/in/p-kar" class="btn btn-outline-white" target="_blank" rel="noopener">Connect on LinkedIn</a>
-            <a href="https://calendly.com/-pk/30min" class="btn btn-outline-white" target="_blank" rel="noopener">Book a Call →</a>
-        </div>
+<section class="digest-band" aria-labelledby="digest-band-title">
+  <img class="digest-band-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="" loading="lazy">
+  <div class="wrap digest-band-grid">
+    <div>
+      <p class="band-kicker">From my lab, every morning</p>
+      <h2 id="digest-band-title">Daily AI Digest</h2>
+      <p class="digest-band-lede">Before most people are at their desks, an agent pipeline I run scans AI model releases, pricing, agent tooling, security and policy, and publishes a sourced briefing here. It’s machine-generated, not editorial, and every claim links to where it came from.</p>
+      <ul class="digest-band-points">
+        <li><strong>Top stories</strong> summarized neutrally, each with its sources</li>
+        <li><strong>Key numbers</strong> on prices, funding and benchmarks</li>
+        <li><strong>Trends to watch</strong> and which way they’re moving</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-light" href="/daily-digest/latest" data-digest-link>Read today’s digest</a>
+        <a class="btn btn-outline-light" href="/daily-digest/">Browse the archive</a>
+      </div>
     </div>
+    <aside class="digest-latest" aria-label="Latest issue">
+      <p class="digest-latest-label">Latest issue</p>
+      <p class="digest-latest-date" data-digest-date>Published every morning</p>
+      <ol class="digest-latest-list" data-digest-headlines>
+        <li>Model releases, pricing changes and what they cost to run</li>
+        <li>Agent frameworks, developer platforms and tooling</li>
+        <li>AI security, policy and the funding behind it</li>
+      </ol>
+      <p class="digest-latest-meta" data-digest-meta>Sourced, dated and archived since May 2026</p>
+    </aside>
+  </div>
 </section>
 
-<footer>
-    <div class="inner">
-        <div class="links">
-            <a href="/">Home</a>
-            <a href="/experience">Experience</a>
-            <a href="/labs">Labs</a>
-            <a href="/about">About</a>
-            <a href="https://linkedin.com/in/p-kar" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://www.bayshoreintel.com" target="_blank" rel="noopener">Bayshore Intelligence</a>
-        </div>
-        <span class="copy">© 2026 Pradyot Kar · San Francisco Bay Area</span>
+<section class="section lens" aria-labelledby="lens-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="lens-title">Off the clock</h2>
+      <p>When I’m not working, I’m usually on a mountain road or a coastline with a camera. A few moments from this year.</p>
     </div>
+    <div class="mosaic">
+      <figure class="photo m-wide">
+  <img src="/assets/img/photos/eastern-sierra-road.jpg" width="1600" height="900" alt="Pradyot on a mountain road with the snow-capped Sierra Nevada behind him" loading="lazy">
+  <figcaption>On the road in the Eastern Sierra</figcaption>
+</figure>
+      <figure class="photo m-tall">
+  <img src="/assets/img/photos/costa-rica-sunset.jpg" width="960" height="1200" alt="Pradyot at a palm-lined lagoon under an orange sunset sky" loading="lazy">
+  <figcaption>Sunset in Costa Rica</figcaption>
+</figure>
+      <figure class="photo m-wide2">
+  <img src="/assets/img/photos/costa-rica-coast.jpg" width="1280" height="720" alt="Rocky islets off a Pacific beach at dusk" loading="lazy">
+  <figcaption>Pacific coast, Costa Rica</figcaption>
+</figure>
+      <figure class="photo m-tall2">
+  <img src="/assets/img/photos/costa-rica-hummingbird.jpg" width="720" height="900" alt="An iridescent hummingbird perched on a branch" loading="lazy">
+  <figcaption>Hummingbird, Costa Rica</figcaption>
+</figure>
+    </div>
+    <p class="section-foot"><a href="/about#beyond-work">More about me beyond work</a></p>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="closing-title">
+  <img class="closing-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="" loading="lazy">
+  <div class="wrap">
+    <h2 id="closing-title">Taking AI from pilot to production?</h2>
+    <p>My team at Bayshore works with enterprise AI leaders on agentic systems, AI for regulated workflows and AI reliability. A short conversation is usually the fastest way to see whether we can help.</p>
+    <div class="actions">
+      <a class="btn btn-light" href="/contact">Start a conversation</a>
+      <a class="btn btn-outline-light" href="https://www.bayshoreintel.com/">Visit Bayshore</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO, Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
+  </div>
 </footer>
-
-<script>
-document.addEventListener('click', function(e) {
-    const nav = document.querySelector('.nav-links');
-    const toggle = document.querySelector('.nav-toggle');
-    if (!toggle.contains(e.target) && !nav.contains(e.target)) {
-        nav.classList.remove('open');
-    }
-});
-(function(){
-    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); });
-        return;
-    }
-    var io = new IntersectionObserver(function(entries){
-        entries.forEach(function(en){
-            if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
-        });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(function(el, i){
-        el.style.transitionDelay = (Math.min(i % 4, 3) * 70) + 'ms';
-        io.observe(el);
-    });
-})();
-</script>
-
-</body></html>
+<script src="/assets/js/site.js?v=6" defer></script>
+</body>
+</html>
