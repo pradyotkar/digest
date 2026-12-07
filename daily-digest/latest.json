@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-06",
-  "date_long": "Sunday, December 6, 2026",
+  "date": "2026-12-07",
+  "date_long": "Monday, December 7, 2026",
   "story_count": 7,
   "headlines": [
-    "MiniMax M4 takes the open-weights crown",
-    "Amazon crosses its own Rubicon at re:Invent",
-    "The infrastructure trade gets its first real crack"
+    "Anthropic and OpenAI go joint on AI-found crypto weaknesses",
+    "A pause call in the Senate, a liability push in Sacramento",
+    "OpenAI retires custom GPTs in four days"
   ],
-  "issue_count": 76
+  "issue_count": 77
 }

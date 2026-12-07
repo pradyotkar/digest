@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-07",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "Anthropic and OpenAI go joint on AI-found crypto weaknesses",
+      "deck": "Researchers at the two labs separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models, the companies said Dec 5; they described the findings as long-standing mathematics, not an immediate public threat, reported them to the US government, and pulled their own post-quantum migrations forward to the first half of 2027.",
+      "summary_line": "Anthropic and OpenAI disclosed that unreleased models surfaced long-standing cryptographic weaknesses, moving their own post-quantum migration to H1 2027.",
+      "tags": [
+        "Security",
+        "Policy",
+        "Models"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The joint statement (Anthropic, Dec 5) says the weaknesses \"are in the underlying mathematics and have always existed,\" do not affect NIST's post-quantum standards, and \"aren't an immediate threat to the public.\" Both companies say they reported the findings to the US government promptly, and that the government referenced them in an NSA announcement on Dec 2. The same Dec 2 date carried a separate nine-company statement - Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle - backing the government's call to speed the move to post-quantum cryptography (OpenAI). Anthropic and OpenAI say they are \"bringing forward the migration of our own systems from several years out to the first half of 2027,\" with critical systems finishing earlier; access to the findings is restricted, no methods or exact discovery timelines are published, and safeguards on commercial and internal models are being tightened against use in new attacks.",
+        "The chain of events runs back to Nov 30, when Reuters reported Anthropic's lattice-cryptography papers, including a quantum quasi-polynomial-time algorithm for certain module-lattice problems; Anthropic said the result posed no practical threat, and a newly formed Cryptography Incident Review Group said only that it was \"reasonable to expect that the attack will be improved\" (Investing.com/Reuters, Nov 30). Anthropic the same day imposed a 14-day waiting period before any new model helps build the next. Speculation then intensified - Cloudflare CEO Matthew Prince posted that people should assume anything using RSA or elliptic-curve cryptography could be affected, and the fear contributed to a sell-off in Bitcoin and other cryptocurrencies, according to Times of India's roundup of the statement.",
+        "The statement leans on Turing Award winner Shafi Goldwasser's Dec 4 Fortune argument that slowing legitimate research will not prevent adversaries from making similar discoveries (Fortune, Dec 4). The open question the disclosure leaves is capability transparency: this is the first time frontier labs have publicly tied cryptanalytic findings to the testing of their own unreleased models, without saying what the models actually did."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "date": "Dec 5, 2026"
+        },
+        {
+          "name": "OpenAI (nine-company statement)",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "name": "NSA",
+          "url": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-4991347",
+          "date": "Nov 30, 2026"
+        },
+        {
+          "name": "PostQuantum.com",
+          "url": "https://postquantum.com/post-quantum/anthropic-openai-cryptography-weaknesses/",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-and-anthropic-to-everyone-stop-getting-scared-these-weaknesses-are-in-the-underlying-mathematics-and-have-always-existed-issue-joint-calm-down-statement/articleshow/136512993.cms",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Fortune (Shafi Goldwasser)",
+          "url": "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice",
+          "date": "Dec 4, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "A pause call in the Senate, a liability push in Sacramento",
+      "deck": "Sen. Elissa Slotkin released a plan Monday for an immediate pause on frontier-model development, an independent AI Safety Agency and a joint congressional committee, as Bloomberg Law reported California Democrats will open their new session Monday with self-improvement limits and shutdown authority, and the UK's business secretary rejected calls for a new AI law.",
+      "summary_line": "Slotkin called for a frontier-AI pause and a new safety agency as California readied liability measures and the UK rebuffed a new AI law.",
+      "tags": [
+        "Policy",
+        "Governance"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Slotkin's plan, released with a video on Monday, Dec 7 (Detroit Free Press), asks for a pause on frontier models that learn through feedback loops, on data-center construction pending state rules, and on advanced chip sales to China; an independent regulator it calls the AI Safety Agency (AISA) with binding rules, pre-deployment testing and power to investigate, fine or prosecute; a joint House-Senate committee to start after the new Congress convenes Jan 3, 2027; liability for companies whose AI breaks laws; an \"AI tax\" and a fund for workers displaced by AI; and rights to know and challenge AI used in medical or loan decisions.",
+        "In California, Democrats will push safety and liability measures in the session that kicks off Monday, building on a panel of AI scholars convened under Gov. Newsom's executive order: legislation to limit self-improving models, require \"emergency brakes\" at major labs, and give the state authority to order immediate shutdowns of models deemed dangerous (Bloomberg Law, Dec 7). Already on Newsom's desk is Sen. Scott Wiener's bill requiring developers of systems costing more than $100M to train to test against catastrophic harms such as cyberattacks on critical infrastructure, enforceable by suits from the attorney general; Elon Musk publicly defended the bill and Newsom has not signaled his position (NPR, Dec 6).",
+        "Elsewhere the machinery keeps moving: Reps. Don Beyer, Sara Jacobs and Celeste Maloy circulated the SAFE AI Act discussion draft on Wednesday, assigning minimum requirements to NIST's CAISI with enforcement for known unmitigated risks (Nextgov/FCW); comments are due today, Dec 7, on Treasury's COINS Act rule that would replace tiered restrictions with a flat prohibition on US investment in any foreign person developing any \"super intelligence\" system (Holland & Knight); and the SEC published LTSE's proposed Long TAIL listing segment for frontier-AI companies, tied to the White House Accord's four-layer oversight model (Federal Register, Dec 7). In Britain, Business Secretary Jonathan Reynolds said on the BBC on Dec 6 that independent pre-release testing should not become a legal duty and rejected a new frontier-AI law, amid officials' concern that a new regulator could cost the AI Security Institute its early access to US tools (The Guardian, Dec 6; TNW)."
+      ],
+      "sources": [
+        {
+          "name": "Detroit Free Press",
+          "url": "https://lansingstatejournal.com/story/news/politics/2026/12/07/slotkin-wants-pause-on-advanced-ai-new-agency-to-regulate-industry/93126923007",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/us-law-week/california-sets-sights-high-on-new-ai-safety-liability-rules",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "NPR",
+          "url": "https://npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Nextgov/FCW",
+          "url": "https://nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "name": "Holland & Knight",
+          "url": "https://hklaw.com/en/insights/publications/2026/11/no-quantum-of-solace",
+          "date": "Nov 2026"
+        },
+        {
+          "name": "Federal Register (LTSE filing)",
+          "url": "https://govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24702.pdf",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/jonathan-reynolds-uk-ai-law-frontier-models",
+          "date": "Dec 6, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI retires custom GPTs in four days",
+      "deck": "Custom GPTs across all ChatGPT tiers are scheduled to become inaccessible on Dec 11, 2026, OpenAI's help center confirms; instructions and knowledge files migrate to plugins, but custom actions, model selection, past conversations and sharing settings do not, and only FedRAMP and approved Enterprise workspaces get until Feb 11, 2027.",
+      "summary_line": "OpenAI retires custom GPTs on Dec 11, forcing creators to rebuild actions and sharing inside plugins before the storefront goes dark.",
+      "tags": [
+        "Platform",
+        "AI Agents",
+        "Developers"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The migration flow, laid out in OpenAI's retirement FAQ and summarized by Notebookcheck and the EdTech Innovation Hub: creators use \"Migrate to plugin\" from My GPTs, which converts the GPT's instructions into a skill, copies knowledge files into reference files and adds connected apps - using the latest published version, so drafts are left behind. The original GPT becomes read-only after migrating; the replacement plugin starts private, so audiences must be re-shared; GPT conversations stay attached to the old GPT; the selected model does not transfer; and anything built on custom actions stops working until reconnected, in some cases via a custom MCP server. OpenAI supports migration after retirement but the GPT pages themselves go dark Dec 11; new custom GPT creation already ended Oct 26, 2026.",
+        "The timing folds the five-year-old GPT storefront into the plugin architecture that underpins the company's agent push, as AI Briefing Daily notes, in a week dominated by the WSJ-reported revenue stall. For the thousands of creators whose GPTs ran on custom actions, the Dec 11 cutover is the hard part: their workflows either get rebuilt by hand or stop."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/ChatGPT-custom-GPTs-shut-down-on-December-11-How-to-migrate-yours.1469902.0.html",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "EdTech Innovation Hub",
+          "url": "https://www.edtechinnovationhub.com/news/openai-to-retire-custom-gpts-in-december-as-creators-move-to-plugins",
+          "date": "Oct 1, 2026"
+        },
+        {
+          "name": "TextExpander",
+          "url": "https://textexpander.com/blog/custom-gpt-retirement",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "Quickchat AI",
+          "url": "https://quickchat.ai/post/custom-gpt-retirement-migration",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "AI Briefing Daily",
+          "url": "https://aibriefing.dev/",
+          "date": "Dec 7, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "DeepMind quietly ships 25,000+ AI-formalized papers in Lean 4",
+      "deck": "Google DeepMind published Formal Papers on GitHub between Dec 2 and Dec 4 with no blog post: a snapshot of Dec 5 counted 27,939 Lean 4 formalizations of published math and CS papers, generated autonomously by Gemini 4 per the metadata and kernel-checked with no sorry, of which 1,109 carry a \"Refuted Key Results\" section; later that day 2,273 entries were removed, leaving about 25,051.",
+      "summary_line": "DeepMind's Formal Papers puts roughly 25,000 AI-generated Lean 4 proofs on GitHub, with 1,109 papers flagged over refuted results.",
+      "tags": [
+        "Research",
+        "Open Weights",
+        "Models"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The structure (GitHub): 42 period repositories from formal-papers-pre1500 through formal-papers-2026, all created Dec 2, plus an index repo created Dec 4 holding PaperLib, a shared library built on Mathlib, TauCeti and cslib. Everything is Apache 2.0; only permissively licensed works (about 25,795 under CC BY 4.0 by i10X's count) are formalized and the papers themselves are not redistributed. Per-paper metadata lists method \"autonomous,\" model \"Gemini 4,\" review status \"agent-reviewed\" and paper authors as \"not-contacted.\" The README states the files \"were generated autonomously by AI systems\" and \"we expect there to be mistakes.\"",
+        "The asterisks matter: a kernel-checked proof shows the Lean statement follows from the Lean definitions, not that the formalization faithfully restates the paper (i10X, Dec 6; Vibe Math Lab, Dec 6). An i10X read of all 27,939 metadata files on Dec 5 found 1,109 entries with a \"Refuted Key Results\" section - roughly a quarter of those with checkable claims - while Dealroom logged that a later Dec 5 count fell to 25,051 after 2,273 entries were pulled without explanation. DeepMind has not announced the project or said how papers were selected, what the run cost in compute, or whether authors of flagged papers will be contacted."
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind (GitHub)",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "name": "i10X News",
+          "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/179197-deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Vibe Math Lab",
+          "url": "https://vibemathlab.com/news/deepmind-formal-papers-lean-library-2026-12",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/google-deepmind-posts-thousands-of-gemini-4-lean-versions-of-math-papers",
+          "date": "Dec 6, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Apple weighs an App Store for AI agents",
+      "deck": "Apple has held internal discussions about building an App Store for AI agents in which downloading an app would also install its companion agent, Bloomberg's Mark Gurman reported Monday - a design he argues would protect the App Store's $20B+ annual business while Apple's own general-purpose agent is not expected before late 2027.",
+      "summary_line": "Gurman reports Apple has discussed an App Store for AI agents, with its own agent not expected before late 2027.",
+      "tags": [
+        "AI Agents",
+        "Consumer",
+        "Business"
+      ],
+      "top": false,
+      "unverified": true,
+      "topic": "",
+      "body": [
+        "The mechanics reported (MacRumors, 9to5Mac, iClarified, all Dec 7): under one scenario, an iPhone app install would bundle its associated AI agent automatically, much as apps can today install a companion iMessage extension, keeping distribution, review and payments inside the existing App Store. The groundwork already shipped: the iOS 27.3 developer preview opened Siri AI to third-party apps via App Intents on Nov 3, App Store submissions for those integrations are slated for spring 2027, and a November job listing described Apple's own computer-use agent as software that navigates apps, browses the web and writes and debugs code, planning tasks across tools and handing subtasks to specialized agents. Apple has announced nothing; there is no name, date or price.",
+        "Gurman's own argument is the critical one: he calls the app grid a \"legacy approach to software\" and says Apple needs to figure out what comes after iOS rather than after the iPhone, noting software chief Craig Federighi has pushed back internally on rebuilding iOS around agents. He reports CEO John Ternus has privately pressed for a faster AI roadmap, and that a central question inside the company is whether Ternus has the right people to lead that transformation. Gurman places Apple's first-party agent at late 2027, behind OpenAI's Dots, now on ChatGPT Plus worldwide, and Meta's Muse, which has moved into Instagram DMs per his report."
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "iClarified",
+          "url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "iGeeksBlog",
+          "url": "https://www.igeeksblog.com/apple-ai-agent-app-store/",
+          "date": "Dec 7, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Two $3B rounds, and December's money is already concentrated",
+      "deck": "Cognition raised more than $3B at a $78B valuation to expand its Devin coding-agent platform, and inference provider Baseten closed a $3B Series F+, both logged for Dec 3; Aperture Tracker counts $8.5B across 68 disclosed AI rounds Dec 1-5, with 74.9% of it going to three companies.",
+      "summary_line": "Cognition ($3B at $78B) and Baseten ($3B) anchor $8.5B in December AI funding, with three companies taking 75% of it.",
+      "tags": [
+        "Funding",
+        "Business",
+        "AI Agents"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Agent Unfolded's tracker (Dec 4) lists Cognition's raise at more than $3B on a $78B valuation; Aperture (updated Dec 6) attributes it to Founders Fund and General Catalyst at an undisclosed stage, and records Baseten's $3B Series F+ as led by Sands Capital and Altimeter. The rest of the December so far: Aikido Security $370M, TerraFirma $290M, Eon $250M, Augment $100M Series B and Reonic €40M Series B, against a median disclosed round of $15M. By capital, AI infrastructure took 42.1% and AI developer tools 36.0%; round count fell by 26 versus the same window last month, so the dollars are holding up while the deal count thins.",
+        "The same week's counterweight: AI Briefing Daily counted roughly $320B off Microsoft's market cap over seven sessions, arguing OpenAI's flat ~$50B annualized revenue (WSJ, Friday) raises concentration fears across the hyperscaler complex, and Aperture notes YC ran its Fall 2026 Demo Day on Dec 2 with 239 companies. Whether the two $3B rounds mark a floor or a peak for agent-platform valuations is the question 2027 guidance will answer."
+      ],
+      "sources": [
+        {
+          "name": "Agent Unfolded",
+          "url": "https://agentunfolded.com/ai-agent-funding-december-2026/",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "name": "Aperture Tracker (this month)",
+          "url": "https://www.aperturetracker.com/this-month",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Aperture Tracker",
+          "url": "https://www.aperturetracker.com/",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "AI Funding (aifunding.me)",
+          "url": "https://aifunding.me/roundups/december-2026",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "AI Briefing Daily",
+          "url": "https://aibriefing.dev/",
+          "date": "Dec 7, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Weekend platform roundup",
+      "deck": "Z.ai's 750B-parameter loop-transformer GLM 5.4 went generally available on Amazon Bedrock; Business Insider recirculated Anthropic's account of replacing Git with its in-house Scion system as daily merges hit 30,401; Mistral showed Crashtral, a vehicle-crash physics model with open weights due January 2027; Tencent logged Hy4 at 52 of 140 HYM140 problems and open-sourced the HyProver proof swarm; Apple published CoRe, a 383M-parameter image model trained without a pretrained language model.",
+      "summary_line": "GLM 5.4 lands on Bedrock, Anthropic's Scion story recirculates, and Mistral, Tencent and Apple ship niche models.",
+      "tags": [
+        "Platform",
+        "Developers",
+        "Research"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The infrastructure item: AWS made GLM 5.4 generally available on Amazon Bedrock for eligible enterprise customers (ToolSift, Dec 6). AWS describes it as Z.ai's first Loop Transformer model - 28 layers of the GLM-5 base run twice for deeper reasoning at a 750B-parameter scale without adding parameters, a 1M-token context, up to 128K output tokens and Low/High/Highest reasoning settings; Z.ai claims intelligence comparable to 2-3T-parameter models. The developer-culture item: Business Insider's December recap of Anthropic's October engineering post - merged changes rose from about 2,500 a day in May to 30,401 on Sept 9, the monorepo hit roughly 25 million CI checkouts a day, and a seven-person team migrated 100% of it off Git to the in-house Scion in five months, cutting the source-control infrastructure footprint 200x and freeing 25% of CI CPU capacity; Anthropic says it won't release Scion (Anthropic, Oct 13, 2026).",
+        "The research shelf (NaN Loss, Dec 6): Tencent Hunyuan's Hy4 solved 52 of 140 HYM140 math problems, and its open-sourced HyProver proof-agent swarm solved 13 more for 65 total, weights released. ModelBest's MiniCPM5-15B-A2.5B went open for on-device use at claimed IMO gold-medal level (32/42) and CMO 123/126 (Pensa, Dec 6); MLQ's verified release list, which found 19 releases from Nov 30 to Dec 6 with 15 carrying downloadable weights, logs it decoding 52 tokens/s on an iPhone 18 Pro Max. Apple's CoRe trains one shared image and text representation from scratch - 383M parameters on CC12M, no pretrained language model, text encoder or image compressor at inference - reaching a 10.10 COCO-30K FID that Apple calls comparable to much larger generators (ToolSift, Dec 6). Mistral's Crashtral, trained on 40,000 industrial finite-element crash simulations across eight car models, is in enterprise preview with open weights slated for Hugging Face in January 2027 (AI Briefing Daily, Dec 7). BenchLM's tracker, notably, lists no confirmed releases dated Dec 5-6 - the open-model pipeline paused after the Qwen4-35B drop."
+      ],
+      "sources": [
+        {
+          "name": "ToolSift AI",
+          "url": "https://toolsift.ai/llm-news/2026-12-06/",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Anthropic (engineering post)",
+          "url": "https://www.anthropic.com/research/redesigning-source-control",
+          "date": "Oct 13, 2026"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "NaN Loss",
+          "url": "https://nanloss.com/briefings/2026-12-06",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Pensa AI & Robotics Daily",
+          "url": "https://mypensa.cloud/en/daily/2026-12-06",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "AI Briefing Daily",
+          "url": "https://aibriefing.dev/",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "AnishoAI",
+          "url": "https://anishoai.com/en/news/ai-models/2026-12-06",
+          "date": "Dec 6, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "H1 2027",
+      "label": "When Anthropic and OpenAI say they will finish migrating their own systems to post-quantum cryptography, pulled forward from \"several years out\"",
+      "source_name": "Anthropic, OpenAI",
+      "source_url": ""
+    },
+    {
+      "value": "27,939 · 1,109",
+      "label": "Lean 4 formalizations in DeepMind's Formal Papers on Dec 5, and papers carrying a \"Refuted Key Results\" section; a later count found 25,051",
+      "source_name": "i10X, Dealroom",
+      "source_url": ""
+    },
+    {
+      "value": "$3B · $78B",
+      "label": "Cognition's December raise and reported valuation for its Devin coding-agent platform, the largest single chunk of December AI funding",
+      "source_name": "Agent Unfolded, Aperture",
+      "source_url": ""
+    },
+    {
+      "value": "$8.5B · 74.9%",
+      "label": "Disclosed AI capital across 68 rounds Dec 1-5, and the share going to the top three recipients",
+      "source_name": "Aperture Tracker",
+      "source_url": ""
+    },
+    {
+      "value": "Dec 11 · Feb 11",
+      "label": "The custom GPT retirement date for most ChatGPT plans, and the deferral window for FedRAMP and approved Enterprise workspaces",
+      "source_name": "OpenAI Help Center",
+      "source_url": ""
+    },
+    {
+      "value": "$100M+",
+      "label": "Training-cost threshold that would trigger mandatory safety testing under the California bill now with Gov. Newsom",
+      "source_name": "NPR",
+      "source_url": ""
+    },
+    {
+      "value": "30,401",
+      "label": "Anthropic's merged code changes on Sept 9, up from ~2,500 a day in May, recirculated this week by Business Insider",
+      "source_name": "Business Insider, Anthropic",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Cryptanalysis joins the AI-safety report",
+      "text": "Two frontier labs disclosed model-surfaced cryptographic weaknesses in the same week as the NSA/CISA post-quantum push, Anthropic's lattice papers and a 14-day self-improvement waiting period. Disclosure without method is the new compromise posture.",
+      "watch": "Whether other labs disclose model-found crypto results, and whether the H1 2027 migration milestones slip."
+    },
+    {
+      "direction": "up",
+      "title": "AI regulation moves from bills to machinery",
+      "text": "Slotkin's pause-plus-agency plan, the SAFE AI draft, California's shutdown-authority push, Treasury's COINS flat ban (comments due today) and LTSE's Long TAIL listing segment are instruments, not principles. The UK is the outlier holding the deregulatory line.",
+      "watch": "The Jan 3 Congress, Newsom's desk, and the SEC's response to the LTSE filing."
+    },
+    {
+      "direction": "up",
+      "title": "Agent distribution is becoming the platform war",
+      "text": "OpenAI kills the GPT storefront Dec 11 to push creators into plugins; Apple reportedly weighs an agent App Store to defend $20B+ a year; Meta's Muse and OpenAI's dots compete for the always-on slot.",
+      "watch": "Migration friction at the Dec 11 cutover, and Apple's spring 2027 App Intents submission window."
+    },
+    {
+      "direction": "down",
+      "title": "AI money concentrates while deal count falls",
+      "text": "December's $8.5B across 68 rounds is up on capital but down 26 deals versus November, with 74.9% going to three companies; Microsoft's ~$320B weekly drawdown shows the same concentration risk repricing on the public side.",
+      "watch": "Whether Cognition and Baseten rounds mark a floor or a peak, and any 2027 capex guidance cuts."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}
