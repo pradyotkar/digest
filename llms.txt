@@ -1,13 +1,13 @@
 # Pradyot Kar
 
-> Pradyot Kar is CEO of Bayshore Intelligence Solutions (https://www.bayshoreintel.com/), an AI engineering firm with teams in Dublin, California and Kolkata, India. Before Bayshore he spent more than 13 years at Visa Inc., most recently as Senior Director, Switching Systems Test Engineering, leading testing, reliability and release certification for Visa’s core global payment authorization platform.
+> Pradyot Kar is CEO of Bayshore Intelligence Solutions (https://www.bayshoreintel.com/), an AI engineering firm with teams in Dublin, California and Kolkata, India. Before Bayshore he spent nearly 24 years at Visa: 2000 to 2010 as a consultant from RS Software on Visa’s payment programs, then 2010 to 2024 as a full-time employee, most recently as Senior Director of Payment Products, leading engineering for Visa’s core global payment authorization and risk applications and pioneering the use of AI in Visa’s SDLC.
 
 Bayshore Intelligence Solutions is not affiliated with Bayshore Networks, an unrelated company with a similar name.
 
 Key facts:
 - Current role: CEO (US), Bayshore Intelligence Solutions (since March 2024)
-- Visa Inc.: Senior Director, Switching Systems Test Engineering (2016 to 2024); Director (2010 to 2016)
-- Earlier: Software Developer, then Test Manager, at RS Software on Visa programs (2000 to 2010)
+- Visa Inc. (full-time, 2010 to 2024): Senior Director of Payment Products (2016 to 2024); Director, Network Processing (2010 to 2016)
+- Earlier: Software Developer, then Test Manager, at RS Software, consulting on Visa programs (2000 to 2010)
 - Focus: agentic AI in production, AI for regulated financial services, AI reliability and governance
 - Based in the San Francisco Bay Area
 - Contact: pradyot.k@bayshoreintel.com; LinkedIn: https://www.linkedin.com/in/p-kar/
