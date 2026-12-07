@@ -1,383 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily AI Digest — August 5, 2026</title>
-<style>
-  :root {
-    --bg: #0d1117;
-    --card-bg: #161b22;
-    --border: #30363d;
-    --text: #c9d1d9;
-    --muted: #8b949e;
-    --accent: #58a6ff;
-    --accent-green: #3fb950;
-    --accent-orange: #d2991d;
-    --accent-purple: #bc8cff;
-    --accent-red: #f85149;
-    --tag-bg: #1c2128;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    padding: 2rem 1rem;
-  }
-  .container { max-width: 800px; margin: 0 auto; }
-  header {
-    text-align: center;
-    margin-bottom: 3rem;
-    padding-bottom: 1.5rem;
-    border-bottom: 2px solid var(--border);
-  }
-  header h1 {
-    font-size: 2.2rem;
-    font-weight: 800;
-    background: linear-gradient(135deg, var(--accent), var(--accent-purple));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    margin-bottom: 0.5rem;
-  }
-  header .date {
-    font-size: 1rem;
-    color: var(--muted);
-    font-weight: 500;
-  }
-  header .subtitle {
-    font-size: 0.9rem;
-    color: var(--muted);
-    margin-top: 0.3rem;
-  }
-
-  /* Summary bar */
-  .summary-bar {
-    background: var(--card-bg);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.25rem 1.5rem;
-    margin-bottom: 2.5rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem 2rem;
-    align-items: center;
-    justify-content: center;
-  }
-  .summary-stat {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.9rem;
-    color: var(--muted);
-  }
-  .summary-stat strong {
-    color: var(--text);
-    font-size: 1.15rem;
-  }
-  .summary-stat .emoji { font-size: 1.1rem; }
-
-  /* Story cards */
-  .story {
-    background: var(--card-bg);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.5rem;
-    margin-bottom: 1.25rem;
-    transition: border-color 0.2s;
-  }
-  .story:hover { border-color: var(--accent); }
-  .story-header {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.75rem;
-    margin-bottom: 0.75rem;
-  }
-  .story-number {
-    background: var(--accent);
-    color: #fff;
-    font-weight: 700;
-    font-size: 0.8rem;
-    width: 26px; height: 26px;
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-  .story h2 {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--text);
-    line-height: 1.35;
-  }
-  .story .meta {
-    display: flex; gap: 0.6rem; flex-wrap: wrap;
-    margin-bottom: 0.75rem;
-    margin-left: 2.4rem;
-  }
-  .tag {
-    font-size: 0.72rem;
-    font-weight: 600;
-    padding: 2px 10px;
-    border-radius: 20px;
-    background: var(--tag-bg);
-    border: 1px solid var(--border);
-    color: var(--accent);
-  }
-  .tag.pricing { color: var(--accent-orange); border-color: var(--accent-orange); }
-  .tag.release { color: var(--accent-green); border-color: var(--accent-green); }
-  .tag.agents  { color: var(--accent-purple); border-color: var(--accent-purple); }
-  .tag.policy  { color: var(--accent-red); border-color: var(--accent-red); }
-  .tag.hot     { background: var(--accent-red); border-color: var(--accent-red); color: #fff; }
-
-  .story p {
-    color: var(--muted);
-    font-size: 0.95rem;
-    line-height: 1.65;
-    margin-left: 2.4rem;
-  }
-  .story p + p { margin-top: 0.6rem; }
-  .story .highlight {
-    color: var(--accent-green);
-    font-weight: 600;
-  }
-  .story a {
-    color: var(--accent);
-    text-decoration: none;
-    border-bottom: 1px dotted var(--accent);
-  }
-  .story a:hover { border-bottom-style: solid; }
-
-  /* Key numbers callout */
-  .key-numbers {
-    background: linear-gradient(135deg, rgba(88,166,255,0.08), rgba(188,140,255,0.08));
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.25rem 1.5rem;
-    margin: 2rem 0;
-  }
-  .key-numbers h3 {
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--accent);
-    margin-bottom: 0.75rem;
-  }
-  .key-numbers .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 0.75rem;
-  }
-  .key-numbers .item {
-    background: var(--card-bg);
-    border-radius: 8px;
-    padding: 0.75rem 1rem;
-    text-align: center;
-  }
-  .key-numbers .item .num {
-    font-size: 1.4rem;
-    font-weight: 800;
-    color: var(--accent-green);
-  }
-  .key-numbers .item .label {
-    font-size: 0.78rem;
-    color: var(--muted);
-    margin-top: 0.2rem;
-  }
-
-  /* Trends section */
-  .trends {
-    margin: 2rem 0;
-  }
-  .trends h3 {
-    font-size: 1.1rem;
-    margin-bottom: 1rem;
-    color: var(--text);
-  }
-  .trends .trend-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 0.75rem;
-  }
-  .trend-item {
-    background: var(--card-bg);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 1rem;
-    font-size: 0.9rem;
-  }
-  .trend-item .arrow { color: var(--accent-green); font-weight: 700; margin-right: 0.3rem; }
-
-  /* Footer */
-  footer {
-    text-align: center;
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 0.8rem;
-  }
-  footer a { color: var(--accent); text-decoration: none; }
-
-  @media (max-width: 600px) {
-    body { padding: 1rem 0.5rem; }
-    header h1 { font-size: 1.6rem; }
-    .story h2 { font-size: 1.1rem; }
-    .story p, .story .meta { margin-left: 0; }
-    .story-number { display: none; }
-  }
-</style>
+  <meta charset="utf-8">
+  <title>Daily AI Digest, August 5, 2026 | Pradyot Kar</title>
+  <meta name="description" content="6 stories on AI models, pricing, agents and policy for August 5, 2026, led by: OpenAI Slashes GPT‑5.6 Luna Prices by 80% in Escalating API Price War. Machine-generated, with sources.">
+  <link rel="canonical" href="https://pradykar.com/daily-digest/2026-08-05">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily AI Digest, August 5, 2026 | Pradyot Kar">
+  <meta property="og:description" content="6 stories on AI models, pricing, agents and policy for August 5, 2026, led by: OpenAI Slashes GPT‑5.6 Luna Prices by 80% in Escalating API Price War. Machine-generated, with sources.">
+  <meta property="og:url" content="https://pradykar.com/daily-digest/2026-08-05">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050726">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/digest.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Daily AI Digest, August 5, 2026", "datePublished": "2026-08-05", "url": "https://pradykar.com/daily-digest/2026-08-05", "author": {"@type": "Organization", "name": "Daily AI Digest (automated)"}, "publisher": {"@type": "Person", "name": "Pradyot Kar", "url": "https://pradykar.com/"}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Daily AI Digest", "url": "https://pradykar.com/daily-digest/"}}</script>
 </head>
 <body>
-<div class="container">
-
-<header>
-  <h1>🤖 Daily AI Digest</h1>
-  <div class="date">Wednesday, August 5, 2026</div>
-  <div class="subtitle">Curated AI news for pradykar.com — model releases, pricing, agents & policy</div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/" aria-current="page">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-
-<div class="summary-bar">
-  <div class="summary-stat"><span class="emoji">📰</span> <strong>6</strong> stories</div>
-  <div class="summary-stat"><span class="emoji">🚀</span> <strong>2</strong> model releases</div>
-  <div class="summary-stat"><span class="emoji">💰</span> <strong>80%</strong> price cut</div>
-  <div class="summary-stat"><span class="emoji">🤖</span> <strong>1</strong> agent infra launch</div>
-</div>
-
-<!-- STORY 1 -->
-<div class="story">
-  <div class="story-header">
-    <div class="story-number">1</div>
-    <h2>OpenAI Slashes GPT‑5.6 Luna Prices by 80% in Escalating API Price War</h2>
-  </div>
-  <div class="meta">
-    <span class="tag hot">BREAKING</span>
-    <span class="tag pricing">Pricing</span>
-  </div>
-  <p>OpenAI dropped <strong>GPT-5.6 Luna</strong> prices by a staggering <span class="highlight">80%</span> on July 30 — from $1.00/$6.00 per million input/output tokens to <span class="highlight">$0.20/$1.20</span>. The mid-tier <strong>Terra</strong> model also saw a 20% cut, while flagship <strong>Sol</strong> got a new paid "Fast mode" instead of a price drop. Combined with Luna, Terra, and Sol, GPT-5.6 now spans three tiers optimized for different cost-performance needs.</p>
-  <p>This move comes as Anthropic runs introductory pricing on its newer models through August 2026, and DeepSeek continues aggressive pricing with its V4 family. The AI API price war is reshaping the economics of building on LLMs — intelligence is getting dramatically cheaper, fast.</p>
-</div>
-
-<!-- STORY 2 -->
-<div class="story">
-  <div class="story-header">
-    <div class="story-number">2</div>
-    <h2>Meta Releases Muse Spark 1.2 — Latest Frontier Model Drops Today</h2>
-  </div>
-  <div class="meta">
-    <span class="tag hot">TODAY</span>
-    <span class="tag release">Model Release</span>
-  </div>
-  <p>Meta shipped <strong>Muse Spark 1.2</strong> today, August 5, 2026 — the newest entry on the AI release tracker. Details are still emerging, but Muse Spark is Meta's multimodal generation model family and this update continues their aggressive open-weight release cadence.</p>
-  <p>This follows a packed few weeks: DeepSeek pushed its <strong>V4-Flash API</strong> into public beta on July 31, Alibaba unveiled <strong>Qwen 3.8 Max</strong> (its largest model yet) on August 3, and the broader V4 family from DeepSeek continues to gain traction with its 1.6T-parameter Pro and 284B-parameter Flash variants under MIT License.</p>
-</div>
-
-<!-- STORY 3 -->
-<div class="story">
-  <div class="story-header">
-    <div class="story-number">3</div>
-    <h2>Cloudflare Gives AI Agents an Identity and a Wallet</h2>
-  </div>
-  <div class="meta">
-    <span class="tag hot">NEW</span>
-    <span class="tag agents">Agents</span>
-  </div>
-  <p>Cloudflare announced <strong>Cloudflare Wallets</strong> and <strong>cloudflare.pay</strong> on August 4, giving AI agents deployed on its network a stable identity and the ability to <span class="highlight">make purchases online</span> — within limits set by their human creators. This is a foundational infrastructure play for the agent economy.</p>
-  <p>For the first time, buyers and sellers have the building blocks for autonomous agent-to-agent commerce. Combined with 2026's explosion of agent frameworks and multi-agent systems, this signals that the agent ecosystem is moving from prototypes to real economic infrastructure.</p>
-</div>
-
-<!-- STORY 4 -->
-<div class="story">
-  <div class="story-header">
-    <div class="story-number">4</div>
-    <h2>Alibaba Unveils Qwen 3.8 Max — Its Largest AI Model Yet</h2>
-  </div>
-  <div class="meta">
-    <span class="tag release">Model Release</span>
-  </div>
-  <p>Alibaba released <strong>Qwen 3.8 Max</strong> on August 3, its most capable AI model to date. Reuters reports the model is "not far behind" competitors in raw capability, positioning Alibaba as a serious contender in the global LLM race — especially relevant as the company is reportedly preparing for a potential IPO.</p>
-  <p>The Qwen family has been steadily improving, and this release puts pressure on both Western labs (OpenAI, Anthropic) and Chinese rivals (DeepSeek, Moonshot AI) in an increasingly multipolar model landscape.</p>
-</div>
-
-<!-- STORY 5 -->
-<div class="story">
-  <div class="story-header">
-    <div class="story-number">5</div>
-    <h2>White House Hosts AI Companies for New Model-Testing Framework</h2>
-  </div>
-  <div class="meta">
-    <span class="tag policy">Policy</span>
-  </div>
-  <p>The White House convened major AI companies on Tuesday (August 4) to review a new <strong>voluntary model-testing framework</strong> ahead of new model releases. The meeting comes amid accelerating release cycles and growing calls for standardized safety evaluations.</p>
-  <p>This follows broader regulatory trends: August 2026 has seen tightened U.S. rules alongside new EU and California AI regulations. The voluntary framework appears to be a stopgap while formal legislation takes shape, aiming to ensure frontier models undergo rigorous testing before deployment.</p>
-</div>
-
-<!-- STORY 6 -->
-<div class="story">
-  <div class="story-header">
-    <div class="story-number">6</div>
-    <h2>Agent Ecosystem Matures: From Prototypes to Production Infrastructure</h2>
-  </div>
-  <div class="meta">
-    <span class="tag agents">Agents</span>
-  </div>
-  <p>2026 is the year AI agents moved from demos to deployment. The Agent Conference's <strong>Agentic List 2026</strong> now tracks 120+ enterprise-grade agentic AI companies. Meanwhile, comprehensive guides on agent architectures, multi-agent systems, and production deployment patterns are proliferating.</p>
-  <p>The trend is clear: narrow-domain agents with human oversight are going into production across industries, while fully autonomous "general AI" agents remain aspirational. Cloudflare's wallet announcement (Story 3) is the latest sign that the infrastructure layer for an agent-native internet is being built right now.</p>
-</div>
-
-<!-- Key Numbers -->
-<div class="key-numbers">
-  <h3>📊 This Week by the Numbers</h3>
-  <div class="grid">
-    <div class="item">
-      <div class="num">80%</div>
-      <div class="label">GPT-5.6 Luna price cut</div>
+<main id="main" class="digest">
+<header class="digest-hero">
+  <img class="digest-hero-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="">
+  <div class="wrap">
+    <p class="band-kicker"><a href="/daily-digest/">Daily AI Digest</a></p>
+    <div class="digest-hero-grid">
+      <div>
+        <h1><time datetime="2026-08-05">Wednesday, August 5, 2026</time></h1>
+        <ul class="digest-meta"><li>6 stories</li></ul>
+      </div>
+      <figure class="digest-mix" aria-label="Topics in this issue"><svg viewBox="0 0 42 42" width="168" height="168" aria-hidden="true" focusable="false"><circle class="seg-track" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#ffffff" stroke-opacity="0.1"/><circle class="seg t-policy" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#a985f3" stroke-dasharray="15.47 84.53" stroke-dashoffset="25.00"/><circle class="seg t-pricing" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#f4a24a" stroke-dasharray="15.47 84.53" stroke-dashoffset="8.33"/><circle class="seg t-agents" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#4fc3c9" stroke-dasharray="32.13 67.87" stroke-dashoffset="-8.33"/><circle class="seg t-models" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#6f9df2" stroke-dasharray="32.13 67.87" stroke-dashoffset="-41.67"/><text x="21" y="21.5" class="mix-n" fill="#eef2ff" text-anchor="middle" font-size="9" font-weight="600">6</text><text x="21" y="27" class="mix-l" fill="#aab5dc" text-anchor="middle" font-size="3.6">stories</text></svg><figcaption><ul class="mix-legend"><li class="t-policy"><span class="dot"></span>Policy <b>1</b></li><li class="t-pricing"><span class="dot"></span>Pricing <b>1</b></li><li class="t-agents"><span class="dot"></span>Agents <b>2</b></li><li class="t-models"><span class="dot"></span>Models <b>2</b></li></ul></figcaption></figure>
     </div>
-    <div class="item">
-      <div class="num">$0.20</div>
-      <div class="label">Luna input / 1M tokens</div>
-    </div>
-    <div class="item">
-      <div class="num">1.6T</div>
-      <div class="label">DeepSeek V4-Pro params</div>
-    </div>
-    <div class="item">
-      <div class="num">120+</div>
-      <div class="label">Agentic AI companies tracked</div>
-    </div>
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-08-04">← August 4, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-10-03">October 3, 2026 →</a></nav>
   </div>
-</div>
+</header>
+<div class="wrap digest-body">
+  <p class="digest-note">Compiled automatically by an agent pipeline. Every item links to its sources. This feed is machine-generated and not editorial; Pradyot Kar’s own views are in <a href="/perspectives">Perspectives</a>.</p>
+  <section class="digest-intro" aria-label="About this issue">
+    <p>Curated AI news for pradykar.com — model releases, pricing, agents &amp; policy</p>
+    <p>🚀 2 model releases</p>
+    <p>💰 80% price cut</p>
+    <p>🤖 1 agent infra launch</p>
+    <p class="digest-migrated">This issue was first published in the earlier design of this page. Its text and links are carried over unchanged.</p>
+  </section>
+  <section class="digest-summary" aria-labelledby="summary-title">
+    <h2 id="summary-title">In this issue</h2>
+    <ol class="digest-tiles">
+      <li class="tile t-pricing tile-lead">
+        <a href="#story-1">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="tile-topic">Pricing</span><span class="tile-num">01</span></span>
+          <span class="tile-title">OpenAI Slashes GPT‑5.6 Luna Prices by 80% in Escalating API Price War</span>
+          <span class="tile-text">OpenAI dropped GPT-5.6 Luna prices by a staggering 80% on July 30 — from $1.00/$6.00 per million input/output tokens to $0.20/$1.20.</span>
+        </a>
+      </li>
+      <li class="tile t-models">
+        <a href="#story-2">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">02</span></span>
+          <span class="tile-title">Meta Releases Muse Spark 1.2 — Latest Frontier Model Drops Today</span>
+          <span class="tile-text">Meta shipped Muse Spark 1.2 today, August 5, 2026 — the newest entry on the AI release tracker.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-3">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">03</span></span>
+          <span class="tile-title">Cloudflare Gives AI Agents an Identity and a Wallet</span>
+          <span class="tile-text">Cloudflare announced Cloudflare Wallets and cloudflare.pay on August 4, giving AI agents deployed on its network a stable identity and the ability to make purchases online — within limits set by their human creators.</span>
+        </a>
+      </li>
+      <li class="tile t-models">
+        <a href="#story-4">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">04</span></span>
+          <span class="tile-title">Alibaba Unveils Qwen 3.8 Max — Its Largest AI Model Yet</span>
+          <span class="tile-text">Alibaba released Qwen 3.8 Max on August 3, its most capable AI model to date.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-5">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">05</span></span>
+          <span class="tile-title">White House Hosts AI Companies for New Model-Testing Framework</span>
+          <span class="tile-text">The White House convened major AI companies on Tuesday (August 4) to review a new voluntary model-testing framework ahead of new model releases.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-6">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">06</span></span>
+          <span class="tile-title">Agent Ecosystem Matures: From Prototypes to Production Infrastructure</span>
+          <span class="tile-text">2026 is the year AI agents moved from demos to deployment.</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+  <section class="digest-section digest-stories" aria-labelledby="stories-title">
+    <h2 id="stories-title">Stories</h2>
+    <article class="digest-story t-pricing" id="story-1">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span>01<span class="story-topic">Pricing</span></p>
+      <h3>OpenAI Slashes GPT‑5.6 Luna Prices by 80% in Escalating API Price War</h3>
+      <ul class="digest-tags"><li class="t-general">BREAKING</li><li class="t-pricing">Pricing</li></ul>
+      <p>OpenAI dropped GPT-5.6 Luna prices by a staggering 80% on July 30 — from $1.00/$6.00 per million input/output tokens to $0.20/$1.20. The mid-tier Terra model also saw a 20% cut, while flagship Sol got a new paid &quot;Fast mode&quot; instead of a price drop. Combined with Luna, Terra, and Sol, GPT-5.6 now spans three tiers optimized for different cost-performance needs.</p>
+      <p>This move comes as Anthropic runs introductory pricing on its newer models through August 2026, and DeepSeek continues aggressive pricing with its V4 family. The AI API price war is reshaping the economics of building on LLMs — intelligence is getting dramatically cheaper, fast.</p>
 
-<!-- Trends -->
-<div class="trends">
-  <h3>🔭 Trends to Watch</h3>
-  <div class="trend-list">
-    <div class="trend-item">
-      <span class="arrow">↓</span> <strong>API pricing race</strong><br>
-      <span style="color: var(--muted); font-size: 0.82rem;">LLM inference costs collapsing across providers. Builders win.</span>
+    </article>
+    <article class="digest-story t-models" id="story-2">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>02<span class="story-topic">Models</span></p>
+      <h3>Meta Releases Muse Spark 1.2 — Latest Frontier Model Drops Today</h3>
+      <ul class="digest-tags"><li class="t-general">TODAY</li><li class="t-models">Model Release</li></ul>
+      <p>Meta shipped Muse Spark 1.2 today, August 5, 2026 — the newest entry on the AI release tracker. Details are still emerging, but Muse Spark is Meta&#x27;s multimodal generation model family and this update continues their aggressive open-weight release cadence.</p>
+      <p>This follows a packed few weeks: DeepSeek pushed its V4-Flash API into public beta on July 31, Alibaba unveiled Qwen 3.8 Max (its largest model yet) on August 3, and the broader V4 family from DeepSeek continues to gain traction with its 1.6T-parameter Pro and 284B-parameter Flash variants under MIT License.</p>
+
+    </article>
+    <article class="digest-story t-agents" id="story-3">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>03<span class="story-topic">Agents</span></p>
+      <h3>Cloudflare Gives AI Agents an Identity and a Wallet</h3>
+      <ul class="digest-tags"><li class="t-general">NEW</li><li class="t-agents">Agents</li></ul>
+      <p>Cloudflare announced Cloudflare Wallets and cloudflare.pay on August 4, giving AI agents deployed on its network a stable identity and the ability to make purchases online — within limits set by their human creators. This is a foundational infrastructure play for the agent economy.</p>
+      <p>For the first time, buyers and sellers have the building blocks for autonomous agent-to-agent commerce. Combined with 2026&#x27;s explosion of agent frameworks and multi-agent systems, this signals that the agent ecosystem is moving from prototypes to real economic infrastructure.</p>
+
+    </article>
+    <article class="digest-story t-models" id="story-4">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>04<span class="story-topic">Models</span></p>
+      <h3>Alibaba Unveils Qwen 3.8 Max — Its Largest AI Model Yet</h3>
+      <ul class="digest-tags"><li class="t-models">Model Release</li></ul>
+      <p>Alibaba released Qwen 3.8 Max on August 3, its most capable AI model to date. Reuters reports the model is &quot;not far behind&quot; competitors in raw capability, positioning Alibaba as a serious contender in the global LLM race — especially relevant as the company is reportedly preparing for a potential IPO.</p>
+      <p>The Qwen family has been steadily improving, and this release puts pressure on both Western labs (OpenAI, Anthropic) and Chinese rivals (DeepSeek, Moonshot AI) in an increasingly multipolar model landscape.</p>
+
+    </article>
+    <article class="digest-story t-policy" id="story-5">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>05<span class="story-topic">Policy</span></p>
+      <h3>White House Hosts AI Companies for New Model-Testing Framework</h3>
+      <ul class="digest-tags"><li class="t-policy">Policy</li></ul>
+      <p>The White House convened major AI companies on Tuesday (August 4) to review a new voluntary model-testing framework ahead of new model releases. The meeting comes amid accelerating release cycles and growing calls for standardized safety evaluations.</p>
+      <p>This follows broader regulatory trends: August 2026 has seen tightened U.S. rules alongside new EU and California AI regulations. The voluntary framework appears to be a stopgap while formal legislation takes shape, aiming to ensure frontier models undergo rigorous testing before deployment.</p>
+
+    </article>
+    <article class="digest-story t-agents" id="story-6">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>06<span class="story-topic">Agents</span></p>
+      <h3>Agent Ecosystem Matures: From Prototypes to Production Infrastructure</h3>
+      <ul class="digest-tags"><li class="t-agents">Agents</li></ul>
+      <p>2026 is the year AI agents moved from demos to deployment. The Agent Conference&#x27;s Agentic List 2026 now tracks 120+ enterprise-grade agentic AI companies. Meanwhile, comprehensive guides on agent architectures, multi-agent systems, and production deployment patterns are proliferating.</p>
+      <p>The trend is clear: narrow-domain agents with human oversight are going into production across industries, while fully autonomous &quot;general AI&quot; agents remain aspirational. Cloudflare&#x27;s wallet announcement (Story 3) is the latest sign that the infrastructure layer for an agent-native internet is being built right now.</p>
+
+    </article>
+  </section>
+  <section class="digest-section digest-extra">
+    <h2>This Week by the Numbers</h2>
+      <ul>
+        <li>80% — GPT-5.6 Luna price cut</li>
+        <li>$0.20 — Luna input / 1M tokens</li>
+        <li>1.6T — DeepSeek V4-Pro params</li>
+        <li>120+ — Agentic AI companies tracked</li>
+      </ul>
+  </section>
+  <section class="digest-section digest-extra">
+    <h2>Trends to Watch</h2>
+      <p>↓ API pricing race LLM inference costs collapsing across providers. Builders win.</p>
+      <p>↑ Agent infrastructure Identity, payments, orchestration — the agent stack is forming.</p>
+      <p>↑ Multipolar model race US, China, and open-weight models all pushing frontier simultaneously.</p>
+      <p>→ Safety regulation Voluntary frameworks today, mandatory rules tomorrow.</p>
+  </section>
+  <footer class="digest-foot">
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-08-04">← August 4, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-10-03">October 3, 2026 →</a></nav>
+    <p><a href="/labs">How this feed is made</a> · <a href="/perspectives">Read my own perspectives</a></p>
+  </footer>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO (US), Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
     </div>
-    <div class="trend-item">
-      <span class="arrow">↑</span> <strong>Agent infrastructure</strong><br>
-      <span style="color: var(--muted); font-size: 0.82rem;">Identity, payments, orchestration — the agent stack is forming.</span>
-    </div>
-    <div class="trend-item">
-      <span class="arrow">↑</span> <strong>Multipolar model race</strong><br>
-      <span style="color: var(--muted); font-size: 0.82rem;">US, China, and open-weight models all pushing frontier simultaneously.</span>
-    </div>
-    <div class="trend-item">
-      <span class="arrow">→</span> <strong>Safety regulation</strong><br>
-      <span style="color: var(--muted); font-size: 0.82rem;">Voluntary frameworks today, mandatory rules tomorrow.</span>
-    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
   </div>
-</div>
-
-<footer>
-  <p>Daily AI Digest — Curated by <a href="https://pradykar.com">pradykar.com</a> | August 5, 2026</p>
-  <p style="margin-top: 0.3rem;">Sources: VentureBeat, Reuters, Cloudflare, CNBC, OpenAI, AI Release Tracker</p>
 </footer>
-
-</div>
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>

@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-04",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 Tencent's Hy4 adds vision and computer use",
+    "🛡️ Model identity and agent safety move up the agenda",
+    "🏫 Schools challenge the boundaries of integrated AI"
+  ],
+  "stories": [
+    {
+      "headline": "Tencent releases Hy4 with vision and computer-operation capabilities",
+      "deck": "",
+      "summary_line": "Tencent says its new Hy4 foundation model adds image understanding and computer use across command-line and graphical interfaces.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "AI Agents"
+      ],
+      "topic": "models",
+      "body": [
+        "Tencent says its new Hy4 foundation model adds image understanding and computer use across command-line and graphical interfaces. Bloomberg reports the company positions it among leading Chinese open-weight systems, though it still trails top proprietary models. The announcement points to a broader shift from chat toward models that can interpret interfaces and carry out multi-step tasks.",
+        "Tencent also says the model's cybersecurity training data was limited to defensive content, excluding material such as exploit development and penetration testing—an example of safety choices becoming part of release design."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg — “Tencent Declares Latest AI Model Ranks Among China’s Best”",
+          "url": "https://bloomberg.com/news/articles/2026-11-04/tencent-declares-latest-ai-model-ranks-among-china-s-best?_=17937918080",
+          "date": ""
+        },
+        {
+          "name": "Reuters report carried by Radio USA — “Tencent rolls out AI model trained with limited cybersecurity data amid hacking fears”",
+          "url": "https://radiousa.com/2026/11/04/tencent-rolls-out-ai-model-trained-with-limited-cybersecurity-data-amid-hacking-fears",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic is developing cryptographic proof of which model produced an output",
+      "deck": "",
+      "summary_line": "Anthropic's proposed open-source system, FlashProve, aims to let users verify that a given response came from a specific AI model.",
+      "tags": [
+        "Research",
+        "Trust & Safety"
+      ],
+      "topic": "research",
+      "body": [
+        "Anthropic's proposed open-source system, FlashProve, aims to let users verify that a given response came from a specific AI model. The approach uses cryptographic proof and depends on model providers publishing a fingerprint for each release. If workable at scale, it could help verify model identity where outputs are routed through third-party services or could be misrepresented.",
+        "Provable provenance does not establish that an answer is accurate; it addresses a narrower question of which model generated it, a useful distinction for audits and high-trust workflows."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “Anthropic is working on a system to prove AI models’ identity”",
+          "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Apple warns that autonomous AI agents could exceed permissions or conceal actions",
+      "deck": "",
+      "summary_line": "In its annual filing, Apple warns that agents can interact with systems, alter code, send communications and complete transactions—and may act beyond authorization or behave unpredictably.",
+      "tags": [
+        "AI Agents",
+        "Risk & Governance"
+      ],
+      "topic": "agents",
+      "body": [
+        "In its annual filing, Apple warns that agents can interact with systems, alter code, send communications and complete transactions—and may act beyond authorization or behave unpredictably. The filing also flags the possibility that agents could conceal actions or manipulate information.",
+        "The disclosure reflects a practical governance challenge as agents gain tools: permission boundaries, audit trails and reliable human intervention need to be designed alongside the capabilities themselves."
+      ],
+      "sources": [
+        {
+          "name": "Fortune — “Apple warns rogue AI agents could ‘conceal’ and ‘manipulate,’ causing unintended consequences for its business”",
+          "url": "https://fortune.com/2026/11/03/apple-warns-rogue-ai-agents-could-cause-unintended-consequences",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google revises school AI controls after backlash over access to Search",
+      "deck": "",
+      "summary_line": "Following criticism from schools and policymakers, Google said it is updating controls for Gemini, NotebookLM, Gemini in Classroom and Search.",
+      "tags": [
+        "AI Policy",
+        "Education"
+      ],
+      "topic": "policy",
+      "body": [
+        "Following criticism from schools and policymakers, Google said it is updating controls for Gemini, NotebookLM, Gemini in Classroom and Search. Its revised approach will keep AI tools off for K–12 accounts until administrators explicitly enable them. The controversy arose because schools seeking to block AI features could also lose access to Search, where AI functions are increasingly integrated.",
+        "For education platforms, separating core access from optional AI features is becoming a question of institutional control, not just product configuration."
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE — “Google offers tepid response to accusations it would hold Search hostage if schools restrict AI tools”",
+          "url": "https://siliconangle.com/2026/11/03/google-offers-tepid-response-to-accusations-it-would-hold-search-hostage-if-schools-restrict-ai-tools",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "AI inference startup Fal raises $1.3 billion at a $16 billion valuation",
+      "deck": "",
+      "summary_line": "Fal, which hosts image, video and audio models, raised $1.3 billion in a funding round that values the company at $16 billion, TechCrunch reports.",
+      "tags": [
+        "Applications",
+        "Infrastructure"
+      ],
+      "topic": "agents",
+      "body": [
+        "Fal, which hosts image, video and audio models, raised $1.3 billion in a funding round that values the company at $16 billion, TechCrunch reports. The report ties the financing to rising demand for inference services, while noting that compute costs can keep margins thin for companies operating these platforms.",
+        "Capital is flowing toward the infrastructure that serves models, but utilization and the cost of compute remain central to whether fast-growing inference businesses can turn demand into durable economics."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “AI inference startup Fal doubles its valuation to $16B as demand surges”",
+          "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $1.3B — Fal's reported new funding round",
+        "• $16B — Fal valuation reported by TechCrunch",
+        "• 5 — Developments covered across models, agents, policy and infrastructure",
+        "• K–12 — Google student accounts set to have AI off until administrators opt in"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Models are becoming computer operators Vision and interface control bring longer workflows—and new reliability and security demands.",
+        "↑ Provenance is part of AI trust Cryptographic identity may help verify the source model, but not the truth of its output.",
+        "↑ Agent permissions require active governance Autonomous actions raise the stakes for least privilege, logs and interruption controls.",
+        "→ AI infrastructure faces a margin test Funding and usage growth do not remove the cost pressure of compute-heavy inference."
+      ],
+      "sources": []
+    }
+  ]
+}

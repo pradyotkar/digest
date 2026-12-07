@@ -1,0 +1,226 @@
+{
+  "date": "2026-07-22",
+  "migrated": true,
+  "generated_at": "12:00 PM PT",
+  "intro": [
+    "LLM pricing, model news, agent ecosystem, and notable AI applications."
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI Launches Presence",
+      "deck": "",
+      "summary_line": "OpenAI announced Presence, a new GPT-5.5 capability that gives the model awareness of users who have interacted with it before — enabling persistent, context-aware conversations across sessions.",
+      "tags": [
+        "LLM Model Releases & Benchmark News",
+        "OpenAI",
+        "Presence"
+      ],
+      "topic": "research",
+      "body": [
+        "OpenAI announced Presence, a new GPT-5.5 capability that gives the model awareness of users who have interacted with it before — enabling persistent, context-aware conversations across sessions. The White House also accused Moonshot AI of distilling Anthropic's Fable model for their Kimi K3, escalating tensions around model theft."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "OpenAI's $30B Data Center Announcement",
+      "deck": "",
+      "summary_line": "OpenAI unveiled plans for a $30 billion data center — the largest single AI infrastructure investment to date.",
+      "tags": [
+        "LLM Model Releases & Benchmark News",
+        "OpenAI",
+        "Infrastructure"
+      ],
+      "topic": "research",
+      "body": [
+        "OpenAI unveiled plans for a $30 billion data center — the largest single AI infrastructure investment to date. The facility is expected to house next-generation supercomputing clusters for training frontier models beyond GPT-5.5 scale."
+      ],
+      "sources": [
+        {
+          "name": "buildfastwithai.com",
+          "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-23-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "GPT-5.5 & DeepSeek V4 Continue Market Dominance",
+      "deck": "",
+      "summary_line": "DeepSeek V4 (1.6T MoE, 1M context, Apache 2.0) and GPT-5.5 remain the two most-discussed models.",
+      "tags": [
+        "LLM Model Releases & Benchmark News",
+        "DeepSeek",
+        "OpenAI"
+      ],
+      "topic": "research",
+      "body": [
+        "DeepSeek V4 (1.6T MoE, 1M context, Apache 2.0) and GPT-5.5 remain the two most-discussed models. DeepSeek's aggressive pricing — undercutting GPT-5.5 and Claude Opus 4.7 — continues to drive API market shifts. Kimi K2.6 from Moonshot AI also remains competitive."
+      ],
+      "sources": [
+        {
+          "name": "ofox.ai",
+          "url": "https://ofox.ai/blog/deepseek-v4-release-guide-2026/",
+          "date": ""
+        },
+        {
+          "name": "lmmarketcap.com",
+          "url": "https://lmmarketcap.com/llm-updates",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Multi-Agent Orchestration Matures",
+      "deck": "",
+      "summary_line": "The agent AI ecosystem continues to see rapid maturation.",
+      "tags": [
+        "AI Agent Ecosystem",
+        "Agents",
+        "AutoGen",
+        "CrewAI"
+      ],
+      "topic": "agents",
+      "body": [
+        "The agent AI ecosystem continues to see rapid maturation. Multi-agent orchestration frameworks (AutoGen, CrewAI, LangGraph) are increasingly used for production workloads — trading, compliance monitoring, and business process automation. OpenAI's Agents SDK and Anthropic's tool use patterns are converging on standardized agent protocols."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "AI Powered Coding Assistants",
+      "deck": "",
+      "summary_line": "GitHub Copilot, Cursor, and Codex now account for over 40% of code written in surveyed enterprise teams.",
+      "tags": [
+        "AI Agent Ecosystem",
+        "Coding",
+        "GitHub Copilot"
+      ],
+      "topic": "agents",
+      "body": [
+        "GitHub Copilot, Cursor, and Codex now account for over 40% of code written in surveyed enterprise teams. AI-native coding IDE adoption continues to rise, with agent-mode pair programming becoming standard practice."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "AI Hiring Outpaces Traditional IT in India",
+      "deck": "",
+      "summary_line": "AI-related hiring now outpaces overall IT recruitment in India, according to a new report.",
+      "tags": [
+        "Notable AI Applications",
+        "Hiring",
+        "India"
+      ],
+      "topic": "agents",
+      "body": [
+        "AI-related hiring now outpaces overall IT recruitment in India, according to a new report. The trend reflects growing enterprise adoption of AI infrastructure, from model deployment to prompt engineering and LLMOps roles."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/artificial-intelligence/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Regulatory Developments: Deepfakes & AI Labeling",
+      "deck": "",
+      "summary_line": "Regulators globally moved on deepfakes and AI labeling requirements.",
+      "tags": [
+        "Notable AI Applications",
+        "Regulation",
+        "Deepfakes"
+      ],
+      "topic": "agents",
+      "body": [
+        "Regulators globally moved on deepfakes and AI labeling requirements. New frameworks require AI-generated content to be watermarked and disclosed, with penalties for non-compliance. The move follows growing concern over AI-generated misinformation in election cycles."
+      ],
+      "sources": []
+    }
+  ],
+  "tables": [
+    {
+      "title": "LLM API Pricing",
+      "note": "Pricing as reported by provider APIs. Subject to change. Source: lmmarketcap.com",
+      "columns": [
+        "Provider",
+        "Model",
+        "Input (per 1M tokens)",
+        "Output (per 1M tokens)"
+      ],
+      "rows": [
+        [
+          "OpenAI",
+          "GPT-5.5",
+          "$15.00",
+          "$60.00"
+        ],
+        [
+          "OpenAI",
+          "GPT-5.5 Flash",
+          "$3.00",
+          "$12.00"
+        ],
+        [
+          "Anthropic",
+          "Claude Opus 4.7",
+          "$15.00",
+          "$75.00"
+        ],
+        [
+          "Anthropic",
+          "Claude Sonnet 4.6",
+          "$3.00",
+          "$15.00"
+        ],
+        [
+          "Google",
+          "Gemini 3 Pro",
+          "$7.00",
+          "$35.00"
+        ],
+        [
+          "Google",
+          "Gemini 3 Flash",
+          "$1.50",
+          "$7.50"
+        ],
+        [
+          "DeepSeek",
+          "V4 Pro",
+          "$2.00",
+          "$8.00"
+        ],
+        [
+          "DeepSeek",
+          "V4 Flash",
+          "$0.50",
+          "$2.00"
+        ],
+        [
+          "Moonshot",
+          "Kimi K2.6",
+          "$4.50",
+          "$18.00"
+        ],
+        [
+          "Mistral",
+          "Large 3.2",
+          "$4.00",
+          "$16.00"
+        ]
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Quick Stats",
+      "body": [
+        "• OpenAI data center: $30B investment — largest single AI infra project",
+        "• Moonshot AI: Accused of distilling Anthropic's Fable for Kimi K3",
+        "• Presence feature: GPT-5.5 gets persistent user memory across sessions",
+        "• Enterprise coding: 40%+ of code now AI-assisted",
+        "• AI jobs: Outpacing traditional IT hiring in India"
+      ],
+      "sources": []
+    }
+  ]
+}

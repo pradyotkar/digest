@@ -1,0 +1,123 @@
+{
+  "date": "2026-08-05",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 2 model releases",
+    "💰 80% price cut",
+    "🤖 1 agent infra launch"
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI Slashes GPT‑5.6 Luna Prices by 80% in Escalating API Price War",
+      "deck": "",
+      "summary_line": "OpenAI dropped GPT-5.6 Luna prices by a staggering 80% on July 30 — from $1.00/$6.00 per million input/output tokens to $0.20/$1.20.",
+      "tags": [
+        "BREAKING",
+        "Pricing"
+      ],
+      "topic": "pricing",
+      "body": [
+        "OpenAI dropped GPT-5.6 Luna prices by a staggering 80% on July 30 — from $1.00/$6.00 per million input/output tokens to $0.20/$1.20. The mid-tier Terra model also saw a 20% cut, while flagship Sol got a new paid \"Fast mode\" instead of a price drop. Combined with Luna, Terra, and Sol, GPT-5.6 now spans three tiers optimized for different cost-performance needs.",
+        "This move comes as Anthropic runs introductory pricing on its newer models through August 2026, and DeepSeek continues aggressive pricing with its V4 family. The AI API price war is reshaping the economics of building on LLMs — intelligence is getting dramatically cheaper, fast."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Meta Releases Muse Spark 1.2 — Latest Frontier Model Drops Today",
+      "deck": "",
+      "summary_line": "Meta shipped Muse Spark 1.2 today, August 5, 2026 — the newest entry on the AI release tracker.",
+      "tags": [
+        "TODAY",
+        "Model Release"
+      ],
+      "topic": "models",
+      "body": [
+        "Meta shipped Muse Spark 1.2 today, August 5, 2026 — the newest entry on the AI release tracker. Details are still emerging, but Muse Spark is Meta's multimodal generation model family and this update continues their aggressive open-weight release cadence.",
+        "This follows a packed few weeks: DeepSeek pushed its V4-Flash API into public beta on July 31, Alibaba unveiled Qwen 3.8 Max (its largest model yet) on August 3, and the broader V4 family from DeepSeek continues to gain traction with its 1.6T-parameter Pro and 284B-parameter Flash variants under MIT License."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Cloudflare Gives AI Agents an Identity and a Wallet",
+      "deck": "",
+      "summary_line": "Cloudflare announced Cloudflare Wallets and cloudflare.pay on August 4, giving AI agents deployed on its network a stable identity and the ability to make purchases online — within limits set by their human creators.",
+      "tags": [
+        "NEW",
+        "Agents"
+      ],
+      "topic": "agents",
+      "body": [
+        "Cloudflare announced Cloudflare Wallets and cloudflare.pay on August 4, giving AI agents deployed on its network a stable identity and the ability to make purchases online — within limits set by their human creators. This is a foundational infrastructure play for the agent economy.",
+        "For the first time, buyers and sellers have the building blocks for autonomous agent-to-agent commerce. Combined with 2026's explosion of agent frameworks and multi-agent systems, this signals that the agent ecosystem is moving from prototypes to real economic infrastructure."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Alibaba Unveils Qwen 3.8 Max — Its Largest AI Model Yet",
+      "deck": "",
+      "summary_line": "Alibaba released Qwen 3.8 Max on August 3, its most capable AI model to date.",
+      "tags": [
+        "Model Release"
+      ],
+      "topic": "models",
+      "body": [
+        "Alibaba released Qwen 3.8 Max on August 3, its most capable AI model to date. Reuters reports the model is \"not far behind\" competitors in raw capability, positioning Alibaba as a serious contender in the global LLM race — especially relevant as the company is reportedly preparing for a potential IPO.",
+        "The Qwen family has been steadily improving, and this release puts pressure on both Western labs (OpenAI, Anthropic) and Chinese rivals (DeepSeek, Moonshot AI) in an increasingly multipolar model landscape."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "White House Hosts AI Companies for New Model-Testing Framework",
+      "deck": "",
+      "summary_line": "The White House convened major AI companies on Tuesday (August 4) to review a new voluntary model-testing framework ahead of new model releases.",
+      "tags": [
+        "Policy"
+      ],
+      "topic": "policy",
+      "body": [
+        "The White House convened major AI companies on Tuesday (August 4) to review a new voluntary model-testing framework ahead of new model releases. The meeting comes amid accelerating release cycles and growing calls for standardized safety evaluations.",
+        "This follows broader regulatory trends: August 2026 has seen tightened U.S. rules alongside new EU and California AI regulations. The voluntary framework appears to be a stopgap while formal legislation takes shape, aiming to ensure frontier models undergo rigorous testing before deployment."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Agent Ecosystem Matures: From Prototypes to Production Infrastructure",
+      "deck": "",
+      "summary_line": "2026 is the year AI agents moved from demos to deployment.",
+      "tags": [
+        "Agents"
+      ],
+      "topic": "agents",
+      "body": [
+        "2026 is the year AI agents moved from demos to deployment. The Agent Conference's Agentic List 2026 now tracks 120+ enterprise-grade agentic AI companies. Meanwhile, comprehensive guides on agent architectures, multi-agent systems, and production deployment patterns are proliferating.",
+        "The trend is clear: narrow-domain agents with human oversight are going into production across industries, while fully autonomous \"general AI\" agents remain aspirational. Cloudflare's wallet announcement (Story 3) is the latest sign that the infrastructure layer for an agent-native internet is being built right now."
+      ],
+      "sources": []
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "This Week by the Numbers",
+      "body": [
+        "• 80% — GPT-5.6 Luna price cut",
+        "• $0.20 — Luna input / 1M tokens",
+        "• 1.6T — DeepSeek V4-Pro params",
+        "• 120+ — Agentic AI companies tracked"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↓ API pricing race LLM inference costs collapsing across providers. Builders win.",
+        "↑ Agent infrastructure Identity, payments, orchestration — the agent stack is forming.",
+        "↑ Multipolar model race US, China, and open-weight models all pushing frontier simultaneously.",
+        "→ Safety regulation Voluntary frameworks today, mandatory rules tomorrow."
+      ],
+      "sources": []
+    }
+  ]
+}

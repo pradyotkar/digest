@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-25",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🔐 Credentials become an agent-control layer",
+    "🛡️ AI finds flaws—and raises stakes for patching",
+    "🤖 Robotics pushes toward real-world deployment"
+  ],
+  "stories": [
+    {
+      "headline": "AI-assisted research helps uncover critical PHP vulnerabilities affecting a huge share of the web",
+      "deck": "",
+      "summary_line": "PHP maintainers issued urgent fixes after vulnerabilities were identified with help from AI tools, according to Reuters.",
+      "tags": [
+        "TOP STORY",
+        "Cybersecurity",
+        "Applications"
+      ],
+      "topic": "security",
+      "body": [
+        "PHP maintainers issued urgent fixes after vulnerabilities were identified with help from AI tools, according to Reuters. The flaws, dubbed php2shell in coverage, prompted warnings to update; separate researchers also contributed to discovery. This is a concrete defensive use of AI, but the same ability to find exploitable bugs raises the premium on rapid disclosure, patching and defensive monitoring.",
+        "The report underscores that AI-assisted vulnerability discovery is already operational—not just a forecast. Organizations running PHP should follow the project’s security advisories and apply the relevant fixes."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “Government websites go dark after AI-discovered flaw sparks security …”",
+          "url": "https://www.reuters.com/world/asia-pacific/eu-agency-warns-websites-may-need-be-taken-offline-php-prepares-patches-2026-10-21/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "1Password introduces a way for AI agents to sign in without seeing users’ passwords",
+      "deck": "",
+      "summary_line": "1Password announced a product that lets personal AI agents request access to logins while keeping the underlying credentials out of the agent’s view.",
+      "tags": [
+        "Agents",
+        "Identity & Access"
+      ],
+      "topic": "agents",
+      "body": [
+        "1Password announced a product that lets personal AI agents request access to logins while keeping the underlying credentials out of the agent’s view. The approach aims to let users authorize tasks without handing an agent reusable passwords or secrets.",
+        "Credential brokering could become an important trust boundary as agents operate across more personal and enterprise services. Its effectiveness will depend on the granularity of permissions, visibility into actions and the ability to revoke access cleanly."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “1Password launches a way for AI agents to log in on your behalf without seeing your password”",
+          "url": "https://techcrunch.com/2026/10/22/1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-your-password/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "DEEP Robotics details five research advances aimed at more capable real-world robots",
+      "deck": "",
+      "summary_line": "DEEP Robotics announced five research advances spanning world models, vision-language-action systems, reinforcement learning, predictive memory and robot benchmarks.",
+      "tags": [
+        "Research",
+        "Embodied AI"
+      ],
+      "topic": "research",
+      "body": [
+        "DEEP Robotics announced five research advances spanning world models, vision-language-action systems, reinforcement learning, predictive memory and robot benchmarks. The company says the work supports its embodied-intelligence architecture for real-world operation.",
+        "One reported navigation evaluation on its LYNX M20 wheel-legged robot improved success from 25% to 65%. These are company-reported results, not an independent benchmark; still, the focus on physical environments highlights the gap between capable models and dependable robotics in messy, safety-critical settings."
+      ],
+      "sources": [
+        {
+          "name": "GlobeNewswire / DEEP Robotics — “DEEP Robotics Unveils Five Research Advances in Embodied AI”",
+          "url": "https://www.globenewswire.com/news-release/2026/10/24/3387678/0/en/deep-robotics-unveils-five-research-advances-in-embodied-ai.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Zoom Clinical Notes brings AI-generated documentation into clinical conversations",
+      "deck": "",
+      "summary_line": "Zoom Video Communications introduced Zoom Clinical Notes, an AI tool that turns clinical dialogue into structured notes.",
+      "tags": [
+        "Healthcare",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "Zoom Video Communications introduced Zoom Clinical Notes, an AI tool that turns clinical dialogue into structured notes. Brief’s October 24 roundup describes the product as integrated into Zoom’s platform and highlights data governance as part of its positioning.",
+        "Clinical documentation is a high-volume application with a clear workflow benefit, but adoption depends on accuracy, privacy safeguards and clinician review. The tool’s real-world value will be determined by how reliably it captures context without adding correction burden."
+      ],
+      "sources": [
+        {
+          "name": "Brief — “Zoom’s AI Clinician Notes”",
+          "url": "https://www.brief.news/ai/2026/10/24/zooms-ai-clinician-notes?briefFormat=TopStories&categories=Science&categories=World&categories=US&categories=AI",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Watchdog report finds gaps between Pentagon AI principles and practice",
+      "deck": "",
+      "summary_line": "A Government Accountability Office report found that some Pentagon AI projects do not consistently follow the department’s responsible-AI guidelines, according to OPB.",
+      "tags": [
+        "Policy & Safety",
+        "Defense"
+      ],
+      "topic": "security",
+      "body": [
+        "A Government Accountability Office report found that some Pentagon AI projects do not consistently follow the department’s responsible-AI guidelines, according to OPB. The systems covered include tools for battlefield target identification, surveillance processing and tactical decision support.",
+        "The GAO recommended clarifying oversight responsibilities and addressing staffing constraints. The finding illustrates a broader governance challenge: publishing principles is only a first step; agencies also need clear accountability, sufficient expertise and ongoing verification."
+      ],
+      "sources": [
+        {
+          "name": "OPB — “The Pentagon’s guidelines for responsible AI aren’t always followed, report shows”",
+          "url": "https://opb.org/article/2026/10/24/the-pentagons-guidelines-for-responsible-ai-arent-always-followed-report-shows",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• +40 pp — Reported gain in robot navigation success",
+        "• 25% → 65% — Reported robot navigation success in DEEP Robotics test",
+        "• 5 — Research advances announced for embodied AI",
+        "• 10 — Pentagon AI projects reviewed in the watchdog survey"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ AI becomes a security research tool Faster discovery makes coordinated disclosure and timely patching more urgent.",
+        "↑ Agent identity is a product layer Credential brokers aim to constrain what agents can access and expose.",
+        "↑ Embodied AI targets real environments Research is increasingly measured against physical tasks and field conditions.",
+        "→ Oversight must be resourced Responsible-AI principles need owners, technical capacity and real verification."
+      ],
+      "sources": []
+    }
+  ]
+}

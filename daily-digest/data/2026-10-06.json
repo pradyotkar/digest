@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-06",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "✈️ 150 aviation agents activated",
+    "🧠 501B Beam parameters",
+    "🛍️ AI commerce expands"
+  ],
+  "stories": [
+    {
+      "headline": "Jeppesen Activates 150 AI Agents for Airline Operations",
+      "deck": "",
+      "summary_line": "Jeppesen has activated an initial 150 AI agents in its ForeFlight Airflow operations platform, supporting early-adopter airlines with crew scheduling and disruption recovery.",
+      "tags": [
+        "TOP STORY",
+        "Agents",
+        "Aviation"
+      ],
+      "topic": "agents",
+      "body": [
+        "Jeppesen has activated an initial 150 AI agents in its ForeFlight Airflow operations platform, supporting early-adopter airlines with crew scheduling and disruption recovery. The system can propose recovery options for displaced aircraft and crews, while keeping the operator in control of how much automation is used.",
+        "The safety design is notable in a high-consequence setting: the company says agents rely on certified aviation data, preserve a visible trail, operate within each airline's safety-management system and keep a human in the loop. The rollout is an early test of whether agent coordination can improve operational response without obscuring accountability."
+      ],
+      "sources": [
+        {
+          "name": "AIN — “Jeppesen Launches Initial ForeFlight Airflow AI Agents”",
+          "url": "https://ainonline.com/aviation-news/air-transport/2026-10-06/jeppesen-launches-initial-foreflight-airflow-ai-agents",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Reflection Previews Beam, a 501B Open-Weight Model Built for Agents",
+      "deck": "",
+      "summary_line": "Reflection AI introduced Beam, a sparse Mixture-of-Experts model with 501 billion total parameters and 23 billion active per token, tuned for coding, reasoning and agentic work.",
+      "tags": [
+        "Model Release",
+        "Open Weights"
+      ],
+      "topic": "models",
+      "body": [
+        "Reflection AI introduced Beam, a sparse Mixture-of-Experts model with 501 billion total parameters and 23 billion active per token, tuned for coding, reasoning and agentic work. The company says its early benchmarks put Beam near larger open models while using substantially less inference compute; those comparisons are company-reported, and the model remains in final red-teaming.",
+        "Weights, a technical report and developer artifacts are planned for later this month under Apache 2.0. If the release meets its stated goals, it could give developers another path to capable self-hosted agent systems without paying the full inference cost of dense frontier models."
+      ],
+      "sources": [
+        {
+          "name": "Reflection — “Introducing Beam: Reflection's 501B open-weight model”",
+          "url": "https://reflection.ai/blog/introducing-beam",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Reka's Rho-1 Tries to Collapse Text, Image, Video and Action into One Model",
+      "deck": "",
+      "summary_line": "Reka released a research preview of Rho-1, a 19-billion-parameter model trained to understand and generate text, images and video while also reasoning over them.",
+      "tags": [
+        "Research Preview",
+        "Multimodal"
+      ],
+      "topic": "research",
+      "body": [
+        "Reka released a research preview of Rho-1, a 19-billion-parameter model trained to understand and generate text, images and video while also reasoning over them. The company describes a single-model approach in which modalities share one context and state, rather than passing work through separate specialist models and handoffs.",
+        "Reka also points toward interactive world simulation and robotic control, where predicted visual futures and actions would come from the same model. These are ambitious company claims, but the direction is clear: developers are probing whether tighter multimodal integration can cut latency and preserve context across perception and action."
+      ],
+      "sources": [
+        {
+          "name": "Reka — “Rho-1: Collapsing the multimodal stack”",
+          "url": "https://reka.ai/news/rho-1-collapsing-the-multimodal-stack",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "TikTok Adds an AI Shopping Assistant and One-Click Checkout",
+      "deck": "",
+      "summary_line": "TikTok announced a conversational Shopping Assistant that can answer product questions, use a shopper's stated preferences and guide discovery through purchase.",
+      "tags": [
+        "Consumer Agents",
+        "Commerce"
+      ],
+      "topic": "agents",
+      "body": [
+        "TikTok announced a conversational Shopping Assistant that can answer product questions, use a shopper's stated preferences and guide discovery through purchase. Its new in-app checkout lets users buy directly from a brand in the For You feed, bringing agent-like shopping guidance closer to the transaction itself.",
+        "The move intensifies competition over who owns product discovery and purchase intent. TikTok says it is partnering with commerce and payments providers including Shopify, Salesforce, Shoplazza and Stripe, extending shopping tools beyond its existing TikTok Shop marketplace."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “TikTok rolls out an AI shopping assistant and one-click checkout”",
+          "url": "https://techcrunch.com/2026/10/05/tiktok-rolls-out-an-ai-shopping-assistant-and-one-click-checkout/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI Plans to Watermark ChatGPT Text in the EU",
+      "deck": "",
+      "summary_line": "OpenAI will begin watermarking ChatGPT-generated text in the European Union, according to TechCrunch.",
+      "tags": [
+        "Policy",
+        "Transparency"
+      ],
+      "topic": "policy",
+      "body": [
+        "OpenAI will begin watermarking ChatGPT-generated text in the European Union, according to TechCrunch. The announcement puts provenance and disclosure mechanisms in focus as AI-generated material becomes harder to distinguish from human writing and regulatory expectations for transparency grow.",
+        "Watermarking can support detection, but it is not a complete provenance solution: copied, transformed or paraphrased text may not retain a reliable signal. Practical impact will depend on implementation details, robustness and how platforms and institutions interpret the mark."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “OpenAI will start watermarking ChatGPT's text in the EU”",
+          "url": "https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Petlibro Brings AI Recognition and Individual Meal Tracking to Smart Feeders",
+      "deck": "",
+      "summary_line": "Petlibro's Granary 2 Vision feeder uses an AI camera to recognize up to 10 cats and associate meals with individual pet profiles.",
+      "tags": [
+        "Applications",
+        "Computer Vision"
+      ],
+      "topic": "agents",
+      "body": [
+        "Petlibro's Granary 2 Vision feeder uses an AI camera to recognize up to 10 cats and associate meals with individual pet profiles. Its higher-end model is positioned to tailor portions for pets with different dietary needs, illustrating how computer vision is moving into routine, narrowly defined consumer tasks.",
+        "The feature turns feeding history into a lightweight health and behavior signal for multi-pet households. The product lineup ranges from $129.99 to $249.99, with the Vision model reviewed at $189.99."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “Petlibro's new AI-powered feeder is a game changer for multi-cat homes”",
+          "url": "https://techcrunch.com/2026/10/06/petlibros-new-ai-powered-feeder-is-a-game-changer-for-multi-cat-homes/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today's Key Numbers",
+      "body": [
+        "• 150 — Initial Jeppesen ForeFlight Airflow agents activated",
+        "• 501B / 23B — Beam total parameters / active parameters per token",
+        "• 19B — Parameters in Reka's Rho-1 multimodal model",
+        "• 10 — Cats Petlibro's AI feeder can reportedly recognize",
+        "• $129.99–$249.99 — Petlibro Granary 2 lineup price range",
+        "• 4 — Shopping ecosystem partners named by TikTok"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agents enter safety-critical operations Aviation deployments foreground certified data, audit trails and human oversight.",
+        "↑ Open-weight efficiency race Sparse models aim to lower the compute burden of advanced coding and agent work.",
+        "→ Multimodal systems converge Labs are testing unified representations for perception, generation and action.",
+        "↑ AI reshapes commerce and provenance Shopping assistants pursue checkout while watermarking seeks to label generated text."
+      ],
+      "sources": []
+    }
+  ]
+}

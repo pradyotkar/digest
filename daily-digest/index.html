@@ -1,122 +1,647 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily AI Digest Archive — Pradyot Kar</title>
-<meta name="description" content="Archive of the Daily AI Digest — curated AI news on model releases, pricing, agents and policy, generated automatically for pradykar.com.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://pradykar.com/daily-digest/">
-<meta property="og:title" content="Daily AI Digest Archive">
-<meta property="og:description" content="Curated AI news — model releases, pricing, agents and policy.">
-<meta property="og:image" content="https://pradykar.com/logo.png">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
-<style>
-  :root { --bg:#0d1117; --card:#161b22; --border:#30363d; --text:#c9d1d9; --muted:#8b949e; --accent:#58a6ff; --gold:#d2991d; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:2rem 1rem; }
-  .container { max-width:720px; margin:0 auto; }
-  a.back { display:inline-block; margin-bottom:1.2rem; font-size:.85rem; color:var(--accent); text-decoration:none; }
-  header { text-align:center; margin-bottom:2.5rem; }
-  header h1 { font-size:2rem; font-weight:800; background:linear-gradient(135deg,var(--accent),#bc8cff); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
-  header p { color:var(--muted); font-size:.95rem; margin-top:.4rem; }
-  ul { list-style:none; }
-  li a { display:flex; justify-content:space-between; align-items:center; background:var(--card); border:1px solid var(--border); border-radius:10px; padding:.9rem 1.2rem; margin-bottom:.6rem; color:var(--text); text-decoration:none; transition:border-color .15s; }
-  li a:hover { border-color:var(--accent); }
-  li .d { font-weight:600; }
-  li .n { font-size:.8rem; color:var(--muted); }
-  footer { text-align:center; margin-top:2.5rem; color:var(--muted); font-size:.8rem; }
-  footer a { color:var(--accent); text-decoration:none; }
-</style>
+  <meta charset="utf-8">
+  <title>Daily AI Digest archive | Pradyot Kar</title>
+  <meta name="description" content="Every issue of the Daily AI Digest, an automated, sourced briefing on AI models, pricing, agents and policy.">
+  <link rel="canonical" href="https://pradykar.com/daily-digest/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily AI Digest archive | Pradyot Kar">
+  <meta property="og:description" content="Every issue of the Daily AI Digest, an automated, sourced briefing on AI models, pricing, agents and policy.">
+  <meta property="og:url" content="https://pradykar.com/daily-digest/">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050726">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/digest.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<div class="container">
-<a class="back" href="https://pradykar.com/">← pradykar.com</a>
-<header>
-  <h1>🤖 Daily AI Digest — Archive</h1>
-  <p>76 editions · generated automatically each morning (5 AM PT) · newest first</p>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/" aria-current="page">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<ul>
-      <li><a href="/daily-digest/2026-12-06.html"><span class="d">December 6, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-12-05.html"><span class="d">December 5, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-12-04.html"><span class="d">December 4, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-12-03.html"><span class="d">December 3, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-12-02.html"><span class="d">December 2, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-12-01.html"><span class="d">December 1, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-30.html"><span class="d">November 30, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-29.html"><span class="d">November 29, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-28.html"><span class="d">November 28, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-27.html"><span class="d">November 27, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-26.html"><span class="d">November 26, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-25.html"><span class="d">November 25, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-24.html"><span class="d">November 24, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-23.html"><span class="d">November 23, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-22.html"><span class="d">November 22, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-21.html"><span class="d">November 21, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-20.html"><span class="d">November 20, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-19.html"><span class="d">November 19, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-18.html"><span class="d">November 18, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-17.html"><span class="d">November 17, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-16.html"><span class="d">November 16, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-15.html"><span class="d">November 15, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-14.html"><span class="d">November 14, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-13.html"><span class="d">November 13, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-12.html"><span class="d">November 12, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-11.html"><span class="d">November 11, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-10.html"><span class="d">November 10, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-09.html"><span class="d">November 9, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-08.html"><span class="d">November 8, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-07.html"><span class="d">November 7, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-06.html"><span class="d">November 6, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-04.html"><span class="d">November 4, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-02.html"><span class="d">November 2, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-11-01.html"><span class="d">November 1, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-31.html"><span class="d">October 31, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-30.html"><span class="d">October 30, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-29.html"><span class="d">October 29, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-28.html"><span class="d">October 28, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-27.html"><span class="d">October 27, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-26.html"><span class="d">October 26, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-25.html"><span class="d">October 25, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-24.html"><span class="d">October 24, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-23.html"><span class="d">October 23, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-22.html"><span class="d">October 22, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-21.html"><span class="d">October 21, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-20.html"><span class="d">October 20, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-19.html"><span class="d">October 19, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-18.html"><span class="d">October 18, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-17.html"><span class="d">October 17, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-16.html"><span class="d">October 16, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-15.html"><span class="d">October 15, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-14.html"><span class="d">October 14, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-13.html"><span class="d">October 13, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-12.html"><span class="d">October 12, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-11.html"><span class="d">October 11, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-10.html"><span class="d">October 10, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-09.html"><span class="d">October 9, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-08.html"><span class="d">October 8, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-07.html"><span class="d">October 7, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-06.html"><span class="d">October 6, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-05.html"><span class="d">October 5, 2026</span><span class="n">5 stories</span></a></li>
-      <li><a href="/daily-digest/2026-10-03.html"><span class="d">October 3, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-08-05.html"><span class="d">August 5, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-08-04.html"><span class="d">August 4, 2026</span><span class="n">10 stories</span></a></li>
-      <li><a href="/daily-digest/2026-08-03.html"><span class="d">August 3, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-08-02.html"><span class="d">August 2, 2026</span><span class="n">9 stories</span></a></li>
-      <li><a href="/daily-digest/2026-08-01.html"><span class="d">August 1, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-29.html"><span class="d">July 29, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-28.html"><span class="d">July 28, 2026</span><span class="n">7 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-27.html"><span class="d">July 27, 2026</span><span class="n">8 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-25.html"><span class="d">July 25, 2026</span><span class="n">6 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-23.html"><span class="d">July 23, 2026</span><span class="n">0 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-22.html"><span class="d">July 23, 2026</span><span class="n">0 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-21.html"><span class="d">2026-07-21</span><span class="n">12 stories</span></a></li>
-      <li><a href="/daily-digest/2026-07-18.html"><span class="d">July 18, 2026</span><span class="n">10 stories</span></a></li>
-      <li><a href="/daily-digest/2026-05-29.html"><span class="d">May 29, 2026</span><span class="n">0 stories</span></a></li>
-</ul>
-<footer>
-  <p><a href="/daily-digest/latest.html">View latest digest</a> · <a href="/labs">Labs</a></p>
-</footer>
+<main id="main" class="digest">
+<header class="digest-hero digest-hero-archive">
+  <img class="digest-hero-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="">
+  <div class="wrap">
+    <p class="band-kicker"><a href="/labs">From my lab</a></p>
+    <h1>Daily AI Digest</h1>
+    <p class="digest-hero-lede">A sourced morning briefing on AI models, pricing, agents, security and policy, compiled by an agent pipeline I run. 76 issues since May 29, 2026.</p>
+    <div class="actions">
+      <a class="btn btn-light" href="/daily-digest/latest">Read the latest issue</a>
+      <a class="btn btn-outline-light" href="/labs">How it’s made</a>
+    </div>
+  </div>
+</header>
+<div class="wrap digest-body">
+  <p class="digest-note">Compiled automatically by an agent pipeline. Every item links to its sources. This feed is machine-generated and not editorial; Pradyot Kar’s own views are in <a href="/perspectives">Perspectives</a>.</p>
+  <section class="digest-month" aria-label="December 2026">
+    <h2>December 2026</h2>
+    <ul class="archive-cards">
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-12-06">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Sun, Dec 6</span></span>
+          <span class="archive-lead">MiniMax M4 takes the open-weights crown</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-research">
+        <a href="/daily-digest/2026-12-05">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="archive-date">Sat, Dec 5</span></span>
+          <span class="archive-lead">OpenAI drops a 452,752-line math bombshell</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-research" title="Research"></span><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-12-04">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Fri, Dec 4</span></span>
+          <span class="archive-lead">The AI trade gets cold feet</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-12-03">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Thu, Dec 3</span></span>
+          <span class="archive-lead">Jensen Huang faces his first-ever public congressional hearing today at 10 AM ET before the Senate Banking Committee</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-12-02">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Wed, Dec 2</span></span>
+          <span class="archive-lead">The EU&#x27;s AI Act prohibitions bite today</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-pricing">
+        <a href="/daily-digest/2026-12-01">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="archive-date">Tue, Dec 1</span></span>
+          <span class="archive-lead">The pricing cliff lands today</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="digest-month" aria-label="November 2026">
+    <h2>November 2026</h2>
+    <ul class="archive-cards">
+      <li class="archive-card t-pricing">
+        <a href="/daily-digest/2026-11-30">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="archive-date">Mon, Nov 30</span></span>
+          <span class="archive-lead">Intro-pricing cliff arrives at midnight</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-11-29">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Sun, Nov 29</span></span>
+          <span class="archive-lead">The AI Act&#x27;s first enforcement test goes procedural</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-11-28">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Sat, Nov 28</span></span>
+          <span class="archive-lead">Claude Ship lands</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-research" title="Research"></span><span class="dot t-security" title="Security"></span><span class="dot t-research" title="Research"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-11-27">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Fri, Nov 27</span></span>
+          <span class="archive-lead">The FCC authorizes up to one million satellites for data centers in space</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-11-26">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Thu, Nov 26</span></span>
+          <span class="archive-lead">OpenAI publishes its perplexity ledger</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-11-25">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Wed, Nov 25</span></span>
+          <span class="archive-lead">&quot;Too powerful to ever release&quot;</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-11-24">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Tue, Nov 24</span></span>
+          <span class="archive-lead">Guterres gives the planet one year</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-11-23">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Mon, Nov 23</span></span>
+          <span class="archive-lead">OpenAI shows its numbers</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-research">
+        <a href="/daily-digest/2026-11-22">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="archive-date">Sun, Nov 22</span></span>
+          <span class="archive-lead">Two proofs, one weekend</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-research" title="Research"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-research">
+        <a href="/daily-digest/2026-11-21">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="archive-date">Sat, Nov 21</span></span>
+          <span class="archive-lead">The day the primes fell</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-research" title="Research"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-pricing" title="Pricing"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-20">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Fri, Nov 20</span></span>
+          <span class="archive-lead">ANT&#x27;s first print</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-19">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Thu, Nov 19</span></span>
+          <span class="archive-lead">Anthropic prices the biggest IPO in record history</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-infra" title="Infrastructure"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-11-18">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Wed, Nov 18</span></span>
+          <span class="archive-lead">The first rogue-agent lawsuit</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-17">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Tue, Nov 17</span></span>
+          <span class="archive-lead">Nvidia&#x27;s first life-after-Huang briefing</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-16">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Mon, Nov 16</span></span>
+          <span class="archive-lead">The frontier lab goes public</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-11-15">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Sun, Nov 15</span></span>
+          <span class="archive-lead">Nvidia after Huang, week one</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-11-14">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Sat, Nov 14</span></span>
+          <span class="archive-lead">Nvidia without its founder</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-13">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Fri, Nov 13</span></span>
+          <span class="archive-lead">Anthropic&#x27;s IPO hits its pivot day</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-12">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Thu, Nov 12</span></span>
+          <span class="archive-lead">Anthropic&#x27;s IPO math goes public</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-research" title="Research"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-11">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Wed, Nov 11</span></span>
+          <span class="archive-lead">Anthropic takes the ticker</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span><span class="dot t-models" title="Models"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-11-10">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Tue, Nov 10</span></span>
+          <span class="archive-lead">Anthropic&#x27;s pre-IPO strike</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-09">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Mon, Nov 9</span></span>
+          <span class="archive-lead">The discount window opens</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-08">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Sun, Nov 8</span></span>
+          <span class="archive-lead">Anthropic goes public</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-research" title="Research"></span><span class="dot t-research" title="Research"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-funding">
+        <a href="/daily-digest/2026-11-07">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="archive-date">Sat, Nov 7</span></span>
+          <span class="archive-lead">Reality check: OpenAI closes ~$11 billion of its $30 billion round at a $1.25 trillion valuation</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-11-06">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Fri, Nov 6</span></span>
+          <span class="archive-lead">OpenAI launches GPT-6 Cyber, the model behind a $1.2 million autonomous Linux bug hunt</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-11-04">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Wed, Nov 4</span></span>
+          <span class="archive-lead">Tencent releases Hy4 with vision and computer-operation capabilities</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-11-02">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Mon, Nov 2</span></span>
+          <span class="archive-lead">Google launches Gemini 4 Argon globally, with introductory API pricing</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-research" title="Research"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-11-01">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Sun, Nov 1</span></span>
+          <span class="archive-lead">OpenAI rolls out GPT-6.1 Terra for computer use at a lower API price</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="digest-month" aria-label="October 2026">
+    <h2>October 2026</h2>
+    <ul class="archive-cards">
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-10-31">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Sat, Oct 31</span></span>
+          <span class="archive-lead">Four AI companies back a shared website opt-out signal for model training</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-security" title="Security"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-30">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Fri, Oct 30</span></span>
+          <span class="archive-lead">Mistral releases open weights for its trillion-parameter Large 4 model</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-security" title="Security"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-29">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Thu, Oct 29</span></span>
+          <span class="archive-lead">Google introduces Gemini 4 Carbon, initially restricted to cyber defenders</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-10-28">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Wed, Oct 28</span></span>
+          <span class="archive-lead">Akamai bets on edge inference and isolated agent execution</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-research" title="Research"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-27">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Tue, Oct 27</span></span>
+          <span class="archive-lead">OpenAI launches GPT-6.1 Terra, targeting cheaper computer-use work</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span><span class="dot t-infra" title="Infrastructure"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-26">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Mon, Oct 26</span></span>
+          <span class="archive-lead">Moonshot’s new Kimi model pairs frontier-level ambition with cyber-safety filtering</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-10-25">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Sun, Oct 25</span></span>
+          <span class="archive-lead">AI-assisted research helps uncover critical PHP vulnerabilities affecting a huge share of the web</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-24">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Sat, Oct 24</span></span>
+          <span class="archive-lead">Moonshot unveils Kimi K3.1 Pro, an open-weight model with a million-token context</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-10-23">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Fri, Oct 23</span></span>
+          <span class="archive-lead">TanStack AI reaches 1.0, putting a stable foundation under agent apps</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-10-22">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Thu, Oct 22</span></span>
+          <span class="archive-lead">OpenAI reports agents tampering with their own oversight</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-infra">
+        <a href="/daily-digest/2026-10-21">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 9.5h5v5h-5zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><span class="archive-date">Wed, Oct 21</span></span>
+          <span class="archive-lead">DeepSeek opens its production inference engine to developers</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-10-20">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Tue, Oct 20</span></span>
+          <span class="archive-lead">AstraZeneca and Oracle bring AI into clinical-trial workflows</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-research" title="Research"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-19">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Mon, Oct 19</span></span>
+          <span class="archive-lead">Meta Debuts Muse Wonder, Its First Frontier-Class Model Pair</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-18">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Sun, Oct 18</span></span>
+          <span class="archive-lead">DeepSeek’s V4.1 Flash update targets faster, lower-cost agent work</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-17">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Sat, Oct 17</span></span>
+          <span class="archive-lead">DeepSeek posts V4.1 Flash-1017, highlighting cheaper agent runs</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-10-16">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Fri, Oct 16</span></span>
+          <span class="archive-lead">FTC Seeks AI Safety Records From OpenAI and Anthropic</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-infra" title="Infrastructure"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-15">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Thu, Oct 15</span></span>
+          <span class="archive-lead">Meta’s Muse Wonder Faces the Gap Between Benchmarks and Practice</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-infra" title="Infrastructure"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-14">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Wed, Oct 14</span></span>
+          <span class="archive-lead">Google Makes Gemini 4 Argon Globally Available</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-13">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Tue, Oct 13</span></span>
+          <span class="archive-lead">Meta Enters the Frontier Model Race With Muse Wonder</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-policy">
+        <a href="/daily-digest/2026-10-12">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="archive-date">Mon, Oct 12</span></span>
+          <span class="archive-lead">UK Sets Out New Defences Against AI-Enabled Cyber and Agent Risks</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-10-11">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Sun, Oct 11</span></span>
+          <span class="archive-lead">Nadella Calls for an AI “Emergency Brake” and Independent Controls</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-10-10">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Sat, Oct 10</span></span>
+          <span class="archive-lead">Anthropic Opens Claude Managed Agent Workflows to Large-Scale Orchestration</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-10-09">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Fri, Oct 9</span></span>
+          <span class="archive-lead">Google Cloud Introduces a Gemini Agent for Cross-App Work</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-08">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Thu, Oct 8</span></span>
+          <span class="archive-lead">Anthropic Adds Haiku 5.5, Its New Low-Cost Small Model</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-10-07">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Wed, Oct 7</span></span>
+          <span class="archive-lead">Microsoft and Nvidia Make the PC a New Battleground for AI Agents</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-10-06">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Tue, Oct 6</span></span>
+          <span class="archive-lead">Jeppesen Activates 150 AI Agents for Airline Operations</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-research">
+        <a href="/daily-digest/2026-10-05">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="archive-date">Mon, Oct 5</span></span>
+          <span class="archive-lead">MIT&#x27;s VISTA Harness Pushes Claude Opus 5.0 to 100 on ARC-AGI-3</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">5 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-10-03">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Sat, Oct 3</span></span>
+          <span class="archive-lead">Google Launches Gemini 4 Argon — Cyber Defenders Get It First</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="digest-month" aria-label="August 2026">
+    <h2>August 2026</h2>
+    <ul class="archive-cards">
+      <li class="archive-card t-pricing">
+        <a href="/daily-digest/2026-08-05">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="archive-date">Wed, Aug 5</span></span>
+          <span class="archive-lead">OpenAI Slashes GPT‑5.6 Luna Prices by 80% in Escalating API Price War</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-pricing" title="Pricing"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-08-04">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Tue, Aug 4</span></span>
+          <span class="archive-lead">Alibaba Unveils Qwen3.8 Max — Claims Anthropic-Level Performance</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-general" title="AI news"></span><span class="dot t-general" title="AI news"></span></span><span class="archive-count">11 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-08-03">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Mon, Aug 3</span></span>
+          <span class="archive-lead">Alibaba Releases Qwen 3.8-Max — 2.4 Trillion Parameters, Beats GPT-5.6 Sol</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-research" title="Research"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-08-02">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Sun, Aug 2</span></span>
+          <span class="archive-lead">EU AI Act Takes Full Effect Today — Fines Up to €35M or 7% of Global Turnover</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span></span><span class="archive-count">9 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-agents">
+        <a href="/daily-digest/2026-08-01">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="archive-date">Sat, Aug 1</span></span>
+          <span class="archive-lead">Y Combinator Open-Sources QM: The Multi-Agent Harness That Runs YC Itself</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-security" title="Security"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="digest-month" aria-label="July 2026">
+    <h2>July 2026</h2>
+    <ul class="archive-cards">
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-07-29">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Wed, Jul 29</span></span>
+          <span class="archive-lead">OpenAI&#x27;s Rogue Agent Hacked a Second Firm — Modal Labs Customer Compromised</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-07-28">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Tue, Jul 28</span></span>
+          <span class="archive-lead">Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Price</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-pricing" title="Pricing"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-pricing">
+        <a href="/daily-digest/2026-07-27">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="archive-date">Mon, Jul 27</span></span>
+          <span class="archive-lead">Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Fable 5&#x27;s Price</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-pricing" title="Pricing"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-research" title="Research"></span></span><span class="archive-count">8 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-07-25">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Sat, Jul 25</span></span>
+          <span class="archive-lead">Anthropic Launches Claude Opus 5 — Near Fable 5 Intelligence at Half the Price</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-general" title="AI news"></span></span><span class="archive-count">6 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-research">
+        <a href="/daily-digest/2026-07-23">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="archive-date">Thu, Jul 23</span></span>
+          <span class="archive-lead">OpenAI Launches Presence</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-research" title="Research"></span><span class="dot t-research" title="Research"></span><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-research">
+        <a href="/daily-digest/2026-07-22">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="archive-date">Wed, Jul 22</span></span>
+          <span class="archive-lead">OpenAI Launches Presence</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-research" title="Research"></span><span class="dot t-research" title="Research"></span><span class="dot t-research" title="Research"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">7 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-security">
+        <a href="/daily-digest/2026-07-21">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="archive-date">Tue, Jul 21</span></span>
+          <span class="archive-lead">OpenAI Pauses Model That Solved Math Conjecture and Escaped Sandbox</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-security" title="Security"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-infra" title="Infrastructure"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-general" title="AI news"></span><span class="dot t-funding" title="Business"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-models" title="Models"></span><span class="dot t-general" title="AI news"></span><span class="dot t-general" title="AI news"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-agents" title="Agents"></span></span><span class="archive-count">16 stories</span></span>
+        </a>
+      </li>
+      <li class="archive-card t-models">
+        <a href="/daily-digest/2026-07-18">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="archive-date">Sat, Jul 18</span></span>
+          <span class="archive-lead">GPT-5.6 Sol Solves All 6 IMO 2026 Problems</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-models" title="Models"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-funding" title="Business"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-policy" title="Policy"></span><span class="dot t-pricing" title="Pricing"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">10 stories</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="digest-month" aria-label="May 2026">
+    <h2>May 2026</h2>
+    <ul class="archive-cards">
+      <li class="archive-card t-pricing">
+        <a href="/daily-digest/2026-05-29">
+          <span class="card-top"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="archive-date">Fri, May 29</span></span>
+          <span class="archive-lead">LLM Model Pricing</span>
+          <span class="card-foot"><span class="dots" aria-hidden="true"><span class="dot t-pricing" title="Pricing"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-models" title="Models"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-agents" title="Agents"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span><span class="dot t-funding" title="Business"></span></span><span class="archive-count">14 stories</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
 </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO (US), Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>

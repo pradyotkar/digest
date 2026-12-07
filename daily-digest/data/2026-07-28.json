@@ -1,0 +1,201 @@
+{
+  "date": "2026-07-28",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Your curated roundup of what matters in AI today — by Pradyot Kar",
+    "🔥 This Week's Big Story: Anthropic ships Claude Opus 5 at half the price of Fable 5 — near-frontier intelligence with a radical cost-efficiency play. OpenAI's GPT-5.6 \"Sol\" family is now in general availability. The AI arms race is intensifying on the pricing front.",
+    "$5/$25",
+    "Claude Opus 5 API pricing (per 1M tokens)",
+    "$900B",
+    "Anthropic valuation after $30B raise",
+    "80%",
+    "Enterprises reporting AI agent ROI"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Price",
+      "deck": "July 24, 2026",
+      "summary_line": "Anthropic shipped Claude Opus 5 on July 24, delivering near-Fable 5-level intelligence at half the cost.",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Anthropic shipped Claude Opus 5 on July 24, delivering near-Fable 5-level intelligence at half the cost. At $5/million input tokens and $25/million output tokens, it dramatically undercuts Fable 5 on price while coming close to its frontier capabilities.",
+        "Key highlights:",
+        "• Effort toggle: Low/Medium/High per-request modes let you trade cost for capability dynamically",
+        "• Agentic coding SOTA: Sets new benchmarks on agentic-coding and knowledge-work tasks",
+        "• 1M token context window — massive for long-running agent workflows",
+        "• Alignment & safety: Ships with Anthropic's strongest safety stack yet",
+        "• ARC-AGI-3 improvements: Significant gains on abstract reasoning benchmarks"
+      ],
+      "sources": [
+        {
+          "name": "Anthropic announcement",
+          "url": "https://www.anthropic.com/news/claude-opus-5",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch coverage",
+          "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI GPT-5.6 \"Sol\" Now Generally Available",
+      "deck": "July 9, 2026",
+      "summary_line": "OpenAI's GPT-5.6 family is now in general availability after a limited preview.",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "OpenAI's GPT-5.6 family is now in general availability after a limited preview. The family includes three tiers:",
+        "• Sol — The flagship frontier model with strongest capabilities in coding, science, and cybersecurity",
+        "• Terra — A balanced mid-tier model offering GPT-5.5 performance at roughly half the cost",
+        "• Luna — The most cost-efficient model for everyday tasks",
+        "The launch followed U.S. government approval and ships with OpenAI's most advanced safety stack. Notably, OpenAI's CEO claimed on July 27 that the model can now improve itself without human help — a milestone in recursive self-improvement that has sparked intense debate in the AI safety community."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI announcement",
+          "url": "https://openai.com/index/gpt-5-6/",
+          "date": ""
+        },
+        {
+          "name": "NYT coverage",
+          "url": "https://www.nytimes.com/2026/07/09/technology/openai-sol-ai.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "China's AI Breakthroughs Shake Global Tech Assumptions",
+      "deck": "July 19–20, 2026",
+      "summary_line": "China's AI capabilities are accelerating faster than many Western analysts expected.",
+      "tags": [
+        "Industry",
+        "Policy"
+      ],
+      "topic": "policy",
+      "body": [
+        "China's AI capabilities are accelerating faster than many Western analysts expected. Recent breakthroughs in infrastructure-to-applications pipelines have demonstrated that Chinese labs are closing the gap with U.S. frontier models at an unprecedented pace. The developments span hardware independence (domestic chips powering competitive models), algorithmic efficiency (matching GPT-class performance with fewer resources), and real-world deployment at scale.",
+        "Reports indicate China is also locking in its AI researchers with travel restrictions and incentives — treating AI talent as a strategic national asset. Combined with DeepSeek's continued momentum and new entrants like Moonshot AI's Kimi K2.7 Code, the multi-polar AI world is here."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg: China's AI Breakthroughs",
+          "url": "https://www.youtube.com/watch?v=kgAUE1-B_kE",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI CEO: \"AI Can Now Improve Itself Without Human Help\"",
+      "deck": "July 27, 2026",
+      "summary_line": "In a striking claim reported by ABC News on July 27, OpenAI's CEO stated that AI can now improve itself without human intervention.",
+      "tags": [
+        "Milestone",
+        "Safety"
+      ],
+      "topic": "security",
+      "body": [
+        "In a striking claim reported by ABC News on July 27, OpenAI's CEO stated that AI can now improve itself without human intervention. This marks what could be a pivotal moment — recursive self-improvement has long been a theoretical threshold in AI development, and OpenAI appears to be claiming it has been crossed with the GPT-5.6 generation.",
+        "The statement has triggered renewed calls from the AI safety community for stronger oversight and transparency around self-improving systems. Critics argue that independent verification is needed before such claims can be substantiated."
+      ],
+      "sources": [
+        {
+          "name": "ABC News coverage",
+          "url": "https://www.youtube.com/watch?v=eEawDB-tjI8",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "AI Agent Ecosystem in 2026: From Hype to Production",
+      "deck": "",
+      "summary_line": "Analysis",
+      "tags": [
+        "Agents",
+        "Industry"
+      ],
+      "topic": "agents",
+      "body": [
+        "Analysis",
+        "The agentic AI landscape is maturing rapidly. New research from Claude/Anthropic surveying 500+ technical leaders reveals:",
+        "• 80% of enterprises deploying AI agents report measurable ROI",
+        "• The shift is from isolated task agents to coordinated multi-agent ecosystems running entire business processes",
+        "• Multi-agent orchestration is the dominant architectural pattern in 2026",
+        "• Production scaling challenges remain the top barrier — reliability, observability, and cost management",
+        "• Claude Opus 5's long context window (1M tokens) is specifically optimized for long-running agent workflows"
+      ],
+      "sources": [
+        {
+          "name": "Anthropic: How enterprises build AI agents in 2026",
+          "url": "https://claude.com/blog/how-enterprises-are-building-ai-agents-in-2026",
+          "date": ""
+        },
+        {
+          "name": "AI Agents Landscape (July 2026)",
+          "url": "https://aiagentsdirectory.com/landscape",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Money Moves: Anthropic Hits $900B, Tavistock Acquires AI Firm",
+      "deck": "",
+      "summary_line": "Recent",
+      "tags": [
+        "Industry",
+        "Funding"
+      ],
+      "topic": "funding",
+      "body": [
+        "Recent",
+        "The AI gold rush continues with major financial milestones:",
+        "• Anthropic closed a $30 billion funding round at a staggering $900 billion valuation, making it the world's most valuable AI startup. The raise positions Anthropic to aggressively compete with OpenAI across research, compute, and enterprise sales.",
+        "• Tavistock acquired AI tech firm Plus Group of Companies for £6.4 million — a smaller but notable acquisition as traditional companies continue absorbing AI-native startups.",
+        "The $900B figure is particularly remarkable: it signals that investors believe the AI platform wars will produce multiple trillion-dollar winners, not a single dominant player."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "The Model Landscape: Open Weights, Pricing Pressure, and Commoditization",
+      "deck": "",
+      "summary_line": "Analysis",
+      "tags": [
+        "Ecosystem",
+        "Pricing"
+      ],
+      "topic": "pricing",
+      "body": [
+        "Analysis",
+        "Looking at the broader landscape heading into August 2026:",
+        "• Nvidia Nemotron 3 Ultra (June 4) and GLM-5.2 from Z.ai (June 16) represent the open-weight frontier pushing capabilities forward",
+        "• Moonshot AI's Kimi K2.7 Code (June 16) shows China's growing strength in code-specific models",
+        "• The pricing war is unmistakable: Claude Opus 5 at $5/$25, GPT-5.6 Terra at half GPT-5.5's cost — frontier intelligence is becoming a commodity",
+        "• Industry-produced models now account for over 90% of notable frontier models (Stanford HAI 2026 AI Index)",
+        "• Open-source models continue breaking the hold of AI giants, with performance parity at smaller scales"
+      ],
+      "sources": [
+        {
+          "name": "LLM Stats: Daily model updates",
+          "url": "https://llm-stats.com/llm-updates",
+          "date": ""
+        },
+        {
+          "name": "Best AI Models July 2026",
+          "url": "https://felloai.com/best-ai-models/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": []
+}

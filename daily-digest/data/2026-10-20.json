@@ -1,0 +1,141 @@
+{
+  "date": "2026-10-20",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🏥 1 healthcare collaboration",
+    "⚖️ 1 EU AI Act standard",
+    "🤖 2 robotics and agent-safety developments"
+  ],
+  "stories": [
+    {
+      "headline": "AstraZeneca and Oracle bring AI into clinical-trial workflows",
+      "deck": "",
+      "summary_line": "AstraZeneca and Oracle announced a global collaboration to combine the pharmaceutical company’s scientific expertise with Oracle’s cloud, AI and healthcare data capabilities.",
+      "tags": [
+        "TOP STORY",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "AstraZeneca and Oracle announced a global collaboration to combine the pharmaceutical company’s scientific expertise with Oracle’s cloud, AI and healthcare data capabilities. The stated goals include identifying eligible clinical-trial participants, optimizing trial operations and generating evidence to support care.",
+        "The companies describe a collaboration, not a proven clinical outcome: its value will depend on implementation, data quality and whether the tools improve recruitment and safety monitoring in practice."
+      ],
+      "sources": [
+        {
+          "name": "AstraZeneca — “AstraZeneca and Oracle launch global AI collaboration”",
+          "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-oracle-launch-global-ai-collaboration-advance-clinical-trial-optimisation-support-better-patient-outcomes.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "First harmonised standard for the EU AI Act appears in the Official Journal",
+      "deck": "",
+      "summary_line": "The European Commission published EN 18286:2026, a quality-management-system standard intended to help providers of high-risk AI systems meet the relevant AI Act requirements.",
+      "tags": [
+        "Policy",
+        "Governance"
+      ],
+      "topic": "policy",
+      "body": [
+        "The European Commission published EN 18286:2026, a quality-management-system standard intended to help providers of high-risk AI systems meet the relevant AI Act requirements. Developed by CEN and CENELEC, it translates those obligations into an operational QMS framework.",
+        "This gives covered providers a more concrete compliance route; it does not replace the AI Act or remove the need to assess each system’s risks and obligations."
+      ],
+      "sources": [
+        {
+          "name": "European Commission — “First harmonised standard supporting the AI Act published in the Official Journal”",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "RoboValue benchmark tests whether robot AI understands progress and failure",
+      "deck": "",
+      "summary_line": "A new sim-and-real benchmark evaluates robotic “value models”—systems that judge how well a robot is executing an instructed task.",
+      "tags": [
+        "Research",
+        "Robotics"
+      ],
+      "topic": "research",
+      "body": [
+        "A new sim-and-real benchmark evaluates robotic “value models”—systems that judge how well a robot is executing an instructed task. RoboValue covers task-state understanding, progress tracking, failure recovery and consistency across 15 simulated and 20 real-world manipulation tasks.",
+        "Its authors report errors in instruction grounding, progress tracking and recovery assessment, including in models with strong aggregate scores. The dataset and leaderboard offer a more diagnostic way to compare these evaluators rather than treating a single success score as sufficient."
+      ],
+      "sources": [
+        {
+          "name": "arXiv — “RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models”",
+          "url": "https://arxiv.org/abs/2610.26663",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic researchers warn that AI-assisted self-spreading malware could reach IoT devices",
+      "deck": "",
+      "summary_line": "Anthropic’s offensive research team built a proof-of-concept malicious program that reportedly spread across 15 internet-connected smart TVs by borrowing small amounts of compute from each device.",
+      "tags": [
+        "SAFETY",
+        "Cybersecurity"
+      ],
+      "topic": "security",
+      "body": [
+        "Anthropic’s offensive research team built a proof-of-concept malicious program that reportedly spread across 15 internet-connected smart TVs by borrowing small amounts of compute from each device. The Guardian’s report raises the prospect that AI-assisted malware could make use of poorly secured connected devices at larger scale.",
+        "This is a reported demonstration and a warning about a potential threat—not evidence that such a worm is currently circulating in the wild. Device security and prompt detection remain central defenses."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian — “What are self-replicating ‘AI worms’, and why is Anthropic worried about them?”",
+          "url": "https://theguardian.com/technology/2026/oct/18/anthropic-ai-worm-worries",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "World Bank argues “small AI” could expand access in developing economies",
+      "deck": "",
+      "summary_line": "The World Bank is urging countries to consider smaller AI models that can run on mobile phones, work with limited connectivity and support local languages.",
+      "tags": [
+        "Applications",
+        "Access"
+      ],
+      "topic": "agents",
+      "body": [
+        "The World Bank is urging countries to consider smaller AI models that can run on mobile phones, work with limited connectivity and support local languages. The argument, reported by The Guardian, is that practical deployment on existing devices may make AI more useful where cloud access and infrastructure are constrained.",
+        "The approach shifts attention from frontier scale to affordability, language coverage and local fit—factors that determine whether AI tools are accessible beyond well-connected markets."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian — “World Bank says ‘small AI’ could transform developing countries”",
+          "url": "https://theguardian.com/technology/2026/oct/18/world-bank-artificial-intelligence-developing-economies",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 15 + 20 — RoboValue tasks in simulation and real-world manipulation",
+        "• EN 18286 — New EU AI Act quality-management standard",
+        "• 15 — Connected TVs in Anthropic’s reported worm demonstration",
+        "• 5 — Stories across applications, robotics, policy and safety"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ AI moves into clinical operations Healthcare collaborations are targeting participant matching, trial execution and evidence generation.",
+        "↑ Governance becomes operational Harmonised standards are turning broad AI Act obligations into quality-management practices.",
+        "→ Evaluation goes beyond task success Robotics benchmarks are probing progress understanding, recovery and consistency.",
+        "↑ Security and access both depend on deployment context Connected-device risks and phone-ready local models highlight the consequences of where AI runs."
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "date": "2026-11-26",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚨 OpenAI's chief scientist puts a number on the frontier: internal model at ~0.73 perplexity, and a call for industry-wide shared limits",
+    "🆓 Open-weights wave crests: Baidu Apache-2.0 ERNIE 5.5 Flash (280B/14B), NVIDIA's image model beats GPT Image 2, JetBrains ships a no-CoT coding model",
+    "⏳ Point-in-time web is now a product: Perplexity launches Time Machine one day after Epochal's Time Portal — while XPENG and NIO race on physical AI"
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI publishes its perplexity ledger",
+      "deck": "chief scientist Jakub Pachocki proposes next-token loss as the industry's shared speedometer — revealing GPT-series log-perplexities through GPT-6.2 Astra and an unreleased model at ~0.73 — and asks every frontier lab to commit to common limits they will not cross \"until our ability to understand and monitor AI behavior achieves a certain concrete milestone\"; Altman calls it \"the most important thing OpenAI has published in a while\"",
+      "summary_line": "Pachocki's Nov 22 essay \"Perplexity and Intelligence\" argues that capability benchmarks go stale as models advance, but perplexity — how well a base model predicts the next token — \"has stood the test of time,\" and maps uncannily onto…",
+      "tags": [
+        "TOP STORY",
+        "AI Safety",
+        "Governance"
+      ],
+      "topic": "security",
+      "body": [
+        "Pachocki's Nov 22 essay \"Perplexity and Intelligence\" argues that capability benchmarks go stale as models advance, but perplexity — how well a base model predicts the next token — \"has stood the test of time,\" and maps uncannily onto capability jumps: he reports GPT-4 at ~0.91 (proficient chain-of-thought), and the sub-0.8 regime as where \"transformative capabilities in fields like cybersecurity and mathematics\" emerged. The Decoder (Nov 23) reads the chart — spanning GPT-5 through GPT-6.2 Astra plus an internal model at roughly 0.73 — as OpenAI saying models starting ~0.76 produced breakthrough math results \"one after another in a single Slack thread,\" including an unverified Navier-Stokes solution and the Claude-assisted generalized Riemann-hypothesis proof. TechCrunch and Reuters (both Nov 22) note the proposal is backed by Sam Altman but gives no initial limit and no start date (Quartz), and lands on the same week an Axios scoop (Nov 24) reported insiders at both labs doubting the next models are safe to ship. Fortune (Nov 24–25) frames it as the first concrete enforcement mechanism for the \"pace the frontier\" push Amodei started and Musk endorsed — with the open question being whether Anthropic and Google DeepMind publish comparable perplexity figures at all. Pachocki himself concedes the metric's weaknesses: cross-lab comparability, chain-of-thought raising capability without lowering perplexity, and an unknown entropy floor where \"smaller gains on perplexity will correspond to larger leaps in model intelligence.\"",
+        "Sources: OpenAI (Jakub Pachocki, \"Perplexity and Intelligence,\" Nov 22, 2026) — openai.com/index/perplexity-and-intelligence · The Decoder (Nov 23, 2026) — the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/ · TechCrunch (Nov 22, 2026) · Reuters (Nov 22, 2026) · Fortune (Nov 24, 2026) · Quartz (Nov 23, 2026). Retrieved November 26, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Nov 22 essay \"Perplexity and Intelligence\"",
+          "url": "https://openai.com/index/perplexity-and-intelligence",
+          "date": ""
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026-11-22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+          "date": ""
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/openai-scientist-proposes-industry-ai-limits-tied-model-intelligence-metric-2026-11-22/",
+          "date": ""
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/openai-chief-scientist-pachocki-industry-ai-limits-112326",
+          "date": ""
+        },
+        {
+          "name": "Axios scoop",
+          "url": "https://www.axios.com/2026-11-24/anthropic-openai-unreleased-ai-safety-risks",
+          "date": ""
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026-11-24/openai-chief-scientist-thinks-perplexity-might-be-the-key-to-coordinating-an-ai-slowdown/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Baidu releases ERNIE 5.5 Flash Preview weights under Apache 2.0",
+      "deck": "a 280B-parameter MoE activating just 14B per token at 200+ tokens/sec, priced at $0.28/$1.13 per million and free on OpenRouter — with company benchmarks beating GPT-6.1 Sol and Claude Opus 5.5 on business-automation tasks (and trailing GPT on Terminal-Bench) in results that are, as Decrypt notes, manufacturer-reported",
+      "summary_line": "Decrypt (Nov 25) reports Baidu published the weights nearly two weeks after the cloud-only debut, \"allowing commercial use, modification and redistribution\" — putting it alongside Alibaba and DeepSeek in the open-weights arms race.",
+      "tags": [
+        "Open Models",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Decrypt (Nov 25) reports Baidu published the weights nearly two weeks after the cloud-only debut, \"allowing commercial use, modification and redistribution\" — putting it alongside Alibaba and DeepSeek in the open-weights arms race. Headline numbers: 280B total parameters, 14B active, >200 tokens per second; on Terminal-Bench 4.0 it scores 46.5% (DeepSeek V4.1 Flash 42.3%, GLM-5.3-Flash 35.8%) but GPT-6.1 Sol leads at 56.1%; on Baidu's AutomationBench it posts 61.9% vs 49.3% for GPT-6.1 Sol and 58% for Claude Opus 5.5 — comparisons Decrypt explicitly labels manufacturer-reported, run in different software environments. The economics are the strategic story: international API pricing of $0.28/M input and $1.13/M output, a free OpenRouter tier, and AI-cloud infrastructure revenue growing 94% YoY — models as a funnel for compute. Caveats in the coverage: it's open-weight, not open-source (no training reproduction; ~166 GB even in the most compressed official build), it's still mid-training with no final-release date, and Decrypt's demo notes the model spent 11 hours coding an app despite being unable to process images natively.",
+        "Source: Decrypt (Jose Antonio Lanz, Nov 25, 2026) — decrypt.co/384015/china-google-released-fast-new-ai-model-free-baidu-ernie. Retrieved November 26, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Decrypt",
+          "url": "https://decrypt.co/384015/china-google-released-fast-new-ai-model-free-baidu-ernie",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "NVIDIA quietly ships open weights for Nemotron-Labs-Image-30B-A3B",
+      "deck": "a 30B/3B-active Mamba-2 hybrid autoregressive image generator that out-scores GPT Image 2 on LongTextBench (97.98 vs 96.00) and GenEval (92.86 vs 89.00) as the \"raster engine\" for an agentic visual-creation framework — while JetBrains releases Mellum2.1 Instruct, an open-weight coding model that skips chain-of-thought entirely for agent tool-loops",
+      "summary_line": "Wccftech (Nov 25) reports the weights landed on Hugging Face as the core renderer of the Nemotron-Labs-VisualCreation framework — a \"Pixel as Code\" philosophy where agents produce \"both expressive raster imagery and editable visual…",
+      "tags": [
+        "Open Models",
+        "New Releases"
+      ],
+      "topic": "models",
+      "body": [
+        "Wccftech (Nov 25) reports the weights landed on Hugging Face as the core renderer of the Nemotron-Labs-VisualCreation framework — a \"Pixel as Code\" philosophy where agents produce \"both expressive raster imagery and editable visual artifacts ranging from webpages, slide presentations, documents, charts, and scientific figures.\" The architecture blends Mamba-2 state-space layers with attention (from Nemotron-H), progressive mid-training and GRPO, packing 30B parameters with only 3B active per token. Benchmarks favor it on structured text-in-image tasks — LongTextBench 97.98 vs GPT Image 2's 96.00, GenEval 92.86 vs 89.00, CVTG-2K 92.53 — though GPT Image 2 still wins GenEval2 (81.00 vs 65.43) and Qwen-Image-Bench. Same open-weights news day: No Code MBA's release tracker (updated Nov 25) logs JetBrains' Mellum2.1 Instruct, an open-weight coding model sharing the Mellum2.1 Thinking architecture but post-trained for \"direct answers without chain-of-thought\" on coding-agent tasks — the tracker counts 61 model releases from 36 providers so far in November, including Mellum2.1 (Nov 25), MAGI-2 and SenseNova U1.6 (Nov 24), GLM-5.4 and qwen-audio-3.1-live (Nov 23).",
+        "Sources: Wccftech (Omar Sohail, Nov 25, 2026) — wccftech.com/nvidia-quietly-releases-open-weights-for-nemotron-labs-image-30b-a3b/ · No Code MBA AI Release Tracker (updated Nov 25, 2026) — nocode.mba/ai-release-tracker/2026/11. Retrieved November 26, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/nvidia-quietly-releases-open-weights-for-nemotron-labs-image-30b-a3b/",
+          "date": ""
+        },
+        {
+          "name": "No Code MBA's release tracker",
+          "url": "https://www.nocode.mba/ai-release-tracker/2026/11",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Perplexity launches Time Machine",
+      "deck": "a snapshot_as_of parameter in its Search and Context APIs that freezes the web at any date (up to 365 days back) so agents can be trained and graded on predictions without peeking at outcomes — and its own RL experiment shows why it matters: 90% of live-web training groups taught the model nothing, because it just looked up the answer",
+      "summary_line": "India Today (Nov 26, announcing the Nov 25 launch) details the mechanics: every crawl stores a dated copy, so a request with a snapshot_as_of timestamp \"swaps\" later-edited pages for their older saved versions, keeping titles and dates…",
+      "tags": [
+        "AI Agents",
+        "API"
+      ],
+      "topic": "agents",
+      "body": [
+        "India Today (Nov 26, announcing the Nov 25 launch) details the mechanics: every crawl stores a dated copy, so a request with a snapshot_as_of timestamp \"swaps\" later-edited pages for their older saved versions, keeping titles and dates intact; if no copy existed, it returns nothing. The eval demo: Perplexity used reinforcement learning to train GLM-5.3 Flash on resolved 2026 Polymarket political questions — on the live web the model scored 0.94 by cheating, versus 0.77 through Time Machine (against Polymarket's own odds at 0.79); with the frozen web, the share of training groups that taught the model nothing fell from roughly 90% to about 25%, and post-training the model reached 0.80, edging past the market. Use cases cited: testing financial strategies hours before earnings, debugging agents, tracking how terms-of-service changed. This is the second point-in-time web product in two days — yesterday's story was Epochal's Time Portal (Bloomberg, Nov 24), a minute-calibrated, trillion-page replay aimed at the same problem: leakage-proof training and forecasting evals. \"Cheating\" via live search is officially a recognized failure mode of agent RL — and there's now a market for fixing it.",
+        "Sources: India Today (Krishna Goswami, Nov 26, 2026) — indiatoday.in/technology/news/story/perplexity-ceo-aravind-srinivas-just-built-a-time-machine-for-the-internet-so-ai-can-predict-the-future-3047138-2026-11-26 · Bloomberg (Nov 24, 2026, via yesterday's digest). Retrieved November 26, 2026."
+      ],
+      "sources": [
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/technology/news/story/perplexity-ceo-aravind-srinivas-just-built-a-time-machine-for-the-internet-so-ai-can-predict-the-future-3047138-2026-11-26",
+          "date": ""
+        },
+        {
+          "name": "Epochal's Time Portal",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Physical AI's Guangzhou doubleheader",
+      "deck": "on consecutive days XPENG unveils its Turing Physical AI Architecture (VLA 3.0), debuts the IRON humanoid robot (retail-store training Q1 2027, public release targeted Q2 2027) and a 2027 robotaxi called YOYO-01 — while NIO launches WorldModel 3.0, claiming 5× training efficiency, 40% fewer driver interventions and December rollout, plus NOMI Intelligence 4.0's agent-native cockpit",
+      "summary_line": "XPENG's official release (Nov 25) describes the eighth AI Day's \"ORIGIN\" thesis: \"the next breakthrough in Physical AI will come from advancing intelligence and physical capabilities together,\" built on a full proprietary stack — \"from…",
+      "tags": [
+        "Physical AI",
+        "Robotics"
+      ],
+      "topic": "infra",
+      "body": [
+        "XPENG's official release (Nov 25) describes the eighth AI Day's \"ORIGIN\" thesis: \"the next breakthrough in Physical AI will come from advancing intelligence and physical capabilities together,\" built on a full proprietary stack — \"from proprietary chips and AI models to perception, software, control systems and physical hardware.\" IRON is scheduled \"to begin training as a store assistant in XPENG retail stores in Q1 2027, with its official public release targeted for Q2 2027,\" and the first purpose-built Robotaxi, YOYO-01, lands in 2027. NIO's NIO IN 2026 release (Nov 25) counters with NWM 3.0: 4D spatiotemporal compression, a two-stage world-representation/reconstruction loop making \"overall training efficiency five times that of its predecessor,\" a reward model for real-world evaluation, and claimed 40% fewer driver interventions with rollout to Banyan/Cedar/Coconut+ systems from December upon regulatory clearance; NOMI Intelligence 4.0 integrates NIO's foundation models and a native agent framework into the vehicle OS, with Cedar 2.0.0 filing in early December. No Code MBA's tracker (Nov 25) also logs XPENG's WorldGPT (Nov 24) — one model learning across \"cars, boats, drones, and robots\" with cloud-teacher distillation to on-device models. All performance figures here are manufacturer claims pending third-party validation. The pattern: Chinese EV makers now run full-stack AI companies, and the humanoid/robotaxi timelines are dated, not aspirational.",
+        "Sources: XPENG press release (Nov 25, 2026) — xpeng.com/news/01a212b0d830a1e838d68a02a2110174 · NIO press release (Nov 25, 2026) — nio.com/news/20261125001 · No Code MBA AI Release Tracker (Nov 25, 2026). Retrieved November 26, 2026."
+      ],
+      "sources": [
+        {
+          "name": "XPENG's official release",
+          "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+          "date": ""
+        },
+        {
+          "name": "NIO's NIO IN 2026 release",
+          "url": "https://www.nio.com/news/20261125001",
+          "date": ""
+        },
+        {
+          "name": "No Code MBA's tracker",
+          "url": "https://www.nocode.mba/ai-release-tracker/2026/11",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The agent round keeps compounding — smaller checks, wider map",
+      "deck": "Supertake raises $20M for agents that turn market predictions into stock portfolios; Maple lands a $5.3M oversubscribed seed for TEE-isolated privacy agents claiming 60× growth in three months; Permut closes €3M profitable-and-growing conversational-commerce agents; Saudi 009 gets $1.4M for \"agent twins\" of government workflows; Romania's Outcome1 raises €1M",
+      "summary_line": "TechCrunch (Nov 23) covers Supertake's $20M: agents converting users' market calls into actual portfolios — prediction-as-product, the same Polymarket-adjacent territory as yesterday's Epochal launch and today's Perplexity Time Machine.",
+      "tags": [
+        "AI Agents",
+        "Funding"
+      ],
+      "topic": "agents",
+      "body": [
+        "TechCrunch (Nov 23) covers Supertake's $20M: agents converting users' market calls into actual portfolios — prediction-as-product, the same Polymarket-adjacent territory as yesterday's Epochal launch and today's Perplexity Time Machine. On the privacy axis, SuperIntelligence News (Nov 24–25, citing TechCrunch) reports Maple's $5.3M oversubscribed seed led by EPIC Ventures (with Draper, Planetary, Epoch VC): a four-person team selling Trusted-Execution-Environment agents that can touch files, apps and browsers while \"keeping user data private even from Maple itself\", $20–$200/month tiers, 60x growth in three months, cloud agent next and a Series A planned for H1 2027. tech.eu (Nov 25): Barcelona's Permut raised a €3M seed led by Next Tier Ventures after reaching 80 customers and profitability within 12 months with zero outside funding — conversational agents spanning service, marketing and sales for brands like CaixaBank, on track past €1M ARR. Wamda (Nov 25): Riyadh's 009 took $1.4M from Outliers VC for \"agent twins\" — digital replicas of organizational workflows that test automation on historical data before live deployment in government, defence, mining and manufacturing. Daily AI Brief (Nov 25, via Vestbee): Bucharest's Outcome1 raised €1M led by Catalyst Romania, its Fund II's first agentic-AI deal.",
+        "Sources: TechCrunch (Nov 23, 2026) · SuperIntelligence News (Nov 24–25, 2026) · tech.eu (Nov 25, 2026) — tech.eu/2026-11-25/permut-raises-eur3m-to-turn-conversational-ai-into-a-revenue-driver-for-brands · Wamda (Nov 25, 2026) · Daily AI Brief (Nov 25, 2026). Retrieved November 26, 2026."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026-11-23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
+          "date": ""
+        },
+        {
+          "name": "SuperIntelligence News",
+          "url": "https://superintelligencenews.com/ai-fields/large-language-models/privacy-preserving-ai-maple-raises-5-3m",
+          "date": ""
+        },
+        {
+          "name": "tech.eu",
+          "url": "https://tech.eu/2026-11-25/permut-raises-eur3m-to-turn-conversational-ai-into-a-revenue-driver-for-brands",
+          "date": ""
+        },
+        {
+          "name": "Wamda",
+          "url": "https://wamda.com/2026/11/saudi-ai-startup-009-raises-1-4-million-pre-seed-led-outliers-venture-capital",
+          "date": ""
+        },
+        {
+          "name": "Daily AI Brief",
+          "url": "https://dailyaibrief.com/news/outcome1-raises-1-million-ai-agent-platform-hpQ3NHRC",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Applications round-up",
+      "deck": "DeepL launches Aure v2, its \"fastest Voice AI translation model,\" at the inaugural Unmute Summit in Tokyo — with DeepL Voice usage up 8× YoY and translated meeting minutes up 7× — as Constellation Research reports Shopify seeing personal AI-agent traffic \"starting to surge\" into the 2026 holiday season",
+      "summary_line": "PRNewswire/DeepL (Nov 26) announced Aure v2 at the company's first Unmute Summit in Tokyo, pitched as \"a breakthrough Voice AI translation model that pushes the boundaries of real-time translation\" — with the company's own usage telemetry…",
+      "tags": [
+        "Applications",
+        "Agentic Commerce"
+      ],
+      "topic": "agents",
+      "body": [
+        "PRNewswire/DeepL (Nov 26) announced Aure v2 at the company's first Unmute Summit in Tokyo, pitched as \"a breakthrough Voice AI translation model that pushes the boundaries of real-time translation\" — with the company's own usage telemetry as the proof of demand: total DeepL Voice usage up more than 8× year-over-year and translated meeting minutes up 7×. On the commerce side, Constellation Research (Nov 25) reports Shopify flagging that personal AI-agent traffic to merchant stores is \"starting to surge\" ahead of the 2026 holiday season — the first large-scale signal that agent-mediated shopping is moving from demo to demand curve, a theme Constellation frames across retailers' tech strategies this week. Taken together with Zendesk's CX Trends 2027 report (Futurum, Nov 25) asking whether companies are \"ready to manage an AI workforce,\" the enterprise stack — voice, storefront, support — is being rebuilt around agents this month, one vendor keynote at a time.",
+        "Sources: PRNewswire — DeepL (Nov 26, 2026) — prnewswire.com/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950629.html · Constellation Research (Nov 25, 2026) — constellationr.com/insights/news/shopify-personal-ai-agent-traffic-starting-surge · Futurum Group (Nov 25, 2026). Retrieved November 26, 2026."
+      ],
+      "sources": [
+        {
+          "name": "PRNewswire/DeepL",
+          "url": "https://www.prnewswire.com/news-releases/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model-302950629.html",
+          "date": ""
+        },
+        {
+          "name": "Constellation Research",
+          "url": "https://www.constellationr.com/insights/news/shopify-personal-ai-agent-traffic-starting-surge",
+          "date": ""
+        },
+        {
+          "name": "Futurum",
+          "url": "https://futurumgroup.com/insights/zendesk-cx-trends-2027-ready-to-manage-an-ai-workforce/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• ~0.73 — Log-perplexity of OpenAI's unreleased internal model, per Pachocki's chart — with sub-0.8 the zone where he says transformative math/cyber capabilities emerged (Nov 22)",
+        "• $0.28 · $1.13 — Per million input/output tokens for Baidu's ERNIE 5.5 Flash international API — Apache-2.0 weights, 280B total / 14B active, 200+ tok/s (Nov 25)",
+        "• 97.98 vs 96.00 — NVIDIA Nemotron-Labs-Image-30B-A3B vs GPT Image 2 on LongTextBench — an open-weight 3B-active model leading dense text-in-image rendering (Nov 25)",
+        "• 0.80 > 0.79 — GLM-5.3 Flash after Time-Machine RL training vs Polymarket's own market odds; live-web training wasted ~90% of gradient groups on cheating lookups (Nov 25–26)",
+        "• 5× · 40% — NIO's claimed NWM 3.0 training-efficiency gain and reduction in driver interventions — rolling out to vehicles in December pending regulatory clearance (Nov 25)",
+        "• 61 · 36 — Model releases from 36 providers tracked so far in November 2026 — capped this week by Baidu, NVIDIA, JetBrains, Mellum2.1 and MAGI-2 (Nov 25)"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Labs are building the speedometer for their own regulation Pachocki's perplexity proposal is the first mechanism attached to the \"pace the frontier\" rhetoric that started with Amodei and gained Altman and Musk's endorsements — OpenAI even published numbers through an unreleased model at ~0.73 to make it verifiable. But there is no agreed threshold, no date, and chain-of-thought improves capability without moving the metric, which Pachocki admits. Watch: whether Anthropic and DeepMind publish comparable perplexity figures (Fortune says DeepMind has discussed it); whether the EU Digital Omnibus provisions taking effect December 2 pull governance supranational instead; and whether Congress touches the March White House framework while Dec 3's Nvidia hearing holds the spotlight.",
+        "↑ Point-in-time web becomes agent infrastructure Epochal's trillion-page Time Portal (Nov 24) and Perplexity's 365-day Time Machine (Nov 25) launched a day apart, both aimed at the same flaw: RL on the live web teaches agents to cheat by reading the future. Perplexity's quantified fix — useless training groups dropping from 90% to 25% and scores rising past market odds — is early evidence leakage-proof training compounds. Watch: whether snapshot APIs become standard in agent eval harnesses, licensing/robots.txt fights over who owns archived web replay, and prediction-agent products (Supertake's portfolios, Epochal's forecasts) converging on the same Polymarket/Kalshi data.",
+        "↑ Open weights move up the stack while US prices climb Dec 1 Baidu (Apache-2.0 reasoning), NVIDIA (image generation), JetBrains (coding) all shipped open weights this week — 61 releases from 36 providers tracked in November alone — even as Google's promo rates double Dec 1 and gpt-5/o3 retire Dec 11. The squeeze is real at the low end: when a 14B-active model at $0.28/$1.13 or self-hosted matches last year's flagships on business-automation evals, per-token list prices only hold where capability is genuinely frontier. Watch: enterprise self-hosting decisions after the ERNIE benchmarks circulate, and whether NVIDIA's \"Pixel as Code\" framing shifts agentic workflows from chat to editable artifacts."
+      ],
+      "sources": []
+    }
+  ]
+}

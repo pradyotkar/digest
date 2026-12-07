@@ -1,0 +1,431 @@
+{
+  "date": "2026-11-28",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚢 Agents now approve the merges: Anthropic's Claude Ship is rolling out — Claude reviews, fixes and approves pull requests under team-written policy",
+    "⚖️ OpenAI hits back at Apple: Friday countersuit alleges stolen device secrets, supplier threats — and one vendor moved OpenAI work to the night shift",
+    "🚪 Google gives agents their own door: Workspace access via MCP only from Feb 1, 2027, with paid Scaled quotas from April 1"
+  ],
+  "stories": [
+    {
+      "headline": "Claude Ship lands",
+      "deck": "Anthropic's agents now review, fix — and approve — your pull requests; the /ship command is rolling out in Claude Code 2.1.33x this weekend, with Anthropic citing 30,000 daily merged changes internally and ~90% of Claude Code's code written by Claude, while analysts call the approval agent \"evolution, not breakthrough\" and stress-testing begins on what happens when AI signs off on AI",
+      "summary_line": "Anthropic's launch post (Nov 23) introduced Claude Ship, in beta: Code Review (generally available) plus two new agents — PR Steward, which fixes failing CI checks, merge conflicts and review feedback but deliberately cannot approve or…",
+      "tags": [
+        "TOP STORY",
+        "AI Agents",
+        "Developer Tools"
+      ],
+      "topic": "agents",
+      "body": [
+        "Anthropic's launch post (Nov 23) introduced Claude Ship, in beta: Code Review (generally available) plus two new agents — PR Steward, which fixes failing CI checks, merge conflicts and review feedback but deliberately cannot approve or merge, and Claude Approvals, which reads a policy file in the repo and can approve routine changes on its own, like \"a smarter CODEOWNERS file\" (docs). TechCrunch (Nov 23) notes the novelty is the delegated approval decision itself — review bots exist, but policy-driven human-replacement sign-off is new; Anthropic recommends starting in observe-only mode, one repo, with monthly spend caps, and The Verge reported the beta launch alongside the weekend's /ship rollout. On the Claude Code team, merged PRs more than doubled from June to September while reverts fell by more than 40%, and the internal monorepo went from ~2,500 to 30,000+ changes merged per day between May and September (heise, Nov 24). InfoWorld (Nov 24) balanced it with analyst skepticism — Gartner's Nitish Tyagi called it \"not a breakthrough innovation as much as an evolution,\" and IDC noted GitHub and GitLab's tighter platform integration — while SiliconANGLE framed it as automating the last human stage of the pipeline. Practical wrinkles this weekend: van de Blaak's Nov 27 field guide finds /ship needs Claude Code 2.1.330+ and GitHub CLI 2.63+, does not fully work on native Windows, and that cloud model aliases now default to Sonnet 5.5 / Opus 5.5 on some providers; Enterprise orgs can claim at least $10,000 in Claude Ship credits by Jan 15, 2027, and all three agents bill on token usage outside plan limits (Anthropic post; heise).",
+        "Sources: Anthropic / Claude Ship — claude.com/resources/articles/introducing-claude-ship (Nov 23, 2026) · Claude Code Docs — code.claude.com/docs/en/claude-ship · TechCrunch — techcrunch.com/2026-11-23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ (Nov 23, 2026) · The Verge — theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests · SiliconANGLE — siliconangle.com/2026-11-23/anthropics-claude-ship-automates-the-final-stage-of-the-software-development-pipeline (Nov 23, 2026) · heise — heise.de/en/news/Claude-Ship-aims-to-ease-pull-request-review-bottlenecks-11537242.html (Nov 24, 2026) · InfoWorld (Nov 24, 2026) · Erik van de Blaak — vandeblaak.com/blog/friday-claude-code-nieuws-2026-11-27 (Nov 27, 2026). Retrieved November 28, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic's launch post",
+          "url": "https://claude.com/resources/articles/introducing-claude-ship",
+          "date": ""
+        },
+        {
+          "name": "docs",
+          "url": "https://code.claude.com/docs/en/claude-ship",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026-11-23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+          "date": ""
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+          "date": ""
+        },
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/en/news/Claude-Ship-aims-to-ease-pull-request-review-bottlenecks-11537242.html",
+          "date": ""
+        },
+        {
+          "name": "InfoWorld",
+          "url": "https://www.infoworld.com/article/4252505/anthropic-launches-claude-ship-extending-ai-assisted-development-to-pull-request-approvals.html",
+          "date": ""
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026-11-23/anthropics-claude-ship-automates-the-final-stage-of-the-software-development-pipeline/",
+          "date": ""
+        },
+        {
+          "name": "van de Blaak's Nov 27 field guide",
+          "url": "https://vandeblaak.com/blog/friday-claude-code-nieuws-2026-11-27/?lang=en",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI countersues Apple",
+      "deck": "a Friday filing in San Jose accuses the iPhone maker of stealing device trade secrets through a rehired engineer, coercing shared suppliers — one moved OpenAI production to a night shift — and running \"trapdoor\" employment practices; Apple calls it a \"transparent attempt to distract\" as the case heads toward a July 2027 trial",
+      "summary_line": "CNN and The Guardian (both Nov 27) report OpenAI filed counterclaims in Northern District of California federal court, twelve in all plus a jury demand, turning Apple's July trade-secrets suit into a two-way fight.",
+      "tags": [
+        "Legal",
+        "Business"
+      ],
+      "topic": "policy",
+      "body": [
+        "CNN and The Guardian (both Nov 27) report OpenAI filed counterclaims in Northern District of California federal court, twelve in all plus a jury demand, turning Apple's July trade-secrets suit into a two-way fight. The centerpiece, per Venture-Block's docket read (Nov 28): an engineer dubbed \"Employee X\" spent six months on OpenAI's device team (Dec 2025–June 2026), allegedly sent confidential files — including a 76-page supplier inspection procedure — to personal accounts, then returned to Apple and briefed senior Apple Asia-Pacific operations staff on OpenAI's hardware roadmap \"at Apple's request.\" Le Monde (Nov 28) relays the supplier-coercion claims: Apple allegedly demanded vendors identify their OpenAI projects and staff, one specialist finishing-services supplier moved OpenAI manufacturing to the night shift to avoid overlap with Apple work, and others rescheduled or relocated meetings so Apple wouldn't see them. 9to5Mac (Nov 27) adds the procedural fallout: the defendants simultaneously withdrew their pending motion to dismiss, so the case moves to the merits ahead of a July 19, 2027 trial date. Apple's statement: \"this case is about OpenAI employees deliberately stealing... not about inadvertent retention,\" noting OpenAI has already been ordered to stop using Apple's confidential information (BNN Bloomberg, Nov 27). Also in the litigation column: Virginia and Oregon sued SpaceX, X and \"SpaceX Super Intelligence\" (Nov 23) over Grok's generation of CSAM and non-consensual imagery — a CCDH study cited in the complaints counted ~3M sexualized images in 11 days — with the suits trending again on Hacker News today (AP; VA AG release; Bles roundup, Nov 28).",
+        "Sources: CNN — cnn.com/2026-11-27/tech/openai-apple-countersuit (Nov 27, 2026) · The Guardian — theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets (Nov 27, 2026) · Le Monde — lemonde.fr/en/pixels/article/2026-11-28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html (Nov 28, 2026) · Venture-Block — venture-block.com/openai-countersues-apple-trade-secrets-suppliers (Nov 28, 2026) · 9to5Mac (Nov 27, 2026) · BNN Bloomberg (Nov 27, 2026) · AP News — apnews.com/article/grok-lawsuit-elon-musk-ai-abuse-images-452cc64e7169a55868f797982d0e8238 (Nov 23, 2026) · Virginia AG — oag.state.va.us (Nov 23, 2026) · Bles Software roundup — roundup.bles-software.com/journal/2026-11-28 (Nov 28, 2026). Retrieved November 28, 2026."
+      ],
+      "sources": [
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026-11-27/tech/openai-apple-countersuit",
+          "date": ""
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+          "date": ""
+        },
+        {
+          "name": "Venture-Block's docket read",
+          "url": "https://venture-block.com/openai-countersues-apple-trade-secrets-suppliers",
+          "date": ""
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://lemonde.fr/en/pixels/article/2026-11-28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html",
+          "date": ""
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026-11-27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats",
+          "date": ""
+        },
+        {
+          "name": "BNN Bloomberg",
+          "url": "https://bnnbloomberg.ca/business/company-news/2026-11-27/openai-countersues-apple-for-stealing-trade-secrets",
+          "date": ""
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/grok-lawsuit-elon-musk-ai-abuse-images-452cc64e7169a55868f797982d0e8238",
+          "date": ""
+        },
+        {
+          "name": "VA AG release",
+          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+          "date": ""
+        },
+        {
+          "name": "Bles roundup",
+          "url": "https://roundup.bles-software.com/journal/2026-11-28",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google makes MCP the only door into Workspace",
+      "deck": "agents must route through the new MCP servers or CLI from February 1, 2027 — direct REST access is cut off — with free Standard quotas, paid Scaled tiers from April 1, and mandatory human confirmation for consequential actions like sending external email",
+      "summary_line": "Google's Workspace announcement (Nov 24) made the Workspace MCP servers and Workspace CLI generally available and, unusually, mandatory: \"AI agents or similar access tools must use Workspace MCP servers or the Workspace CLI to access…",
+      "tags": [
+        "Platform Policy",
+        "AI Agents",
+        "Pricing"
+      ],
+      "topic": "policy",
+      "body": [
+        "Google's Workspace announcement (Nov 24) made the Workspace MCP servers and Workspace CLI generally available and, unusually, mandatory: \"AI agents or similar access tools must use Workspace MCP servers or the Workspace CLI to access Workspace data, rather than calling the Workspace REST APIs directly,\" with technical enforcement beginning February 1, 2027. The Outpost's roundup (Nov 25) of the Next Web and Dataconomy coverage explains the design logic — existing APIs assumed \"a valid login implied a person\"; agents run at machine speed, so every agent call now checks company permissions and data-loss rules, and sending email, changing Drive sharing, or bulk edits require a human sign-off. Samonai's Nov 28 brief adds the economics: two usage tiers — Standard free with published rate limits, and Scaled charging above daily free allowances from April 1, 2027 — with Google claiming 99%+ of active developers fit in Standard, and a warning that inactive projects may simply be throttled. SXF Brief (Nov 27) pegs Standard at 5,000 daily requests per project and supported MCP product (some operations count several times), and BizTech Weekly (Nov 24) notes the contractual layer — a new AI Tools Addendum, dedicated OAuth client IDs with least-privilege scopes, and Admin-console audit and revocation. Hello Growth (updated Nov 27) frames the practical to-do: if your agents call Gmail or Drive APIs directly, put the MCP migration on the January plan. Coverage also landed via MindStudio and ExplainX (Nov 27) this week.",
+        "Sources: Google Cloud Blog — cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise (Nov 24, 2026) · The Outpost / The Next Web & Dataconomy — theoutpost.ai/news-story/google-will-make-ai-agents-use-a-separate-door-into-gmail-and-drive-34108 (Nov 25, 2026) · Samonai AI Brief — samonai.substack.com/p/ai-brief-november-28-2026 (Nov 28, 2026) · SXF Brief — sxf.si/brief (Nov 27, 2026) · BizTech Weekly (Nov 24, 2026) · Hello Growth — hellogrowth.ai/en/blog/google-ai-news-november-2026 (updated Nov 27, 2026). Retrieved November 28, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Google's Workspace announcement",
+          "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise",
+          "date": ""
+        },
+        {
+          "name": "The Outpost's roundup",
+          "url": "https://theoutpost.ai/news-story/google-will-make-ai-agents-use-a-separate-door-into-gmail-and-drive-34108/",
+          "date": ""
+        },
+        {
+          "name": "Next Web",
+          "url": "https://thenextweb.com",
+          "date": ""
+        },
+        {
+          "name": "Samonai's Nov 28 brief",
+          "url": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+          "date": ""
+        },
+        {
+          "name": "SXF Brief",
+          "url": "https://sxf.si/brief/",
+          "date": ""
+        },
+        {
+          "name": "BizTech Weekly",
+          "url": "https://biztechweekly.com/google-workspace-turns-ai-agent-access-into-a-governed-platform-with-2027-migration-and-billing-deadlines/",
+          "date": ""
+        },
+        {
+          "name": "Hello Growth",
+          "url": "https://hellogrowth.ai/en/blog/google-ai-news-november-2026",
+          "date": ""
+        },
+        {
+          "name": "MindStudio",
+          "url": "https://www.mindstudio.ai/blog/ai-automating-ai-research-2026",
+          "date": ""
+        },
+        {
+          "name": "ExplainX",
+          "url": "https://explainx.ai/catch-up-on-ai/2026-11-27",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia halts server shipments to Malaysia, Singapore, Thailand and Indonesia as the new overseas-compute licensing rule bites",
+      "deck": "days after Jensen Huang's board-ordered return as CEO, which sent CoreWeave and Nebius up more than a fifth; Fortune's analysis says the exit-and-reinstatement week exposed the circular financing underneath the AI trade, while Shenzhen vendors are quoting $3M+ for banned B300 servers",
+      "summary_line": "Reuters via Investing.com, relaying the FT report (Nov 27–28): Nvidia told manufacturing partners to stop shipping servers containing its chips to the four countries, and Dell and Supermicro have told buyers their orders can't move; it…",
+      "tags": [
+        "Export Controls",
+        "Chips & Compute"
+      ],
+      "topic": "policy",
+      "body": [
+        "Reuters via Investing.com, relaying the FT report (Nov 27–28): Nvidia told manufacturing partners to stop shipping servers containing its chips to the four countries, and Dell and Supermicro have told buyers their orders can't move; it follows the Commerce rule that took effect Nov 19 requiring export licenses for advanced chips to several Southeast Asian markets, aimed at routes Chinese firms use to obtain AI compute. Byobot's Nov 28 stand notes the rule wraps licensing around any overseas data-center cluster above roughly 750 H100-equivalents, with existing operators given 90 days to apply. Context per Samonai: the rule was published days after Huang resigned following reports of an affair with a suspected Chinese spy tied to Singapore-based Megaspeed — and Nvidia's board reinstated him on Nov 23. Fortune's Nov 28 analysis (Michael Jacobides, London Business School) argues the episode exposed the market's fragility: when Nvidia announced Huang's return, shares in CoreWeave and Nebius — both Nvidia portfolio companies, with CoreWeave posting $207M operating profit against $846M net interest expense last quarter — rose more than a fifth, and Trump acknowledged the sell-off influenced the reinstatement (Axios, Nov 24, via Fortune). On the enforcement gap: MLQ.ai (Nov 27) reports Washington Post findings of Shenzhen vendors quoting $3M+ for banned B300 servers, and ExplainX (Nov 27) logged Bloomberg loan filings placing a GB300 NVL72 rack at a Shanghai site tied to Alice Huang, with the routing unproven. Reuters also reports the curbs are slowing Chinese labs — Taipei Times (Nov 27): Z.AI's ~3T-parameter GLM-5.5 has slipped past November toward 2027.",
+        "Sources: Investing.com / Reuters / FT — investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574 (Nov 27, 2026) · Samonai AI Brief (Nov 28, 2026) · Byobot — byobot.ai/ai-news/ai-daily-newsstand-november-28-2026 (Nov 28, 2026) · Fortune — fortune.com/2026-11-28/jensen-huang-nvidia-circular-financing-ai-boom-who-keeps-gains (Nov 28, 2026) · MLQ.ai — mlq.ai/news/shenzhen-vendors-quote-3m-for-banned-nvidia-b300-servers-post-find (Nov 27, 2026) · ExplainX — explainx.ai/catch-up-on-ai/2026-11-27 (Nov 27, 2026) · Taipei Times (Nov 27, 2026). Retrieved November 28, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574",
+          "date": ""
+        },
+        {
+          "name": "FT report",
+          "url": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+          "date": ""
+        },
+        {
+          "name": "Byobot's Nov 28 stand",
+          "url": "https://byobot.ai/ai-news/ai-daily-newsstand-november-28-2026",
+          "date": ""
+        },
+        {
+          "name": "Fortune's Nov 28 analysis",
+          "url": "https://fortune.com/2026-11-28/jensen-huang-nvidia-circular-financing-ai-boom-who-keeps-gains",
+          "date": ""
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026-11-24/nvidia-orbit-stocks-ai-bank",
+          "date": ""
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/shenzhen-vendors-quote-3m-for-banned-nvidia-b300-servers-post-find/",
+          "date": ""
+        },
+        {
+          "name": "ExplainX",
+          "url": "https://explainx.ai/catch-up-on-ai/2026-11-27",
+          "date": ""
+        },
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026-11-27/2003868457",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Weekend of reality-check benchmarks",
+      "deck": "DeepMind's \"Humanity's First Exam\" shows the best frontier model at 97.8% single-shot but only 92.4% when it must answer 16 consecutive questions consistently — 73% of errors are visual — while OS-Omni finds Claude Opus 5.5 (68.5%) narrowly beating GPT-6-Astra (66.1%) on computer use yet every model trailing humans (77.3%), with 25+ point gaps on iOS and macOS",
+      "summary_line": "ChipDispatch (Nov 28, on The Decoder's Nov 28 coverage of the Nov 24 report) details Humanity's First Exam (HFE) — 544 elementary text-and-image prompts in 136 four-question families, a deliberate inversion of Humanity's Last Exam: the…",
+      "tags": [
+        "Benchmarks",
+        "AI Agents"
+      ],
+      "topic": "research",
+      "body": [
+        "ChipDispatch (Nov 28, on The Decoder's Nov 28 coverage of the Nov 24 report) details Humanity's First Exam (HFE) — 544 elementary text-and-image prompts in 136 four-question families, a deliberate inversion of Humanity's Last Exam: the finding is that \"high single-shot accuracy masks substantial reliability deficits when models must succeed consistently across repeated rollouts.\" GPT-6.2 Astra leads pass^4 at 92.4% from 97.8% single-shot; Claude Opus 5.5 lands at 63.0% (its 1.6% refusal rate alone cost 4.4 points — refusals appeared only in Anthropic models); 73% of errors are visual perception, led by position/direction (31%) and miscounting (23%); a Kaggle hunt for new failing questions runs through Dec 15. On the agent side, AI Tech Archive (Nov 27) reports OS-Omni: 300 live long-horizon tasks across Windows, Ubuntu, macOS, iOS, Android and the web — Opus 5.5 68.5% vs GPT-6-Astra 66.1% vs Gemini 4 Argon 58.6%, with humans at 77.3%; models beat humans on Linux but trail by more than 25 points on iOS and macOS, so agents \"are far from platform-robust\" (Verai briefing, Nov 28, concurs). The counterpoint on raw output: BestAIUtility notes Google Research posted six papers written by Cogentic, a Gemini 4-based math research agent, with no human interaction after the initial prompt — not breakthroughs until reviewed, but proof an agent can run a full research loop; and AIBriefs (Nov 28) reports Gemini 4 Neon set a Day-1 usage record on Google's paid APIs, with Perplexity logging 120B+ tokens of Neon use and doubling daily volume in three days.",
+        "Sources: ChipDispatch — chipdispatch.com/articles/deepmind-s-humanity-s-first-exam-finds-frontier-ai-fails-easy-questions (Nov 28, 2026) · AI Tech Archive — aitecharchive.com/articles/ai-news-today-november-27-2026 (Nov 27, 2026) · arXiv OS-Omni — arxiv.org/abs/2611.34232 · Verai LLM & Agent Briefing — nhip.verai.vn/en/2026-11-28 (Nov 28, 2026) · BestAIUtility — bestaiutility.com/blog/ai-news-roundup-november-28-2026 (Nov 28, 2026) · AIBriefs — aibriefs.news/briefing/2026-11-28 (Nov 28, 2026). Retrieved November 28, 2026."
+      ],
+      "sources": [
+        {
+          "name": "ChipDispatch",
+          "url": "https://chipdispatch.com/articles/deepmind-s-humanity-s-first-exam-finds-frontier-ai-fails-easy-questions",
+          "date": ""
+        },
+        {
+          "name": "AI Tech Archive",
+          "url": "https://aitecharchive.com/articles/ai-news-today-november-27-2026",
+          "date": ""
+        },
+        {
+          "name": "OS-Omni",
+          "url": "https://arxiv.org/abs/2611.34232",
+          "date": ""
+        },
+        {
+          "name": "Verai briefing",
+          "url": "https://nhip.verai.vn/en/2026-11-28",
+          "date": ""
+        },
+        {
+          "name": "BestAIUtility",
+          "url": "https://bestaiutility.com/blog/ai-news-roundup-november-28-2026",
+          "date": ""
+        },
+        {
+          "name": "AIBriefs",
+          "url": "https://aibriefs.news/briefing/2026-11-28",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agentic cyberwar stops being hypothetical",
+      "deck": "Switzerland's cyber office confirms five AI-agent attacks on companies and critical infrastructure — four successful — Microsoft publishes a defender's guide to ARTEX, the open-source agent framework state-backed crews adopted within months, and Anthropic takes Enterprise Frontier Safeguards to public beta to catch multi-session agent misuse without retaining customer data",
+      "summary_line": "Swissinfo (Nov 27), citing the Federal Office for Cybersecurity's BACS bulletin, reports five confirmed attacks using AI agents hit electricity, water and telecom operators in recent days — four compromised systems — one of the rare…",
+      "tags": [
+        "Security",
+        "AI Agents"
+      ],
+      "topic": "security",
+      "body": [
+        "Swissinfo (Nov 27), citing the Federal Office for Cybersecurity's BACS bulletin, reports five confirmed attacks using AI agents hit electricity, water and telecom operators in recent days — four compromised systems — one of the rare official government confirmations of agent-driven attacks on critical infrastructure. Microsoft Threat Intelligence's defender's guide to ARTEX (Nov 25, via Byobot, Nov 28) details the tooling: an agentic penetration-testing framework that appeared on GitHub in July and was adopted by Chinese and North Korean state-backed groups (Storm-0940 and Salt Typhoon among them) plus criminal crews — it orchestrates Nmap, Sqlmap and Metasploit through planner and worker agents and switches models and API keys when it hits provider limits, making it harder to track; Microsoft recommends deception defenses — honeypots, honeytokens, \"fake wins.\" On the defense side, Interesting Engineering (Nov 23) covers Anthropic's Enterprise Frontier Safeguards, now in public beta with zero data retention: cross-request, cross-session misuse detection built with 100+ customers, motivated by September's threat-intel report of an AI agent splitting an attack on ~50 organizations across simultaneous agents. The Verai briefing (Nov 28) groups these as the week's central warning — \"AI agents are becoming a real-world attack tool\" — and Nexchron (Nov 28) adds the watch-item: Black Friday incident tallies expected end of day will stress-test retail's AI-era insurance coverage.",
+        "Sources: Swissinfo — swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400 (Nov 27, 2026) · BACS — bacs.admin.ch/en/26-ki-agenten-1-en · Microsoft Security Blog — microsoft.com/en-us/security/blog/2026-11-25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse (Nov 25, 2026) · Byobot (Nov 28, 2026) · Interesting Engineering — interestingengineering.com/ai-robotics/anthropic-enterprise-safeguards-zero-data-retention (Nov 23, 2026) · Verai Briefing (Nov 28, 2026) · Nexchron — nexchron.com/news/briefing-2026-11-28 (Nov 28, 2026). Retrieved November 28, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400",
+          "date": ""
+        },
+        {
+          "name": "BACS bulletin",
+          "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+          "date": ""
+        },
+        {
+          "name": "defender's guide to ARTEX",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026-11-25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+          "date": ""
+        },
+        {
+          "name": "Byobot",
+          "url": "https://byobot.ai/ai-news/ai-daily-newsstand-november-28-2026",
+          "date": ""
+        },
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/anthropic-enterprise-safeguards-zero-data-retention",
+          "date": ""
+        },
+        {
+          "name": "Verai briefing",
+          "url": "https://nhip.verai.vn/en/2026-11-28",
+          "date": ""
+        },
+        {
+          "name": "Nexchron",
+          "url": "https://nexchron.com/news/briefing-2026-11-28",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "One week after the Riemann claim",
+      "deck": "the Lean and Mathlib communities certify Alpöge's Claude-assisted proof as correct, the \"250,000 pages\" turns out to be a joke he apologized for, a Stanford postdoc's 12-year all-human GRH proof surfaces the same day, and mathematicians pivot from \"is it true?\" to \"who owes the field an explanation?\" — as OpenAI's chief scientist proposes perplexity as the metric for pacing it all",
+      "summary_line": "The machine-check verdict is in: MLQ.ai's running story (updated Nov 22, citing Scientific American) reports the Lean and Mathlib communities issued a joint statement certifying both the statement and the proof of the Riemann Hypothesis as…",
+      "tags": [
+        "Research",
+        "AI Safety"
+      ],
+      "topic": "research",
+      "body": [
+        "The machine-check verdict is in: MLQ.ai's running story (updated Nov 22, citing Scientific American) reports the Lean and Mathlib communities issued a joint statement certifying both the statement and the proof of the Riemann Hypothesis as correct, after Kevin Buzzard's pending \"comparator run\" confirmed the code doesn't redefine symbols or exploit kernel bugs; MIT's Andrew Sutherland, who independently compiled the result, said \"the chance that anything is fishy here is approximately zero.\" Anthropic mathematician Levent Alpöge's four-page \"Remark\" (alpo.ge, Nov 20; NYT, Nov 20) says the method also resolves the Generalized RH and that \"this time Claude far outpaced me near the finish line\" — Alpöge guided the approach but had \"little mastery\" of the higher-rank automorphic-forms work Claude did. Cleanup and accountability followed: EL PAÍS (Nov 24) reports Alpöge apologized that the 250,000-page informal write-up figure was a joke, while the Association for Human Mathematics criticized announcing a result \"no mathematician could yet confirm\"; a human parallel arrived the same Friday — AMS president Ravi Vakil posted Stanford postdoc Alessandro Masullo's all-human GRH proof, twelve years' work, still unverified (The AI Insider, Nov 24; The Decoder). The governance coda: OpenAI chief scientist Jakub Pachocki proposed perplexity as the industry's shared basis for pacing AI (per AIBriefs, Nov 28), publishing internal loss curves since GPT-3.5 — GPT-4 sat at ~0.91, and losses under 0.8 coincided with cybersecurity and math gains — with Altman calling it \"OpenAI's most important post in a while.\" Related: AI Tech Archive (Nov 27) notes Moonshot's Kimi-for-Science grants offer up to $20,000 in API credits per research project, applications closing Dec 8.",
+        "Sources: Scientific American — scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math (Nov 20–21, 2026) · MLQ.ai — mlq.ai/news/anthropic-mathematician-levent-alpoge-posts-a-claimed-proof-of-the-riemann-hypothesis-made-with-claude (Nov 20, updated Nov 22, 2026) · NYT — nytimes.com/2026-11-20/science/anthropic-ai-math-riemann-hypothesis.html (Nov 20, 2026) · EL PAÍS — english.elpais.com/science-tech/2026-11-24 (Nov 24, 2026) · The AI Insider — theaiinsider.tech/2026-11-24 (Nov 24, 2026) · The Decoder (Nov 20, 2026) · AIBriefs — aibriefs.news/briefing/2026-11-28 (Nov 28, 2026) · AI Tech Archive (Nov 27, 2026). Retrieved November 28, 2026."
+      ],
+      "sources": [
+        {
+          "name": "MLQ.ai's running story",
+          "url": "https://mlq.ai/news/anthropic-mathematician-levent-alpoge-posts-a-claimed-proof-of-the-riemann-hypothesis-made-with-claude/",
+          "date": ""
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+          "date": ""
+        },
+        {
+          "name": "alpo.ge",
+          "url": "https://alpo.ge/remark.pdf",
+          "date": ""
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026-11-20/science/anthropic-ai-math-riemann-hypothesis.html",
+          "date": ""
+        },
+        {
+          "name": "EL PAÍS",
+          "url": "https://english.elpais.com/science-tech/2026-11-24/the-250000-ai-generated-pages-claiming-to-solve-an-unsolvable-mystery-shake-the-mathematics-world.html",
+          "date": ""
+        },
+        {
+          "name": "The AI Insider",
+          "url": "https://theaiinsider.tech/2026-11-24/anthropic-mathematician-levent-alpoge-claims-claude-assisted-proof-of-the-riemann-hypothesis/",
+          "date": ""
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/",
+          "date": ""
+        },
+        {
+          "name": "Jakub Pachocki proposed perplexity as the industry's shared basis for pacing AI",
+          "url": "https://aibriefs.news/briefing/2026-11-28",
+          "date": ""
+        },
+        {
+          "name": "AI Tech Archive",
+          "url": "https://aitecharchive.com/articles/ai-news-today-november-27-2026",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 2,500 → 30,000 — Changes merged per day in Anthropic's monorepo, May → September, with Claude writing ~90% of Claude Code's code — the overload Claude Ship is built for (heise, Nov 24)",
+        "• Feb 1 · Apr 1, 2027 — Dates Google's Workspace agent rules bite: MCP/CLI mandatory for agent access from Feb 1, paid Scaled-tier billing from Apr 1; Standard is free at 5,000 requests/day/project (Nov 24)",
+        "• 92.4% · 73% — GPT-6.2 Astra's pass^4 on DeepMind's Humanity's First Exam (vs 97.8% single-shot), and the visual-perception share of its errors — the reliability floor, not the ceiling (Nov 28)",
+        "• 68.5 · 77.3 — Claude Opus 5.5 vs human score on OS-Omni's 300 live computer-use tasks; models beat humans on Linux but trail 25+ points on iOS/macOS (arXiv, Nov 27)",
+        "• 4 of 5 — AI-agent cyberattacks on Swiss critical infrastructure that succeeded, per the Federal Office for Cybersecurity — electricity, water, telecoms (Swissinfo/BACS, Nov 27)",
+        "• $3M+ · 750 — Shenzhen street price for banned Nvidia B300 servers, and the ~H100-equivalent threshold of the overseas-cluster licensing rule behind Nvidia's Southeast-Asia shipment halt (MLQ.ai/Byobot, Nov 27–28)"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Approval authority is the next layer to be automated Yesterday's lesson was \"verification is the new bottleneck\"; today Claude Ship makes it a product category — an agent that signs off on merges against a policy file — while Google's MCP mandate builds human-confirmation gates into the platform itself and Kenya proposes approval rules for agent payments. The gap between \"agent-reviewed\" and \"agent-approved\" is now contested on three fronts at once: dev-tooling, OS platforms, and regulation. Watch: the first production incident attributed to an agent-approved change, how many enterprises run Claude Approvals beyond observe-only mode, and whether GitHub/GitLab ship equivalent policy-driven approval agents.",
+        "↑ The evaluation turn: from capability ceilings to reliability floors HFE's pass^4 design, OS-Omni's cross-platform human baselines, and Pachocki's perplexity-pacing proposal all push the same reframe — demos measure the ceiling, deployments die on the floor. Combined with Google's Cogentic posting six unsolicited math papers and the certified Riemann proof, the frontier story is no longer what models can do once but what they can do repeatedly, consistently, and auditably. Watch: pass^k metrics in vendor model cards, the HFE Kaggle results (Dec 15), and whether refusal behavior becomes a scored procurement criterion after costing Opus 5.5 4.4 points.",
+        "↑ Compute is now policed like arms — and priced accordingly Nvidia's four-country shipment freeze, the 750-H100 licensing threshold with its 90-day application window, $3M black-market B300 quotes, and Reuters' reporting that Z.AI's GLM-5.5 slipped toward 2027 show export controls reshaping delivery schedules and release roadmaps in the same quarter. Meanwhile Fortune's circularity analysis says Jensen Huang's exit-and-return week revealed how entangled Nvidia's balance-sheet gravity is with its portfolio clouds. Watch: whether the halt is temporary compliance or policy, Q1 delivery dates for SEA data centers, enforcement actions against resale routing, and CoreWeave/Nebius margin structure into the next earnings print."
+      ],
+      "sources": []
+    }
+  ]
+}

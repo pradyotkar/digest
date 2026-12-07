@@ -1,0 +1,254 @@
+{
+  "date": "2026-07-18",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [],
+  "stories": [
+    {
+      "headline": "GPT-5.6 Sol Solves All 6 IMO 2026 Problems",
+      "deck": "",
+      "summary_line": "OpenAI's GPT-5.6 Sol achieved a historic milestone — solving all 6 problems from the 2026 International Mathematical Olympiad, demonstrating frontier reasoning capabilities that rival the world's best young mathematicians.",
+      "tags": [
+        "Top Stories",
+        "OpenAI",
+        "IMO"
+      ],
+      "topic": "models",
+      "body": [
+        "OpenAI's GPT-5.6 Sol achieved a historic milestone — solving all 6 problems from the 2026 International Mathematical Olympiad, demonstrating frontier reasoning capabilities that rival the world's best young mathematicians. The model was previewed on Jul 9 after a US government-requested delay."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Anthropic Brings Back Claude Fable 5 After Export Controls Lifted",
+      "deck": "",
+      "summary_line": "Anthropic restored access to Claude Fable 5 on July 1 after US export controls were lifted.",
+      "tags": [
+        "Top Stories",
+        "Anthropic",
+        "Export Controls"
+      ],
+      "topic": "policy",
+      "body": [
+        "Anthropic restored access to Claude Fable 5 on July 1 after US export controls were lifted. The model, originally launched Jun 9, surpasses previous generally-available Claude models. Meanwhile, Claude Opus 4.8 was also released with stronger coding and agentic capabilities."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Google Gemini 3.5 Pro Delayed — Months Behind Schedule",
+      "deck": "",
+      "summary_line": "Bloomberg reports Google is months behind on Gemini 3.5 Pro, its most powerful flagship AI model.",
+      "tags": [
+        "Top Stories",
+        "Google",
+        "Delay",
+        "Stock Impact"
+      ],
+      "topic": "funding",
+      "body": [
+        "Bloomberg reports Google is months behind on Gemini 3.5 Pro, its most powerful flagship AI model. The team is taking extra time to improve coding capabilities. The delay caused Alphabet shares to slide. Originally expected Jun, now pushed to Jul/Aug 2026."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Claude Sonnet 5 vs GPT-5.6 Sol vs Gemini 3.5 Pro: July 2026 Comparisons",
+      "deck": "",
+      "summary_line": "Claude Sonnet 5 launched Jul 1 at $2/$10 per million tokens with improved agentic coding and multimodal capabilities.",
+      "tags": [
+        "Top Stories",
+        "Comparison",
+        "Pricing"
+      ],
+      "topic": "pricing",
+      "body": [
+        "Claude Sonnet 5 launched Jul 1 at $2/$10 per million tokens with improved agentic coding and multimodal capabilities. GPT-5.6 Sol emphasizes cybersecurity and multi-step reasoning with limited public access. Gemini 3.5 Pro remains delayed."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Anthropic Claude Fable & Mythos Models Suspended by US Gov (Recap)",
+      "deck": "",
+      "summary_line": "In a landmark AI governance action, Claude Fable 5 and Mythos 5 were temporarily suspended days after their Jun 9 launch over export control concerns.",
+      "tags": [
+        "Top Stories",
+        "Governance",
+        "Anthropic"
+      ],
+      "topic": "policy",
+      "body": [
+        "In a landmark AI governance action, Claude Fable 5 and Mythos 5 were temporarily suspended days after their Jun 9 launch over export control concerns. The models were restored Jul 1 after controls were lifted, setting a precedent for US frontier AI oversight."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "DeepSeek V4 Flash: Cheapest API at $0.14/MTok",
+      "deck": "",
+      "summary_line": "DeepSeek's V4 Flash model remains the most cost-effective API at $0.14 per million tokens — 18× cheaper than GPT-5.5.",
+      "tags": [
+        "Top Stories",
+        "Pricing",
+        "DeepSeek"
+      ],
+      "topic": "pricing",
+      "body": [
+        "DeepSeek's V4 Flash model remains the most cost-effective API at $0.14 per million tokens — 18× cheaper than GPT-5.5. Meanwhile, Gemini 2.5 Flash price increased from $0.15 to $0.30. DeepSeek V4 Pro continues to offer a strong price-performance ratio for enterprise workloads."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Mastercard \"Agent Pay for Machines\" — AI Agents Can Now Transact",
+      "deck": "",
+      "summary_line": "Mastercard launched \"Agent Pay for Machines,\" enabling autonomous AI agents to transact without human intervention.",
+      "tags": [
+        "Industry & Business",
+        "Payments",
+        "Fintech"
+      ],
+      "topic": "funding",
+      "body": [
+        "Mastercard launched \"Agent Pay for Machines,\" enabling autonomous AI agents to transact without human intervention. The system issues agent-specific credentials with programmable spending limits, marking a major step toward agentic commerce."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "NVIDIA Halos for Robotics — First Full-Stack Safety System",
+      "deck": "",
+      "summary_line": "NVIDIA unveiled Halos, its first comprehensive robotics safety platform.",
+      "tags": [
+        "Industry & Business",
+        "NVIDIA",
+        "Robotics"
+      ],
+      "topic": "funding",
+      "body": [
+        "NVIDIA unveiled Halos, its first comprehensive robotics safety platform. The system covers perception, planning, and control with layered safety guarantees, targeting autonomous vehicles and industrial robots."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Apple Siri AI Unveiled at WWDC 2026",
+      "deck": "",
+      "summary_line": "Apple unveiled its next-generation Siri AI at WWDC 2026, powered by on-device LLMs and cloud-based fallback for complex queries.",
+      "tags": [
+        "Industry & Business",
+        "Apple",
+        "WWDC"
+      ],
+      "topic": "funding",
+      "body": [
+        "Apple unveiled its next-generation Siri AI at WWDC 2026, powered by on-device LLMs and cloud-based fallback for complex queries. The system integrates deeply with iOS, macOS, and visionOS, marking Apple's most significant AI push to date."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "7 Microsoft MAI Models Launched at Build 2026",
+      "deck": "",
+      "summary_line": "Microsoft launched 7 new MAI (Microsoft AI) models at Build 2026, covering a range from small on-device SLMs to large-scale frontier models.",
+      "tags": [
+        "Industry & Business",
+        "Microsoft",
+        "Build 2026"
+      ],
+      "topic": "funding",
+      "body": [
+        "Microsoft launched 7 new MAI (Microsoft AI) models at Build 2026, covering a range from small on-device SLMs to large-scale frontier models. The models are integrated across Azure, Copilot, and Microsoft 365, competing directly with OpenAI's GPT lineup."
+      ],
+      "sources": []
+    }
+  ],
+  "tables": [
+    {
+      "title": "Model Pricing Table",
+      "note": "Prices in $/MTok as of Jul 18, 2026",
+      "columns": [
+        "Provider",
+        "Model",
+        "Input",
+        "Output",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "OpenAI",
+          "GPT-5.6 Sol",
+          "$15",
+          "$60",
+          "Frontier reasoning, IMO-level math"
+        ],
+        [
+          "OpenAI",
+          "GPT-5.5 Turbo",
+          "$10",
+          "$40",
+          "Previous gen, widely deployed"
+        ],
+        [
+          "Anthropic",
+          "Claude Opus 4.8",
+          "$15",
+          "$75",
+          "Best for coding & agentic tasks"
+        ],
+        [
+          "Anthropic",
+          "Claude Sonnet 5",
+          "$2",
+          "$10",
+          "New, strong multimodal"
+        ],
+        [
+          "Google",
+          "Gemini 3.5 Pro",
+          "—",
+          "—",
+          "Delayed, no pricing yet"
+        ],
+        [
+          "DeepSeek",
+          "V4 Pro",
+          "$0.50",
+          "$2.00",
+          "Best value enterprise"
+        ],
+        [
+          "DeepSeek",
+          "V4 Flash",
+          "$0.07",
+          "$0.14",
+          "Cheapest API available"
+        ]
+      ]
+    },
+    {
+      "title": "Week at a Glance",
+      "note": "Daily AI Digest · July 18, 2026 Powered by Bayshore Intelligence Solutions · NEO Domain B · Hermes",
+      "columns": [
+        "Day",
+        "Highlight"
+      ],
+      "rows": [
+        [
+          "Mon Jul 14",
+          "GPT-5.6 Sol begins wider API rollout"
+        ],
+        [
+          "Tue Jul 15",
+          "NVIDIA Halos robotics safety platform announced"
+        ],
+        [
+          "Wed Jul 16",
+          "Google Gemini 3.5 Pro delay confirmed by Bloomberg"
+        ],
+        [
+          "Thu Jul 17",
+          "Claude Opus 4.8 benchmarks released — leads in coding"
+        ],
+        [
+          "Fri Jul 18",
+          "GPT-5.6 Sol solves IMO 2026 — historic AI milestone"
+        ]
+      ]
+    }
+  ],
+  "extras": []
+}

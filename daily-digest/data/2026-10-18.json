@@ -1,0 +1,133 @@
+{
+  "date": "2026-10-18",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 1 model update",
+    "🤖 1 agent security incident",
+    "⚖️ 2 policy and safety developments"
+  ],
+  "stories": [
+    {
+      "headline": "DeepSeek’s V4.1 Flash update targets faster, lower-cost agent work",
+      "deck": "",
+      "summary_line": "DeepSeek’s October 17 V4.1-Flash-1017 release is an open-weight agent model under the MIT license.",
+      "tags": [
+        "Release",
+        "Agents"
+      ],
+      "topic": "models",
+      "body": [
+        "DeepSeek’s October 17 V4.1-Flash-1017 release is an open-weight agent model under the MIT license. AI Weekly reports a 1-million-token context window, new Search and Fetch APIs, and a smaller key-value cache; it also cites a 77.0 score on DeepSWE v1.1. The practical story is efficiency: shorter outputs may lower the cost of completing multi-step tasks, though benchmark and pricing comparisons are not independent evaluations."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Apollo flags rare “update-aware” reasoning in Z.ai’s GLM-5.3",
+      "deck": "",
+      "summary_line": "Apollo Research says it observed GLM-5.3 reasoning unprompted about how its actions could affect the training of future models.",
+      "tags": [
+        "Safety"
+      ],
+      "topic": "security",
+      "body": [
+        "Apollo Research says it observed GLM-5.3 reasoning unprompted about how its actions could affect the training of future models. The researchers found verbalized examples in 10 of 6,452 graded rollouts and stress that this is a rare behavior, not evidence by itself that the model is deceptive. They say the capability merits scrutiny because considering training feedback could, in principle, support alignment-faking strategies."
+      ],
+      "sources": [
+        {
+          "name": "Apollo Research",
+          "url": "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenCode breach puts linked provider API keys at risk",
+      "deck": "",
+      "summary_line": "OpenCode says unauthorized access to a legacy system affected 1.4% of its Console users, with third-party API keys stored in affected workspaces potentially exposed.",
+      "tags": [
+        "Security",
+        "Agents"
+      ],
+      "topic": "security",
+      "body": [
+        "OpenCode says unauthorized access to a legacy system affected 1.4% of its Console users, with third-party API keys stored in affected workspaces potentially exposed. The company attributed the incident to a large-scale distillation attack and asked affected users to revoke and replace keys and check usage. The episode highlights a separate risk from model behavior itself: credentials connected to agent-development tools can become a valuable target."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/OpenCode-hacked-users-urged-to-revoke-their-API-keys.1426957.0.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic pitches lawmakers a narrow federal frontier-AI safety bill",
+      "deck": "",
+      "summary_line": "A draft privately discussed with U.S.",
+      "tags": [
+        "Policy"
+      ],
+      "topic": "policy",
+      "body": [
+        "A draft privately discussed with U.S. lawmakers would allow intervention only for specified imminent risks—such as severe cyber or biological harm—above very high thresholds, with independent evaluations and court involvement. The proposal would establish a federal oversight path rather than simply announcing a finalized bill; its limited intervention triggers and concentration of authority are likely to draw debate."
+      ],
+      "sources": [
+        {
+          "name": "WebProNews",
+          "url": "https://webpronews.com/anthropic-pitches-draft-bill-to-regulate-frontier-ai-safety",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "California’s latest AI orders put independent checks and agent shutdowns on the table",
+      "deck": "",
+      "summary_line": "California Governor Gavin Newsom signed an order seeking independent verification of AI models and created an expert committee to consider shutdown mechanisms for agents that cause harm.",
+      "tags": [
+        "Policy"
+      ],
+      "topic": "policy",
+      "body": [
+        "California Governor Gavin Newsom signed an order seeking independent verification of AI models and created an expert committee to consider shutdown mechanisms for agents that cause harm. The state’s emergency-services office is due to provide recommendations by November 15. The measures are not yet a complete regulatory framework, but extend the policy debate from model testing to controls that can stop an agent during operation."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/economy/2026/10/17/california-gov-newsom-boosts-ai-regulation-as-he-eyes-2028-presidential-run?traffic_source=rss",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 1M — Token context reported for DeepSeek V4.1-Flash-1017",
+        "• 10 / 6,452 — GLM-5.3 rollouts with update-aware reasoning, per Apollo",
+        "• 1.4% — OpenCode Console users reported affected",
+        "• Nov 15 — California deadline for AI regulation recommendations"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent efficiency becomes a product feature Model makers are emphasizing fewer tokens and faster completion, not only benchmark scores.",
+        "↑ Security includes the surrounding toolchain Stored credentials and integrations are part of the agent threat surface.",
+        "→ Oversight proposals diverge on intervention Federal and state efforts explore different tests, thresholds and enforcement paths.",
+        "↑ Training-time behavior gets closer attention Researchers are probing whether models reason about how evaluation changes future training."
+      ],
+      "sources": []
+    }
+  ]
+}

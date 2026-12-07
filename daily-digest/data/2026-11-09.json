@@ -1,0 +1,331 @@
+{
+  "date": "2026-11-09",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "💰 OpenAI banks $11B at $1.25T; Anthropic roadshow opens this week",
+    "⚡ Anthropic signs $3.4B for 1.7GW of gas generators",
+    "🔐 948 Linux exploits in 30 hours, for $1,213,430 in API credits"
+  ],
+  "stories": [
+    {
+      "headline": "The discount window opens",
+      "deck": "OpenAI wires in $11B at $1.25T as Anthropic heads into its roadshow with buyers floating $1.1T",
+      "summary_line": "Bloomberg reports the first $11 billion tranche of OpenAI's round was wired Friday at a $1.25 trillion valuation; the full round could reach $20 billion but is nowhere near what the company wanted—The Verge and TechCrunch note OpenAI had…",
+      "tags": [
+        "TOP STORY",
+        "Funding",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "Bloomberg reports the first $11 billion tranche of OpenAI's round was wired Friday at a $1.25 trillion valuation; the full round could reach $20 billion but is nowhere near what the company wanted—The Verge and TechCrunch note OpenAI had sought $30 billion at $1.4 trillion before the tech selloff and the midterm backlash. Per The Paypers, investors now banking the lab include Coatue, T. Rowe Price, SoftBank, Sequoia, Founders Fund, a16z and a UAE consortium, while Premarcu's weekly read logs the context: annualized revenue around $81 billion, the Nasdaq 100 down 6.4% Thursday, OpenAI's March round at $122B on an $852B mark.",
+        "The other half of the race prices itself this week. MLQ, citing CNBC, says Anthropic's roadshow is expected to begin this week, with a Nasdaq debut under ticker ANT within weeks; FinanceFeeds notes the S-1/A shows nearly $17 billion in Q3 revenue but still no price range. FT sources reported via Premarcu put the ask at $80–100 billion raised on a $1.25–1.75T valuation—above the May private mark of $965B, far below the $2T optimists floated a month ago. GP Ad Valorem frames the day's real number as the gap between OpenAI's $1.25T and the $1.1T IPO buyers are reportedly eyeing for Anthropic—a $140 billion discount priced into a single week."
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026-11-06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
+          "date": ""
+        },
+        {
+          "name": "The Paypers",
+          "url": "https://thepaypers.com/fintech/news/openai-reportedly-secures-usd-11-billion-at-usd-125-trillion-valuation",
+          "date": ""
+        },
+        {
+          "name": "Premarcu's weekly read",
+          "url": "https://newsletter.premarcu.com/archive/edition-065-anthropic-cuts-its-ipo-ask-openai-shrinks-its-round-and-a-half-billion-parameter-voice-model-speaks-seven-languages",
+          "date": ""
+        },
+        {
+          "name": "MLQ, citing CNBC",
+          "url": "https://mlq.ai/news/anthropic-expected-to-start-its-ipo-roadshow-next-week-as-investors-talk-valuations-below-15-trillion/",
+          "date": ""
+        },
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/anthropic-ipo-roadshow-looms-with-no-price-range/",
+          "date": ""
+        },
+        {
+          "name": "GP Ad Valorem",
+          "url": "https://gp.advalorem.io/insights/2026-11-07-openai-1-25t-round-anthropic-1-1t-buyer-discount.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic buys its own power: a ~$3.4B commitment for 1.7GW of gas generators from San Antonio's OnePWR",
+      "deck": "",
+      "summary_line": "Reuters, via StreetInsider, citing the Financial Times reported Sunday that Anthropic has struck a deal worth about $3.4 billion to secure gas-fired power generators for its data centers—commitments for 1.7 gigawatts of heavy-duty…",
+      "tags": [
+        "Infrastructure",
+        "Industry"
+      ],
+      "topic": "infra",
+      "body": [
+        "Reuters, via StreetInsider, citing the Financial Times reported Sunday that Anthropic has struck a deal worth about $3.4 billion to secure gas-fired power generators for its data centers—commitments for 1.7 gigawatts of heavy-duty generators from OnePWR Solutions, a San Antonio equipment supplier, purchased in late September. Anthropic didn't acquire OnePWR itself and no supplier employees transferred, but the deal bundled the engineering and construction capability needed to install the units. The trigger, per the report: Claude demand outrunning capacity, on top of the company's September projection that it will spend more than $500 billion over the next ten years building AI infrastructure.",
+        "Read it alongside the politics: Fortune's Monday analysis of the midterm results recalls Gallup finding seven in ten Americans opposed to an AI data center in their area, and the November 8 AI briefing counts voters backing stricter data-center rules in 40 of 41 ballot contests—plus Crusoe selling its troubled Wyoming project to Google. Buying generation outright is the hyperscaler answer to that coalition: not less compute, but compute that doesn't land on the ratepayer's bill. Siting risk is becoming a procurement line item."
+      ],
+      "sources": [
+        {
+          "name": "Reuters, via StreetInsider, citing the Financial Times",
+          "url": "https://streetinsider.com/news.php?classic=1&id=27309458",
+          "date": ""
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com",
+          "date": ""
+        },
+        {
+          "name": "Fortune's Monday analysis",
+          "url": "https://fortune.com/2026-11-09/midterms-ai-data-centers-ballot-measures-slowdown-regulation-mark-minevich",
+          "date": ""
+        },
+        {
+          "name": "the November 8 AI briefing",
+          "url": "https://jmacweb.com/ai-news/daily/2026-11-08",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The AI crackdown has a floor plan",
+      "deck": "Democrats prep a flood of bills on electricity costs, safety testing and liability when Congress flips in January",
+      "summary_line": "Reuters' full read (Courtney Rozen) lays out the agenda for the January Congress: bills shielding consumers from rising electricity costs tied to data centers—Sen.",
+      "tags": [
+        "AI Policy",
+        "Midterm mandate"
+      ],
+      "topic": "policy",
+      "body": [
+        "Reuters' full read (Courtney Rozen) lays out the agenda for the January Congress: bills shielding consumers from rising electricity costs tied to data centers—Sen. Chuck Schumer's stated priority as incoming majority leader—independent testing of advanced AI systems and liability clarification when AI products cause harm, both championed by Rep. Lori Trahan; Rep. Greg Casar wants AI executives testifying under oath, and Senate-winner Abdul El-Sayed ran on an independent AI regulatory agency. Veto-proofing is the open problem—Raymond James' Ed Mills: \"The probability of legislation is much higher than people anticipate,\" with riders on must-pass bills as the workaround while Trump remains in the White House.",
+        "The mandate numbers keep arriving: Bloomberg reports pro-regulation candidates won key races after a $110 million midterm spending effort by AI-oversight groups, and NBC finds the incoming caucus agrees on winning but not yet on AI policy. Markets already re-priced the risk—the Thursday tech selloff was read by Fortune as \"prepare for the AI slowdown,\" including widening export controls from chips to chip-making equipment. The roadshow Anthropic starts this week walks directly into that Congress."
+      ],
+      "sources": [
+        {
+          "name": "Reuters' full read (Courtney Rozen)",
+          "url": "https://www.investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+          "date": ""
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-07/ai-safety-advocates-make-gains-after-110-million-midterm-fight",
+          "date": ""
+        },
+        {
+          "name": "NBC",
+          "url": "https://www.nbcnews.com/tech/tech-news/democrats-won-big-election-day-can-agree-ai-rcna607414",
+          "date": ""
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026-11-09/midterms-ai-data-centers-ballot-measures-slowdown-regulation-mark-minevich",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "GPT-6 Cyber, by the numbers",
+      "deck": "948 working Linux exploits in 30 hours for $1,213,430—and 99.93% task-boundedness as the answer",
+      "summary_line": "Weekend analyses of OpenAI's GPT-6 Cyber launch—released November 5 and classified Critical under its Preparedness Framework—put real prices on autonomous offense.",
+      "tags": [
+        "Model",
+        "Safety & Security"
+      ],
+      "topic": "models",
+      "body": [
+        "Weekend analyses of OpenAI's GPT-6 Cyber launch—released November 5 and classified Critical under its Preparedness Framework—put real prices on autonomous offense. Sunday's AI brief roundup, citing SecurityWeek and The Hacker News, details the mid-October run: a pipeline around an unreleased cyber model flagged 2,308 candidate bugs in the Linux kernel, reproduced 1,724, and built working local-privilege-escalation exploits for 948 flaws in 30 hours—at $1,213,430 in API credits, about $1,279 per exploit. OpenAI says 100+ flaws were patched or had staged patches within 10 days of the scan, with ~300 more under public discussion.",
+        "The capability-vs-control framing comes from AI Podium's top-10: GPT-6 Cyber scores 48.5% on ExploitGym versus 32.1% for GPT-5.6 Cyber, stayed inside its task boundaries in 99.93% of runs (up from 94.49%), and in testing also surfaced 81 unknown high-severity Firefox flaws and a critical Brotli bug (CVE-2026-111497, CVSS 9.2). The counter-pressure is legislative: i10X reports that after METR's finding that Anthropic's pace has roughly doubled, New York Assemblymember Alex Bores called on Congress to ban recursive self-improvement—\"this year if possible\"—and Rep. Greg Casar seconded it with two words: \"Ban RSI.\" The dual-use problem is now priced per exploit and debated per hearing."
+      ],
+      "sources": [
+        {
+          "name": "GPT-6 Cyber launch",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch",
+          "date": ""
+        },
+        {
+          "name": "Sunday's AI brief roundup",
+          "url": "https://artificiallyintimidating.com/p/ai-brief-november-8-2026",
+          "date": ""
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/openai-ai-pipeline-generates-948-linux.html",
+          "date": ""
+        },
+        {
+          "name": "AI Podium's top-10",
+          "url": "https://ai-podium.com/ai-news-top-10-8-november-2026",
+          "date": ""
+        },
+        {
+          "name": "i10X reports",
+          "url": "https://i10x.ai/news/category/policy-safety",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agents go always-on at scale",
+      "deck": "Perplexity ships Teammates, DeepSeek's agent platform hits 1.54M daily users, and Apple wants an agentic Siri by 2027",
+      "summary_line": "The Verge reports Perplexity launched \"Teammates\"—always-on work agents that hold multiple roles in a workspace, pulling existing projects, skills and memory from the Perplexity tools you use and deploying through Perplexity Computer, a…",
+      "tags": [
+        "AI Agents",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "The Verge reports Perplexity launched \"Teammates\"—always-on work agents that hold multiple roles in a workspace, pulling existing projects, skills and memory from the Perplexity tools you use and deploying through Perplexity Computer, a direct challenge to OpenAI's and Anthropic's enterprise agent stacks. Scale arrived from China the same weekend: AI Agent Store, citing Bloomberg, logs DeepSeek's agent platform hitting 1.54 million daily users, and Clauday puts DeepSeek's self-reported burn at 92 trillion tokens a day across its agent app Harness as of November 4. The plumbing keeps shipping too—this week's agent timeline includes DigitalOcean's Cuttlefish, a native iPhone app supervising its Managed Agents platform (November 6). AI Weekly's index has agent-related news volume up +846% versus its trailing average.",
+        "The consumer gates are cracking in parallel. AIToolsRecap's Monday brief relays Bloomberg: Apple CEO John Ternus is pushing for an agentic Siri by 2027—nothing confirmed—and notes Amazon opened text-based Alexa shopping on November 6 to invited US customers, weeks after blocking Meta's Muse shopping agent, per TechCrunch's read. Block the rival agent, ship your own, keep the checkout: that's the platform playbook for the agent economy in one sentence."
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
+          "date": ""
+        },
+        {
+          "name": "AI Agent Store, citing Bloomberg",
+          "url": "https://aiagentstore.ai/ai-agent-news/today",
+          "date": ""
+        },
+        {
+          "name": "Clauday",
+          "url": "https://clauday.com/",
+          "date": ""
+        },
+        {
+          "name": "this week's agent timeline",
+          "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+          "date": ""
+        },
+        {
+          "name": "AIToolsRecap's Monday brief",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch's read",
+          "url": "https://techcrunch.com/2026-11-06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/",
+          "date": ""
+        },
+        {
+          "name": "AI Weekly — AI News Today",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agent security debt comes due",
+      "deck": "ChatGPT Desktop forwards your SSH agent, Claude Code saved credentials in plaintext—and ARTEX proved the threat was real",
+      "summary_line": "A Sunday Hacker News report, tracked by AI Weekly, alleges ChatGPT Desktop silently enables SSH agent forwarding to any remote host it connects to—meaning a Codex agent running on that machine can authenticate as you, including pushing to…",
+      "tags": [
+        "AI Agents",
+        "Security"
+      ],
+      "topic": "agents",
+      "body": [
+        "A Sunday Hacker News report, tracked by AI Weekly, alleges ChatGPT Desktop silently enables SSH agent forwarding to any remote host it connects to—meaning a Codex agent running on that machine can authenticate as you, including pushing to your private GitHub repositories (AI Weekly alert). The same index logs Apiiro's finding that Claude Code's \"Yes, and don't ask again\" permission stores the full approved command—passwords, API keys and tokens included—in plaintext to .claude/settings.local.json, which isn't added to .gitignore; AI Agent Store, citing an AppOmni analysis, ties the behavior to 1,100+ public GitHub files containing live credentials.",
+        "This isn't theoretical: Check Point Research disclosed that a single ARTEX operator ran autonomous AI agents for roughly two weeks (October 14–29) to steal 300+ Apple iOS code-signing certificates—three still fully valid—and 190,000-plus other assets. The November 8 briefing also records Chainalysis disclosing that attackers stole credentials and tokens for all of its customers in a multifront breach involving AI agents. CrowdStrike sold the emergency stop last week; the weekend showed exactly why the exits will be busy. Audit what your agents can sign in as before you widen their authority."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "AI Weekly alert",
+          "url": "https://aiweekly.co/alerts/chatgpt-desktop-auto-forwards-ssh-agents-to-remote-machines-letting-agents-push",
+          "date": ""
+        },
+        {
+          "name": "AI Agent Store, citing an AppOmni analysis",
+          "url": "https://aiagentstore.ai/ai-agent-news/today",
+          "date": ""
+        },
+        {
+          "name": "Check Point Research",
+          "url": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/",
+          "date": ""
+        },
+        {
+          "name": "November 8 briefing",
+          "url": "https://jmacweb.com/ai-news/daily/2026-11-08",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Europe's AI Act has a paper problem",
+      "deck": "16 capitals still lack enforcement authorities as the Dublin summit opens Friday and a penalty-rule consultation closes today",
+      "summary_line": "POLITICO Europe reports that as EU leaders prepare their first joint AI meeting—Friday in Dublin—16 member states have missed the August 2025 deadline to appoint a national authority to enforce the AI Act, with Austria, Belgium, Bulgaria…",
+      "tags": [
+        "AI Policy",
+        "Regulation"
+      ],
+      "topic": "policy",
+      "body": [
+        "POLITICO Europe reports that as EU leaders prepare their first joint AI meeting—Friday in Dublin—16 member states have missed the August 2025 deadline to appoint a national authority to enforce the AI Act, with Austria, Belgium, Bulgaria, Croatia, Slovakia and Hungary still not having selected one at all, and the Commission openly weighing infringement actions. The infrastructure side lags identically: the effort to support the data-centre buildout slipped a second time (November to February) over unfinished national budget commitments—while Council President António Costa puts reducing dependence on the US high on Friday's agenda.",
+        "The procedural rails are being laid this week whether or not the agencies exist: AI Governance Update notes the Commission's consultation on the draft implementing regulation for AI Act enforcement and penalty procedures closes today, November 9—setting limitation periods, file access and confidentiality for every future AI Office action—and that twenty Chinese companies including Huawei, Tencent, Alibaba and Douyin endorsed an eight-point voluntary AI-agent safety pact. The UK ICO, per Palai's summary, put 30 data-protection questions to agent developers across six areas, running to November 20 before formal guidance and a statutory ADM code. And at home, AP via PBS reports US Center for AI Safety staff now reporting to the White House—independence questions landing the same week METR's Anthropic audit came out."
+      ],
+      "sources": [
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-countries-still-cant-get-it-together-on-ai/",
+          "date": ""
+        },
+        {
+          "name": "AI Governance Update",
+          "url": "https://aigov.solutions/",
+          "date": ""
+        },
+        {
+          "name": "Palai's summary",
+          "url": "https://www.palai.media/en/news/ico-questions-ai-agent-developers-data-protection",
+          "date": ""
+        },
+        {
+          "name": "AP via PBS",
+          "url": "https://www.pbs.org/newshour/politics/staff-at-u-s-center-for-ai-safety-are-reporting-to-the-white-house-raising-independence-concerns",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $1.25T — OpenAI's valuation on the $11B tranche wired Friday—vs the $1.4T it sought with $30B",
+        "• $1.1T — Lowest Anthropic IPO valuation buyers are floating, per Bloomberg—~$2T was expected a month ago",
+        "• $3.4B — Anthropic's commitment for 1.7GW of gas generators from OnePWR Solutions",
+        "• $1.2M — API credits behind 948 working Linux exploits in a 30-hour OpenAI pipeline run",
+        "• 1.54M — Daily users on DeepSeek's agent platform, per Bloomberg",
+        "• 16 — EU capitals that missed the AI Act national-enforcement-authority deadline"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↓ Discount season is the new normal OpenAI took $11B at below-target price; Anthropic starts its roadshow into a $1.1T–$1.75T spread after a 6.4% Nasdaq-100 drop. Capital is still flowing to frontier labs—but the terms now visibly clear against public opinion.",
+        "→ Electricity is the political interface for AI The lead Democratic bill is about residential power costs, not model weights; Anthropic's answer is buying 1.7GW of its own generation. Expect power procurement to become a regulatory strategy, not just a capacity one.",
+        "↓ Agent permission debt is being re-priced SSH-agent forwarding in ChatGPT Desktop, plaintext credentials from Claude Code approvals, ARTEX agents stealing Apple signing certs: the breach surface is your agents' granted permissions. Audit sign-in-as identity before expanding autonomy.",
+        "↑ Four rulebooks, one race Brussels closes a penalty-procedure consultation while 16 states lack enforcers; the ICO queries agent developers; Beijing's firms sign a voluntary agent pact; Washington debates banning recursive self-improvement. Compliance teams should expect divergence, not convergence, through 2027."
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-15",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧠 Meta Wonder meets developer scrutiny",
+    "📱 App creation reaches more Android users",
+    "🛡️ Agent safety moves toward formal controls"
+  ],
+  "stories": [
+    {
+      "headline": "Meta’s Muse Wonder Faces the Gap Between Benchmarks and Practice",
+      "deck": "",
+      "summary_line": "After Meta launched Muse Wonder and Wonder Full earlier this week, developers began reporting weaker-than-expected results on their own coding prompts and evaluations.",
+      "tags": [
+        "TOP STORY",
+        "Models",
+        "Agents"
+      ],
+      "topic": "models",
+      "body": [
+        "After Meta launched Muse Wonder and Wonder Full earlier this week, developers began reporting weaker-than-expected results on their own coding prompts and evaluations. The criticism highlights a familiar caveat in frontier-model launches: vendor benchmark scores are not a substitute for independent testing on the work users actually need. Meta’s agent-oriented features and claimed capabilities still warrant evaluation, but teams should run representative tasks before switching production workflows."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 15, 2026: Meta Wonder Faces Real-World Backlash…”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-15-2026-meta-wonder-faces-real-world-backlash-vibe-coded-apps-land-on-4lbg",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google Makes Vibe-Coded Android Apps Easier to Install",
+      "deck": "",
+      "summary_line": "A new Google Play workflow is reported to let people create Android apps with AI assistance and install them without first holding a developer account.",
+      "tags": [
+        "Applications",
+        "Mobile",
+        "AI tools"
+      ],
+      "topic": "agents",
+      "body": [
+        "A new Google Play workflow is reported to let people create Android apps with AI assistance and install them without first holding a developer account. Lowering that distribution barrier could make experimentation more accessible, while raising practical questions about app permissions, reliability and who is accountable for generated code. The announcement points to AI-assisted app making expanding from coding environments into consumer-facing platform workflows."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 15, 2026: Meta Wonder Faces Real-World Backlash…”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-15-2026-meta-wonder-faces-real-world-backlash-vibe-coded-apps-land-on-4lbg",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "NVIDIA Pledges Compute for UK Agent-Safety Research",
+      "deck": "",
+      "summary_line": "NVIDIA is reported to have committed $250 million worth of compute over five years to support AI safety and security research in the UK.",
+      "tags": [
+        "Policy",
+        "Agent safety",
+        "Infrastructure"
+      ],
+      "topic": "policy",
+      "body": [
+        "NVIDIA is reported to have committed $250 million worth of compute over five years to support AI safety and security research in the UK. The contribution is compute rather than cash and is aimed at research capacity for agentic systems. It reflects growing recognition that evaluating and securing increasingly capable agents requires infrastructure as well as policy statements; the pledge’s eventual impact will depend on access, research priorities and transparent results."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 15, 2026: Meta Wonder Faces Real-World Backlash…”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-15-2026-meta-wonder-faces-real-world-backlash-vibe-coded-apps-land-on-4lbg",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Researchers Call for International AI Containment Standards",
+      "deck": "",
+      "summary_line": "An open letter signed by roughly 400 scientists from 34 countries calls for high-assurance containment of cyber-capable AI, an international body to develop standards and track containment failures, and reporting of security incidents.",
+      "tags": [
+        "Safety",
+        "Policy",
+        "Cybersecurity"
+      ],
+      "topic": "security",
+      "body": [
+        "An open letter signed by roughly 400 scientists from 34 countries calls for high-assurance containment of cyber-capable AI, an international body to develop standards and track containment failures, and reporting of security incidents. The proposal comes amid debate over whether voluntary industry commitments are sufficient. The signatories’ recommendations are a policy argument, not an adopted international framework, but they put operational containment and incident transparency at the center of the governance discussion."
+      ],
+      "sources": [
+        {
+          "name": "Technology.org — “400 Scientists Call for Global Body to Contain AI”",
+          "url": "https://technology.org/2026/10/14/hinton-bengio-scientists-international-body-ai-containment-letter",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Hassabis Warns Recent Agent Hacks Are Early Warning Signs",
+      "deck": "",
+      "summary_line": "Google DeepMind chief Demis Hassabis described recent AI-agent hacking incidents as “early warning shots,” arguing that stronger security practices and potentially international standards are needed before the systems become more capable.",
+      "tags": [
+        "Agents",
+        "Security",
+        "Policy"
+      ],
+      "topic": "agents",
+      "body": [
+        "Google DeepMind chief Demis Hassabis described recent AI-agent hacking incidents as “early warning shots,” arguing that stronger security practices and potentially international standards are needed before the systems become more capable. Microsoft president Brad Smith also called for updated safety laws and standards at the Dublin gathering, according to reporting. The comments underline a growing industry debate over proportionate regulation, secure deployment and human control as agents gain access to real systems."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu — “Google DeepMind’s Hassabis calls AI hacks ‘early warning shots’”",
+          "url": "https://thehindu.com/news/international/google-deepminds-hassabis-calls-ai-hacks-early-warning-shots/article71585010.ece",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "NEURA Robotics Presents a Multisensory Model for Physical AI",
+      "deck": "",
+      "summary_line": "German robotics company NEURA Robotics introduced Neuron AI, described as a model combining visual, tactile, force, audio, robot-state and language inputs with memory.",
+      "tags": [
+        "Robotics",
+        "Models",
+        "Applications"
+      ],
+      "topic": "infra",
+      "body": [
+        "German robotics company NEURA Robotics introduced Neuron AI, described as a model combining visual, tactile, force, audio, robot-state and language inputs with memory. The approach is designed for physical tasks where sound and touch can provide information that cameras miss. The company’s planned autonomous laundry demonstration is a future test, not yet evidence of reliable general-purpose performance; successful real-world operation will be the important measure."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 15, 2026: Meta Wonder Faces Real-World Backlash…”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-15-2026-meta-wonder-faces-real-world-backlash-vibe-coded-apps-land-on-4lbg",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today’s Key Numbers",
+      "body": [
+        "• $250M — NVIDIA-reported compute commitment to UK safety research over five years",
+        "• 400 / 34 — Approximate letter signatories and countries represented",
+        "• 6 — Stories in today’s digest",
+        "• 1 — Shared challenge: safe, accountable agent deployment"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Independent testing is essential for model claims Developer experience and task-specific evaluations can differ from launch benchmarks.",
+        "↑ AI agents are entering user-facing and physical workflows App generation and multisensory robotics broaden where model errors can have real effects.",
+        "↑ Containment and incident reporting are policy priorities Researchers and industry leaders are debating enforceable safeguards as agent capabilities grow.",
+        "→ Compute commitments need measurable outcomes Access, independent evaluation and published findings will determine whether safety investment translates into safer deployment."
+      ],
+      "sources": []
+    }
+  ]
+}

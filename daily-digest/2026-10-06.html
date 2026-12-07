@@ -1,133 +1,215 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily AI Digest — October 6, 2026</title>
-<meta name="description" content="Today's AI news: Jeppesen activates 150 aviation agents, Reflection previews its Beam model, Reka unifies multimodal generation, and AI shopping spreads into consumer apps.">
-<meta property="og:title" content="Daily AI Digest — October 6, 2026">
-<meta property="og:description" content="AI moves into operational aviation and retail workflows as labs explore open-weight efficiency and unified multimodal models.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://pradykar.com/daily-digest/latest.html">
-<meta property="og:image" content="https://pradykar.com/logo.png">
-<link rel="canonical" href="https://pradykar.com/daily-digest/latest.html">
-<style>
-  :root { --bg:#0d1117; --card-bg:#161b22; --border:#30363d; --text:#c9d1d9; --muted:#8b949e; --accent:#58a6ff; --accent-green:#3fb950; --accent-orange:#d2991d; --accent-purple:#bc8cff; --accent-red:#f85149; --tag-bg:#1c2128; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:2rem 1rem; }
-  .container { max-width:800px; margin:0 auto; }
-  header { text-align:center; margin-bottom:2.5rem; padding-bottom:1.5rem; border-bottom:2px solid var(--border); }
-  header h1 { font-size:2.2rem; font-weight:800; background:linear-gradient(135deg,var(--accent),var(--accent-purple)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; margin-bottom:.5rem; }
-  header .date { font-size:1rem; color:var(--muted); font-weight:500; } header .subtitle { font-size:.9rem; color:var(--muted); margin-top:.3rem; }
-  .back-link { display:inline-block; margin-bottom:1.2rem; font-size:.85rem; color:var(--accent); text-decoration:none; }
-  .summary-bar { background:var(--card-bg); border:1px solid var(--border); border-radius:12px; padding:1.25rem 1.5rem; margin-bottom:2.5rem; display:flex; flex-wrap:wrap; gap:.75rem 2rem; align-items:center; justify-content:center; }
-  .summary-stat { display:flex; align-items:center; gap:.4rem; font-size:.9rem; color:var(--muted); } .summary-stat strong { color:var(--text); font-size:1.15rem; }
-  .story { background:var(--card-bg); border:1px solid var(--border); border-radius:12px; padding:1.5rem; margin-bottom:1.25rem; transition:border-color .2s; } .story:hover { border-color:var(--accent); }
-  .story-header { display:flex; align-items:flex-start; gap:.75rem; margin-bottom:.75rem; }
-  .story-number { background:var(--accent); color:#fff; font-weight:700; font-size:.8rem; width:26px; height:26px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:2px; }
-  .story h2 { font-size:1.25rem; font-weight:700; color:var(--text); line-height:1.35; }
-  .story .meta { display:flex; gap:.6rem; flex-wrap:wrap; margin-bottom:.75rem; margin-left:2.4rem; }
-  .tag { font-size:.72rem; font-weight:600; padding:2px 10px; border-radius:20px; background:var(--tag-bg); border:1px solid var(--border); color:var(--accent); }
-  .tag.pricing { color:var(--accent-orange); border-color:var(--accent-orange); } .tag.release { color:var(--accent-green); border-color:var(--accent-green); } .tag.agents { color:var(--accent-purple); border-color:var(--accent-purple); } .tag.policy { color:var(--accent-red); border-color:var(--accent-red); } .tag.hot { background:var(--accent-red); border-color:var(--accent-red); color:#fff; }
-  .story p { color:var(--muted); font-size:.95rem; line-height:1.65; margin-left:2.4rem; } .story p+p { margin-top:.6rem; } .story .highlight { color:var(--accent-green); font-weight:600; }
-  .story a { color:var(--accent); text-decoration:none; border-bottom:1px dotted var(--accent); }
-  .cite { margin-left:2.4rem; margin-top:.8rem; padding-top:.7rem; border-top:1px dashed var(--border); font-size:.75rem; color:#6e7681; line-height:1.5; } .cite a { color:var(--accent); text-decoration:none; }
-  .key-numbers { background:linear-gradient(135deg,rgba(88,166,255,.08),rgba(188,140,255,.08)); border:1px solid var(--border); border-radius:12px; padding:1.25rem 1.5rem; margin:2rem 0; }
-  .key-numbers h3 { font-size:.85rem; text-transform:uppercase; letter-spacing:.06em; color:var(--accent); margin-bottom:.75rem; } .key-numbers .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:.75rem; }
-  .key-numbers .item { background:var(--card-bg); border-radius:8px; padding:.75rem 1rem; text-align:center; } .key-numbers .item .num { font-size:1.4rem; font-weight:800; color:var(--accent-green); } .key-numbers .item .label { font-size:.78rem; color:var(--muted); margin-top:.2rem; }
-  .trends { margin:2rem 0; } .trends h3 { font-size:1.1rem; margin-bottom:1rem; color:var(--text); } .trends .trend-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.75rem; }
-  .trend-item { background:var(--card-bg); border:1px solid var(--border); border-radius:8px; padding:1rem; font-size:.9rem; } .trend-item .arrow { color:var(--accent-green); font-weight:700; margin-right:.3rem; } .trend-item .sub { color:var(--muted); font-size:.82rem; }
-  footer { text-align:center; margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); color:var(--muted); font-size:.8rem; } footer a { color:var(--accent); text-decoration:none; }
-  @media (max-width:600px) { body { padding:1rem .5rem; } header h1 { font-size:1.6rem; } .story h2 { font-size:1.1rem; } .story p,.story .meta,.cite { margin-left:0; } .story-number { display:none; } }
-</style>
+  <meta charset="utf-8">
+  <title>Daily AI Digest, October 6, 2026 | Pradyot Kar</title>
+  <meta name="description" content="6 stories on AI models, pricing, agents and policy for October 6, 2026, led by: Jeppesen Activates 150 AI Agents for Airline Operations. Machine-generated, with sources.">
+  <link rel="canonical" href="https://pradykar.com/daily-digest/2026-10-06">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily AI Digest, October 6, 2026 | Pradyot Kar">
+  <meta property="og:description" content="6 stories on AI models, pricing, agents and policy for October 6, 2026, led by: Jeppesen Activates 150 AI Agents for Airline Operations. Machine-generated, with sources.">
+  <meta property="og:url" content="https://pradykar.com/daily-digest/2026-10-06">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050726">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/digest.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Daily AI Digest, October 6, 2026", "datePublished": "2026-10-06", "url": "https://pradykar.com/daily-digest/2026-10-06", "author": {"@type": "Organization", "name": "Daily AI Digest (automated)"}, "publisher": {"@type": "Person", "name": "Pradyot Kar", "url": "https://pradykar.com/"}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Daily AI Digest", "url": "https://pradykar.com/daily-digest/"}}</script>
 </head>
 <body>
-<div class="container">
-<a class="back-link" href="https://pradykar.com/">← pradykar.com</a>
-<header>
-  <h1>🤖 Daily AI Digest</h1>
-  <div class="date">Tuesday, October 6, 2026</div>
-  <div class="subtitle">Curated AI news for pradykar.com — model releases, pricing, agents &amp; policy</div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/" aria-current="page">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<div class="summary-bar">
-  <div class="summary-stat"><span class="emoji">📰</span> <strong>6</strong> stories</div>
-  <div class="summary-stat"><span class="emoji">✈️</span> <strong>150</strong> aviation agents activated</div>
-  <div class="summary-stat"><span class="emoji">🧠</span> <strong>501B</strong> Beam parameters</div>
-  <div class="summary-stat"><span class="emoji">🛍️</span> <strong>AI commerce</strong> expands</div>
-</div>
-<!-- STORY 1 -->
-<div class="story">
-  <div class="story-header"><div class="story-number">1</div><h2>Jeppesen Activates 150 AI Agents for Airline Operations</h2></div>
-  <div class="meta"><span class="tag hot">TOP STORY</span><span class="tag agents">Agents</span><span class="tag release">Aviation</span></div>
-  <p>Jeppesen has activated an initial <span class="highlight">150 AI agents</span> in its ForeFlight Airflow operations platform, supporting early-adopter airlines with crew scheduling and disruption recovery. The system can propose recovery options for displaced aircraft and crews, while keeping the operator in control of how much automation is used.</p>
-  <p>The safety design is notable in a high-consequence setting: the company says agents rely on certified aviation data, preserve a visible trail, operate within each airline's safety-management system and keep a human in the loop. The rollout is an early test of whether agent coordination can improve operational response without obscuring accountability.</p>
-  <div class="cite">Source: <a href="https://ainonline.com/aviation-news/air-transport/2026-10-06/jeppesen-launches-initial-foreflight-airflow-ai-agents">AIN — “Jeppesen Launches Initial ForeFlight Airflow AI Agents”</a> (published Oct 6, 2026). Retrieved Oct 6, 2026.</div>
-</div>
-<!-- STORY 2 -->
-<div class="story">
-  <div class="story-header"><div class="story-number">2</div><h2>Reflection Previews Beam, a 501B Open-Weight Model Built for Agents</h2></div>
-  <div class="meta"><span class="tag release">Model Release</span><span class="tag agents">Open Weights</span></div>
-  <p>Reflection AI introduced Beam, a sparse Mixture-of-Experts model with 501 billion total parameters and 23 billion active per token, tuned for coding, reasoning and agentic work. The company says its early benchmarks put Beam near larger open models while using substantially less inference compute; those comparisons are company-reported, and the model remains in final red-teaming.</p>
-  <p>Weights, a technical report and developer artifacts are planned for later this month under Apache 2.0. If the release meets its stated goals, it could give developers another path to capable self-hosted agent systems without paying the full inference cost of dense frontier models.</p>
-  <div class="cite">Source: <a href="https://reflection.ai/blog/introducing-beam">Reflection — “Introducing Beam: Reflection's 501B open-weight model”</a> (published Oct 5, 2026). Retrieved Oct 6, 2026.</div>
-</div>
-<!-- STORY 3 -->
-<div class="story">
-  <div class="story-header"><div class="story-number">3</div><h2>Reka's Rho-1 Tries to Collapse Text, Image, Video and Action into One Model</h2></div>
-  <div class="meta"><span class="tag release">Research Preview</span><span class="tag">Multimodal</span></div>
-  <p>Reka released a research preview of Rho-1, a 19-billion-parameter model trained to understand and generate text, images and video while also reasoning over them. The company describes a single-model approach in which modalities share one context and state, rather than passing work through separate specialist models and handoffs.</p>
-  <p>Reka also points toward interactive world simulation and robotic control, where predicted visual futures and actions would come from the same model. These are ambitious company claims, but the direction is clear: developers are probing whether tighter multimodal integration can cut latency and preserve context across perception and action.</p>
-  <div class="cite">Source: <a href="https://reka.ai/news/rho-1-collapsing-the-multimodal-stack">Reka — “Rho-1: Collapsing the multimodal stack”</a> (published Oct 5, 2026). Retrieved Oct 6, 2026.</div>
-</div>
-<!-- STORY 4 -->
-<div class="story">
-  <div class="story-header"><div class="story-number">4</div><h2>TikTok Adds an AI Shopping Assistant and One-Click Checkout</h2></div>
-  <div class="meta"><span class="tag agents">Consumer Agents</span><span class="tag">Commerce</span></div>
-  <p>TikTok announced a conversational Shopping Assistant that can answer product questions, use a shopper's stated preferences and guide discovery through purchase. Its new in-app checkout lets users buy directly from a brand in the For You feed, bringing agent-like shopping guidance closer to the transaction itself.</p>
-  <p>The move intensifies competition over who owns product discovery and purchase intent. TikTok says it is partnering with commerce and payments providers including Shopify, Salesforce, Shoplazza and Stripe, extending shopping tools beyond its existing TikTok Shop marketplace.</p>
-  <div class="cite">Source: <a href="https://techcrunch.com/2026/10/05/tiktok-rolls-out-an-ai-shopping-assistant-and-one-click-checkout/">TechCrunch — “TikTok rolls out an AI shopping assistant and one-click checkout”</a> (published Oct 5, 2026). Retrieved Oct 6, 2026.</div>
-</div>
-<!-- STORY 5 -->
-<div class="story">
-  <div class="story-header"><div class="story-number">5</div><h2>OpenAI Plans to Watermark ChatGPT Text in the EU</h2></div>
-  <div class="meta"><span class="tag policy">Policy</span><span class="tag">Transparency</span></div>
-  <p>OpenAI will begin watermarking ChatGPT-generated text in the European Union, according to TechCrunch. The announcement puts provenance and disclosure mechanisms in focus as AI-generated material becomes harder to distinguish from human writing and regulatory expectations for transparency grow.</p>
-  <p>Watermarking can support detection, but it is not a complete provenance solution: copied, transformed or paraphrased text may not retain a reliable signal. Practical impact will depend on implementation details, robustness and how platforms and institutions interpret the mark.</p>
-  <div class="cite">Source: <a href="https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/">TechCrunch — “OpenAI will start watermarking ChatGPT's text in the EU”</a> (published Oct 5, 2026). Retrieved Oct 6, 2026.</div>
-</div>
-<!-- STORY 6 -->
-<div class="story">
-  <div class="story-header"><div class="story-number">6</div><h2>Petlibro Brings AI Recognition and Individual Meal Tracking to Smart Feeders</h2></div>
-  <div class="meta"><span class="tag">Applications</span><span class="tag release">Computer Vision</span></div>
-  <p>Petlibro's Granary 2 Vision feeder uses an AI camera to recognize up to 10 cats and associate meals with individual pet profiles. Its higher-end model is positioned to tailor portions for pets with different dietary needs, illustrating how computer vision is moving into routine, narrowly defined consumer tasks.</p>
-  <p>The feature turns feeding history into a lightweight health and behavior signal for multi-pet households. The product lineup ranges from $129.99 to $249.99, with the Vision model reviewed at $189.99.</p>
-  <div class="cite">Source: <a href="https://techcrunch.com/2026/10/06/petlibros-new-ai-powered-feeder-is-a-game-changer-for-multi-cat-homes/">TechCrunch — “Petlibro's new AI-powered feeder is a game changer for multi-cat homes”</a> (published Oct 6, 2026). Retrieved Oct 6, 2026.</div>
-</div>
-<div class="key-numbers">
-  <h3>📊 Today's Key Numbers</h3>
-  <div class="grid">
-    <div class="item"><div class="num">150</div><div class="label">Initial Jeppesen ForeFlight Airflow agents activated</div></div>
-    <div class="item"><div class="num">501B / 23B</div><div class="label">Beam total parameters / active parameters per token</div></div>
-    <div class="item"><div class="num">19B</div><div class="label">Parameters in Reka's Rho-1 multimodal model</div></div>
-    <div class="item"><div class="num">10</div><div class="label">Cats Petlibro's AI feeder can reportedly recognize</div></div>
-    <div class="item"><div class="num">$129.99–$249.99</div><div class="label">Petlibro Granary 2 lineup price range</div></div>
-    <div class="item"><div class="num">4</div><div class="label">Shopping ecosystem partners named by TikTok</div></div>
+<main id="main" class="digest">
+<header class="digest-hero">
+  <img class="digest-hero-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="">
+  <div class="wrap">
+    <p class="band-kicker"><a href="/daily-digest/">Daily AI Digest</a></p>
+    <div class="digest-hero-grid">
+      <div>
+        <h1><time datetime="2026-10-06">Tuesday, October 6, 2026</time></h1>
+        <ul class="digest-meta"><li>6 stories</li></ul>
+      </div>
+      <figure class="digest-mix" aria-label="Topics in this issue"><svg viewBox="0 0 42 42" width="168" height="168" aria-hidden="true" focusable="false"><circle class="seg-track" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#ffffff" stroke-opacity="0.1"/><circle class="seg t-policy" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#a985f3" stroke-dasharray="15.47 84.53" stroke-dashoffset="25.00"/><circle class="seg t-agents" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#4fc3c9" stroke-dasharray="48.80 51.20" stroke-dashoffset="8.33"/><circle class="seg t-research" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#8a92f2" stroke-dasharray="15.47 84.53" stroke-dashoffset="-41.67"/><circle class="seg t-models" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#6f9df2" stroke-dasharray="15.47 84.53" stroke-dashoffset="-58.33"/><text x="21" y="21.5" class="mix-n" fill="#eef2ff" text-anchor="middle" font-size="9" font-weight="600">6</text><text x="21" y="27" class="mix-l" fill="#aab5dc" text-anchor="middle" font-size="3.6">stories</text></svg><figcaption><ul class="mix-legend"><li class="t-policy"><span class="dot"></span>Policy <b>1</b></li><li class="t-agents"><span class="dot"></span>Agents <b>3</b></li><li class="t-research"><span class="dot"></span>Research <b>1</b></li><li class="t-models"><span class="dot"></span>Models <b>1</b></li></ul></figcaption></figure>
+    </div>
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-10-05">← October 5, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-10-07">October 7, 2026 →</a></nav>
   </div>
+</header>
+<div class="wrap digest-body">
+  <p class="digest-note">Compiled automatically by an agent pipeline. Every item links to its sources. This feed is machine-generated and not editorial; Pradyot Kar’s own views are in <a href="/perspectives">Perspectives</a>.</p>
+  <section class="digest-intro" aria-label="About this issue">
+    <p>Curated AI news for pradykar.com — model releases, pricing, agents &amp; policy</p>
+    <p>✈️ 150 aviation agents activated</p>
+    <p>🧠 501B Beam parameters</p>
+    <p>🛍️ AI commerce expands</p>
+    <p class="digest-migrated">This issue was first published in the earlier design of this page. Its text and links are carried over unchanged.</p>
+  </section>
+  <section class="digest-summary" aria-labelledby="summary-title">
+    <h2 id="summary-title">In this issue</h2>
+    <ol class="digest-tiles">
+      <li class="tile t-agents tile-lead">
+        <a href="#story-1">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">01</span></span>
+          <span class="tile-title">Jeppesen Activates 150 AI Agents for Airline Operations</span>
+          <span class="tile-text">Jeppesen has activated an initial 150 AI agents in its ForeFlight Airflow operations platform, supporting early-adopter airlines with crew scheduling and disruption recovery.</span>
+        </a>
+      </li>
+      <li class="tile t-models">
+        <a href="#story-2">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">02</span></span>
+          <span class="tile-title">Reflection Previews Beam, a 501B Open-Weight Model Built for Agents</span>
+          <span class="tile-text">Reflection AI introduced Beam, a sparse Mixture-of-Experts model with 501 billion total parameters and 23 billion active per token, tuned for coding, reasoning and agentic work.</span>
+        </a>
+      </li>
+      <li class="tile t-research">
+        <a href="#story-3">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="tile-topic">Research</span><span class="tile-num">03</span></span>
+          <span class="tile-title">Reka&#x27;s Rho-1 Tries to Collapse Text, Image, Video and Action into One Model</span>
+          <span class="tile-text">Reka released a research preview of Rho-1, a 19-billion-parameter model trained to understand and generate text, images and video while also reasoning over them.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-4">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">04</span></span>
+          <span class="tile-title">TikTok Adds an AI Shopping Assistant and One-Click Checkout</span>
+          <span class="tile-text">TikTok announced a conversational Shopping Assistant that can answer product questions, use a shopper&#x27;s stated preferences and guide discovery through purchase.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-5">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">05</span></span>
+          <span class="tile-title">OpenAI Plans to Watermark ChatGPT Text in the EU</span>
+          <span class="tile-text">OpenAI will begin watermarking ChatGPT-generated text in the European Union, according to TechCrunch.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-6">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">06</span></span>
+          <span class="tile-title">Petlibro Brings AI Recognition and Individual Meal Tracking to Smart Feeders</span>
+          <span class="tile-text">Petlibro&#x27;s Granary 2 Vision feeder uses an AI camera to recognize up to 10 cats and associate meals with individual pet profiles.</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+  <section class="digest-section digest-stories" aria-labelledby="stories-title">
+    <h2 id="stories-title">Stories</h2>
+    <article class="digest-story t-agents" id="story-1">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>01<span class="story-topic">Agents</span></p>
+      <h3>Jeppesen Activates 150 AI Agents for Airline Operations</h3>
+      <ul class="digest-tags"><li class="t-general">TOP STORY</li><li class="t-agents">Agents</li><li class="t-general">Aviation</li></ul>
+      <p>Jeppesen has activated an initial 150 AI agents in its ForeFlight Airflow operations platform, supporting early-adopter airlines with crew scheduling and disruption recovery. The system can propose recovery options for displaced aircraft and crews, while keeping the operator in control of how much automation is used.</p>
+      <p>The safety design is notable in a high-consequence setting: the company says agents rely on certified aviation data, preserve a visible trail, operate within each airline&#x27;s safety-management system and keep a human in the loop. The rollout is an early test of whether agent coordination can improve operational response without obscuring accountability.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://ainonline.com/aviation-news/air-transport/2026-10-06/jeppesen-launches-initial-foreflight-airflow-ai-agents" rel="noopener">AIN — “Jeppesen Launches Initial ForeFlight Airflow AI Agents”</a>.</p>
+    </article>
+    <article class="digest-story t-models" id="story-2">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>02<span class="story-topic">Models</span></p>
+      <h3>Reflection Previews Beam, a 501B Open-Weight Model Built for Agents</h3>
+      <ul class="digest-tags"><li class="t-models">Model Release</li><li class="t-models">Open Weights</li></ul>
+      <p>Reflection AI introduced Beam, a sparse Mixture-of-Experts model with 501 billion total parameters and 23 billion active per token, tuned for coding, reasoning and agentic work. The company says its early benchmarks put Beam near larger open models while using substantially less inference compute; those comparisons are company-reported, and the model remains in final red-teaming.</p>
+      <p>Weights, a technical report and developer artifacts are planned for later this month under Apache 2.0. If the release meets its stated goals, it could give developers another path to capable self-hosted agent systems without paying the full inference cost of dense frontier models.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://reflection.ai/blog/introducing-beam" rel="noopener">Reflection — “Introducing Beam: Reflection&#x27;s 501B open-weight model”</a>.</p>
+    </article>
+    <article class="digest-story t-research" id="story-3">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg></span>03<span class="story-topic">Research</span></p>
+      <h3>Reka&#x27;s Rho-1 Tries to Collapse Text, Image, Video and Action into One Model</h3>
+      <ul class="digest-tags"><li class="t-research">Research Preview</li><li class="t-models">Multimodal</li></ul>
+      <p>Reka released a research preview of Rho-1, a 19-billion-parameter model trained to understand and generate text, images and video while also reasoning over them. The company describes a single-model approach in which modalities share one context and state, rather than passing work through separate specialist models and handoffs.</p>
+      <p>Reka also points toward interactive world simulation and robotic control, where predicted visual futures and actions would come from the same model. These are ambitious company claims, but the direction is clear: developers are probing whether tighter multimodal integration can cut latency and preserve context across perception and action.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://reka.ai/news/rho-1-collapsing-the-multimodal-stack" rel="noopener">Reka — “Rho-1: Collapsing the multimodal stack”</a>.</p>
+    </article>
+    <article class="digest-story t-agents" id="story-4">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>04<span class="story-topic">Agents</span></p>
+      <h3>TikTok Adds an AI Shopping Assistant and One-Click Checkout</h3>
+      <ul class="digest-tags"><li class="t-agents">Consumer Agents</li><li class="t-general">Commerce</li></ul>
+      <p>TikTok announced a conversational Shopping Assistant that can answer product questions, use a shopper&#x27;s stated preferences and guide discovery through purchase. Its new in-app checkout lets users buy directly from a brand in the For You feed, bringing agent-like shopping guidance closer to the transaction itself.</p>
+      <p>The move intensifies competition over who owns product discovery and purchase intent. TikTok says it is partnering with commerce and payments providers including Shopify, Salesforce, Shoplazza and Stripe, extending shopping tools beyond its existing TikTok Shop marketplace.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://techcrunch.com/2026/10/05/tiktok-rolls-out-an-ai-shopping-assistant-and-one-click-checkout/" rel="noopener">TechCrunch — “TikTok rolls out an AI shopping assistant and one-click checkout”</a>.</p>
+    </article>
+    <article class="digest-story t-policy" id="story-5">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>05<span class="story-topic">Policy</span></p>
+      <h3>OpenAI Plans to Watermark ChatGPT Text in the EU</h3>
+      <ul class="digest-tags"><li class="t-policy">Policy</li><li class="t-general">Transparency</li></ul>
+      <p>OpenAI will begin watermarking ChatGPT-generated text in the European Union, according to TechCrunch. The announcement puts provenance and disclosure mechanisms in focus as AI-generated material becomes harder to distinguish from human writing and regulatory expectations for transparency grow.</p>
+      <p>Watermarking can support detection, but it is not a complete provenance solution: copied, transformed or paraphrased text may not retain a reliable signal. Practical impact will depend on implementation details, robustness and how platforms and institutions interpret the mark.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/" rel="noopener">TechCrunch — “OpenAI will start watermarking ChatGPT&#x27;s text in the EU”</a>.</p>
+    </article>
+    <article class="digest-story t-agents" id="story-6">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>06<span class="story-topic">Agents</span></p>
+      <h3>Petlibro Brings AI Recognition and Individual Meal Tracking to Smart Feeders</h3>
+      <ul class="digest-tags"><li class="t-agents">Applications</li><li class="t-infra">Computer Vision</li></ul>
+      <p>Petlibro&#x27;s Granary 2 Vision feeder uses an AI camera to recognize up to 10 cats and associate meals with individual pet profiles. Its higher-end model is positioned to tailor portions for pets with different dietary needs, illustrating how computer vision is moving into routine, narrowly defined consumer tasks.</p>
+      <p>The feature turns feeding history into a lightweight health and behavior signal for multi-pet households. The product lineup ranges from $129.99 to $249.99, with the Vision model reviewed at $189.99.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://techcrunch.com/2026/10/06/petlibros-new-ai-powered-feeder-is-a-game-changer-for-multi-cat-homes/" rel="noopener">TechCrunch — “Petlibro&#x27;s new AI-powered feeder is a game changer for multi-cat homes”</a>.</p>
+    </article>
+  </section>
+  <section class="digest-section digest-extra">
+    <h2>Today&#x27;s Key Numbers</h2>
+      <ul>
+        <li>150 — Initial Jeppesen ForeFlight Airflow agents activated</li>
+        <li>501B / 23B — Beam total parameters / active parameters per token</li>
+        <li>19B — Parameters in Reka&#x27;s Rho-1 multimodal model</li>
+        <li>10 — Cats Petlibro&#x27;s AI feeder can reportedly recognize</li>
+        <li>$129.99–$249.99 — Petlibro Granary 2 lineup price range</li>
+        <li>4 — Shopping ecosystem partners named by TikTok</li>
+      </ul>
+  </section>
+  <section class="digest-section digest-extra">
+    <h2>Trends to Watch</h2>
+      <p>↑ Agents enter safety-critical operations Aviation deployments foreground certified data, audit trails and human oversight.</p>
+      <p>↑ Open-weight efficiency race Sparse models aim to lower the compute burden of advanced coding and agent work.</p>
+      <p>→ Multimodal systems converge Labs are testing unified representations for perception, generation and action.</p>
+      <p>↑ AI reshapes commerce and provenance Shopping assistants pursue checkout while watermarking seeks to label generated text.</p>
+  </section>
+  <footer class="digest-foot">
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-10-05">← October 5, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-10-07">October 7, 2026 →</a></nav>
+    <p><a href="/labs">How this feed is made</a> · <a href="/perspectives">Read my own perspectives</a></p>
+  </footer>
 </div>
-<div class="trends">
-  <h3>🔭 Trends to Watch</h3>
-  <div class="trend-list">
-    <div class="trend-item"><span class="arrow">↑</span> <strong>Agents enter safety-critical operations</strong><br><span class="sub">Aviation deployments foreground certified data, audit trails and human oversight.</span></div>
-    <div class="trend-item"><span class="arrow">↑</span> <strong>Open-weight efficiency race</strong><br><span class="sub">Sparse models aim to lower the compute burden of advanced coding and agent work.</span></div>
-    <div class="trend-item"><span class="arrow">→</span> <strong>Multimodal systems converge</strong><br><span class="sub">Labs are testing unified representations for perception, generation and action.</span></div>
-    <div class="trend-item"><span class="arrow">↑</span> <strong>AI reshapes commerce and provenance</strong><br><span class="sub">Shopping assistants pursue checkout while watermarking seeks to label generated text.</span></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO (US), Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
   </div>
-</div>
-<footer>
-  <p>Daily AI Digest — Curated by <a href="https://pradykar.com">pradykar.com</a> | October 6, 2026</p>
-  <p style="margin-top:.3rem;">Generated automatically at 5 AM PT. Claims linked to publisher source above; retrieved Oct 6, 2026.</p>
-  <p style="margin-top:.6rem;font-size:.75rem;"><a href="https://pradykar.com/daily-digest/">Browse past digests</a> · <a href="https://pradykar.com/labs">Labs</a></p>
 </footer>
-</div>
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>

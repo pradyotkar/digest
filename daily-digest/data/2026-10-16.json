@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-16",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🛡️ AI safety faces regulatory scrutiny",
+    "🧠 Open models reach new hardware",
+    "🤖 Agents expand into voice and robotics"
+  ],
+  "stories": [
+    {
+      "headline": "FTC Seeks AI Safety Records From OpenAI and Anthropic",
+      "deck": "",
+      "summary_line": "The Federal Trade Commission sent civil investigative demands to OpenAI and Anthropic seeking records about safety incidents, safeguards, marketing and privacy practices, according to Axios.",
+      "tags": [
+        "TOP STORY",
+        "Policy",
+        "Safety"
+      ],
+      "topic": "policy",
+      "body": [
+        "The Federal Trade Commission sent civil investigative demands to OpenAI and Anthropic seeking records about safety incidents, safeguards, marketing and privacy practices, according to Axios. The requests are an investigative step—not a finding of wrongdoing—and signal that regulators are examining whether incidents and company claims could implicate consumer-protection law. The probe adds U.S. oversight to a broader debate about how frontier labs document and respond to agent-related risks."
+      ],
+      "sources": [
+        {
+          "name": "Axios — “Scoop: FTC subpoenas OpenAI, Anthropic over consumer harms”",
+          "url": "https://www.axios.com/2026/10/15/ftc-openai-anthropic-ai-safety-investigation",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Meta Releases an Open-Weight Model Designed to Run on Macs",
+      "deck": "",
+      "summary_line": "Meta’s Muse Spark Open release is described as an 816-billion-parameter mixture-of-experts model with 42 billion parameters activated per token, targeting paired M5 Ultra Mac Studios.",
+      "tags": [
+        "MODEL RELEASE",
+        "Models",
+        "Open weights"
+      ],
+      "topic": "models",
+      "body": [
+        "Meta’s Muse Spark Open release is described as an 816-billion-parameter mixture-of-experts model with 42 billion parameters activated per token, targeting paired M5 Ultra Mac Studios. The release reflects a push to make capable models accessible outside centralized APIs, though its high hardware requirement still limits local deployment to well-resourced users. The model card and actual throughput, memory needs and license terms are worth checking before planning an implementation."
+      ],
+      "sources": [
+        {
+          "name": "Meta AI — “Muse Spark Open”",
+          "url": "https://research.meta.ai/blog/muse-spark-open",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "TechCrunch Reports Meta’s Open-Weight Model for Mac Hardware",
+      "deck": "",
+      "summary_line": "TechCrunch’s coverage describes Meta’s new open-weight model as designed to run on Macs, a notable shift from cloud-only access but not a promise of lightweight local inference.",
+      "tags": [
+        "Models",
+        "Industry"
+      ],
+      "topic": "models",
+      "body": [
+        "TechCrunch’s coverage describes Meta’s new open-weight model as designed to run on Macs, a notable shift from cloud-only access but not a promise of lightweight local inference. The announcement makes the practical boundary—what hardware, memory and speed are required—central to the meaning of “open.” Developers should distinguish availability of weights from affordability and usability on typical desktop systems."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “Meta launches an open-weight model that runs on Macs”",
+          "url": "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Amazon Pitches AI Wearables for Ambient, App-Less Computing",
+      "deck": "",
+      "summary_line": "Amazon devices executive Panos Panay described a future in which AI anticipates requests in the background, alongside a new “Bee” wearable lineup that includes a wrist- or pendant-worn device and a phone accessory.",
+      "tags": [
+        "Applications",
+        "Agents",
+        "Devices"
+      ],
+      "topic": "agents",
+      "body": [
+        "Amazon devices executive Panos Panay described a future in which AI anticipates requests in the background, alongside a new “Bee” wearable lineup that includes a wrist- or pendant-worn device and a phone accessory. This vision moves the assistant from explicit app interactions toward continuous context gathering. Convenience will depend on user control, privacy defaults, battery life and whether the devices reliably act only within their intended permissions."
+      ],
+      "sources": [
+        {
+          "name": "India Today — “End of Apps? Amazon’s Panos Panay says future AI gadgets will do everything for you”",
+          "url": "https://indiatoday.in/technology/news/story/end-of-apps-amazons-panos-panay-says-future-ai-gadgets-will-do-everything-for-you-3018697-2026-10-16",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "xAI Brings Its Voice Agent Model to Production-Facing Calls",
+      "deck": "",
+      "summary_line": "xAI’s Grok Voice 3.0 is reported as a speech-to-speech model available through a Voice Agent API, with the company citing deployment for Starlink support calls.",
+      "tags": [
+        "Models",
+        "Voice agents",
+        "Applications"
+      ],
+      "topic": "models",
+      "body": [
+        "xAI’s Grok Voice 3.0 is reported as a speech-to-speech model available through a Voice Agent API, with the company citing deployment for Starlink support calls. The significance is less a new chatbot interface than a model being put into a live service channel. Independent evidence on call quality, escalation behavior, latency and the handling of ambiguous or high-impact requests will matter more than launch claims."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest · October 16, 2026: EU AI Act Reaches OpenAI and Anthropic, Maia 300 Targets Gigawatts, Robots Get an API”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-16-2026-eu-ai-act-reaches-openai-and-anthropic-maia-300-targets-p32",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Physical Intelligence Opens a Hosted API for Robot Foundation Models",
+      "deck": "",
+      "summary_line": "Physical Intelligence announced a beta API that lets developers upload robot data, fine-tune models on managed compute and run inference through a hosted gateway.",
+      "tags": [
+        "Robotics",
+        "Models",
+        "Developer tools"
+      ],
+      "topic": "infra",
+      "body": [
+        "Physical Intelligence announced a beta API that lets developers upload robot data, fine-tune models on managed compute and run inference through a hosted gateway. That packaging could lower the barrier to experimenting with foundation models on real robots, while creating dependencies on a hosted service and model updates. Access is waitlist-based, and performance on each robot and task remains the key practical test."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest · October 16, 2026: EU AI Act Reaches OpenAI and Anthropic, Maia 300 Targets Gigawatts, Robots Get an API”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-16-2026-eu-ai-act-reaches-openai-and-anthropic-maia-300-targets-p32",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today’s Key Numbers",
+      "body": [
+        "• 2 — AI labs named in FTC investigative demands",
+        "• 816B / 42B — Muse Spark Open total / active parameters, as reported",
+        "• 3 — AI agent frontiers: personal devices, voice and robotics",
+        "• 6 — Stories in today’s digest"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Safety claims are becoming a regulatory evidence question Investigators are requesting incident, safeguard and marketing records rather than relying solely on public commitments.",
+        "↑ “Open” increasingly includes hardware and deployment constraints Open weights matter, but compute needs and license conditions determine who can actually use them.",
+        "↑ Agents are moving into persistent, embodied and real-time settings Wearables, support calls and robot APIs raise new questions about consent, escalation and reliability.",
+        "→ Real-world evaluations should follow launch announcements Operational performance, permission boundaries and safety behavior are the measures to watch."
+      ],
+      "sources": []
+    }
+  ]
+}

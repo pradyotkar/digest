@@ -1,0 +1,266 @@
+{
+  "date": "2026-11-06",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🛡️ OpenAI ships GPT-6 Cyber after a $1.2M bug hunt",
+    "🗳️ Voters reject data centers almost everywhere",
+    "💳 Claude now reads your bank account"
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI launches GPT-6 Cyber, the model behind a $1.2 million autonomous Linux bug hunt",
+      "deck": "",
+      "summary_line": "On November 5 OpenAI announced GPT-6 Cyber, a model aimed at security research and offered first to select \"Daybreak Red\" enterprise customers, including teams at Mozilla, Palo Alto Networks and Cisco.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Security"
+      ],
+      "topic": "models",
+      "body": [
+        "On November 5 OpenAI announced GPT-6 Cyber, a model aimed at security research and offered first to select \"Daybreak Red\" enterprise customers, including teams at Mozilla, Palo Alto Networks and Cisco. Fortune reports the launch lands amid growing alarm about AI-driven cyber attacks, with OpenAI pairing the capability release with stronger alignment claims.",
+        "The model powered a headline result disclosed the same week: an autonomous pipeline that scanned roughly 2 million lines of Linux kernel code and found, validated and patched 948 local privilege-escalation bugs in a single run—at $1,213,430 in API credits, or about $1,279 per unique flaw. The economics matter as much as the count: large-scale security research is becoming a billable, automatable commodity, and defenders and attackers will race to use it first."
+      ],
+      "sources": [
+        {
+          "name": "GPT-6 Cyber",
+          "url": "https://x.com/OpenAI/status/2118390190246879554",
+          "date": ""
+        },
+        {
+          "name": "growing alarm about AI-driven cyber attacks",
+          "url": "https://fortune.com/2026-11-05/openai-debuts-new-cybersecurity-focused-ai-model-amid-growing-alarm-about-ai-driven-cyber-attacks",
+          "date": ""
+        },
+        {
+          "name": "found, validated and patched 948 local privilege-escalation bugs",
+          "url": "https://aiweekly.co/alerts/openai-mints-948-linux-root-exploits-in-12m-pipeline-run",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Election rebuke: data-center restrictions passed in nearly every ballot measure as AI stocks sold off",
+      "deck": "",
+      "summary_line": "Midterm results delivered the sharpest political verdict yet on the AI buildout.",
+      "tags": [
+        "AI Policy",
+        "Infrastructure"
+      ],
+      "topic": "policy",
+      "body": [
+        "Midterm results delivered the sharpest political verdict yet on the AI buildout. CNBC counted 41 data-center ballot measures across 10 states; the Associated Press reports restrictions were approved in 44 of 45 completed local referendums, with Ohio alone passing bans or curbs in at least 14 municipalities. Fortune calls the state the prototype for how American voters respond to mass AI infrastructure expansion.",
+        "The backlash is now structural: Bloomberg estimates some 40% of planned U.S. data-center capacity sits in states that just elected governors who campaigned to pause or stop construction, and fears of an AI crackdown contributed to a roughly $2 trillion rout in tech stocks (NPR). OpenAI responded with a community-transparency framework—pledging to drop NDAs in data-center deals with public officials and pay for local power costs (CNBC)."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026-11-04/data-center-ballot-measures-2026-midterm.html",
+          "date": ""
+        },
+        {
+          "name": "the Associated Press",
+          "url": "https://abcnews.com/Business/wireStory/data-centers-beating-midterm-elections-reckoning-ahead-tech-137902292",
+          "date": ""
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026-11-04/ohio-data-center-ballot-measures-midterm-elections/",
+          "date": ""
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-06/new-governors-set-to-challenge-big-swath-of-data-center-capacity",
+          "date": ""
+        },
+        {
+          "name": "2 trillion rout in tech stocks",
+          "url": "https://www.houstonpublicmedia.org/npr/2026-11-06/nx-s1-6031987/fears-of-an-ai-crackdown-after-midterms-spark-2-trillion-rout-in-tech-stocks/",
+          "date": ""
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026-11-05/openai-to-pay-for-data-center-power-after-election-shows-ai-concern.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic rolls out Claude Personal Finance, linking real bank accounts via Plaid",
+      "deck": "",
+      "summary_line": "Reuters reports Anthropic began rolling out a personal-finance beta for paid Claude subscribers on November 5: users connect bank and card accounts through Plaid (12,000+ institutions) and can ask Claude about balances, spending and bills in plain language.",
+      "tags": [
+        "AI Agents",
+        "Product"
+      ],
+      "topic": "agents",
+      "body": [
+        "Reuters reports Anthropic began rolling out a personal-finance beta for paid Claude subscribers on November 5: users connect bank and card accounts through Plaid (12,000+ institutions) and can ask Claude about balances, spending and bills in plain language. Access is read-only, and Anthropic pledges no ads or sponsored recommendations in the feature.",
+        "Timing is the story: the launch arrives ahead of Anthropic's expected IPO and weeks after the company disclosed that Claude wrote more than 90% of its own September code contributions. An assistant that both sees your finances and shapes your code is a new bar for what \"personal AI\" is allowed to touch—and a template for the permissions, privacy and fiduciary questions regulators will inherit."
+      ],
+      "sources": [
+        {
+          "name": "personal-finance beta for paid Claude subscribers",
+          "url": "https://www.reuters.com/business/anthropic-rolls-out-personal-finance-feature-claude-2026-11-05/",
+          "date": ""
+        },
+        {
+          "name": "Plaid",
+          "url": "https://plaid.com/blog/plaid-anthropic-financial-insights-in-claude/",
+          "date": ""
+        },
+        {
+          "name": "no ads or sponsored recommendations",
+          "url": "https://www.advisorhub.com/anthropic-plaid-collaborate-on-ai-consumer-finance-guidance/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Gemini 4 Carbon takes #1 on the intelligence leaderboard—and ships to cyber defenders first",
+      "deck": "",
+      "summary_line": "Google's Gemini 4 Carbon, the follow-on to Gemini 4 Argon, is the new #1 on Artificial Analysis's Intelligence Index v5 at 59—one point ahead of Claude Opus 5.5—while ranking second to Opus on the Coding Agent Index.",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Google's Gemini 4 Carbon, the follow-on to Gemini 4 Argon, is the new #1 on Artificial Analysis's Intelligence Index v5 at 59—one point ahead of Claude Opus 5.5—while ranking second to Opus on the Coding Agent Index. At standard $4/$20 pricing per million tokens, Artificial Analysis measures its cost per index task at $7.76, about 23% below Claude Opus 5.5 (max), with a 1M-token context window and a 50% launch discount of no confirmed end date.",
+        "Google is staging the release—selected users first, with cybersecurity defenders getting early access through DeepMind's Fairwind program—and it also shipped Gemini Omni 1.2 Flash on November 5, extending AI video generation to 15-second clips with iterative prompt-based editing. Phased, safety-sequenced rollouts are becoming the frontier-model default."
+      ],
+      "sources": [
+        {
+          "name": "Gemini 4 Carbon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+          "date": ""
+        },
+        {
+          "name": "the new #1 on Artificial Analysis's Intelligence Index v5",
+          "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
+          "date": ""
+        },
+        {
+          "name": "Gemini Omni 1.2 Flash",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+          "date": ""
+        },
+        {
+          "name": "AI Briefing — daily edition",
+          "url": "https://aibriefing.dev/story/3e93342c42d6",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI ships ChatGPT Images 2.6 with native GIFs—and two new API models",
+      "deck": "",
+      "summary_line": "On November 4 OpenAI rolled out ChatGPT Images 2.6 across web, desktop and mobile for ChatGPT and Codex users: native animated-GIF generation from prompts or photos, persistent reference images that anchor people, pets and characters across edits, and SVG export.",
+      "tags": [
+        "Product",
+        "API"
+      ],
+      "topic": "agents",
+      "body": [
+        "On November 4 OpenAI rolled out ChatGPT Images 2.6 across web, desktop and mobile for ChatGPT and Codex users: native animated-GIF generation from prompts or photos, persistent reference images that anchor people, pets and characters across edits, and SVG export. Two API models ship alongside—gpt-image-2.6-flare (about 6 seconds per image, tuned for speed) and gpt-image-2.6-sunburst (quality-first, better detail preservation across edits).",
+        "The volume behind the refresh is enormous: reported weekly image generation has passed 4 billion. With performance claims still lacking third-party benchmarks, the competitive tell is the two-tier pricing structure—OpenAI is now selling speed and fidelity as separate SKUs."
+      ],
+      "sources": [
+        {
+          "name": "ChatGPT Images 2.6",
+          "url": "https://aiweekly.co/alerts/openai-ships-chatgpt-images-26-with-gifs-and-faster-api-models",
+          "date": ""
+        },
+        {
+          "name": "gpt-image-2.6-flare",
+          "url": "https://e-acc.ai/daily/2026-11-05",
+          "date": ""
+        },
+        {
+          "name": "AI Briefing",
+          "url": "https://aibriefing.dev/story/3e93342c42d6",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Cognition cuts coding-agent prices to a fifth with SWE-2 Flash",
+      "deck": "",
+      "summary_line": "Cognition, maker of Devin, released SWE-2 Flash on November 4: a 276B-parameter (12B active) mixture-of-experts coding model post-trained from Thinking Machines Lab's Inkling-Small, running at three times the speed and one-fifth the price of its SWE-2 flagship.",
+      "tags": [
+        "Pricing",
+        "AI Agents"
+      ],
+      "topic": "pricing",
+      "body": [
+        "Cognition, maker of Devin, released SWE-2 Flash on November 4: a 276B-parameter (12B active) mixture-of-experts coding model post-trained from Thinking Machines Lab's Inkling-Small, running at three times the speed and one-fifth the price of its SWE-2 flagship. On benchmarks it edges SWE-2 on FrontierCode 2.0 (24.0 vs 23.8) but trails on Terminal-Bench 4.0 (20.0 vs 27.3)—a reminder that cheap-and-fast agents still trade capability for throughput.",
+        "Meanwhile Thinking Machines itself shipped Inkling 2 Small (developer access via Tinker, weights promised after safety testing), and Baidu released its 280B-parameter ERNIE 5.5 Flash Base as open source. The agent supply chain is maturing fast: frontier labs build bases, agent companies post-train them, and price competition arrives a release later."
+      ],
+      "sources": [
+        {
+          "name": "SWE-2 Flash",
+          "url": "https://aiweekly.co/ai-news-today/",
+          "date": ""
+        },
+        {
+          "name": "Inkling 2 Small",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-6-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Talent war for the agent era: OpenAI poaches Claude Code's product lead days after she left Anthropic",
+      "deck": "",
+      "summary_line": "Cat Wu, Anthropic's head of product for Claude Code and Cowork, joined OpenAI to lead product management for Core Products—less than a week after her October 30 departure, Business Insider's report via AI Weekly says.",
+      "tags": [
+        "AI Agents",
+        "Industry"
+      ],
+      "topic": "agents",
+      "body": [
+        "Cat Wu, Anthropic's head of product for Claude Code and Cowork, joined OpenAI to lead product management for Core Products—less than a week after her October 30 departure, Business Insider's report via AI Weekly says. She will report to Thibault Sottiaux, who runs Codex, and says her priority is reliable agents. Her exit follows other Claude Code team departures.",
+        "The move underscores how thin the bench is for people who have actually shipped high-revenue agentic products—and how the fight has shifted from model weights to who can make agents dependable enough for enterprises to run their budgets, code and now bank accounts through them."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-hires-anthropics-claude-code-product-lead-cat-wu",
+          "date": ""
+        },
+        {
+          "name": "reliable agents",
+          "url": "https://fortune.com/2026-11-05/openais-dots-are-coming-up-against-the-price-of-privacy-and-the-price-of-compute",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $1.2M — API credits burned to find and patch 948 Linux kernel flaws (~$1,279 each)",
+        "• 59 — Gemini 4 Carbon's #1 score on Intelligence Index v5, one point over Claude Opus 5.5",
+        "• 44 / 45 — Local ballot measures approving data-center restrictions, per AP/Redbud tally",
+        "• 1/5 — SWE-2 Flash's price relative to Cognition's SWE-2 flagship, at 3x the speed",
+        "• $2T — Reported tech-stock rout on AI-regulation fears after the midterms",
+        "• 4B — Weekly image generations passing as ChatGPT Images 2.6 ships"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Security is the new frontier battleground GPT-6 Cyber, Gemini 4 Carbon's defenders-first rollout, and a Xen CVE credited to Claude all landed in one week.",
+        "↑ AI infrastructure is now an electoral issue Ballot bans and new governors could reshape where—and how fast—the next gigawatts get built.",
+        "↑ Agents are being handed real stakes Bank accounts in Claude and swarms shipping Devin's code raise the price of every reliability failure.",
+        "→ Autonomy has a sticker price From $1,279 per patched bug to 1/5-price coding models, labs are pricing agentic work as metered labor."
+      ],
+      "sources": []
+    }
+  ]
+}

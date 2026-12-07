@@ -1,0 +1,359 @@
+{
+  "date": "2026-11-12",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 Anthropic's roadshow by the numbers: $70–$78/share, $33.2B nine-month revenue, pricing as early as Friday",
+    "⚡ Google makes decision models a category — Gemini Decision 1 at $0.10/M in, $0 out",
+    "🔐 DeepMind formally verifies Signal's code — 6M lines of Lean, 1% human review"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic's IPO math goes public",
+      "deck": "$70–$78 a share, up to $64.35 billion raised — and a nine-month revenue print of $33.2 billion",
+      "summary_line": "The roadshow is now a ticking calendar with real numbers attached.",
+      "tags": [
+        "TOP STORY",
+        "Funding",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "The roadshow is now a ticking calendar with real numbers attached. Neowin reports Anthropic is looking to raise as much as $64.35 billion by selling 825 million shares in a $70–$78 price range — a roughly $1.4 trillion valuation, per Mashable — alongside the $26 billion in separate private commitments from major technology companies. The updated SEC filing, the company's own roadshow launch post and the press coverage converge on the stunning growth line: $33.2 billion in revenue over the first nine months of 2026, versus $2.5 billion in the same period last year. Unusual Whales, citing CNBC, notes the structure: Class A shares on Nasdaq under the ticker ANT, with 22 underwriters led by Goldman Sachs and Morgan Stanley.",
+        "The timing is now mechanical. Yahoo Finance's explainer walks the chain: because Anthropic made its filing public October 26, November 10 was the earliest legal roadshow start — and with the SEC closed for Veterans Day and a two-business-day effectiveness notice required, Friday, November 13 is the earliest the price can be set, a day bankers avoid because the stock would sit dark over the weekend — pointing to a November 19–20 debut either side of Thanksgiving. For the sector, the filing is a disclosure event for everyone: private-lab comps that were rumor-based are now measured against audited numbers, one week after OpenAI's quarter crossed 10 billion in reported revenue."
+      ],
+      "sources": [
+        {
+          "name": "Neowin reports",
+          "url": "https://www.neowin.net/news/anthropic-kicks-off-ipo-roadshow-targeting-a-massive-14-trillion-valuation/",
+          "date": ""
+        },
+        {
+          "name": "Mashable",
+          "url": "https://mashable.com/tech/anthropic-ipo-roadshow-valuation",
+          "date": ""
+        },
+        {
+          "name": "roadshow launch post",
+          "url": "https://www.anthropic.com/news/roadshow-launch",
+          "date": ""
+        },
+        {
+          "name": "Unusual Whales, citing CNBC",
+          "url": "https://unusualwhales.com/news/anthropic-ipo-roadshow-week-november-9-cnbc",
+          "date": ""
+        },
+        {
+          "name": "Yahoo Finance's explainer",
+          "url": "https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "D-Day: Google's Gemini Decisions API makes \"decision models\" a product category — 1,000 questions per call, $0.10/M input, zero output tokens",
+      "deck": "",
+      "summary_line": "DataCamp's breakdown and GPTOnline report that on Wednesday, November 11, Google shipped the Gemini Decisions API, powered by Gemini Decision 1 — a model that never writes prose.",
+      "tags": [
+        "Model Release",
+        "Pricing",
+        "AI Agents"
+      ],
+      "topic": "models",
+      "body": [
+        "DataCamp's breakdown and GPTOnline report that on Wednesday, November 11, Google shipped the Gemini Decisions API, powered by Gemini Decision 1 — a model that never writes prose. It scores up to 1,000 independent closed questions per request (yes/no, multiple-choice, rubric) in a single forward pass, returning calibrated probabilities and 0–1 confidence scores. Pricing is the provocation: $0.10 per million input tokens and $0 per million output, with input billed once per request regardless of question count and a no-cost tier in AI Studio. Latency runs 50–100 ms median model compute, 150–250 ms end-to-end up to 16K-token contexts, with a 256K context window and text/image/audio/video/PDF inputs. Google's named early users are Gemini Notebook (model routing) and Google Search (a safety layer for MCP tools); LiteLLM shipped day-0 support with a unified /v1/decisions endpoint covering \"Gemini Decision 1, Jev, Clef or any decision model.\" AI/TLDR confirms GA status; DataCamp notes integrations across LangChain, Vercel, Pydantic AI, Pipecat, LiveKit and OpenCode — but no Vertex AI listing as of today. The framing belongs to Latent Space, which called Wednesday \"D-Day (Decision Models Day)\": TypeSafe's Jev and OpenAI's own Decisions API already exist; Google just made the category a hyperscaler product.",
+        "Same-batch Google items, per TestingCatalog's Thursday brief: Antigravity is rolling browser use out to all users, and Google Labs announced Tabletop, a shared AI space for groups, waitlisted for US Ultra testers. Meanwhile Carbon's introductory pricing clock keeps running: $2/$10 per million steps to $4/$20 on December 1, per the API pricing trackers — two weeks and counting."
+      ],
+      "sources": [
+        {
+          "name": "DataCamp's breakdown",
+          "url": "https://www.datacamp.com/blog/gemini-decision-1",
+          "date": ""
+        },
+        {
+          "name": "GPTOnline",
+          "url": "https://gptonline.ai/google-launches-gemini-decisions-api-gemini-decision-1/",
+          "date": ""
+        },
+        {
+          "name": "LiteLLM",
+          "url": "https://docs.litellm.ai/blog/gemini-4-carbon",
+          "date": ""
+        },
+        {
+          "name": "AI/TLDR",
+          "url": "https://ai-tldr.dev/models/gemini-decision-1/",
+          "date": ""
+        },
+        {
+          "name": "Latent Space, which called Wednesday \"D-Day (Decision Models Day)\"",
+          "url": "https://latent.space/p/ainews-d-day-decision-models-day",
+          "date": ""
+        },
+        {
+          "name": "TestingCatalog's Thursday brief",
+          "url": "https://x.com/testingcatalog/status/2120809757107737072",
+          "date": ""
+        },
+        {
+          "name": "the API pricing trackers",
+          "url": "https://justinmckelvey.com/blog/gemini-api-pricing",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Proven, not promised",
+      "deck": "DeepMind's AlphaProof Code formally verifies Signal's protocol down to machine code — six million lines of Lean, 1% human review",
+      "summary_line": "Wired reports Google DeepMind researchers used an agentic AI framework called AlphaProof Code to mathematically prove key cryptographic guarantees of the Signal protocol — a landmark for both cryptography and AI.",
+      "tags": [
+        "Research",
+        "Security",
+        "Landmark"
+      ],
+      "topic": "research",
+      "body": [
+        "Wired reports Google DeepMind researchers used an agentic AI framework called AlphaProof Code to mathematically prove key cryptographic guarantees of the Signal protocol — a landmark for both cryptography and AI. The technical recap has the scale: agents generated over six million lines of Lean proof in four weeks and verified libsignal, Signal's reference implementation, at the machine-code level — forward secrecy, authentication, post-compromise security and handshake secrecy — with roughly 1% of the codebase flagged for a human look. No new vulnerabilities were found in the audited portions, but per the paper itself, when pointed at older Signal versions carrying known, long-fixed bugs, AlphaProof Code correctly identified them and refused to certify the protocol — the negative-control test that makes the positive result meaningful. DeepMind is releasing the specification and proof to seed further verification work.",
+        "Why it matters beyond the demo: formal verification is the missing compliance primitive. Australia's new regime (yesterday's story) contemplates independent evaluation of frontier models, and New York's RAISE Act — live below — mandates incident reporting and transparency. A framework that turns \"we believe this code is secure\" into a machine-checked proof, at 1% human cost, converts security claims from marketing into artifacts. The same 48 hours brought AlphaGenome 2, DeepMind's updated DNA model that, per GPTOnline's feed, predicts disease risk cell by cell by modeling how variants act in specific cell types — science and safety tooling arriving on the same news cycle."
+      ],
+      "sources": [
+        {
+          "name": "Wired reports",
+          "url": "https://www.wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol/",
+          "date": ""
+        },
+        {
+          "name": "AlphaProof Code to mathematically prove key cryptographic guarantees of the Signal protocol",
+          "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+          "date": ""
+        },
+        {
+          "name": "technical recap",
+          "url": "https://qodo.ai/blog/alphaproof-code-signal-formal-verification/",
+          "date": ""
+        },
+        {
+          "name": "the paper itself",
+          "url": "https://google-deepmind.github.io/code-verification/",
+          "date": ""
+        },
+        {
+          "name": "GPTOnline's feed",
+          "url": "https://gptonline.ai/google-launches-gemini-decisions-api-gemini-decision-1/",
+          "date": ""
+        },
+        {
+          "name": "mlq.ai (Nov 10, 2026)",
+          "url": "https://mlq.ai/news/google-deepminds-alphaproof-code-proves-key-security-properties-of-signals-code-at-the-machine-code-level/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "New York is now open for business on the RAISE Act",
+      "deck": "registration portal live, frontier labs enroll by January 1 — or face up to $3M per violation",
+      "summary_line": "TechCrunch reports New York opened its RAISE Act registration portal Tuesday: large frontier AI developers — companies above $500 million in annual revenue, which sweeps in OpenAI and Anthropic — must register by January 1, when the law's obligations bite.",
+      "tags": [
+        "AI Policy",
+        "Compliance"
+      ],
+      "topic": "policy",
+      "body": [
+        "TechCrunch reports New York opened its RAISE Act registration portal Tuesday: large frontier AI developers — companies above $500 million in annual revenue, which sweeps in OpenAI and Anthropic — must register by January 1, when the law's obligations bite. From that date, covered labs must publish safety frameworks on their websites, issue public model transparency reports, and report critical safety incidents within 72 hours, under penalties up to $1 million for a first violation and $3 million for subsequent ones. Enforcement sits with the newly formed Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT) at the Department of Financial Services, and cisonews.ai's tracker notes the Act's definitional boundary: enterprises that merely build on other companies' models are outside the frontier-developer scope — though they'll be reading their vendors' published frameworks in vendor-risk reviews.",
+        "The enforcement machinery got a lab, too. The Tribune reports Hochul simultaneously launched the Center for AI Responsibility and Research at Binghamton University — about 80 researchers, seeded with roughly $55 million announced in January, with Cornell Tech's Greg Morrisett and Columbia's Jeanette Wing as interim directors and compute from the state's Empire AI program. \"We're building a national model for smart, sensible AI regulation,\" Hochul said, per Silicon Report. The multi-state mosaic is thickening: Govly's compliance signal flags Illinois' SB 315 landing at the start of 2027 with comparable disclosure rules and mandatory independent audits, while California's SB 53 has required incident reporting within 15 days since January — New York's 72-hour clock is now the tightest in the country."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch reports",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+          "date": ""
+        },
+        {
+          "name": "cisonews.ai's tracker",
+          "url": "https://cisonews.ai/regulation/ny-raise-act-registration-portal-opens",
+          "date": ""
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://unitedstatestribune.com/us/states/new-york-launches-artificial-intelligence-research-institute-and-registration-po/",
+          "date": ""
+        },
+        {
+          "name": "Silicon Report",
+          "url": "https://www.siliconreport.com/new-york-opens-ai-safety-portal-for-frontier-developers",
+          "date": ""
+        },
+        {
+          "name": "Govly's compliance signal",
+          "url": "https://app.govly.com/public/signals/246019",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "ByteDance's Muse-like agent lands in weeks — and Zhang Yiming's honest clock says the frontier is a 2029 problem",
+      "deck": "",
+      "summary_line": "Bloomberg reports ByteDance plans to release a Muse-like AI assistant in the coming weeks, leaning on its AI-video lead to close the gap with top US labs.",
+      "tags": [
+        "AI Agents",
+        "Industry"
+      ],
+      "topic": "agents",
+      "body": [
+        "Bloomberg reports ByteDance plans to release a Muse-like AI assistant in the coming weeks, leaning on its AI-video lead to close the gap with top US labs. At a private all-hands with its AI team, co-founder Zhang Yiming told staff ByteDance can compete with Anthropic and OpenAI at the cutting edge — but not until at least 2029 or 2030. The candor is the story: Zhang identified data as his central worry, saying the Seed models' pre-training sets are orders of magnitude smaller than frontier rivals', and repeated that ByteDance should not lean on distillation — the practice US officials and Anthropic's Dario Amodei have faulted Chinese labs for, per The Next Web. TrendForce adds the scale: a plan to invest as much as $70 billion across AI, with Seedance aimed at becoming China's leading AI-video platform; Quartz notes an earlier Caixin report of an internal \"Spell\" project to fold personal-agent capabilities into Doubao.",
+        "The template it copies is Meta's bet that a proactive agent is the next distribution surface. Engadget recounts: Muse, launched in September, is a voice-based agent with an animated avatar that has drawn more than 10 million users, sits on Meta's smart glasses, and gets a dedicated tamagotchi-style Charm device — with Zuckerberg predicting it could earn more revenue per user than the existing app family. Whether ByteDance pairs its agent with hardware is unclear. What's clear is the shape of the 2026 agent war: the US ships agents into glasses and chat directories, China ships agents into recommendation empires — and both now benchmark themselves against Muse."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg reports",
+          "url": "https://bloomberg.com/news/articles/2026-11-11/bytedance-prepares-muse-like-agent-in-push-to-close-ai-gap",
+          "date": ""
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/bytedance-muse-like-ai-agent-zhang-yiming",
+          "date": ""
+        },
+        {
+          "name": "TrendForce",
+          "url": "https://trendforce.com/news/2026-11-12/news-bytedance-reportedly-to-launch-meta-muse-like-ai-assistant-within-weeks-eyes-up-to-us70b-in-broader-ai-push",
+          "date": ""
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/bytedance-ai-agent-meta-muse-zhang-yiming-111126",
+          "date": ""
+        },
+        {
+          "name": "Engadget",
+          "url": "https://engadget.com/2314064/bytedance-is-reportedly-working-on-its-own-ai-agent?mrfcid=202611116af17d8123b95874aba14396",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Cyber-at-the-frontier",
+      "deck": "OpenAI's Daybreak announcements land at 10 AM PT today — into a week where AI is both the attack surface and the defense budget",
+      "summary_line": "OpenAI's homepage is running the banner today: \"Our latest Daybreak announcements,\" livestreamed at 10 a.m.",
+      "tags": [
+        "Security",
+        "Today"
+      ],
+      "topic": "security",
+      "body": [
+        "OpenAI's homepage is running the banner today: \"Our latest Daybreak announcements,\" livestreamed at 10 a.m. PT, November 12, under the URL \"Cyber at the Frontier\" — the company's cybersecurity program, following October's misalignment-detection and coordinated-vulnerability-disclosure posts. The timing puts OpenAI's defense pitch squarely inside an escalation week: AI Understanding's policy tracker logs that South Korea launched a task force today to counter AI-powered cyberattacks, while the UK Court of Appeal sat today on Getty Images' copyright appeal against Stability AI and Australia released draft voluntary workplace-AI guidelines on the heels of its mandatory safety law.",
+        "The threat model that forced this news cycle is fresh in memory: as covered yesterday, The Hacker News documented Fireworks AI's second breach, driven by LLMJacking — reselling stolen frontier-model inference — and on Wednesday the DOJ formalized the enforcement side, standing up a Super Intelligence Task Force (SITF) to coordinate AI-fraud enforcement and policy, atop its January AI Litigation Task Force charged with challenging state AI laws. Attack economy, federal enforcement, and a lab's own cyber product line collided in 72 hours — expect today's Daybreak reveal to be graded against exactly that stack."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI's homepage is running the banner today",
+          "url": "https://openai.com/",
+          "date": ""
+        },
+        {
+          "name": "\"Cyber at the Frontier\"",
+          "url": "https://openai.com/cyber-at-the-frontier/",
+          "date": ""
+        },
+        {
+          "name": "misalignment-detection",
+          "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+          "date": ""
+        },
+        {
+          "name": "coordinated-vulnerability-disclosure",
+          "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
+          "date": ""
+        },
+        {
+          "name": "AI Understanding's policy tracker",
+          "url": "https://aiunderstanding.org/news/topics/policy",
+          "date": ""
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html",
+          "date": ""
+        },
+        {
+          "name": "DOJ formalized the enforcement side",
+          "url": "https://www.hlc.com/en/publications/doj-targets-airelated-fraud-with-new-super-intelligence-task-force",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Release & funding roundup",
+      "deck": "ERNIE 5.5 Flash previews with open weights by Nov 25, Salesforce ships self-improving R&D agents, and the small-model price war keeps scoring",
+      "summary_line": "The board for the next two weeks, per Latent Space's Thursday news roundup: Baidu's ERNIE 5.5 Flash Preview is live, with the open-weight release targeted by November 25 at 280B total parameters / 14B active — MoE all the way down.",
+      "tags": [
+        "Model Release",
+        "AI Agents",
+        "Economics"
+      ],
+      "topic": "models",
+      "body": [
+        "The board for the next two weeks, per Latent Space's Thursday news roundup: Baidu's ERNIE 5.5 Flash Preview is live, with the open-weight release targeted by November 25 at 280B total parameters / 14B active — MoE all the way down. Unsloth shipped Qwen3.8-27B GGUFs with quantization methodology in its docs. TestingCatalog's model watch has Gemini 4 Hydrogen (Flash) expected today, GPT-6.2 Sol/Astra this week, and Grok 4.8 \"soft\" this week — treat the calendar as rumor, but the cadence is the fact.",
+        "On the enterprise-agent side, Salesforce announced SFR-AutoR&D Wednesday — self-improving R&D agents that train and improve its deployment-grade embedding models, the customer-facing platforms getting meta. GPTOnline's Wednesday feed logs IBM and Microsoft launching Imagine, an agent platform for regulated industries, Google Cloud's Gemini for Healthcare preview for hospitals and health plans, Oura buying AI doctor service Counsel Health for $625 million, Torus launching container-sized Foundry AI data centers on $500 million in new funding, Helsing's Clarity battlefield-AI platform, Applied Intuition in talks for $1.5B at $30B, and Rox raising a $100M Series B at $1.3B to take on Salesforce — while CoreWeave's Q3 jumped 168% to $3.66 billion with a $132.5 billion backlog. On price-performance, Artificial Analysis verified Meta's Muse Ember as the cheapest model scoring 36 on the Intelligence Index — $0.14 per task, matching Claude Haiku 5.5 (max) at roughly a third of the cost, at the same $0.10-class token price as Haiku 5.5 and GPT-6 Luna. The small-tier floor keeps falling while the frontier gets priced by roadshow."
+      ],
+      "sources": [
+        {
+          "name": "Latent Space's Thursday news roundup",
+          "url": "https://latent.space/p/ainews-d-day-decision-models-day",
+          "date": ""
+        },
+        {
+          "name": "Baidu's ERNIE 5.5 Flash Preview is live",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xted8w/ernie_55_flash_will_be_released_in_two_weeks/",
+          "date": ""
+        },
+        {
+          "name": "TestingCatalog's model watch",
+          "url": "https://x.com/testingcatalog/status/2120809757107737072",
+          "date": ""
+        },
+        {
+          "name": "Salesforce announced SFR-AutoR&D Wednesday",
+          "url": "https://www.salesforce.com/news/stories/agents-that-improve-ai-models",
+          "date": ""
+        },
+        {
+          "name": "GPTOnline's Wednesday feed",
+          "url": "https://gptonline.ai/new-york-raise-act-registration-portal-frontier-ai/",
+          "date": ""
+        },
+        {
+          "name": "Artificial Analysis verified Meta's Muse Ember",
+          "url": "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $70–$78 — Anthropic's IPO price range — 825M shares, up to $64.35B raised at a ~$1.4T valuation; earliest pricing Friday, Nov 13",
+        "• $33.2B — Anthropic's nine-month 2026 revenue in its SEC filing, versus $2.5B in the same period last year",
+        "• $0.10/$0 — Per 1M tokens for Gemini Decision 1 — input billed once per request, zero output tokens, 1,000 questions per call",
+        "• 6M — Lines of Lean proof AlphaProof Code generated in 4 weeks to verify Signal's libsignal at machine-code level — ~1% needed human review",
+        "• $70B — ByteDance's reported potential AI investment as it targets a Muse-like agent in weeks and the frontier by 2029–2030",
+        "• $1M→$3M — New York RAISE Act penalties per first/subsequent violation — 72-hour incident reporting, registration due January 1"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Decision models become the pricing battleground Google's Decision 1 ($0.10 in, $0 out), TypeSafe's Jev and OpenAI's Decisions API now form a named category: closed-set judgment billed per request, not per word. When agent loops spend most tokens on routing, grading and safety checks, a $0-output competitor reframes the unit economics — watch for Vertex support and an Anthropic answer.",
+        "→ Public markets now grade the frontier Anthropic's nine-month $33.2B print turns every private-lab valuation rumor into a comps exercise the week after OpenAI's reported $10B quarter. Friday's pricing decision — and whether $70–$78 clears at ~$1.4T or gets revised — is now the sector's referee.",
+        "↑ Proof is replacing promise in security AlphaProof Code verified Signal's machine code with 1% human review the same week NY mandated transparency reports and 72-hour incident disclosure and the DOJ formed an AI enforcement task force. Machine-checked proofs are the natural compliance artifact for mandatory-reporting regimes — expect vendors to lead with them.",
+        "↑ China is competing on honest clocks and open weights ByteDance's 2029–2030 frontier admission and anti-distillation stance, against Baidu's Nov 25 open-weight target for ERNIE 5.5 Flash, is a strategy of cadence over claims. If Muse-like agents and Qwen4 previews keep shipping into US distribution, the gap question shifts from models to surfaces."
+      ],
+      "sources": []
+    }
+  ]
+}

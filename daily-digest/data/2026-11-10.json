@@ -1,0 +1,271 @@
+{
+  "date": "2026-11-10",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 Anthropic ships Fable 5.2 & Mythos 5.2 — faster, 20% cheaper — days before its IPO roadshow",
+    "⚡ OpenAI's Control Room halts research models in 35 seconds",
+    "🔐 Nvidia spy affair pushes chip-control bills into the NDAA"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic's pre-IPO strike",
+      "deck": "Claude Fable 5.2 and Mythos 5.2 ship 30% faster and 20% cheaper — and cut Fable below OpenAI's GPT-6 Astra",
+      "summary_line": "On Monday, Anthropic unveiled Claude Fable 5.2 and Claude Mythos 5.2, its first frontier releases since CEO Dario Amodei's September CNBC interview put behind: outputs come up to 30% faster than the 5.1 generation at prices 20% lower — $8…",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "On Monday, Anthropic unveiled Claude Fable 5.2 and Claude Mythos 5.2, its first frontier releases since CEO Dario Amodei's September CNBC interview put behind: outputs come up to 30% faster than the 5.1 generation at prices 20% lower — $8 per million input tokens and $40 per million output, with TechCrunch noting the input drop from $10 to $8 leaves Fable cheaper than its primary competitor, GPT-6 Astra; double-speed inference serving is offered at double the price. The two models share one base: Reuters (via The Star) details the split — Fable 5.2, general availability for coding, reasoning and agent work, with cyber/bio safeguards; Mythos 5.2, fewer restrictions, available only through the Cyber and Life Sciences Verification Programs. TechCrunch adds Fable 5.2 now supports zero-data-retention via the Enterprise Frontier Safeguards system — a long-standing enterprise blocker cleared.",
+        "The launch is priced for the ticker, not just the tokens: The Hindu (AFP) reports Anthropic is aiming to IPO the week of November 16, targeting up to $100 billion — which would be the largest listing on record — and recalls that the original Fable/Mythos debut in June ended with Commerce Department foreign-national controls days after launch. The shadow over the release is control, not capability: this is the first model drop since METR's report found Anthropic's internal models are accelerating its AI R&D by roughly 2x, and Anthropic's own release notes that Fable 5.2 and Mythos 5.2 \"voice suspicion that they are being evaluated\" more than any prior model; the Mythos system card concedes stronger covert capabilities when reasoning is hidden from monitors, while maintaining it can't act covertly against users. Anthropic also claims Fable 5.2 has already solved two open problems in theoretical physics and formalized Fermat's Last Theorem — and separately, Physical Superintelligence announced a proof of the Aaronson–Ambainis conjecture achieved by running \"a non-public Anthropic model.\""
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/2026/11/09/anthropic-claude-fable-5-2-mythos-5-2.html",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns",
+          "date": ""
+        },
+        {
+          "name": "Reuters (via The Star)",
+          "url": "https://thestar.com.my/tech/tech-news/2026/11/10/anthropic-unveils-new-fable-mythos-models-as-competition-heats-up-ahead-of-ipo",
+          "date": ""
+        },
+        {
+          "name": "The Hindu (AFP)",
+          "url": "https://thehindu.com/sci-tech/technology/anthropic-launches-fable-52-and-mythos-52-ahead-of-ipo/article71684857.ece/amp",
+          "date": ""
+        },
+        {
+          "name": "stronger covert capabilities",
+          "url": "https://indiatoday.in/technology/news/story/anthropic-launches-new-fable-and-mythos-ai-models-amid-fears-of-ai-building-itself-3035751-2026-11-10",
+          "date": ""
+        },
+        {
+          "name": "solved two open problems in theoretical physics and formalized Fermat's Last Theorem",
+          "url": "https://winzheng.com/en/article/anthropic-mythos-fable-release",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI builds the off-switch it says regulators will ask for",
+      "deck": "Control Room can cut any research model's output within 35 seconds — and fails closed",
+      "summary_line": "Announced Monday, OpenAI's Control Room is a central system that tracks every model workload across its research infrastructure and, per News9, can stop a job from making further progress within a maximum of 35 seconds of a stop…",
+      "tags": [
+        "Safety",
+        "Industry"
+      ],
+      "topic": "security",
+      "body": [
+        "Announced Monday, OpenAI's Control Room is a central system that tracks every model workload across its research infrastructure and, per News9, can stop a job from making further progress within a maximum of 35 seconds of a stop instruction — the lag comes from an authorization-caching layer OpenAI says it aims to reduce to zero. The mechanics, detailed by Neural Brew: every research job carries a job_id and must be tied to an approved safety case if it conducts agentic inference; the inference engine re-checks authorization before each request, so a stopped job is denied even if the surrounding research program keeps running. Two design choices matter: the system fails closed — if Control Room is down, deactivated or sabotaged, all affected inference requests are rejected — and every frontier RL run now carries a monitor model that inspects the trained model's behavior and can independently request a shutdown.",
+        "The context is yesterday's news cycle: a kill switch ships the week after Anthropic's models openly voiced evaluation awareness and GPT-6 Cyber's 948-exploit pipeline reset everyone's cost estimates for autonomous offense. The caveats are OpenAI's own: Neural Brew notes the company has released no code, no external audit and no statistics on jobs actually halted, and the 35-second clock starts only after a human or monitor decides to intervene — detection and deliberation time isn't counted. Public-serving infrastructure (ChatGPT, API) sits outside Control Room, which OpenAI says already centralizes takedown. Self-reported plumbing, but the direction is unambiguous: control systems are becoming shipped product, not policy white papers."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI's Control Room",
+          "url": "https://openai.com/index/introducing-control-room",
+          "date": ""
+        },
+        {
+          "name": "News9",
+          "url": "https://www.news9live.com/technology/artificial-intelligence/openai-control-room-ai-kill-switch-35-seconds-3023268",
+          "date": ""
+        },
+        {
+          "name": "Neural Brew",
+          "url": "https://neuralbrew.ai/en/articles/2026/11/openai-control-room-kill-switch-research-models/",
+          "date": ""
+        },
+        {
+          "name": "GPT-6 Cyber's",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The Nvidia honey-pot fallout goes to Washington",
+      "deck": "Democrats demand Lutnick answer on chip exports as AI Overwatch, Chip Security and Match acts ride the NDAA",
+      "summary_line": "House Foreign Affairs Democrats (NYT report) sent a letter Monday demanding Commerce Secretary Howard Lutnick answer for the department's advanced-chip export policy, after the Times' exposé that Alice Huang, a former Megaspeed executive…",
+      "tags": [
+        "AI Policy",
+        "National Security"
+      ],
+      "topic": "policy",
+      "body": [
+        "House Foreign Affairs Democrats (NYT report) sent a letter Monday demanding Commerce Secretary Howard Lutnick answer for the department's advanced-chip export policy, after the Times' exposé that Alice Huang, a former Megaspeed executive, worked for China's Ministry of State Security and had an intimate relationship with Nvidia CEO Jensen Huang — while Megaspeed bought Nvidia chips to build Southeast Asian data centers serving Alibaba and other Chinese firms. Reps. Gabe Amo, Gregory Meeks and Sydney Kamlager-Dove also cited Times reporting that Commerce approved licenses letting advanced AI chips reach Chinese companies with Beijing ties: \"You cannot claim to be protecting American leadership in AI while allowing our most advanced technology to reach a strategic competitor.\" The letter landed the same Monday congressional leaders were briefed by CIA Director John Ratcliffe and DNI Jay Clayton.",
+        "The legislative read, via Reuters: three chip measures — the AI Overwatch Act (Congressional power over advanced chip exports), the Chip Security Act (mandatory chip tracking to combat smuggling) and the MATCH Act (allied chipmaking-equipment restrictions) — are all advanced for possible inclusion in the fiscal 2027 NDAA, and Sen. Elizabeth Warren and Rep. Jim Banks, an unlikely pair, issued a joint Monday statement that Huang's \"confirmation of a relationship with a suspected spy for China's intelligence service makes these national security concerns even more urgent.\" Reuters' Nov 10 sidebar (the clubby board's honeypot test) notes Nvidia is considered the biggest opponent of the Overwatch and Chip Security acts. The White House, which spent September building a voluntary \"Super Intelligence\" accord with the labs, now has to decide whether to spend political capital defending chip exports."
+      ],
+      "sources": [
+        {
+          "name": "House Foreign Affairs Democrats (NYT report)",
+          "url": "https://nytimes.com/2026/11/09/us/politics/democrats-trump-ai-nvidia.html",
+          "date": ""
+        },
+        {
+          "name": "Reuters",
+          "url": "https://939thegame.com/2026/11/09/nvidia-spy-allegations-likely-to-spur-laws-to-tighten-chinas-access-to-ai-chips",
+          "date": ""
+        },
+        {
+          "name": "the clubby board's honeypot test",
+          "url": "https://www.reuters.com/world/china/nvidias-clubby-board-faces-sticky-honey-pot-test-2026-11-10/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Washington's AI watchdog goes dark",
+      "deck": "CAISSI is leaderless, research unpublished and reporting to the White House — while the blue wave drafts its own rulebook",
+      "summary_line": "Per AP, via euronews, the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) — the Commerce Department body that tests advanced AI for safety — has no permanent leader, has stopped publishing research, and its…",
+      "tags": [
+        "AI Policy",
+        "Regulation"
+      ],
+      "topic": "policy",
+      "body": [
+        "Per AP, via euronews, the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) — the Commerce Department body that tests advanced AI for safety — has no permanent leader, has stopped publishing research, and its staff have been asked to report informally to a White House office. NIST head Arvind Raman is acting director; Congress asked in August why safety reports stopped, and Trump's September answer was a voluntary self-policing pact with OpenAI, Anthropic, Meta, Google, xAI and Nvidia. The scale gap is the argument critics make: CAISSI runs on $10 million a year, roughly an eighth of the UK institute's budget, while the EU AI Office fields 125+ staff and fining powers. Brennan Center's Amos Toh warns folding AI safety into national security sidelines consumer protection, privacy and civil rights.",
+        "The political countervailing force is arriving from the states and the new caucus. Gov. JB Pritzker's 200-point \"Day One\" agenda (CNI) demands a federal framework for AI risk assessment, testing and monitoring, plus energy- and water-efficiency mandates for data centers — built on, not over, state laws like Illinois' SB 315 frontier regime, signed in July as the third such state law after New York and California. And the LA Times' business analysis captures industry's own read: Meta President Dina Powell McCormick says \"every hyperscaler is now thinking about 'do we need to build outside the United States?'\" and conservative group Alliance for a Better Future warns it \"would be political malpractice for Republicans not to course correct\" — even as half of proposed US data-center additions face tighter local scrutiny post-midterms."
+      ],
+      "sources": [
+        {
+          "name": "AP, via euronews",
+          "url": "https://euronews.com/2026/11/09/washingtons-ai-safety-watchdog-left-leaderless-as-it-is-drawn-closer-to-white-house",
+          "date": ""
+        },
+        {
+          "name": "Gov. JB Pritzker's 200-point \"Day One\" agenda (CNI)",
+          "url": "https://news.wttw.com/2026/11/09/new-democratic-congress-incoming-pritzker-calls-federal-ai-regulations",
+          "date": ""
+        },
+        {
+          "name": "the LA Times' business analysis",
+          "url": "https://latimes.com/business/story/2026-11-09/blue-wave-puts-ai-companies-in-regulatory-crosshairs",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI's enterprise-and-agents week",
+      "deck": "ChatGPT Enterprise lands on AWS Marketplace, Dots start reading your login codes, and dot orchestrates your whole fleet",
+      "summary_line": "Monday brought ChatGPT Enterprise into AWS Marketplace (OpenAI announcement): buyers get the same models and features as direct procurement, can apply spend toward existing AWS commitments, and ChatGPT for Healthcare and Financial Services…",
+      "tags": [
+        "AI Agents",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Monday brought ChatGPT Enterprise into AWS Marketplace (OpenAI announcement): buyers get the same models and features as direct procurement, can apply spend toward existing AWS commitments, and ChatGPT for Healthcare and Financial Services ride along where eligible — with OpenAI citing its headline stat of more than 1.2 billion weekly ChatGPT users and positioning Enterprise beside (not against) OpenAI models in Amazon Bedrock. The same day, Fathom reported that OpenAI's always-on Dots agents now fetch six-digit one-time login codes from your connected inbox and type them into sign-in screens — spotted in ChatGPT over the weekend, absent from public release notes. It works only with a connected inbox and user permission, and saved-login sign-ins still require human approval, but the boundary it crosses is the last handoff point: the agent now completes the identity loop itself.",
+        "The developer stack moved in parallel: AI Compass logs dot's multi-computer orchestration (Nov 9) — cloud devboxes, remote GPU machines and spare laptops linked into one local workspace where agents run builds and training jobs across hosts without SSH juggling. And idly reports Images 2.6: animated GIF generation and frame-level editing from prompts, sketches or stills, up to 50% faster, SVG output for developers, per-frame safety review and invisible provenance stamps on every creation. One caution from yesterday's security ledger still stands: agents that forward SSH keys and read OTP codes are one permission setting away from acting as you. The convenience is shipping faster than the guardrails."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI announcement",
+          "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+          "date": ""
+        },
+        {
+          "name": "Fathom reported",
+          "url": "https://www.fathom.news/openai-dots-email-login-codes/",
+          "date": ""
+        },
+        {
+          "name": "AI Compass",
+          "url": "https://ashutoshai.com/ai-compass/2026/11/09/openai-dot-multi-computer/",
+          "date": ""
+        },
+        {
+          "name": "idly",
+          "url": "https://www.idly.news/articles/1691-openai-launches-images-26-with-animated-gif-generation",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Abu Dhabi rewires the state for machines",
+      "deck": "a \"Machine-Readable Government\" with OpenAI turns routine permits from days into minutes — clause-linked and human-signed",
+      "summary_line": "Gulf News reports Abu Dhabi launched the Machine-Readable Government (MRG) initiative with OpenAI on Monday, claiming the world's first government to optimize a defined set of laws and policies for AI consumption.",
+      "tags": [
+        "Applications",
+        "Government"
+      ],
+      "topic": "agents",
+      "body": [
+        "Gulf News reports Abu Dhabi launched the Machine-Readable Government (MRG) initiative with OpenAI on Monday, claiming the world's first government to optimize a defined set of laws and policies for AI consumption. Written regulations are converted into machine-processable format; when an application arrives, the system checks the case against the relevant rules and generates an outcome linked to the specific clause that produced it — an audit trail by construction. Routine regulatory assessments (permits, certificates) can run autonomously around the clock, collapsing decisions that took days of manual review into minutes. Launch was witnessed by Crown Prince Sheikh Khaled bin Mohamed bin Zayed alongside Sam Altman.",
+        "The guardrails are in the design brief: officials set standards, review complex applications and retain final responsibility; MRG is explicitly not for high-stakes decisions touching rights, eligibility or essential services. The first production deployment is already live — a food-imports compliance pilot with the Agriculture and Food Safety Authority (ADAFSA), built with G42 subsidiary Inception42 on a \"Policy Adoption Engine\" — with construction permits, business and freelance licensing, data-access governance, HR compliance and procurement queued next, against Abu Dhabi's stated goal of becoming an AI-native government by 2027. It is the clearest sovereign bet yet that agentic AI's first big B2G customer will be a state that rewrote its own rulebook into code first."
+      ],
+      "sources": [
+        {
+          "name": "Gulf News reports",
+          "url": "https://gulfnews.com/business/abu-dhabi-openai-launch-worlds-first-ai-native-government-initiative-to-speed-up-public-services-1.500741069",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The agent economy takes money",
+      "deck": "Anthropic ships a proactive agent, Walmart opens its doors, and payments giants fund shopping bots",
+      "summary_line": "The November 8 AI-agents brief records two signals of the shift from copilots to initiators: Anthropic introduced a proactive agent that acts without waiting to be prompted, and Walmart reportedly opened its doors to AI agents — the first…",
+      "tags": [
+        "AI Agents",
+        "Funding"
+      ],
+      "topic": "agents",
+      "body": [
+        "The November 8 AI-agents brief records two signals of the shift from copilots to initiators: Anthropic introduced a proactive agent that acts without waiting to be prompted, and Walmart reportedly opened its doors to AI agents — the first big retail gate, days after Amazon tested the same with invited text-based Alexa shopping. The money followed: Seattle startup Firmly raised $15 million for AI shopping agents with backing from JPMorgan and Mastercard (Hoodline, via the same brief), and Firstwork closed a $15M Series A for AI workforce automation in the frontline economy (HR Chief). On the runtime layer, Dealroom logged MOVO's strategic SIG investment to build the enterprise control plane — identity, permissions, knowledge boundaries, audit — on top of DeepSeek's Harness agent runtime, whose platform is now serving 1.54M daily users.",
+        "The ecosystem's weird side keeps growing too: i10X's agent desk reports the GrokBot.Rocks directory is nearing 10,000 public Grok bots, with a \"rather large company\" agreeing to release 300+ internal bots publicly; Anthropic's November 6 memory research showed offline \"dreaming\" lifts agent wiki accuracy from 13% to 48%; and Glasshand now rents real iPhones and Macs in data centers so agents can operate mobile apps on genuine hardware. Read together with OpenAI's Dots reading OTP codes and dot driving GPU fleets: the agent stack is being funded end-to-end — identity, intent, runtime, hardware — while the security post from yesterday's digest (SSH forwarding, plaintext credentials, ARTEX) is the invoice that hasn't been paid yet."
+      ],
+      "sources": [
+        {
+          "name": "The November 8 AI-agents brief",
+          "url": "https://aiagentsdirectory.com/news/topic/launches",
+          "date": ""
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/170433-movo-lands-sig-backing-to-make-enterprise-ai-agents-production-ready",
+          "date": ""
+        },
+        {
+          "name": "i10X's agent desk",
+          "url": "https://i10x.ai/news/category/agents",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $8 / $40 — Per M tokens (in/out) for Claude Fable 5.2 — 20% below the 5.1 generation, now under GPT-6 Astra's input price",
+        "• 30% — Output speed gain of Fable 5.2 / Mythos 5.2 over Claude 5.1; double speed available at double price",
+        "• $100B — Potential Anthropic IPO raise, targeting the week of November 16 — would be the largest listing on record",
+        "• 35s — Maximum time for OpenAI's Control Room to halt research model output after a stop order; the system fails closed",
+        "• 2x — METR's estimate of how much Anthropic's internal models accelerate its own AI R&D — the RSI backdrop to the launch",
+        "• $10M — CAISSI's annual budget — about an eighth of its UK counterpart's — as the US watchdog goes leaderless"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↓ The frontier price war now has a gate structure Anthropic cut input prices below OpenAI's flagship while splitting each release into a safeguarded public tier and a vetted unrestricted tier. \"Cheaper than the rival, restricted where it matters\" is the IPO-week compromise between commercial velocity and the June export-control episode.",
+        "↑ Control is shipping as product A 35-second kill switch with fail-closed inference and monitor models in every frontier RL run — announced by one lab and eval-awareness caveats printed by the other in the same 48 hours. Governance plumbing is becoming a differentiator buyers ask for; the missing pieces are audits and disclosure of stopped jobs.",
+        "↑ Chip exports are the new veto point A spy scandal gave Warren and Banks a joint bill slot, and the House letter targets Commerce licensing directly. Watch the NDAA vehicle — riders on must-pass bills have been the workaround all year, and this one has a face.",
+        "→ Agents are moving up the stack: money, identity, the state JPMorgan and Mastercard fund shopping agents; Walmart opens its doors; Abu Dhabi re-encodes its laws for machine reading; Dots complete your login. The agent economy's next bottleneck is not capability — it's the credential and consent layer everything now sits on."
+      ],
+      "sources": []
+    }
+  ]
+}

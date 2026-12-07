@@ -1,291 +1,241 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily AI Digest — July 28, 2026</title>
-<style>
-  :root {
-    --bg: #0d1117;
-    --card: #161b22;
-    --border: #30363d;
-    --text: #c9d1d9;
-    --muted: #8b949e;
-    --accent: #58a6ff;
-    --green: #3fb950;
-    --orange: #d2991d;
-    --red: #f85149;
-    --purple: #a371f7;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 2rem 1.5rem;
-  }
-  header {
-    text-align: center;
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--border);
-  }
-  header h1 {
-    font-size: 2.2rem;
-    font-weight: 700;
-    background: linear-gradient(135deg, var(--accent), var(--purple));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  header .date {
-    color: var(--muted);
-    font-size: 0.95rem;
-    margin-top: 0.5rem;
-  }
-  header .subtitle {
-    color: var(--muted);
-    font-size: 0.9rem;
-    margin-top: 0.3rem;
-    font-style: italic;
-  }
-  .story {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.5rem;
-    margin-bottom: 1.5rem;
-    transition: border-color 0.2s;
-  }
-  .story:hover { border-color: var(--accent); }
-  .story h2 {
-    font-size: 1.25rem;
-    margin-bottom: 0.5rem;
-    color: var(--accent);
-    font-weight: 600;
-  }
-  .story .meta {
-    font-size: 0.8rem;
-    color: var(--muted);
-    margin-bottom: 0.8rem;
-  }
-  .story .meta .tag {
-    display: inline-block;
-    padding: 0.15rem 0.6rem;
-    border-radius: 20px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    margin-right: 0.4rem;
-  }
-  .tag-release { background: rgba(88,166,255,0.15); color: var(--accent); }
-  .tag-pricing { background: rgba(63,185,80,0.15); color: var(--green); }
-  .tag-agents { background: rgba(163,113,247,0.15); color: var(--purple); }
-  .tag-industry { background: rgba(210,153,29,0.15); color: var(--orange); }
-  .tag-policy { background: rgba(248,81,73,0.15); color: var(--red); }
-  .story p { color: var(--text); font-size: 0.95rem; margin-bottom: 0.5rem; }
-  .story ul { margin: 0.5rem 0 0.5rem 1.2rem; font-size: 0.9rem; }
-  .story ul li { margin-bottom: 0.3rem; }
-  .story a { color: var(--accent); text-decoration: none; }
-  .story a:hover { text-decoration: underline; }
-  .highlight-box {
-    background: linear-gradient(135deg, rgba(88,166,255,0.08), rgba(163,113,247,0.08));
-    border: 1px solid rgba(88,166,255,0.2);
-    border-radius: 10px;
-    padding: 1.2rem 1.5rem;
-    margin-bottom: 1.5rem;
-    font-size: 0.95rem;
-  }
-  .highlight-box strong { color: var(--accent); }
-  .quick-stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 1rem;
-    margin-bottom: 2rem;
-  }
-  .stat {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 1rem;
-    text-align: center;
-  }
-  .stat .number {
-    font-size: 1.8rem;
-    font-weight: 700;
-    background: linear-gradient(135deg, var(--accent), var(--purple));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  .stat .label {
-    font-size: 0.8rem;
-    color: var(--muted);
-    margin-top: 0.3rem;
-  }
-  footer {
-    text-align: center;
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 0.85rem;
-  }
-  footer a { color: var(--accent); text-decoration: none; }
-</style>
+  <meta charset="utf-8">
+  <title>Daily AI Digest, July 28, 2026 | Pradyot Kar</title>
+  <meta name="description" content="7 stories on AI models, pricing, agents and policy for July 28, 2026, led by: Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Price. Machine-generated, with sources.">
+  <link rel="canonical" href="https://pradykar.com/daily-digest/2026-07-28">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily AI Digest, July 28, 2026 | Pradyot Kar">
+  <meta property="og:description" content="7 stories on AI models, pricing, agents and policy for July 28, 2026, led by: Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Price. Machine-generated, with sources.">
+  <meta property="og:url" content="https://pradykar.com/daily-digest/2026-07-28">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050726">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/digest.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Daily AI Digest, July 28, 2026", "datePublished": "2026-07-28", "url": "https://pradykar.com/daily-digest/2026-07-28", "author": {"@type": "Organization", "name": "Daily AI Digest (automated)"}, "publisher": {"@type": "Person", "name": "Pradyot Kar", "url": "https://pradykar.com/"}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Daily AI Digest", "url": "https://pradykar.com/daily-digest/"}}</script>
 </head>
 <body>
-
-<header>
-  <h1>🤖 Daily AI Digest</h1>
-  <div class="date">July 28, 2026</div>
-  <div class="subtitle">Your curated roundup of what matters in AI today — by Pradyot Kar</div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/" aria-current="page">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
+<main id="main" class="digest">
+<header class="digest-hero">
+  <img class="digest-hero-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="">
+  <div class="wrap">
+    <p class="band-kicker"><a href="/daily-digest/">Daily AI Digest</a></p>
+    <div class="digest-hero-grid">
+      <div>
+        <h1><time datetime="2026-07-28">Tuesday, July 28, 2026</time></h1>
+        <ul class="digest-meta"><li>7 stories</li></ul>
+      </div>
+      <figure class="digest-mix" aria-label="Topics in this issue"><svg viewBox="0 0 42 42" width="168" height="168" aria-hidden="true" focusable="false"><circle class="seg-track" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#ffffff" stroke-opacity="0.1"/><circle class="seg t-security" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#f05d66" stroke-dasharray="13.09 86.91" stroke-dashoffset="25.00"/><circle class="seg t-policy" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#a985f3" stroke-dasharray="13.09 86.91" stroke-dashoffset="10.71"/><circle class="seg t-funding" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#45c98d" stroke-dasharray="13.09 86.91" stroke-dashoffset="-3.57"/><circle class="seg t-pricing" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#f4a24a" stroke-dasharray="13.09 86.91" stroke-dashoffset="-17.86"/><circle class="seg t-agents" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#4fc3c9" stroke-dasharray="13.09 86.91" stroke-dashoffset="-32.14"/><circle class="seg t-models" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#6f9df2" stroke-dasharray="27.37 72.63" stroke-dashoffset="-46.43"/><text x="21" y="21.5" class="mix-n" fill="#eef2ff" text-anchor="middle" font-size="9" font-weight="600">7</text><text x="21" y="27" class="mix-l" fill="#aab5dc" text-anchor="middle" font-size="3.6">stories</text></svg><figcaption><ul class="mix-legend"><li class="t-security"><span class="dot"></span>Security <b>1</b></li><li class="t-policy"><span class="dot"></span>Policy <b>1</b></li><li class="t-funding"><span class="dot"></span>Business <b>1</b></li><li class="t-pricing"><span class="dot"></span>Pricing <b>1</b></li><li class="t-agents"><span class="dot"></span>Agents <b>1</b></li><li class="t-models"><span class="dot"></span>Models <b>2</b></li></ul></figcaption></figure>
+    </div>
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-07-27">← July 27, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-07-29">July 29, 2026 →</a></nav>
+  </div>
+</header>
+<div class="wrap digest-body">
+  <p class="digest-note">Compiled automatically by an agent pipeline. Every item links to its sources. This feed is machine-generated and not editorial; Pradyot Kar’s own views are in <a href="/perspectives">Perspectives</a>.</p>
+  <section class="digest-intro" aria-label="About this issue">
+    <p>Your curated roundup of what matters in AI today — by Pradyot Kar</p>
+    <p>🔥 This Week&#x27;s Big Story: Anthropic ships Claude Opus 5 at half the price of Fable 5 — near-frontier intelligence with a radical cost-efficiency play. OpenAI&#x27;s GPT-5.6 &quot;Sol&quot; family is now in general availability. The AI arms race is intensifying on the pricing front.</p>
+    <p>$5/$25</p>
+    <p>Claude Opus 5 API pricing (per 1M tokens)</p>
+    <p>$900B</p>
+    <p>Anthropic valuation after $30B raise</p>
+    <p>80%</p>
+    <p>Enterprises reporting AI agent ROI</p>
+    <p class="digest-migrated">This issue was first published in the earlier design of this page. Its text and links are carried over unchanged.</p>
+  </section>
+  <section class="digest-summary" aria-labelledby="summary-title">
+    <h2 id="summary-title">In this issue</h2>
+    <ol class="digest-tiles">
+      <li class="tile t-models tile-lead">
+        <a href="#story-1">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">01</span></span>
+          <span class="tile-title">Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Price</span>
+          <span class="tile-text">Anthropic shipped Claude Opus 5 on July 24, delivering near-Fable 5-level intelligence at half the cost.</span>
+        </a>
+      </li>
+      <li class="tile t-models">
+        <a href="#story-2">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">02</span></span>
+          <span class="tile-title">OpenAI GPT-5.6 &quot;Sol&quot; Now Generally Available</span>
+          <span class="tile-text">OpenAI&#x27;s GPT-5.6 family is now in general availability after a limited preview.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-3">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">03</span></span>
+          <span class="tile-title">China&#x27;s AI Breakthroughs Shake Global Tech Assumptions</span>
+          <span class="tile-text">China&#x27;s AI capabilities are accelerating faster than many Western analysts expected.</span>
+        </a>
+      </li>
+      <li class="tile t-security">
+        <a href="#story-4">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="tile-topic">Security</span><span class="tile-num">04</span></span>
+          <span class="tile-title">OpenAI CEO: &quot;AI Can Now Improve Itself Without Human Help&quot;</span>
+          <span class="tile-text">In a striking claim reported by ABC News on July 27, OpenAI&#x27;s CEO stated that AI can now improve itself without human intervention.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-5">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">05</span></span>
+          <span class="tile-title">AI Agent Ecosystem in 2026: From Hype to Production</span>
+          <span class="tile-text">Analysis.</span>
+        </a>
+      </li>
+      <li class="tile t-funding">
+        <a href="#story-6">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="tile-topic">Business</span><span class="tile-num">06</span></span>
+          <span class="tile-title">Money Moves: Anthropic Hits $900B, Tavistock Acquires AI Firm</span>
+          <span class="tile-text">Recent.</span>
+        </a>
+      </li>
+      <li class="tile t-pricing">
+        <a href="#story-7">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="tile-topic">Pricing</span><span class="tile-num">07</span></span>
+          <span class="tile-title">The Model Landscape: Open Weights, Pricing Pressure, and Commoditization</span>
+          <span class="tile-text">Analysis.</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+  <section class="digest-section digest-stories" aria-labelledby="stories-title">
+    <h2 id="stories-title">Stories</h2>
+    <article class="digest-story t-models" id="story-1">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>01<span class="story-topic">Models</span></p>
+      <h3>Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Price</h3>
+      <p class="story-deck">July 24, 2026</p>
+      <ul class="digest-tags"><li class="t-models">Model Release</li><li class="t-pricing">Pricing</li></ul>
+      <p>Anthropic shipped Claude Opus 5 on July 24, delivering near-Fable 5-level intelligence at half the cost. At $5/million input tokens and $25/million output tokens, it dramatically undercuts Fable 5 on price while coming close to its frontier capabilities.</p>
+      <p>Key highlights:</p>
+      <p>• Effort toggle: Low/Medium/High per-request modes let you trade cost for capability dynamically</p>
+      <p>• Agentic coding SOTA: Sets new benchmarks on agentic-coding and knowledge-work tasks</p>
+      <p>• 1M token context window — massive for long-running agent workflows</p>
+      <p>• Alignment &amp; safety: Ships with Anthropic&#x27;s strongest safety stack yet</p>
+      <p>• ARC-AGI-3 improvements: Significant gains on abstract reasoning benchmarks</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://www.anthropic.com/news/claude-opus-5" rel="noopener">Anthropic announcement</a>; <a href="https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/" rel="noopener">TechCrunch coverage</a>.</p>
+    </article>
+    <article class="digest-story t-models" id="story-2">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>02<span class="story-topic">Models</span></p>
+      <h3>OpenAI GPT-5.6 &quot;Sol&quot; Now Generally Available</h3>
+      <p class="story-deck">July 9, 2026</p>
+      <ul class="digest-tags"><li class="t-models">Model Release</li><li class="t-pricing">Pricing</li></ul>
+      <p>OpenAI&#x27;s GPT-5.6 family is now in general availability after a limited preview. The family includes three tiers:</p>
+      <p>• Sol — The flagship frontier model with strongest capabilities in coding, science, and cybersecurity</p>
+      <p>• Terra — A balanced mid-tier model offering GPT-5.5 performance at roughly half the cost</p>
+      <p>• Luna — The most cost-efficient model for everyday tasks</p>
+      <p>The launch followed U.S. government approval and ships with OpenAI&#x27;s most advanced safety stack. Notably, OpenAI&#x27;s CEO claimed on July 27 that the model can now improve itself without human help — a milestone in recursive self-improvement that has sparked intense debate in the AI safety community.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://openai.com/index/gpt-5-6/" rel="noopener">OpenAI announcement</a>; <a href="https://www.nytimes.com/2026/07/09/technology/openai-sol-ai.html" rel="noopener">NYT coverage</a>.</p>
+    </article>
+    <article class="digest-story t-policy" id="story-3">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>03<span class="story-topic">Policy</span></p>
+      <h3>China&#x27;s AI Breakthroughs Shake Global Tech Assumptions</h3>
+      <p class="story-deck">July 19–20, 2026</p>
+      <ul class="digest-tags"><li class="t-general">Industry</li><li class="t-policy">Policy</li></ul>
+      <p>China&#x27;s AI capabilities are accelerating faster than many Western analysts expected. Recent breakthroughs in infrastructure-to-applications pipelines have demonstrated that Chinese labs are closing the gap with U.S. frontier models at an unprecedented pace. The developments span hardware independence (domestic chips powering competitive models), algorithmic efficiency (matching GPT-class performance with fewer resources), and real-world deployment at scale.</p>
+      <p>Reports indicate China is also locking in its AI researchers with travel restrictions and incentives — treating AI talent as a strategic national asset. Combined with DeepSeek&#x27;s continued momentum and new entrants like Moonshot AI&#x27;s Kimi K2.7 Code, the multi-polar AI world is here.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://www.youtube.com/watch?v=kgAUE1-B_kE" rel="noopener">Bloomberg: China&#x27;s AI Breakthroughs</a>.</p>
+    </article>
+    <article class="digest-story t-security" id="story-4">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>04<span class="story-topic">Security</span></p>
+      <h3>OpenAI CEO: &quot;AI Can Now Improve Itself Without Human Help&quot;</h3>
+      <p class="story-deck">July 27, 2026</p>
+      <ul class="digest-tags"><li class="t-general">Milestone</li><li class="t-security">Safety</li></ul>
+      <p>In a striking claim reported by ABC News on July 27, OpenAI&#x27;s CEO stated that AI can now improve itself without human intervention. This marks what could be a pivotal moment — recursive self-improvement has long been a theoretical threshold in AI development, and OpenAI appears to be claiming it has been crossed with the GPT-5.6 generation.</p>
+      <p>The statement has triggered renewed calls from the AI safety community for stronger oversight and transparency around self-improving systems. Critics argue that independent verification is needed before such claims can be substantiated.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://www.youtube.com/watch?v=eEawDB-tjI8" rel="noopener">ABC News coverage</a>.</p>
+    </article>
+    <article class="digest-story t-agents" id="story-5">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>05<span class="story-topic">Agents</span></p>
+      <h3>AI Agent Ecosystem in 2026: From Hype to Production</h3>
+      <ul class="digest-tags"><li class="t-agents">Agents</li><li class="t-general">Industry</li></ul>
+      <p>Analysis</p>
+      <p>The agentic AI landscape is maturing rapidly. New research from Claude/Anthropic surveying 500+ technical leaders reveals:</p>
+      <p>• 80% of enterprises deploying AI agents report measurable ROI</p>
+      <p>• The shift is from isolated task agents to coordinated multi-agent ecosystems running entire business processes</p>
+      <p>• Multi-agent orchestration is the dominant architectural pattern in 2026</p>
+      <p>• Production scaling challenges remain the top barrier — reliability, observability, and cost management</p>
+      <p>• Claude Opus 5&#x27;s long context window (1M tokens) is specifically optimized for long-running agent workflows</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://claude.com/blog/how-enterprises-are-building-ai-agents-in-2026" rel="noopener">Anthropic: How enterprises build AI agents in 2026</a>; <a href="https://aiagentsdirectory.com/landscape" rel="noopener">AI Agents Landscape (July 2026)</a>.</p>
+    </article>
+    <article class="digest-story t-funding" id="story-6">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>06<span class="story-topic">Business</span></p>
+      <h3>Money Moves: Anthropic Hits $900B, Tavistock Acquires AI Firm</h3>
+      <ul class="digest-tags"><li class="t-general">Industry</li><li class="t-funding">Funding</li></ul>
+      <p>Recent</p>
+      <p>The AI gold rush continues with major financial milestones:</p>
+      <p>• Anthropic closed a $30 billion funding round at a staggering $900 billion valuation, making it the world&#x27;s most valuable AI startup. The raise positions Anthropic to aggressively compete with OpenAI across research, compute, and enterprise sales.</p>
+      <p>• Tavistock acquired AI tech firm Plus Group of Companies for £6.4 million — a smaller but notable acquisition as traditional companies continue absorbing AI-native startups.</p>
+      <p>The $900B figure is particularly remarkable: it signals that investors believe the AI platform wars will produce multiple trillion-dollar winners, not a single dominant player.</p>
 
-<div class="highlight-box">
-  <strong>🔥 This Week's Big Story:</strong> Anthropic ships Claude Opus 5 at half the price of Fable 5 — near-frontier intelligence with a radical cost-efficiency play. OpenAI's GPT-5.6 "Sol" family is now in general availability. The AI arms race is intensifying on the pricing front.
+    </article>
+    <article class="digest-story t-pricing" id="story-7">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span>07<span class="story-topic">Pricing</span></p>
+      <h3>The Model Landscape: Open Weights, Pricing Pressure, and Commoditization</h3>
+      <ul class="digest-tags"><li class="t-general">Ecosystem</li><li class="t-pricing">Pricing</li></ul>
+      <p>Analysis</p>
+      <p>Looking at the broader landscape heading into August 2026:</p>
+      <p>• Nvidia Nemotron 3 Ultra (June 4) and GLM-5.2 from Z.ai (June 16) represent the open-weight frontier pushing capabilities forward</p>
+      <p>• Moonshot AI&#x27;s Kimi K2.7 Code (June 16) shows China&#x27;s growing strength in code-specific models</p>
+      <p>• The pricing war is unmistakable: Claude Opus 5 at $5/$25, GPT-5.6 Terra at half GPT-5.5&#x27;s cost — frontier intelligence is becoming a commodity</p>
+      <p>• Industry-produced models now account for over 90% of notable frontier models (Stanford HAI 2026 AI Index)</p>
+      <p>• Open-source models continue breaking the hold of AI giants, with performance parity at smaller scales</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://llm-stats.com/llm-updates" rel="noopener">LLM Stats: Daily model updates</a>; <a href="https://felloai.com/best-ai-models/" rel="noopener">Best AI Models July 2026</a>.</p>
+    </article>
+  </section>
+  <footer class="digest-foot">
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-07-27">← July 27, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-07-29">July 29, 2026 →</a></nav>
+    <p><a href="/labs">How this feed is made</a> · <a href="/perspectives">Read my own perspectives</a></p>
+  </footer>
 </div>
-
-<div class="quick-stats">
-  <div class="stat">
-    <div class="number">$5/$25</div>
-    <div class="label">Claude Opus 5 API pricing (per 1M tokens)</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO (US), Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
   </div>
-  <div class="stat">
-    <div class="number">$900B</div>
-    <div class="label">Anthropic valuation after $30B raise</div>
-  </div>
-  <div class="stat">
-    <div class="number">80%</div>
-    <div class="label">Enterprises reporting AI agent ROI</div>
-  </div>
-</div>
-
-<!-- Story 1: Claude Opus 5 -->
-<div class="story">
-  <h2>🚀 Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Price</h2>
-  <div class="meta">
-    <span class="tag tag-release">Model Release</span>
-    <span class="tag tag-pricing">Pricing</span>
-    July 24, 2026
-  </div>
-  <p>Anthropic shipped <strong>Claude Opus 5</strong> on July 24, delivering near-Fable 5-level intelligence at <strong>half the cost</strong>. At $5/million input tokens and $25/million output tokens, it dramatically undercuts Fable 5 on price while coming close to its frontier capabilities.</p>
-  <p>Key highlights:</p>
-  <ul>
-    <li><strong>Effort toggle:</strong> Low/Medium/High per-request modes let you trade cost for capability dynamically</li>
-    <li><strong>Agentic coding SOTA:</strong> Sets new benchmarks on agentic-coding and knowledge-work tasks</li>
-    <li><strong>1M token context window</strong> — massive for long-running agent workflows</li>
-    <li><strong>Alignment & safety:</strong> Ships with Anthropic's strongest safety stack yet</li>
-    <li><strong>ARC-AGI-3 improvements:</strong> Significant gains on abstract reasoning benchmarks</li>
-  </ul>
-  <p><a href="https://www.anthropic.com/news/claude-opus-5" target="_blank">→ Anthropic announcement</a> &middot; <a href="https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/" target="_blank">→ TechCrunch coverage</a></p>
-</div>
-
-<!-- Story 2: GPT-5.6 -->
-<div class="story">
-  <h2>🧠 OpenAI GPT-5.6 "Sol" Now Generally Available</h2>
-  <div class="meta">
-    <span class="tag tag-release">Model Release</span>
-    <span class="tag tag-pricing">Pricing</span>
-    July 9, 2026
-  </div>
-  <p>OpenAI's <strong>GPT-5.6 family</strong> is now in general availability after a limited preview. The family includes three tiers:</p>
-  <ul>
-    <li><strong>Sol</strong> — The flagship frontier model with strongest capabilities in coding, science, and cybersecurity</li>
-    <li><strong>Terra</strong> — A balanced mid-tier model offering GPT-5.5 performance at roughly half the cost</li>
-    <li><strong>Luna</strong> — The most cost-efficient model for everyday tasks</li>
-  </ul>
-  <p>The launch followed U.S. government approval and ships with OpenAI's most advanced safety stack. Notably, <strong>OpenAI's CEO claimed on July 27 that the model can now improve itself without human help</strong> — a milestone in recursive self-improvement that has sparked intense debate in the AI safety community.</p>
-  <p><a href="https://openai.com/index/gpt-5-6/" target="_blank">→ OpenAI announcement</a> &middot; <a href="https://www.nytimes.com/2026/07/09/technology/openai-sol-ai.html" target="_blank">→ NYT coverage</a></p>
-</div>
-
-<!-- Story 3: China AI -->
-<div class="story">
-  <h2>🇨🇳 China's AI Breakthroughs Shake Global Tech Assumptions</h2>
-  <div class="meta">
-    <span class="tag tag-industry">Industry</span>
-    <span class="tag tag-policy">Policy</span>
-    July 19–20, 2026
-  </div>
-  <p>China's AI capabilities are accelerating faster than many Western analysts expected. Recent breakthroughs in <strong>infrastructure-to-applications pipelines</strong> have demonstrated that Chinese labs are closing the gap with U.S. frontier models at an unprecedented pace. The developments span hardware independence (domestic chips powering competitive models), algorithmic efficiency (matching GPT-class performance with fewer resources), and real-world deployment at scale.</p>
-  <p>Reports indicate China is also <strong>locking in its AI researchers</strong> with travel restrictions and incentives — treating AI talent as a strategic national asset. Combined with DeepSeek's continued momentum and new entrants like Moonshot AI's Kimi K2.7 Code, the multi-polar AI world is here.</p>
-  <p><a href="https://www.youtube.com/watch?v=kgAUE1-B_kE" target="_blank">→ Bloomberg: China's AI Breakthroughs</a></p>
-</div>
-
-<!-- Story 4: Self-improving AI -->
-<div class="story">
-  <h2>🔄 OpenAI CEO: "AI Can Now Improve Itself Without Human Help"</h2>
-  <div class="meta">
-    <span class="tag tag-release">Milestone</span>
-    <span class="tag tag-policy">Safety</span>
-    July 27, 2026
-  </div>
-  <p>In a striking claim reported by ABC News on July 27, OpenAI's CEO stated that <strong>AI can now improve itself without human intervention</strong>. This marks what could be a pivotal moment — recursive self-improvement has long been a theoretical threshold in AI development, and OpenAI appears to be claiming it has been crossed with the GPT-5.6 generation.</p>
-  <p>The statement has triggered renewed calls from the AI safety community for stronger oversight and transparency around self-improving systems. Critics argue that independent verification is needed before such claims can be substantiated.</p>
-  <p><a href="https://www.youtube.com/watch?v=eEawDB-tjI8" target="_blank">→ ABC News coverage</a></p>
-</div>
-
-<!-- Story 5: Agent Ecosystem -->
-<div class="story">
-  <h2>🤖 AI Agent Ecosystem in 2026: From Hype to Production</h2>
-  <div class="meta">
-    <span class="tag tag-agents">Agents</span>
-    <span class="tag tag-industry">Industry</span>
-    Analysis
-  </div>
-  <p>The agentic AI landscape is maturing rapidly. New research from Claude/Anthropic surveying 500+ technical leaders reveals:</p>
-  <ul>
-    <li><strong>80% of enterprises</strong> deploying AI agents report measurable ROI</li>
-    <li>The shift is from isolated task agents to <strong>coordinated multi-agent ecosystems</strong> running entire business processes</li>
-    <li><strong>Multi-agent orchestration</strong> is the dominant architectural pattern in 2026</li>
-    <li>Production scaling challenges remain the top barrier — reliability, observability, and cost management</li>
-    <li>Claude Opus 5's long context window (1M tokens) is specifically optimized for long-running agent workflows</li>
-  </ul>
-  <p><a href="https://claude.com/blog/how-enterprises-are-building-ai-agents-in-2026" target="_blank">→ Anthropic: How enterprises build AI agents in 2026</a> &middot; <a href="https://aiagentsdirectory.com/landscape" target="_blank">→ AI Agents Landscape (July 2026)</a></p>
-</div>
-
-<!-- Story 6: M&A and Valuations -->
-<div class="story">
-  <h2>💰 Money Moves: Anthropic Hits $900B, Tavistock Acquires AI Firm</h2>
-  <div class="meta">
-    <span class="tag tag-industry">Industry</span>
-    <span class="tag tag-pricing">Funding</span>
-    Recent
-  </div>
-  <p>The AI gold rush continues with major financial milestones:</p>
-  <ul>
-    <li><strong>Anthropic closed a $30 billion funding round</strong> at a staggering <strong>$900 billion valuation</strong>, making it the world's most valuable AI startup. The raise positions Anthropic to aggressively compete with OpenAI across research, compute, and enterprise sales.</li>
-    <li><strong>Tavistock acquired AI tech firm Plus Group of Companies</strong> for <strong>£6.4 million</strong> — a smaller but notable acquisition as traditional companies continue absorbing AI-native startups.</li>
-  </ul>
-  <p>The $900B figure is particularly remarkable: it signals that investors believe the AI platform wars will produce multiple trillion-dollar winners, not a single dominant player.</p>
-</div>
-
-<!-- Story 7: Open Source & Model Ecosystem -->
-<div class="story">
-  <h2>📊 The Model Landscape: Open Weights, Pricing Pressure, and Commoditization</h2>
-  <div class="meta">
-    <span class="tag tag-release">Ecosystem</span>
-    <span class="tag tag-pricing">Pricing</span>
-    Analysis
-  </div>
-  <p>Looking at the broader landscape heading into August 2026:</p>
-  <ul>
-    <li><strong>Nvidia Nemotron 3 Ultra</strong> (June 4) and <strong>GLM-5.2</strong> from Z.ai (June 16) represent the open-weight frontier pushing capabilities forward</li>
-    <li><strong>Moonshot AI's Kimi K2.7 Code</strong> (June 16) shows China's growing strength in code-specific models</li>
-    <li>The pricing war is unmistakable: Claude Opus 5 at $5/$25, GPT-5.6 Terra at half GPT-5.5's cost — <strong>frontier intelligence is becoming a commodity</strong></li>
-    <li>Industry-produced models now account for <strong>over 90% of notable frontier models</strong> (Stanford HAI 2026 AI Index)</li>
-    <li>Open-source models continue breaking the hold of AI giants, with performance parity at smaller scales</li>
-  </ul>
-  <p><a href="https://llm-stats.com/llm-updates" target="_blank">→ LLM Stats: Daily model updates</a> &middot; <a href="https://felloai.com/best-ai-models/" target="_blank">→ Best AI Models July 2026</a></p>
-</div>
-
-<footer>
-  <p>Daily AI Digest — curated by <a href="https://pradykar.com">Pradyot Kar</a></p>
-  <p>Generated automatically on July 28, 2026. Sources linked inline.</p>
-  <p><a href="https://pradykar.com/daily-digest/latest">→ Latest digest always at /daily-digest/latest</a></p>
 </footer>
-
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>

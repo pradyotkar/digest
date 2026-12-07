@@ -1,0 +1,137 @@
+{
+  "date": "2026-10-11",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🛑 Human control moves center stage",
+    "📊 Safety disclosure remains sparse",
+    "🤖 Agents enter real workflows"
+  ],
+  "stories": [
+    {
+      "headline": "Nadella Calls for an AI “Emergency Brake” and Independent Controls",
+      "deck": "",
+      "summary_line": "Microsoft CEO Satya Nadella argued that organizations should treat advanced models as potential insider risks and build containment around them from the start.",
+      "tags": [
+        "TOP STORY",
+        "Safety",
+        "Agents"
+      ],
+      "topic": "security",
+      "body": [
+        "Microsoft CEO Satya Nadella argued that organizations should treat advanced models as potential insider risks and build containment around them from the start. His proposed safeguards include an authorized human able to pause or stop a model mid-task, tamper-resistant records of meaningful actions, testing, independent controls and incident disclosure. This is a design position, not a newly announced Microsoft product; the practical point is to keep authority outside the model."
+      ],
+      "sources": [
+        {
+          "name": "CNBC — “Microsoft’s Nadella says AI needs an ‘emergency brake’ that humans control”",
+          "url": "https://cnbc.com/2026/10/10/microsoft-satya-nadella-ai-emergency-brake-safety.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Only 3.6% of Reviewed Chinese Model Releases Had Public Safety-Test Results",
+      "deck": "",
+      "summary_line": "A SemiAnalysis review of 857 model releases from nine major Chinese AI developers found that 31 had public safety-evaluation results that could be matched to a specific model; just nine had results available by launch.",
+      "tags": [
+        "Policy",
+        "Safety"
+      ],
+      "topic": "policy",
+      "body": [
+        "A SemiAnalysis review of 857 model releases from nine major Chinese AI developers found that 31 had public safety-evaluation results that could be matched to a specific model; just nine had results available by launch. The finding measures public disclosure, not whether companies conducted private testing. It underscores the gap between safety work happening internally and evidence available to users, researchers and policymakers."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “China AI developers publish safety tests for just 3.6% of model releases, report finds”",
+          "url": "https://www.reuters.com/legal/litigation/china-ai-developers-publish-safety-tests-just-36-model-releases-report-finds-2026-10-09/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "China Telecom Says Its Workplace Agent Has 1.5 Million Registered Users",
+      "deck": "",
+      "summary_line": "China Telecom’s TeleAgent reportedly reached 1.5 million registered users and more than 200,000 daily active users.",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "China Telecom’s TeleAgent reportedly reached 1.5 million registered users and more than 200,000 daily active users. The workplace product is offered for individuals, small businesses and large enterprises, including a private-deployment option. The figures suggest meaningful distribution beyond demos, though registrations and daily activity do not by themselves establish task completion quality, retention or business impact."
+      ],
+      "sources": [
+        {
+          "name": "Asia News Network — “China Telecom’s TeleAgent Hits 1.5 Million Users”",
+          "url": "https://asianews.network/ai-is-shifting-from-understanding-to-getting-things-done-china-telecoms-teleagent-hits-1-5-million-users/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Princess Cruises Brings Cruise Planning Into Claude",
+      "deck": "",
+      "summary_line": "Princess Cruises launched a cruise-planning app inside Anthropic’s Claude, letting travelers explore itineraries conversationally outside the cruise line’s own website and phone channels.",
+      "tags": [
+        "Applications",
+        "Distribution"
+      ],
+      "topic": "agents",
+      "body": [
+        "Princess Cruises launched a cruise-planning app inside Anthropic’s Claude, letting travelers explore itineraries conversationally outside the cruise line’s own website and phone channels. The company has not disclosed usage, booking conversion or whether the tool completes bookings. For consumer brands, the experiment tests whether general-purpose assistants become a discovery channel—and whether that attention converts into measurable sales."
+      ],
+      "sources": [
+        {
+          "name": "Travel Trade Desk — “Princess Puts AI Cruise Planning Inside Anthropic’s Claude”",
+          "url": "https://traveltradedesk.com/articles/princess-puts-ai-cruise-planning-inside-anthropic-s-claude-8b79f014",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Wren AI Adds Live Business-Data Questions to ChatGPT",
+      "deck": "",
+      "summary_line": "Wren AI says its ChatGPT directory app connects company databases and answers business questions using live data, with SQL and visualizations alongside responses.",
+      "tags": [
+        "Applications",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Wren AI says its ChatGPT directory app connects company databases and answers business questions using live data, with SQL and visualizations alongside responses. Its description says row- and column-level security is enforced at query time by Wren Engine. The integration makes governance and validation central: teams need to confirm access rules, metric definitions and query correctness against their own data before relying on answers."
+      ],
+      "sources": [
+        {
+          "name": "Web Pulse — “Wren AI Is Now Live in the ChatGPT App Directory”",
+          "url": "https://wpnews.pro/news/wren-ai-is-now-live-in-the-chatgpt-app-directory",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today’s Key Numbers",
+      "body": [
+        "• 3.6% — Reviewed Chinese model releases with public safety-test results",
+        "• 31 / 857 — Releases with model-matched disclosed safety evaluations",
+        "• 1.5M — TeleAgent registered users reported by China Telecom",
+        "• 200K+ — Reported TeleAgent daily active users"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent safety is shifting from model behavior to system architecture Containment, permissions, action logs and human override need to live outside the model.",
+        "↑ Evidence of safety matters as much as assurances Low public evaluation disclosure makes comparison and independent scrutiny difficult.",
+        "↑ Agents are tested as work and discovery channels Enterprise use and brand integrations are moving into deployed products; outcome metrics remain essential.",
+        "→ Trust claims need operational validation Usage numbers and product announcements are early signals, not proof of reliable results."
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-10-10",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🤖 Agent workflows scale up",
+    "⚖️ Safety governance in focus",
+    "💳 Model access shifts by tier"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic Opens Claude Managed Agent Workflows to Large-Scale Orchestration",
+      "deck": "",
+      "summary_line": "Anthropic’s Claude Managed Agents gained a dynamic-workflow capability in public beta, allowing a lead agent to coordinate phased work across as many as 1,000 agents over a run.",
+      "tags": [
+        "TOP STORY",
+        "Agents",
+        "Infrastructure"
+      ],
+      "topic": "agents",
+      "body": [
+        "Anthropic’s Claude Managed Agents gained a dynamic-workflow capability in public beta, allowing a lead agent to coordinate phased work across as many as 1,000 agents over a run. A reported coding test found 66 of 70 planted bugs in each workflow run, compared with 14–27 found by a single agent. The results are Anthropic’s own test, and the larger operational question is whether better coverage justifies higher token use."
+      ],
+      "sources": [
+        {
+          "name": "CellCog — “Claude Dynamic Workflows: 1,000 Agents per Run”",
+          "url": "https://cellcog.ai/blog/claude-dynamic-workflows/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google Changes Which Gemini Models Free and Plus Subscribers Can Use",
+      "deck": "",
+      "summary_line": "Google’s Gemini plan changes take effect from October 9: free accounts lose access to the stronger Flash model, while Google AI Plus loses Pro access.",
+      "tags": [
+        "Pricing",
+        "Consumer AI"
+      ],
+      "topic": "pricing",
+      "body": [
+        "Google’s Gemini plan changes take effect from October 9: free accounts lose access to the stronger Flash model, while Google AI Plus loses Pro access. The higher AI Pro and Ultra tiers retain Pro. The shift makes subscription tiers more explicitly tied to model capability, so users may need to review which models and limits remain available on their plan."
+      ],
+      "sources": [
+        {
+          "name": "India Today — “Google is changing Gemini AI plans from October 9”",
+          "url": "https://www.indiatoday.in/technology/news/story/google-is-changing-gemini-ai-plans-from-october-9-here-is-what-it-means-for-you-3009656-2026-10-05",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI Safety Researchers’ Dismissals Renew Debate Over Internal Dissent",
+      "deck": "",
+      "summary_line": "Three former OpenAI safety researchers publicly challenged the circumstances of their dismissals, saying the episode risks chilling internal safety debate.",
+      "tags": [
+        "Policy",
+        "Safety"
+      ],
+      "topic": "policy",
+      "body": [
+        "Three former OpenAI safety researchers publicly challenged the circumstances of their dismissals, saying the episode risks chilling internal safety debate. OpenAI said its investigation found policy violations involving sensitive information and denied the firings were due to raising safety concerns. The dispute highlights how independent review, internal escalation channels and transparent explanations are becoming central to public trust in frontier-model governance."
+      ],
+      "sources": [
+        {
+          "name": "Associated Press (The Republic) — “OpenAI fires 3 safety researchers in dispute over AI risks”",
+          "url": "https://therepublic.com/2026/10/09/openai-fires-3-safety-researchers-in-dispute-over-ai-risks",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "EU Says Its AI Act Covers Rogue-Agent Risks Across the Model Lifecycle",
+      "deck": "",
+      "summary_line": "EU tech chief Henna Virkkunen told Reuters that the bloc’s AI Act is equipped to address risks from rogue AI agents and applies across a model’s lifecycle.",
+      "tags": [
+        "Policy",
+        "Regulation"
+      ],
+      "topic": "policy",
+      "body": [
+        "EU tech chief Henna Virkkunen told Reuters that the bloc’s AI Act is equipped to address risks from rogue AI agents and applies across a model’s lifecycle. The Commission has also sought information from AI companies about safety, security, transparency and copyright practices. The comments put the focus on how existing risk-based rules will be applied as systems become more capable of taking actions."
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via WIKY) — “EU tech chief says bloc ‘well equipped’ to fend off rogue AI risk”",
+          "url": "https://wiky.com/2026/10/09/eu-tech-chief-says-bloc-well-equipped-to-fend-off-rogue-ai-risk",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google Extends Gemini Agents Across Workspace Tasks",
+      "deck": "",
+      "summary_line": "Google Cloud’s Gemini agent is being positioned to coordinate multi-step tasks across Workspace applications, with access to Gmail, Calendar and Drive described in coverage.",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Google Cloud’s Gemini agent is being positioned to coordinate multi-step tasks across Workspace applications, with access to Gmail, Calendar and Drive described in coverage. The move puts agent capabilities closer to everyday work, but also raises practical questions about permissions and oversight when an agent can act across communications, schedules and stored files."
+      ],
+      "sources": [
+        {
+          "name": "AI Agents Directory — “AI Agents News Brief: October 9, 2026”",
+          "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-october-9-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Microsoft Pushes Autonomous Agents Into Dynamics 365 Workflows",
+      "deck": "",
+      "summary_line": "Microsoft is integrating agentic capabilities across Dynamics 365 and bringing agents into the flow of work in Teams, Outlook and Copilot, according to the October 9 industry roundup.",
+      "tags": [
+        "Applications",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Microsoft is integrating agentic capabilities across Dynamics 365 and bringing agents into the flow of work in Teams, Outlook and Copilot, according to the October 9 industry roundup. The direction is toward customer-service and sales tasks grounded in business context rather than standalone chat. Effective deployment will depend on how well these agents respect existing CRM permissions and human approval steps."
+      ],
+      "sources": [
+        {
+          "name": "AI Agents Directory — “AI Agents News Brief: October 9, 2026”",
+          "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-october-9-2026",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today's Key Numbers",
+      "body": [
+        "• 1,000 — Maximum agents in an Anthropic workflow run",
+        "• 66/70 — Planted bugs found in Anthropic’s cited workflow test",
+        "• 3 — Former OpenAI safety researchers in the public dispute",
+        "• 4 — Gemini plan tiers covered in reported model-access changes"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent orchestration gets productized Coordinating many workers is becoming a managed capability; cost and reliability remain the test.",
+        "↑ Access tiers increasingly map to capability Consumer plans are differentiating by model availability, not just usage limits.",
+        "↑ Enterprise agents move into core workflows Workspace and CRM integrations increase utility while raising permission and audit needs.",
+        "→ Governance must keep pace with action-taking systems Regulators and labs face pressure to show how oversight works in practice."
+      ],
+      "sources": []
+    }
+  ]
+}

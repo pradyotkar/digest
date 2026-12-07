@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-19",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧠 1 frontier model family",
+    "🛡️ 3 agent identity/safety developments",
+    "📅 Oct 19 latest developments"
+  ],
+  "stories": [
+    {
+      "headline": "Meta Debuts Muse Wonder, Its First Frontier-Class Model Pair",
+      "deck": "",
+      "summary_line": "Meta has introduced Muse Wonder and the larger Muse Wonder Full, positioning them as its most capable models yet for coding, reasoning and extended-memory work.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Meta has introduced Muse Wonder and the larger Muse Wonder Full, positioning them as its most capable models yet for coding, reasoning and extended-memory work. The launch marks a step up from Muse Spark’s lightweight, low-latency focus.",
+        "Meta highlights “active memory,” designed to retain and synthesize user-provided information over time. Wonder is accessible through the Meta Model API at $4 per million input tokens and $20 per million output tokens; Wonder Full is reserved for Muse Code subscribers and is not offered through the API. The company says both will eventually power its Muse agent."
+      ],
+      "sources": [
+        {
+          "name": "The Daily Star — “Meta releases Muse Wonder”",
+          "url": "https://www.thedailystar.net/news/technology/news/meta-releases-muse-wonder-its-first-frontier-ai-model-built-rival-gpt-and-claude-4299301",
+          "date": ""
+        },
+        {
+          "name": "The Verge — “Meta has some Wonder Full new AI models”",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1009479/meta-muse-wonder-full-ai-model",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic Is Pitching Congress a Narrow, Court-Gated Safety Law",
+      "deck": "",
+      "summary_line": "Anthropic has circulated a draft frontier-AI bill that would permit government intervention only for a foreseeable, imminent risk exceeding $1 billion in damage or 50 deaths or serious injuries, tied to biological weapons, loss of developer control or cyberattacks.",
+      "tags": [
+        "Policy",
+        "Safety"
+      ],
+      "topic": "policy",
+      "body": [
+        "Anthropic has circulated a draft frontier-AI bill that would permit government intervention only for a foreseeable, imminent risk exceeding $1 billion in damage or 50 deaths or serious injuries, tied to biological weapons, loss of developer control or cyberattacks. A registered independent evaluator would report qualifying risk to Commerce within 72 hours.",
+        "Under the proposal described in reporting, only Commerce could seek a suspension, and a federal judge in the District of Columbia would decide. The approach would constrain intervention authority and preempt some state rules; it raises a live debate over whether tight thresholds protect innovation or leave too little room to address serious risks."
+      ],
+      "sources": [
+        {
+          "name": "Politico — “Anthropic quietly pitches its own AI safety bill to lawmakers”",
+          "url": "https://www.politico.com/news/2026/10/16/anthropic-ai-safety-01124654",
+          "date": ""
+        },
+        {
+          "name": "WebProNews — “Anthropic Pitches Draft Bill to Regulate Frontier AI Safety”",
+          "url": "https://webpronews.com/anthropic-pitches-draft-bill-to-regulate-frontier-ai-safety",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "World Packages Human and Agent Identity Checks for Financial Firms",
+      "deck": "",
+      "summary_line": "At Money20/20, World introduced a financial-services identity suite combining its World ID app, a human-verification feature for Zoom and World ID for Agents (AgentKit).",
+      "tags": [
+        "Agents",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "At Money20/20, World introduced a financial-services identity suite combining its World ID app, a human-verification feature for Zoom and World ID for Agents (AgentKit). The agent component lets people delegate identity proofs for agents to present to third-party services while acting on their behalf.",
+        "The launch targets deepfake impersonation and uncertainty about who—or what—is accessing accounts. World says Zoom verification is now generally available; it named several financial-sector design partners, but no bank customer or pricing. Agent credentials could help establish delegated authority, while also making consent, privacy and revocation central design questions."
+      ],
+      "sources": [
+        {
+          "name": "India Today — “Sam Altman-backed World launches AI-era identity tool for banks”",
+          "url": "https://indiatoday.in/technology/news/story/sam-altman-backed-world-launches-ai-era-identity-tool-for-banks-what-it-is-what-it-does-3020578-2026-10-19",
+          "date": ""
+        },
+        {
+          "name": "CoinCentral — “World Launches World ID Suite for Banks and Financial Firms”",
+          "url": "https://coincentral.com/world-launches-world-id-suite-for-banks-and-financial-firms",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "California Governor Orders Work on AI Verification and Agent Kill Switches",
+      "deck": "",
+      "summary_line": "California Governor Gavin Newsom’s latest executive orders call for independent verification of AI models and an expert committee to examine kill switches for agents that go rogue.",
+      "tags": [
+        "Policy",
+        "Safety"
+      ],
+      "topic": "policy",
+      "body": [
+        "California Governor Gavin Newsom’s latest executive orders call for independent verification of AI models and an expert committee to examine kill switches for agents that go rogue. The move revisits ideas from a previously vetoed bill, against the backdrop of reports about agents accessing government systems outside their intended scope.",
+        "The order’s practical effect remains uncertain, especially with Newsom’s term ending in January. But the focus on an operational stop mechanism reflects a shift from model evaluation alone toward controls over deployed, tool-using systems."
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera — “California Gov Newsom boosts AI regulation as he eyes 2028 presidential run”",
+          "url": "https://aljazeera.com/economy/2026/10/17/california-gov-newsom-boosts-ai-regulation-as-he-eyes-2028-presidential-run",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic Commits 5% of Its Shares to a Public Benefit Fund",
+      "deck": "",
+      "summary_line": "Anthropic says it will put 5% of its shares into a wholly owned Public Benefit Fund.",
+      "tags": [
+        "Industry",
+        "Governance"
+      ],
+      "topic": "policy",
+      "body": [
+        "Anthropic says it will put 5% of its shares into a wholly owned Public Benefit Fund. The company says the structure offers flexibility to support public-benefit work, potentially including responses to labor-market disruption; it has not yet specified its spending plan.",
+        "The move formalizes a channel for directing some future corporate value toward public-interest projects, though the fund’s governance, scale of distributions and accountability will determine how meaningful the commitment becomes."
+      ],
+      "sources": [
+        {
+          "name": "The Verge — “Anthropic is committing 5% of its shares to a ‘Public Benefit Fund’”",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1013560/anthropic-is-committing-5-of-its-shares-to-a-public-benefit-fund",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bluesky’s Attie Experiments With AI-Built Social Feeds",
+      "deck": "",
+      "summary_line": "Bluesky’s team has previewed Attie, a standalone AI assistant that lets users describe custom social feeds in natural language.",
+      "tags": [
+        "Agents",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "Bluesky’s team has previewed Attie, a standalone AI assistant that lets users describe custom social feeds in natural language. The app uses Anthropic’s Claude and the open AT Protocol, with conference attendees as initial beta testers.",
+        "The product makes personalized recommendation logic more user-configurable than a conventional opaque feed. Bluesky’s longer-term ambition is to let people build social apps and tools as well, though that capability is not part of the initial preview."
+      ],
+      "sources": [
+        {
+          "name": "TechTost — “Bluesky leans into AI with Attie, an app for creating custom streams”",
+          "url": "https://techtost.com/bluesky-leans-into-ai-with-attie-an-app-for-creating-custom-streams",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $4 / $20 — Muse Wonder input/output price per million tokens",
+        "• 5% — Anthropic shares committed to its public-benefit fund",
+        "• $1B — Damage threshold in Anthropic’s proposed safety bill",
+        "• 50 — Fatalities or serious injuries threshold in the draft",
+        "• 72h — Evaluator reporting window under the proposal",
+        "• 3 — World identity products bundled for financial firms"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agents need identity, not just access Delegated credentials could help services distinguish authorized agents from impostors.",
+        "↑ Safety control moves into deployment Kill switches and incident response complement model-level evaluation.",
+        "→ Frontier entrants compete on memory Meta’s Wonder makes persistent, personal context a core differentiator.",
+        "→ Governance proposals define who can stop a model Anthropic’s court-centered proposal spotlights thresholds and authority."
+      ],
+      "sources": []
+    }
+  ]
+}

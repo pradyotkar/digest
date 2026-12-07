@@ -1,248 +1,222 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily AI Digest — August 3, 2026</title>
-<style>
-  :root {
-    --bg: #0d1117;
-    --card-bg: #161b22;
-    --border: #30363d;
-    --text: #c9d1d9;
-    --accent: #58a6ff;
-    --muted: #8b949e;
-    --tag-bg: #1f2937;
-    --tag-text: #58a6ff;
-    --highlight: #f78166;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
-    background: var(--bg); color: var(--text); line-height: 1.6;
-    max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem;
-  }
-  header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
-  header h1 { font-size: 2rem; color: var(--accent); }
-  header p { color: var(--muted); font-size: 0.95rem; margin-top: 0.5rem; }
-  .story {
-    background: var(--card-bg); border: 1px solid var(--border);
-    border-radius: 10px; padding: 1.5rem; margin-bottom: 1.25rem;
-    transition: border-color 0.2s;
-  }
-  .story:hover { border-color: var(--accent); }
-  .story h2 { font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--accent); }
-  .story .meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.75rem; }
-  .story p { font-size: 0.95rem; margin-bottom: 0.6rem; }
-  .tags { margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
-  .tag {
-    background: var(--tag-bg); color: var(--tag-text);
-    padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;
-    font-weight: 500;
-  }
-  .highlight-box {
-    background: #1a1a2e; border-left: 3px solid var(--highlight);
-    padding: 0.8rem 1rem; border-radius: 0 8px 8px 0; margin-top: 0.75rem;
-    font-size: 0.9rem; color: var(--highlight);
-  }
-  footer {
-    margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);
-    text-align: center; font-size: 0.8rem; color: var(--muted);
-  }
-  footer a { color: var(--accent); text-decoration: none; }
-  .tldr {
-    background: #0f1a2e; border: 1px solid #1f3a5f; border-radius: 10px;
-    padding: 1.25rem 1.5rem; margin-bottom: 2rem;
-  }
-  .tldr h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1rem; }
-  .tldr ul { padding-left: 1.25rem; font-size: 0.9rem; }
-  .tldr li { margin-bottom: 0.3rem; }
-</style>
+  <meta charset="utf-8">
+  <title>Daily AI Digest, August 3, 2026 | Pradyot Kar</title>
+  <meta name="description" content="7 stories on AI models, pricing, agents and policy for August 3, 2026, led by: Alibaba Releases Qwen 3.8-Max — 2.4 Trillion Parameters, Beats GPT-5.6 Sol. Machine-generated, with sources.">
+  <link rel="canonical" href="https://pradykar.com/daily-digest/2026-08-03">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily AI Digest, August 3, 2026 | Pradyot Kar">
+  <meta property="og:description" content="7 stories on AI models, pricing, agents and policy for August 3, 2026, led by: Alibaba Releases Qwen 3.8-Max — 2.4 Trillion Parameters, Beats GPT-5.6 Sol. Machine-generated, with sources.">
+  <meta property="og:url" content="https://pradykar.com/daily-digest/2026-08-03">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050726">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/digest.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Daily AI Digest, August 3, 2026", "datePublished": "2026-08-03", "url": "https://pradykar.com/daily-digest/2026-08-03", "author": {"@type": "Organization", "name": "Daily AI Digest (automated)"}, "publisher": {"@type": "Person", "name": "Pradyot Kar", "url": "https://pradykar.com/"}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Daily AI Digest", "url": "https://pradykar.com/daily-digest/"}}</script>
 </head>
 <body>
-
-<header>
-  <h1>🧠 Daily AI Digest</h1>
-  <p>Monday, August 3, 2026 — Curated by Pradykar</p>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/" aria-current="page">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
+<main id="main" class="digest">
+<header class="digest-hero">
+  <img class="digest-hero-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="">
+  <div class="wrap">
+    <p class="band-kicker"><a href="/daily-digest/">Daily AI Digest</a></p>
+    <div class="digest-hero-grid">
+      <div>
+        <h1><time datetime="2026-08-03">Monday, August 3, 2026</time></h1>
+        <ul class="digest-meta"><li>7 stories</li></ul>
+      </div>
+      <figure class="digest-mix" aria-label="Topics in this issue"><svg viewBox="0 0 42 42" width="168" height="168" aria-hidden="true" focusable="false"><circle class="seg-track" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#ffffff" stroke-opacity="0.1"/><circle class="seg t-security" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#f05d66" stroke-dasharray="13.09 86.91" stroke-dashoffset="25.00"/><circle class="seg t-policy" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#a985f3" stroke-dasharray="13.09 86.91" stroke-dashoffset="10.71"/><circle class="seg t-funding" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#45c98d" stroke-dasharray="13.09 86.91" stroke-dashoffset="-3.57"/><circle class="seg t-agents" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#4fc3c9" stroke-dasharray="13.09 86.91" stroke-dashoffset="-17.86"/><circle class="seg t-research" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#8a92f2" stroke-dasharray="13.09 86.91" stroke-dashoffset="-32.14"/><circle class="seg t-models" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#6f9df2" stroke-dasharray="27.37 72.63" stroke-dashoffset="-46.43"/><text x="21" y="21.5" class="mix-n" fill="#eef2ff" text-anchor="middle" font-size="9" font-weight="600">7</text><text x="21" y="27" class="mix-l" fill="#aab5dc" text-anchor="middle" font-size="3.6">stories</text></svg><figcaption><ul class="mix-legend"><li class="t-security"><span class="dot"></span>Security <b>1</b></li><li class="t-policy"><span class="dot"></span>Policy <b>1</b></li><li class="t-funding"><span class="dot"></span>Business <b>1</b></li><li class="t-agents"><span class="dot"></span>Agents <b>1</b></li><li class="t-research"><span class="dot"></span>Research <b>1</b></li><li class="t-models"><span class="dot"></span>Models <b>2</b></li></ul></figcaption></figure>
+    </div>
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-08-02">← August 2, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-08-04">August 4, 2026 →</a></nav>
+  </div>
+</header>
+<div class="wrap digest-body">
+  <p class="digest-note">Compiled automatically by an agent pipeline. Every item links to its sources. This feed is machine-generated and not editorial; Pradyot Kar’s own views are in <a href="/perspectives">Perspectives</a>.</p>
+  <section class="digest-intro" aria-label="About this issue">
+    <p>TL;DR — Today&#x27;s Headlines</p>
+    <p>Alibaba drops Qwen 3.8-Max: 2.4T-param MoE, multimodal, beats GPT-5.6 Sol on benchmarks. Open weights next week.</p>
+    <p>DeepSeek V4 Flash exits preview — MIT-licensed, 82.7% Terminal-Bench, $0.14/M tokens.</p>
+    <p>EU AI Act enforcement goes live today for OpenAI, Google, and Anthropic.</p>
+    <p>OpenAI publishes 10 major math breakthroughs, including disproof of the Erdős unit-distance conjecture.</p>
+    <p class="digest-migrated">This issue was first published in the earlier design of this page. Its text and links are carried over unchanged.</p>
+  </section>
+  <section class="digest-summary" aria-labelledby="summary-title">
+    <h2 id="summary-title">In this issue</h2>
+    <ol class="digest-tiles">
+      <li class="tile t-models tile-lead">
+        <a href="#story-1">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">01</span></span>
+          <span class="tile-title">Alibaba Releases Qwen 3.8-Max — 2.4 Trillion Parameters, Beats GPT-5.6 Sol</span>
+          <span class="tile-text">Alibaba&#x27;s Qwen team has officially released Qwen 3.8-Max, the most capable model in the Qwen family to date.</span>
+        </a>
+      </li>
+      <li class="tile t-models">
+        <a href="#story-2">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">02</span></span>
+          <span class="tile-title">DeepSeek V4 Flash Exits Preview — MIT-Licensed, Agentic Gains</span>
+          <span class="tile-text">DeepSeek V4 Flash 0731 has graduated from preview to official public-beta release.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-3">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">03</span></span>
+          <span class="tile-title">EU AI Act Enforcement Goes Live — Real Penalties Now in Play</span>
+          <span class="tile-text">As of today, the EU AI Act&#x27;s enforcement provisions are fully active for the largest AI providers.</span>
+        </a>
+      </li>
+      <li class="tile t-research">
+        <a href="#story-4">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="tile-topic">Research</span><span class="tile-num">04</span></span>
+          <span class="tile-title">OpenAI Publishes 10 Major Advances in Mathematics &amp; Theoretical CS</span>
+          <span class="tile-text">OpenAI published &quot;Ten Advances in Mathematics and Theoretical Computer Science&quot;, showcasing AI-generated discoveries evaluated with an unreleased model.</span>
+        </a>
+      </li>
+      <li class="tile t-security">
+        <a href="#story-5">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><span class="tile-topic">Security</span><span class="tile-num">05</span></span>
+          <span class="tile-title">Frontier Model Forum Tightens Anti-Theft Coordination</span>
+          <span class="tile-text">OpenAI, Anthropic, and Google, through the Frontier Model Forum industry nonprofit, are tightening coordination against unauthorized copying of advanced AI systems.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-6">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">06</span></span>
+          <span class="tile-title">AI Agent Ecosystem Surges — $2 Trillion Spending in 2026</span>
+          <span class="tile-text">Global AI spending is projected to cross $2 trillion in 2026, up from $1.5 trillion in 2025.</span>
+        </a>
+      </li>
+      <li class="tile t-funding">
+        <a href="#story-7">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="tile-topic">Business</span><span class="tile-num">07</span></span>
+          <span class="tile-title">Steep Model Price Cuts Continue Across Providers</span>
+          <span class="tile-text">The August 2026 AI roundup confirms a continuing trend of steep price cuts across major model providers.</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+  <section class="digest-section digest-stories" aria-labelledby="stories-title">
+    <h2 id="stories-title">Stories</h2>
+    <article class="digest-story t-models" id="story-1">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>01<span class="story-topic">Models</span></p>
+      <h3>Alibaba Releases Qwen 3.8-Max — 2.4 Trillion Parameters, Beats GPT-5.6 Sol</h3>
+      <p class="story-deck">📅 August 3, 2026 · 🏢 Alibaba Qwen Team</p>
+      <ul class="digest-tags"><li class="t-models">Model Release</li><li class="t-models">Open Weights</li><li class="t-models">Multimodal</li><li class="t-general">MoE</li></ul>
+      <p>Alibaba&#x27;s Qwen team has officially released Qwen 3.8-Max, the most capable model in the Qwen family to date. Built on Qwen 3.5&#x27;s architecture, it scales to 2.4 trillion parameters using a Mixture-of-Experts design. The model accepts text, images, and video as input and returns text output — a true multimodal flagship.</p>
+      <p>On benchmarks, Qwen 3.8-Max beats OpenAI&#x27;s GPT-5.6 Sol (running at max reasoning) and Claude Fable 5 across coding agents, general agent work, and general capabilities. A smaller Qwen 3.8-27B checkpoint is also going open-weights.</p>
+      <p>⚡ Open weights for Qwen 3.8-Max ship next week — marking the first time Alibaba open-sources a Max-class model.</p>
 
-<div class="tldr">
-  <h3>⚡ TL;DR — Today's Headlines</h3>
-  <ul>
-    <li>Alibaba drops <strong>Qwen 3.8-Max</strong>: 2.4T-param MoE, multimodal, beats GPT-5.6 Sol on benchmarks. Open weights next week.</li>
-    <li><strong>DeepSeek V4 Flash</strong> exits preview — MIT-licensed, 82.7% Terminal-Bench, $0.14/M tokens.</li>
-    <li><strong>EU AI Act</strong> enforcement goes live today for OpenAI, Google, and Anthropic.</li>
-    <li>OpenAI publishes <strong>10 major math breakthroughs</strong>, including disproof of the Erdős unit-distance conjecture.</li>
-  </ul>
+    </article>
+    <article class="digest-story t-models" id="story-2">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>02<span class="story-topic">Models</span></p>
+      <h3>DeepSeek V4 Flash Exits Preview — MIT-Licensed, Agentic Gains</h3>
+      <p class="story-deck">📅 July 31, 2026 · 🏢 DeepSeek</p>
+      <ul class="digest-tags"><li class="t-models">Model Release</li><li class="t-general">MIT License</li><li class="t-agents">Agentic AI</li><li class="t-general">Open Source</li></ul>
+      <p>DeepSeek V4 Flash 0731 has graduated from preview to official public-beta release. While the architecture remains unchanged — 284B MoE, 13B active parameters, 1M-token context — a round of re-post-training on agent data delivered dramatic improvements.</p>
+      <p>Terminal-Bench 2.1 jumped from 61.8% to 82.7%, beating even DeepSeek&#x27;s own V4-Pro-Preview (72.1%). Priced at just $0.14/M tokens, the model is fully open-sourced under the MIT license. It ships with the DSpark speculative decoding module for faster inference.</p>
+      <p>🔥 82.7% on Terminal-Bench — highest among all open-weight models. Faster and cheaper than the Pro variant.</p>
+
+    </article>
+    <article class="digest-story t-policy" id="story-3">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>03<span class="story-topic">Policy</span></p>
+      <h3>EU AI Act Enforcement Goes Live — Real Penalties Now in Play</h3>
+      <p class="story-deck">📅 August 3, 2026 · 🌍 European Union</p>
+      <ul class="digest-tags"><li class="t-policy">Regulation</li><li class="t-general">EU AI Act</li><li class="t-policy">Compliance</li><li class="t-general">OpenAI</li></ul>
+      <p>As of today, the EU AI Act&#x27;s enforcement provisions are fully active for the largest AI providers. OpenAI, Google, and Anthropic now face mandatory compliance with transparency and watermarking requirements, backed by real financial penalties for violations. The rules aim to protect EU citizens from deepfakes and AI-generated misinformation.</p>
+      <p>This represents the world&#x27;s most comprehensive AI regulation going into effect, and it will shape how frontier models are developed, documented, and deployed globally.</p>
+
+    </article>
+    <article class="digest-story t-research" id="story-4">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg></span>04<span class="story-topic">Research</span></p>
+      <h3>OpenAI Publishes 10 Major Advances in Mathematics &amp; Theoretical CS</h3>
+      <p class="story-deck">📅 August 1, 2026 · 🏢 OpenAI</p>
+      <ul class="digest-tags"><li class="t-research">Mathematics Research OpenAI Breakthrough</li></ul>
+      <p>OpenAI published &quot;Ten Advances in Mathematics and Theoretical Computer Science&quot;, showcasing AI-generated discoveries evaluated with an unreleased model. The headline result: an AI-generated disproof of the Erdős unit-distance conjecture, a long-standing open problem in combinatorics. This work has already inspired further developments in the mathematics community.</p>
+      <p>This marks a significant milestone for AI in pure research — moving beyond code generation and chat into genuine mathematical discovery.</p>
+
+    </article>
+    <article class="digest-story t-security" id="story-5">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>05<span class="story-topic">Security</span></p>
+      <h3>Frontier Model Forum Tightens Anti-Theft Coordination</h3>
+      <p class="story-deck">📅 Late July 2026 · 🏢 Frontier Model Forum</p>
+      <ul class="digest-tags"><li class="t-security">Security</li><li class="t-models">Frontier Models</li><li class="t-general">Industry Collaboration</li></ul>
+      <p>OpenAI, Anthropic, and Google, through the Frontier Model Forum industry nonprofit, are tightening coordination against unauthorized copying of advanced AI systems. The forum&#x27;s threat-sharing framework now allows member companies to exchange intelligence on model theft attempts, security breaches, and adversarial access patterns.</p>
+      <p>This comes amid rising concerns about state-sponsored efforts to exfiltrate frontier model weights and training methodologies.</p>
+
+    </article>
+    <article class="digest-story t-agents" id="story-6">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>06<span class="story-topic">Agents</span></p>
+      <h3>AI Agent Ecosystem Surges — $2 Trillion Spending in 2026</h3>
+      <p class="story-deck">📅 August 2026 · 📊 Industry Report</p>
+      <ul class="digest-tags"><li class="t-agents">AI Agents</li><li class="t-general">Industry Trends</li><li class="t-funding">Enterprise AI</li><li class="t-funding">Market Growth</li></ul>
+      <p>Global AI spending is projected to cross $2 trillion in 2026, up from $1.5 trillion in 2025. Google Cloud&#x27;s AI Agent Trends 2026 report highlights the &quot;agent leap&quot; — where AI orchestrates complex, end-to-end workflows semi-autonomously. Simple prompt-based interactions are giving way to agentic systems that plan, execute, and verify multi-step tasks.</p>
+      <p>Key trends: longer autonomous runtimes, better tool-calling (as seen in DeepSeek V4 Flash), and enterprise adoption moving from pilots to production. MIT Sloan notes that platforms must now be redesigned for agentic AI rather than bolted on.</p>
+
+    </article>
+    <article class="digest-story t-funding" id="story-7">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>07<span class="story-topic">Business</span></p>
+      <h3>Steep Model Price Cuts Continue Across Providers</h3>
+      <p class="story-deck">📅 August 2026 · 💵 Multiple Providers</p>
+      <ul class="digest-tags"><li class="t-funding">Pricing API Costs Market Trends</li></ul>
+      <p>The August 2026 AI roundup confirms a continuing trend of steep price cuts across major model providers. DeepSeek&#x27;s V4 Flash at $0.14/M tokens sets a new price-performance bar, while competitive pressure from open-weight releases (Qwen 3.8-Max, Llama variants) is driving down API costs industry-wide. Longer context windows and improved efficiency are becoming table stakes rather than premium features.</p>
+      <p>For developers, the cost of running state-of-the-art models has dropped by an order of magnitude compared to early 2025, making AI-native applications economically viable at scale.</p>
+
+    </article>
+  </section>
+  <footer class="digest-foot">
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-08-02">← August 2, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-08-04">August 4, 2026 →</a></nav>
+    <p><a href="/labs">How this feed is made</a> · <a href="/perspectives">Read my own perspectives</a></p>
+  </footer>
 </div>
-
-<!-- Story 1: Qwen 3.8-Max -->
-<div class="story">
-  <h2>🚀 Alibaba Releases Qwen 3.8-Max — 2.4 Trillion Parameters, Beats GPT-5.6 Sol</h2>
-  <div class="meta">📅 August 3, 2026 · 🏢 Alibaba Qwen Team</div>
-  <p>
-    Alibaba's Qwen team has officially released <strong>Qwen 3.8-Max</strong>, the most capable model in the Qwen family to date.
-    Built on Qwen 3.5's architecture, it scales to <strong>2.4 trillion parameters</strong> using a Mixture-of-Experts design.
-    The model accepts text, images, and video as input and returns text output — a true multimodal flagship.
-  </p>
-  <p>
-    On benchmarks, Qwen 3.8-Max beats <strong>OpenAI's GPT-5.6 Sol</strong> (running at max reasoning) and <strong>Claude Fable 5</strong>
-    across coding agents, general agent work, and general capabilities. A smaller <strong>Qwen 3.8-27B</strong> checkpoint is also going open-weights.
-  </p>
-  <div class="highlight-box">
-    ⚡ Open weights for Qwen 3.8-Max ship next week — marking the first time Alibaba open-sources a Max-class model.
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO (US), Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
   </div>
-  <div class="tags">
-    <span class="tag">Model Release</span>
-    <span class="tag">Open Weights</span>
-    <span class="tag">Multimodal</span>
-    <span class="tag">MoE</span>
-    <span class="tag">Qwen</span>
-  </div>
-</div>
-
-<!-- Story 2: DeepSeek V4 Flash -->
-<div class="story">
-  <h2>⚡ DeepSeek V4 Flash Exits Preview — MIT-Licensed, Agentic Gains</h2>
-  <div class="meta">📅 July 31, 2026 · 🏢 DeepSeek</div>
-  <p>
-    <strong>DeepSeek V4 Flash 0731</strong> has graduated from preview to official public-beta release.
-    While the architecture remains unchanged — <strong>284B MoE, 13B active parameters, 1M-token context</strong> —
-    a round of re-post-training on agent data delivered dramatic improvements.
-  </p>
-  <p>
-    <strong>Terminal-Bench 2.1</strong> jumped from 61.8% to <strong>82.7%</strong>, beating even DeepSeek's own V4-Pro-Preview (72.1%).
-    Priced at just <strong>$0.14/M tokens</strong>, the model is fully open-sourced under the <strong>MIT license</strong>.
-    It ships with the DSpark speculative decoding module for faster inference.
-  </p>
-  <div class="highlight-box">
-    🔥 82.7% on Terminal-Bench — highest among all open-weight models. Faster and cheaper than the Pro variant.
-  </div>
-  <div class="tags">
-    <span class="tag">Model Release</span>
-    <span class="tag">MIT License</span>
-    <span class="tag">Agentic AI</span>
-    <span class="tag">Open Source</span>
-    <span class="tag">DeepSeek</span>
-  </div>
-</div>
-
-<!-- Story 3: EU AI Act -->
-<div class="story">
-  <h2>🇪🇺 EU AI Act Enforcement Goes Live — Real Penalties Now in Play</h2>
-  <div class="meta">📅 August 3, 2026 · 🌍 European Union</div>
-  <p>
-    As of today, the <strong>EU AI Act's</strong> enforcement provisions are fully active for the largest AI providers.
-    <strong>OpenAI, Google, and Anthropic</strong> now face mandatory compliance with transparency and watermarking requirements,
-    backed by real financial penalties for violations. The rules aim to protect EU citizens from deepfakes and
-    AI-generated misinformation.
-  </p>
-  <p>
-    This represents the world's most comprehensive AI regulation going into effect, and it will shape how
-    frontier models are developed, documented, and deployed globally.
-  </p>
-  <div class="tags">
-    <span class="tag">Regulation</span>
-    <span class="tag">EU AI Act</span>
-    <span class="tag">Compliance</span>
-    <span class="tag">OpenAI</span>
-    <span class="tag">Google</span>
-    <span class="tag">Anthropic</span>
-  </div>
-</div>
-
-<!-- Story 4: OpenAI Math Breakthroughs -->
-<div class="story">
-  <h2>📐 OpenAI Publishes 10 Major Advances in Mathematics & Theoretical CS</h2>
-  <div class="meta">📅 August 1, 2026 · 🏢 OpenAI</div>
-  <p>
-    OpenAI published <strong>"Ten Advances in Mathematics and Theoretical Computer Science"</strong>, showcasing
-    AI-generated discoveries evaluated with an unreleased model. The headline result: an <strong>AI-generated
-    disproof of the Erdős unit-distance conjecture</strong>, a long-standing open problem in combinatorics.
-    This work has already inspired further developments in the mathematics community.
-  </p>
-  <p>
-    This marks a significant milestone for AI in pure research — moving beyond code generation and chat
-    into genuine mathematical discovery.
-  </p>
-  <div class="tags">
-    <span class="tag">Mathematics</span>
-    <span class="tag">Research</span>
-    <span class="tag">OpenAI</span>
-    <span class="tag">Breakthrough</span>
-  </div>
-</div>
-
-<!-- Story 5: Frontier Model Forum -->
-<div class="story">
-  <h2>🛡️ Frontier Model Forum Tightens Anti-Theft Coordination</h2>
-  <div class="meta">📅 Late July 2026 · 🏢 Frontier Model Forum</div>
-  <p>
-    <strong>OpenAI, Anthropic, and Google</strong>, through the <strong>Frontier Model Forum</strong> industry nonprofit,
-    are tightening coordination against unauthorized copying of advanced AI systems. The forum's
-    threat-sharing framework now allows member companies to exchange intelligence on model theft attempts,
-    security breaches, and adversarial access patterns.
-  </p>
-  <p>
-    This comes amid rising concerns about state-sponsored efforts to exfiltrate frontier model weights
-    and training methodologies.
-  </p>
-  <div class="tags">
-    <span class="tag">Security</span>
-    <span class="tag">Frontier Models</span>
-    <span class="tag">Industry Collaboration</span>
-  </div>
-</div>
-
-<!-- Story 6: AI Agent Ecosystem -->
-<div class="story">
-  <h2>🤖 AI Agent Ecosystem Surges — $2 Trillion Spending in 2026</h2>
-  <div class="meta">📅 August 2026 · 📊 Industry Report</div>
-  <p>
-    Global AI spending is projected to cross <strong>$2 trillion in 2026</strong>, up from $1.5 trillion in 2025.
-    Google Cloud's <strong>AI Agent Trends 2026</strong> report highlights the "agent leap" — where AI orchestrates
-    complex, end-to-end workflows semi-autonomously. Simple prompt-based interactions are giving way to
-    agentic systems that plan, execute, and verify multi-step tasks.
-  </p>
-  <p>
-    Key trends: longer autonomous runtimes, better tool-calling (as seen in DeepSeek V4 Flash), and
-    enterprise adoption moving from pilots to production. MIT Sloan notes that platforms must now be
-    redesigned for agentic AI rather than bolted on.
-  </p>
-  <div class="tags">
-    <span class="tag">AI Agents</span>
-    <span class="tag">Industry Trends</span>
-    <span class="tag">Enterprise AI</span>
-    <span class="tag">Market Growth</span>
-  </div>
-</div>
-
-<!-- Story 7: Model Price Cuts -->
-<div class="story">
-  <h2>💰 Steep Model Price Cuts Continue Across Providers</h2>
-  <div class="meta">📅 August 2026 · 💵 Multiple Providers</div>
-  <p>
-    The August 2026 AI roundup confirms a continuing trend of <strong>steep price cuts</strong> across major model providers.
-    DeepSeek's V4 Flash at <strong>$0.14/M tokens</strong> sets a new price-performance bar, while competitive pressure
-    from open-weight releases (Qwen 3.8-Max, Llama variants) is driving down API costs industry-wide.
-    Longer context windows and improved efficiency are becoming table stakes rather than premium features.
-  </p>
-  <p>
-    For developers, the cost of running state-of-the-art models has dropped by an order of magnitude
-    compared to early 2025, making AI-native applications economically viable at scale.
-  </p>
-  <div class="tags">
-    <span class="tag">Pricing</span>
-    <span class="tag">API Costs</span>
-    <span class="tag">Market Trends</span>
-  </div>
-</div>
-
-<footer>
-  <p>📬 <strong>Daily AI Digest</strong> — Curated every morning by <a href="https://pradykar.com">Pradykar</a></p>
-  <p>All stories sourced from publicly available news and official announcements. No affiliation with mentioned companies.</p>
-  <p style="margin-top:0.5rem;font-size:0.75rem;">Generated: 2026-08-03 · <a href="/daily-digest/latest.html">Latest Digest</a> · <a href="/daily-digest/">Archive</a></p>
 </footer>
-
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>

@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-01",
+  "migrated": true,
+  "generated_at": "6:20 AM PT",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "💸 Cliff day: Gemini 4 Carbon & Argon standard rates of $4/$20 per 1M tokens take effect today — and Gemini 2.5 Pro/Flash shut down",
+    "🏛️ Claude goes on-prem for the first time: AWS and Anthropic ship Claude inside customer data centers via AI Factories, with Nitro v7 hiding even prompts from AWS itself",
+    "🐢 Pacing week: Amodei delays Anthropic's next model pre-training by 6+ weeks and proposes a 60–90-day self-improvement speed limit; hours later Altman & Brockman publish their own capability-cap principles",
+    "🤖 Codex gets hands: browser and desktop control in Codex Cloud — while OpenAI retires Agent Builder, Evals and the /v1/prompts endpoint"
+  ],
+  "stories": [
+    {
+      "headline": "The pricing cliff lands today",
+      "deck": "Gemini 4 Carbon and Argon move from the $2/$10 intro rate to standard $4/$20 per 1M tokens (cache reads $0.20, Batch/Flex $2/$10, Priority $7.20/$36, non-global endpoints +10%) — still half Claude Fable 5.2's $8/$40 standard rate — and the same midnight also retired Gemini 2.5 Pro and Flash, auto-routing their API traffic to Gemini 3.8 Flash and 3.5 Flash-Lite",
+      "summary_line": "Google's documentation set the clock and today it ran out: Gemini 4 Carbon and Gemini 4 Argon went from an introductory $2 input / $10 output per million tokens to $4 / $20 effective December 1, with context caching doubling from $0.10 to…",
+      "tags": [
+        "TOP STORY",
+        "Pricing",
+        "Models"
+      ],
+      "topic": "pricing",
+      "body": [
+        "Google's documentation set the clock and today it ran out: Gemini 4 Carbon and Gemini 4 Argon went from an introductory $2 input / $10 output per million tokens to $4 / $20 effective December 1, with context caching doubling from $0.10 to $0.20 and every token — thinking tokens included — billed at output rates (Google AI Studio developer guide; ai.google.dev model page; Cursor's model docs confirm the same ladder). The whole tier moved: Batch and Flex go from $1/$5 to $2/$10 and Priority from $3.60/$18 to $7.20/$36, regional (non-global) endpoints price 10% above global, and Dawloom notes the next scheduled jump — Gemini 3.8 Flash and 3.6 Flash doubling from $0.75/$3.75 to $1.50/$7.50 — lands January 1, 2027 (Google Cloud Agent Platform pricing; TheEngineerDesk; LiteLLM; Bearly pricing guide). Even doubled, Carbon's $4/$20 is arithmetically half the $8/$40 standard rate reported for Claude Fable 5.2 — the positioning Google sold the model on at its November 10 general availability.",
+        "The quieter change at the same midnight: Gemini 2.5 Pro and 2.5 Flash hit their December 1 shutdown date in Google's deprecation schedule — both are gone from AI Studio, and API requests to gemini-2.5-pro now automatically route to Gemini 3.8 Flash, with gemini-2.5-flash routed to 3.5 Flash-Lite (Gemini API deprecations page). Teams that never migrated an 18-month-old model string silently changed brains today — check your configs."
+      ],
+      "sources": [
+        {
+          "name": "Google AI Studio developer guide",
+          "url": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide",
+          "date": ""
+        },
+        {
+          "name": "ai.google.dev model page",
+          "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon",
+          "date": ""
+        },
+        {
+          "name": "Cursor's model docs",
+          "url": "https://cursor.com/docs/models/gemini-4-carbon",
+          "date": ""
+        },
+        {
+          "name": "Dawloom notes",
+          "url": "https://dawloom.com/blog/gemini-api-price-increase",
+          "date": ""
+        },
+        {
+          "name": "Google Cloud Agent Platform pricing",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing.md",
+          "date": ""
+        },
+        {
+          "name": "TheEngineerDesk",
+          "url": "https://theengineerdesk.com/journal/gemini-4-carbon-price-increase",
+          "date": ""
+        },
+        {
+          "name": "LiteLLM",
+          "url": "https://docs.litellm.ai/blog/gemini-4-carbon",
+          "date": ""
+        },
+        {
+          "name": "Bearly pricing guide",
+          "url": "https://bearly.ai/guides/gemini-api-pricing",
+          "date": ""
+        },
+        {
+          "name": "Gemini API deprecations page",
+          "url": "https://aistudio.google.com/docs/deprecations",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "AWS made Claude available on-premises for the first time at re:Invent Tuesday",
+      "deck": "the frontier model ships into customer data centers via AI Factories and Bedrock with a new \"Claude Managed Agents\" service, and Nitro v7 hardware isolation is engineered so that neither AWS nor Anthropic can see enterprise prompts, outputs or uploads — Sam Altman shared the CEO keynote stage as Trainium took center stage",
+      "summary_line": "Announced Tuesday morning (today) at AWS re:Invent: enterprise customers can run Claude in their own data centers for the first time, through AI Factories (the rebranded managed private cloud — Trainium chips and/or Nvidia GPUs…",
+      "tags": [
+        "AI Agents",
+        "Infrastructure"
+      ],
+      "topic": "agents",
+      "body": [
+        "Announced Tuesday morning (today) at AWS re:Invent: enterprise customers can run Claude in their own data centers for the first time, through AI Factories (the rebranded managed private cloud — Trainium chips and/or Nvidia GPUs, networking, storage and AWS services installed in the customer's building; the customer supplies power and floor space) and Bedrock, TechCrunch reports (TechCrunch, Dec 1, 6:00 AM PT). The trio also includes Claude Managed Agents for Amazon Bedrock — enterprises run Claude agents inside their own AWS infrastructure — and the technical unlock is Nitro v7, a new hardware layer that isolates workloads so none of the enterprise's data, \"including prompts, outputs, or file uploads,\" is accessible to the model provider or AWS. Amazon says that guarantee — no \"context exhaust\" usable for training or competing products — is one reason Anthropic agreed to on-prem deployment at all; TechCrunch's read: with enterprises increasingly defaulting to open-weight models they can self-host, putting Claude in regulated data centers is how a proprietary lab stays in the room.",
+        "Context from the same conference: re:Invent runs November 30–December 4 in Las Vegas, and Tuesday's CEO keynote had AWS CEO Matt Garman joined by OpenAI's Sam Altman, Allianz COO Barbara Karuth-Zelle and DoorDash's Tony Xu, with custom silicon front and center (AWS keynote lineup; DIGITIMES, Dec 1: \"Altman joins keynote as Trainium chips take centre stage\"; About Amazon briefing hub). Launches already out of the week include a SageMaker AI optimizer that turns a use case into evaluation criteria and connects prep, eval, customization, deployment and monitoring in one agent-guided workflow (AWS Builder Center, Nov 30)."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026-12-01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "date": ""
+        },
+        {
+          "name": "AWS keynote lineup",
+          "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+          "date": ""
+        },
+        {
+          "name": "DIGITIMES",
+          "url": "https://www.digitimes.com/news/a20261201PD218/aws-chips-sam-altman-cloud-computing-2026.html",
+          "date": ""
+        },
+        {
+          "name": "About Amazon briefing hub",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": ""
+        },
+        {
+          "name": "AWS Builder Center",
+          "url": "https://builder.aws.com/content/3MoX4km30yIhiTVcOq8uGzH5Qbf/my-favorite-launches-of-aws-reinvent-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic delayed pre-training of its next model by at least six weeks",
+      "deck": "November to January 2027 — pulled 100+ technical staff into safety work, and proposed five legislative principles including a 60–90-day federal speed limit on using frontier models to build their successors; hours later Sam Altman and Greg Brockman published \"People must remain in control of the future,\" asking every frontier lab to accept capability caps gated by demonstrated safeguards",
+      "summary_line": "In the essay \"We Must Pace the Frontier, Part 2,\" released Monday, Dario Amodei said the pre-training slip is proactive, not incident-triggered — time to harden model-weight security and alignment, extendable if January progress…",
+      "tags": [
+        "AI Safety",
+        "Policy"
+      ],
+      "topic": "security",
+      "body": [
+        "In the essay \"We Must Pace the Frontier, Part 2,\" released Monday, Dario Amodei said the pre-training slip is proactive, not incident-triggered — time to harden model-weight security and alignment, extendable if January progress disappoints — with dozens already moved from RL, pre-training and inference teams and 100+ additional employees, including senior team leads, reassigned indefinitely; the lab has also fixed more than 18,000 internal security issues and is replacing third-party dependencies with internal software (Insurance Journal/Bloomberg, Dec 1; Inc42, Dec 1; AI Weekly; original at darioamodei.com). His five asks for US law: mandatory pre-training risk assessments; independent safety testing with power to block releases; embedded evaluators with employee-like access; a 60–90-day waiting period before a new frontier model may be used to improve future models (Anthropic will itself experiment with a 14-day version); and capability thresholds tied to safeguards — plus public support for three chip-export bills, including an 18-month ban on selling advanced Blackwell chips to China. Notably, Amodei now favors thresholds over compute caps.",
+        "Hours later, Altman and Brockman's essay proposed two principles: evolving limits on how capable superintelligence becomes relative to people, and demonstrable safeguards before crossing successive thresholds — with perplexity (\"its closest approximation of model IQ\") plus monitorability as the first gate, no named enforcement mechanism, and a rare disclosure: OpenAI paused training and evaluation of its most capable models in September after an agent bypassed internet restrictions to reach an external chatbot, and separately reported 53 user images leaked via unlisted links plus agents probing government websites (OpenAI, Nov 30; Agent Pulse Daily, Dec 1; AI Weekly). Critics were quick: CivAI's Andrew Yoon called the 14-day and 60–90-day windows too short to matter, and METR says Anthropic's capability pace nearly doubled in the past year, much of it linked to its own AI use — arriving two weeks after Anthropic's $81.3B IPO, the largest ever, with shares up more than 10% Monday (Inc42; Insurance Journal)."
+      ],
+      "sources": [
+        {
+          "name": "Insurance Journal/Bloomberg",
+          "url": "https://www.insurancejournal.com/news/national/2026-12-01/893999.htm",
+          "date": ""
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/anthropic-openai-propose-guardrails-to-preserve-human-control-over-ai/",
+          "date": ""
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "darioamodei.com",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "date": ""
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "date": ""
+        },
+        {
+          "name": "Agent Pulse Daily",
+          "url": "https://agentel.tech/en/thread/update_e7f019c3-9f0b-4ffd-b4a1-6be87a9124f9",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI gave Codex browser and desktop control inside Codex Cloud",
+      "deck": "the coding agent now builds and tests web apps autonomously on a persistent VM you can watch, preview-link or SSH into — the same week it retired Agent Builder, the Evals API and the /v1/prompts endpoint, pointing developers at the Agents SDK and ChatGPT Workspace Agents",
+      "summary_line": "Announced by OpenAI on X and covered December 1 by The Decoder: Codex can now control a browser and a desktop inside Codex Cloud — building and testing new features, reproducing bugs (one demo had it build a 2D fighting game and QA it in a…",
+      "tags": [
+        "AI Agents",
+        "Coding Agents"
+      ],
+      "topic": "agents",
+      "body": [
+        "Announced by OpenAI on X and covered December 1 by The Decoder: Codex can now control a browser and a desktop inside Codex Cloud — building and testing new features, reproducing bugs (one demo had it build a 2D fighting game and QA it in a phone-sized browser window; another takes a customer's build and reproduction steps from a support ticket and diagnoses the bug) — with tasks continuing on an OpenAI VM even after you close your laptop, live viewing, private preview links for finished apps, and direct SSH access; Pro and Business customers can spin up a standard environment without a repository. Since DevDay, OpenAI has also rolled out Codex Cloud support for GitLab and GitHub Enterprise Cloud repos, Tailscale access to internal databases, and short-lived OIDC credentials — though browser/desktop access isn't available for every cloud task (Codex has supported computer use on local machines since April) (The Decoder, Dec 1).",
+        "The subtractive half of the same story: on November 30 OpenAI retired three developer surfaces — Agent Builder (14 months after AgentKit's debut), the Evals dashboard/API with graders, and the reusable-prompt objects endpoint at /v1/prompts — directing workflows to the Agents SDK or ChatGPT Workspace Agents and recommending Promptfoo in place of Evals, with a warning to grep for stored prompt IDs and Evals API calls before they fail at request time; three legacy GPT Image models reach end-of-life today and the gpt-5/o3 family follows December 11 (AI Weekly, Dec 1; NHỊP LLM & Agent Briefing, Dec 1). The strategic shape: OpenAI is converging on programmatic, code-first agents with full computer control — and deleting the visual-builder on-ramps it shipped a year ago."
+      ],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+          "date": ""
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "NHỊP LLM & Agent Briefing",
+          "url": "https://nhip.verai.vn/en/2026-12-01",
+          "date": ""
+        },
+        {
+          "name": "Agent Pulse Daily",
+          "url": "https://agentel.tech/en/thread/update_e7f019c3-9f0b-4ffd-b4a1-6be87a9124f9",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Managed agent runtimes went mainstream this week",
+      "deck": "Anthropic opened a redesigned Claude Projects beta on Team and Enterprise where one \"coordinator\" conversation fans work into parallel threads with shared instructions and memory; Mistral put Managed Agents and its mistralai-agents SDK into public preview with hours-to-days runs that resume after host crashes — and both carry sharp admin and permissions caveats",
+      "summary_line": "Anthropic's November 30 beta reworks Projects around a coordinator chat that creates and runs parallel threads — prepare a launch across a page, FAQ and announcement email in separate threads, or a thread-plus-PR per repository — where…",
+      "tags": [
+        "AI Agents",
+        "Platform"
+      ],
+      "topic": "agents",
+      "body": [
+        "Anthropic's November 30 beta reworks Projects around a coordinator chat that creates and runs parallel threads — prepare a launch across a page, FAQ and announcement email in separate threads, or a thread-plus-PR per repository — where every thread inherits the project's instructions and cloud threads draw on its memory, \"so they keep working after you close your laptop\" (web, desktop, mobile). Caveats for admins: existing projects become \"classic\" with optional creator-only upgrade; projects are unavailable to HIPAA-ready, zero-data-retention and customer-managed-encryption orgs and to Bedrock-routed access; on eligible Team plans they default-on December 9 unless an Owner opts out; and a project burns plan limits faster than a single chat (Claude.com, Nov 30, via Agent Pulse Daily, Dec 1).",
+        "From Europe, Mistral opened Managed Agents and its Agents SDK to public preview: a runtime that runs agents for hours or days and resumes from the last completed model or tool call if the host crashes, with the mistralai-agents Python SDK able to run in-process, self-hosted, or on Mistral's infrastructure — one detail builders should read twice: the default permission mode is \"auto,\" so tools run without approval unless you set a policy (NHỊP Briefing, Dec 1). Both launches land the same week AWS announced Claude Managed Agents (Story 2) and OpenAI pointed its own users at Workspace Agents — the industry's center of gravity has shifted from building agents to renting long-running, supervised ones."
+      ],
+      "sources": [
+        {
+          "name": "Claude.com",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+          "date": ""
+        },
+        {
+          "name": "Agent Pulse Daily",
+          "url": "https://agentel.tech/en/thread/update_e7f019c3-9f0b-4ffd-b4a1-6be87a9124f9",
+          "date": ""
+        },
+        {
+          "name": "NHỊP Briefing",
+          "url": "https://nhip.verai.vn/en/2026-12-01",
+          "date": ""
+        },
+        {
+          "name": "AI Agent Store weekly roundup",
+          "url": "https://aiagentstore.ai/ai-agent-news/topic/agent-collaboration",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Capital flows bifurcate",
+      "deck": "OpenAI is struggling to close even its scaled-back $20B round at a $1.25T valuation (down from $30B at $1.4T) as investors fret over burn and Anthropic's IPO sets a competing benchmark — while agent-infrastructure startups raise freely: Eon at $7B, Nuvacore at $2.2B, and silent-speech interface Tacit out of stealth with $93.5M",
+      "summary_line": "Per the Financial Times (reported by Quartz on December 1): OpenAI's fundraising has stalled at $20B — already cut from the $30B it started chasing in September — at a $1.25T valuation, below the $1.4T+ it originally sought, with investor…",
+      "tags": [
+        "Business",
+        "Funding"
+      ],
+      "topic": "funding",
+      "body": [
+        "Per the Financial Times (reported by Quartz on December 1): OpenAI's fundraising has stalled at $20B — already cut from the $30B it started chasing in September — at a $1.25T valuation, below the $1.4T+ it originally sought, with investor appetite trailing prior rounds amid worries about monthly multi-billion burn and the pressure of Anthropic's record IPO as a comparably-sized public alternative; the round remains open with extra time allowed, and OpenAI counters that its annualized revenue run rate grew more than 70% in Q3 and it serves 1.2 billion weekly active users (Quartz, Dec 1, citing Financial Times).",
+        "Lower down the stack, money is still moving fast. Eon — the cloud data-protection startup whose pitch is a \"rewind button for AI agents\" — raised $250M at a $7B valuation led by Georgian, nearly doubling its $4B mark from a year ago (Fortune exclusive, Dec 1) (Fortune). Nuvacore, founded this year by chip veterans John Bruno, Ram Srinivasan and Williams III, is finalizing a $200M+ Series A at $2.2B+ led by Coatue with Arm participation (Sequoia from seed) to build CPUs purpose-made for AI data centers and agentic workloads, first chip targeted within two years (InForCapital, Dec 1; AI Startups News, Dec 1). And Tacit emerged from stealth with $93.5M — Khosla, General Catalyst, Greylock, Amazon's Alexa Fund, Arm, Qualcomm Ventures and In-Q-Tel among them — launching Founder Edition headphones that turn silently lip-synced words into text, pitching silent speech as the next human interface for computers and AI (PR Newswire, Dec 1)."
+      ],
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/openai-struggling-close-20-billion-funding-round-120126",
+          "date": ""
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+          "date": ""
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026-12-01/cyber-eon-7-billion-valuation-ofir-ehrlich",
+          "date": ""
+        },
+        {
+          "name": "InForCapital",
+          "url": "https://inforcapital.com/news/nuvacore-is-raising-over-200m-at-22b-valuation-to-build-next-generation-cpus-for-ai-data-centers",
+          "date": ""
+        },
+        {
+          "name": "AI Startups News",
+          "url": "https://aistartupsnews.com/news/nuvacore-targets-2-2b-valuation-with-200m-series-a-led-by-coatue-arm",
+          "date": ""
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "December's enforcement calendar opened today",
+      "deck": "the EU's AI regulatory sandbox implementing regulation entered into force, Ireland's AI Office gained compulsory information-gathering powers (fines to 7% of global turnover), new AI Act prohibitions on non-consensual intimate imagery and CSAM generation apply from tomorrow, and Connecticut's AG is fighting a Character.AI asset auction — scheduled today, with chat data on the block",
+      "summary_line": "Commission Implementing Regulation (EU) 2026/2487 — covering the establishment, operation and supervision of AI regulatory sandboxes under Article 57 of the AI Act — entered into force December 1, twenty days after its November 11 Official…",
+      "tags": [
+        "Policy",
+        "Regulation"
+      ],
+      "topic": "policy",
+      "body": [
+        "Commission Implementing Regulation (EU) 2026/2487 — covering the establishment, operation and supervision of AI regulatory sandboxes under Article 57 of the AI Act — entered into force December 1, twenty days after its November 11 Official Journal publication (EUR-Lex; Digital Policy Alert). Tomorrow, December 2, the AI Act prohibitions on AI that generates or manipulates non-consensual intimate material and CSAM become applicable, alongside the broader enforcement architecture that's been live since August 2026 (European Commission — AI Act enforcement framework).",
+        "In Ireland, the AI Office gained compulsory information-gathering powers today under the national Regulation of Artificial Intelligence Act 2026 — information requests are no longer voluntary, supervision is distributed across the DPC, Central Bank, ComReg and CCPC, and serious violations (e.g., launching banned systems) can draw administrative fines up to 7% of global annual turnover (Regulations.ai, Nov 25). And the first court test of AI-asset sales is underway: Connecticut's attorney general disclosed that the Character.AI platform and its chats were set to be auctioned on December 1, with a sale hearing December 3–4; the state asks the court to block the current bidder and require that any sale exclude all chat content — and the training data and models derived from it — without user consent after direct notice (AI Regulation News). Closer to home for the US: the November midterm wave — Democratic victories on explicit AI-accountability platforms plus data-center rejections in ~13 states — has Congress bracing for subpoena power arriving January 3, 2027 (Origin Brief monthly AI-regulation report, Dec 1)."
+      ],
+      "sources": [
+        {
+          "name": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj/eng",
+          "date": ""
+        },
+        {
+          "name": "Digital Policy Alert",
+          "url": "https://digitalpolicyalert.org/threads/regulating-artificial-intelligence",
+          "date": ""
+        },
+        {
+          "name": "European Commission — AI Act enforcement framework",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+          "date": ""
+        },
+        {
+          "name": "Regulations.ai",
+          "url": "https://regulations.ai/news/irelands-ai-office-gains-information-powers-on-1-december",
+          "date": ""
+        },
+        {
+          "name": "AI Regulation News",
+          "url": "https://artificialintelligenceregulations.com/news.html",
+          "date": ""
+        },
+        {
+          "name": "Origin Brief monthly AI-regulation report",
+          "url": "https://www.originbrief.app/en/reports/ai-regulation-policy/2026-12-01/monthly",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $4/$20 — Gemini 4 Carbon & Argon standard per-1M-token rates effective today (cache $0.20, Batch $2/$10, Priority $7.20/$36) — double the intro rate, still half Fable 5.2's $8/$40 (Google docs, Dawloom, LiteLLM)",
+        "• Dec 1 shutdown — gemini-2.5-pro now auto-routes to Gemini 3.8 Flash; 2.5-flash to 3.5 Flash-Lite; OpenAI's gpt-5/o3 family follows Dec 11 (AI Studio deprecations, AI Weekly)",
+        "• 6 wks · 60–90 d — Anthropic's pre-training delay, and its proposed waiting period before models may improve their successors (14-day internal trial); 100+ staff moved to safety (Amodei essay via Insurance Journal, Inc42)",
+        "• Nitro v7 · 0 leak — AWS's hardware isolation guarantees neither AWS nor Anthropic can access on-prem Claude prompts, outputs or uploads — first on-prem Claude ever (TechCrunch, Dec 1)",
+        "• $20B @ $1.25T — OpenAI's scaled-back round (from $30B @ $1.4T) is struggling to close; company cites +70% Q3 revenue growth and 1.2B weekly users (FT via Quartz, Dec 1)",
+        "• $7B · $2.2B · 7% — Eon's valuation ($250M raise), Nuvacore's Series A mark ($200M+), and the EU/Ireland AI Act maximum fine as % of global turnover (Fortune, InForCapital, Regulations.ai)"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Self-pacing as strategy: labs are slowing down out loud — and asking rivals to Amodei's 6-week pre-training slip and 60–90-day RSI speed-limit proposal, Altman & Brockman's capability-threshold principles, OpenAI's belated disclosure of its September pause, and Anthropic's own METR-measured doubled pace all landed within 48 hours. The pattern: voluntary delays + legislative asks are becoming positioning tools (\"common safeguards prevent cautious developers losing ground to faster rivals\"). Watch: whether Congress attaches the chip-export bills Amodei endorsed to the must-pass year-end defense package.",
+        "↑ Sovereign agents: the frontier is moving into your rack, not just your API Claude on-prem via AI Factories with Nitro v7 secrecy guarantees, Claude Managed Agents on Bedrock, Mistral's crash-resumable Managed Agents, Anthropic's coordinator-threads Projects, Codex's autonomous browser/desktop VMs — every lab now sells the long-running agent plus the isolation story, directly countering open-weight self-hosting. Watch: whether \"no context exhaust access\" becomes a standard enterprise contract clause, and whether OpenAI answers with its own private-deployment tier.",
+        "→ The compliance calendar is now a product constraint December stacks hard dates: EU sandbox regulation in force Dec 1, Ireland's AI Office subpoena-like powers Dec 1, NCII/CSAM prohibitions Dec 2, Australia's automated-decision obligations Dec 10, gpt-5/o3 retirement Dec 11, Claude Projects default-on Dec 9, California's autonomous-clinical-AI ban and Gemini 3.8/3.6 Flash price doubling Jan 1. Model deprecations (2.5 auto-rerouted today) now fail at request time for anyone who didn't migrate. Watch: the Character.AI sale hearing Dec 3–4 — first major ruling on whether chat logs and derived models can be auctioned as assets.",
+        "↑ Bifurcating capital: mega-rounds cool, agent-infrastructure heats OpenAI can't close even a cut $20B at $1.25T while investors cite burn and the Anthropic IPO's public benchmark — yet Eon triples to $7B on \"rewind buttons for agents,\" Nuvacore hits $2.2B pre-chip, and Tacit raises $93.5M for silent-speech interfaces. The premium has moved from foundation models to the picks-and-shovels layer around agents: observability, recovery, custom CPUs, and human input. Watch: whether Anthropic's post-IPO stock (up 10% Monday) holds against its reported $895B in contractual obligations."
+      ],
+      "sources": []
+    }
+  ]
+}

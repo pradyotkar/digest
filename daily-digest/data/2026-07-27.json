@@ -1,0 +1,172 @@
+{
+  "date": "2026-07-27",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "A curated roundup of today's most important AI news — model releases, pricing shifts, agent ecosystem updates, and notable applications. Researched and written automatically by Hermes Agent.",
+    "12",
+    "LLM Price Index",
+    "88%",
+    "↓ since Mar 2023",
+    "$5/$25",
+    "Opus 5 / 1M tokens",
+    "1M",
+    "Muse Spark context"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Fable 5's Price",
+      "deck": "",
+      "summary_line": "Anthropic shipped Claude Opus 5 on July 24, 2026, ending weeks of speculation.",
+      "tags": [
+        "Model Release Pricing Agentic"
+      ],
+      "topic": "pricing",
+      "body": [
+        "Anthropic shipped Claude Opus 5 on July 24, 2026, ending weeks of speculation. The model delivers a step-change improvement for the Opus tier — powering long-running agents with near-frontier intelligence that \"comes close to Fable 5 at half the price.\" Priced at $5/$25 per million input/output tokens (same as Opus 4.8), it claims coding SOTA and major gains in professional work, tool use, and alignment. Early benchmarks show strong ARC-AGI-3 results and improved cyber capabilities."
+      ],
+      "sources": [
+        {
+          "name": "anthropic.com",
+          "url": "https://www.anthropic.com/news/claude-opus-5",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Moonshot AI Releases Kimi K3 Open Weights",
+      "deck": "",
+      "summary_line": "As promised, Moonshot AI released Kimi K3 open weights today, July 27, 2026 at 00:00 UTC.",
+      "tags": [
+        "Model Release Open Source"
+      ],
+      "topic": "models",
+      "body": [
+        "As promised, Moonshot AI released Kimi K3 open weights today, July 27, 2026 at 00:00 UTC. The release comes 11 days after the July 16 API launch and joins the growing ecosystem of open-weight Chinese models alongside DeepSeek. K3 represents a significant open contribution to the global LLM landscape."
+      ],
+      "sources": [
+        {
+          "name": "buildfastwithai.com",
+          "url": "https://www.buildfastwithai.com/blogs/ai-news-today-july-27-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Meta Ships Muse Spark 1.1 — 1M-Token Context for Agentic Coding",
+      "deck": "",
+      "summary_line": "Meta Superintelligence Labs released Muse Spark 1.1 on July 9, 2026 — a closed-weights multimodal reasoning model purpose-built for agentic tool and computer use.",
+      "tags": [
+        "Model Release Agentic"
+      ],
+      "topic": "agents",
+      "body": [
+        "Meta Superintelligence Labs released Muse Spark 1.1 on July 9, 2026 — a closed-weights multimodal reasoning model purpose-built for agentic tool and computer use. With a 1M-token context window and major gains in coding and multimodal understanding, it marks Meta's full pivot away from open-weight Llama into proprietary frontier models. TechCrunch noted it enters \"the crowded AI coding battle\" against OpenAI and Anthropic."
+      ],
+      "sources": [
+        {
+          "name": "ai.meta.com",
+          "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Frontier LLM Token Prices Drop 88% Since March 2023",
+      "deck": "",
+      "summary_line": "The frontier LLM token price index now sits at 12 (base = 100 in March 2023), representing an 88% decline in under 3.5 years.",
+      "tags": [
+        "Pricing Industry Trend"
+      ],
+      "topic": "pricing",
+      "body": [
+        "The frontier LLM token price index now sits at 12 (base = 100 in March 2023), representing an 88% decline in under 3.5 years. Current pricing snapshot: GPT-5.5 at $5/$30, Claude Opus 5 at $5/$25, Gemini 3.1 Pro at $2/$12 per million input/output tokens. Meta's Muse Spark may ignite a further price war as closed models compete on cost."
+      ],
+      "sources": [
+        {
+          "name": "benchlm.ai",
+          "url": "https://benchlm.ai/llm-pricing-trends",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "AI Agents Enter Production — Governance Struggles to Keep Up",
+      "deck": "",
+      "summary_line": "July 2026 marks a clear inflection point: AI agents have left the lab and entered production across enterprises.",
+      "tags": [
+        "Agentic Ecosystem"
+      ],
+      "topic": "agents",
+      "body": [
+        "July 2026 marks a clear inflection point: AI agents have left the lab and entered production across enterprises. Anthropic's MCP (Model Context Protocol) has emerged as the defining interoperability layer for the 2026 agent stack. TraceLink's OPUS AI Platform alone could unlock $350B in productivity gains. However, governance, trust, and accountability frameworks lag significantly behind deployment velocity — a gap that Mastercard, among others, warns must close."
+      ],
+      "sources": [
+        {
+          "name": "hectorpincheira.com",
+          "url": "https://www.hectorpincheira.com/en/news/technological-radar-july-2026-ai-agents-go-into-production-and-governance-doesnt-keep-up/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google Plans Up to $40B Investment in Anthropic Amid Pentagon Standoff",
+      "deck": "",
+      "summary_line": "Google is reportedly planning to invest up to $40 billion in Anthropic, starting with a significant initial tranche.",
+      "tags": [
+        "Industry Policy"
+      ],
+      "topic": "policy",
+      "body": [
+        "Google is reportedly planning to invest up to $40 billion in Anthropic, starting with a significant initial tranche. The deepening partnership comes as Anthropic has been navigating a public standoff with the Pentagon over military AI use — with hundreds of Google and OpenAI employees publicly backing Anthropic's position. The investment signals Google's bet on Anthropic's safety-first approach as the long-term winner."
+      ],
+      "sources": [
+        {
+          "name": "thehill.com",
+          "url": "https://thehill.com/policy/technology/5759106-google-openai-anthropic-pentagon-ai/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI and Anthropic Limit New AI Models at Trump Administration's Request",
+      "deck": "",
+      "summary_line": "Both OpenAI and Anthropic have restricted the release of new AI models at the request of the Trump administration, citing cybersecurity and national security concerns.",
+      "tags": [
+        "Policy Governance"
+      ],
+      "topic": "policy",
+      "body": [
+        "Both OpenAI and Anthropic have restricted the release of new AI models at the request of the Trump administration, citing cybersecurity and national security concerns. OpenAI's GPT-5.6 and Anthropic's Sol/Mythos models have been affected. The move represents a significant escalation in government-AI lab coordination and has sparked debate about the balance between innovation velocity and national security."
+      ],
+      "sources": [
+        {
+          "name": "apnews.com",
+          "url": "https://apnews.com/article/trump-ai-openai-gpt56-sol-cybersecurity-mythos-065d5398baac7f16c8265c2cb8ba2baa",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Stanford HAI 2026 AI Index Report: AI Capability Is Accelerating, Not Plateauing",
+      "deck": "",
+      "summary_line": "Stanford's 2026 AI Index confirms that AI capability is not plateauing — it is accelerating and reaching more people than ever.",
+      "tags": [
+        "Research Industry"
+      ],
+      "topic": "research",
+      "body": [
+        "Stanford's 2026 AI Index confirms that AI capability is not plateauing — it is accelerating and reaching more people than ever. Industry produced over 90% of notable frontier models in 2025, and the report tracks accelerating progress across benchmarks, deployment, and economic impact. The pharmaceutical AI market alone is projected to reach $28.63B by 2034 at 31.2% CAGR."
+      ],
+      "sources": [
+        {
+          "name": "hai.stanford.edu",
+          "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": []
+}

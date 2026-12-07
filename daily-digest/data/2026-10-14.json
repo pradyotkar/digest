@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-14",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧠 Gemini 4 Argon reaches global users",
+    "🧰 Agent governance shifts into products",
+    "💳 Purchase intent gets a transaction-level control"
+  ],
+  "stories": [
+    {
+      "headline": "Google Makes Gemini 4 Argon Globally Available",
+      "deck": "",
+      "summary_line": "Google says Gemini 4 Argon is now available globally to developers and enterprises through the Gemini API, with access also rolling out to eligible Google AI subscribers.",
+      "tags": [
+        "TOP STORY",
+        "Models",
+        "Agents",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Google says Gemini 4 Argon is now available globally to developers and enterprises through the Gemini API, with access also rolling out to eligible Google AI subscribers. The launch price is $2 per million input tokens and $10 per million output tokens, with cached input discounted 95%; Google describes these as introductory rates. Its announcement positions Argon for complex, multi-step work across coding, finance, law, cybersecurity and science, and cites a one-million-token unified input/output limit. Treat performance and productivity figures in the launch post as company-reported claims."
+      ],
+      "sources": [
+        {
+          "name": "Google Blog — “Gemini 4 Argon: Built to solve your hardest problems”",
+          "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/gemini-4-argon-built-to-solve-your-hardest-problems/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "New Agent Launches Focus on Specialized Work and Governance",
+      "deck": "",
+      "summary_line": "An October 13 roundup of agent tooling highlighted Meta’s Muse Wonder models and GLM-Legal, a model aimed at legal agents, alongside new development tools and frameworks.",
+      "tags": [
+        "Ecosystem",
+        "Agents",
+        "Models"
+      ],
+      "topic": "agents",
+      "body": [
+        "An October 13 roundup of agent tooling highlighted Meta’s Muse Wonder models and GLM-Legal, a model aimed at legal agents, alongside new development tools and frameworks. It also described a rising emphasis on fitting agents into existing developer workflows. The takeaway is a busy ecosystem moving beyond general chat toward task-specific models and extensible tools; the roundup’s release claims and metrics are secondary reporting, not independent model evaluations."
+      ],
+      "sources": [
+        {
+          "name": "Agent Tools Today — “Agent Tools Today, 13 Oct 2026: Muse Wonder, GLM-Legal, the Codex Daemon Issue”",
+          "url": "https://munderdiffl.in/blog/agent-tools-today-2026-10-13/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "American Express Proposes an Intent Check Before Agent Purchases",
+      "deck": "",
+      "summary_line": "American Express introduced an Intent Intelligence Framework intended to capture a customer’s purchase instructions and constraints—such as merchant, budget and product preferences—before an AI agent checks out.",
+      "tags": [
+        "Agent safety",
+        "Payments",
+        "Applications"
+      ],
+      "topic": "security",
+      "body": [
+        "American Express introduced an Intent Intelligence Framework intended to capture a customer’s purchase instructions and constraints—such as merchant, budget and product preferences—before an AI agent checks out. TechCrunch reports that the system creates an intent identifier and proof-of-intent token used to obtain a payment credential, rather than exposing the customer’s card number. If adopted broadly, this approach would make authorization boundaries explicit at the transaction layer instead of relying only on an agent’s prompt or general account access."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “Amex introduces a framework to prevent AI agents from making unauthorized purchases”",
+          "url": "https://techcrunch.com/2026/10/13/amex-introduces-a-framework-to-prevent-ai-agents-from-making-unauthorized-purchases/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OutSystems Opens Its Platform to Third-Party Coding Agents",
+      "deck": "",
+      "summary_line": "OutSystems announced general availability of Agent Experience, which it says lets customers use external coding agents—including Claude Code, Cursor, Codex and Kiro—while applying platform-level security, testing and architectural controls.",
+      "tags": [
+        "Agents",
+        "Enterprise",
+        "Governance"
+      ],
+      "topic": "agents",
+      "body": [
+        "OutSystems announced general availability of Agent Experience, which it says lets customers use external coding agents—including Claude Code, Cursor, Codex and Kiro—while applying platform-level security, testing and architectural controls. The move reflects a pragmatic enterprise pattern: allow teams to choose their agent, but govern the systems and production lifecycle in which generated code operates. The vendor’s productivity and customer examples are its own claims."
+      ],
+      "sources": [
+        {
+          "name": "Physical AI News — “OutSystems Agent Experience Brings Governance to AI Coding Agents”",
+          "url": "https://physicalainews.com/outsystems-agent-experience-brings-governance-to-ai-coding-agents/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Workday’s C1.ai Deal Targets Identity Controls for AI Agents",
+      "deck": "",
+      "summary_line": "Workday agreed to acquire C1.ai, an identity platform focused on people and AI agents, according to the company’s news listing dated October 13.",
+      "tags": [
+        "Enterprise",
+        "Agent security",
+        "M&A"
+      ],
+      "topic": "funding",
+      "body": [
+        "Workday agreed to acquire C1.ai, an identity platform focused on people and AI agents, according to the company’s news listing dated October 13. The strategic issue is increasingly concrete: agents need scoped access to business systems, with permissions that can be audited and revoked when a task or role ends. The deal underscores identity governance as a foundational layer for enterprise agents, alongside model quality and workflow orchestration."
+      ],
+      "sources": [
+        {
+          "name": "C1.ai News — “Workday to Acquire C1.ai, a Leading Agentic Identity Platform for People and Agents”",
+          "url": "https://www.c1.ai/news",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today’s Key Numbers",
+      "body": [
+        "• $2 / $10 — Gemini 4 Argon introductory input/output price per million tokens",
+        "• 95% — Discount on cached input tokens in Google’s Argon launch pricing",
+        "• 1M — Unified input/output token limit cited for Argon’s Gemini API",
+        "• 5 — Stories in today’s digest"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Frontier releases compete on long, multi-step work Large context and tool-oriented workflows are prominent launch features; verify real-world quality independently.",
+        "↑ Agent controls are moving closer to the action Payment intent, scoped identity and governed coding environments place constraints in the systems agents use.",
+        "↑ Specialized agents broaden the ecosystem Legal workflows and cross-tool coding platforms show the push from general assistants to domain-specific work.",
+        "→ Permissions and accountability remain decisive Organizations should test authorization, auditability, cost controls and revocation before agents touch production systems."
+      ],
+      "sources": []
+    }
+  ]
+}

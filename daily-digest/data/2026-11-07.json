@@ -1,0 +1,251 @@
+{
+  "date": "2026-11-07",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "💰 OpenAI closes ~$11B at a $1.25T valuation",
+    "🏛️ Democrats prep a flood of AI bills",
+    "🤝 Perplexity & Mistral ship AI coworkers"
+  ],
+  "stories": [
+    {
+      "headline": "Reality check: OpenAI closes ~$11 billion of its $30 billion round at a $1.25 trillion valuation",
+      "deck": "",
+      "summary_line": "The Wall Street Journal reports OpenAI raised less than half of its $30 billion target in its latest round, closing at a $1.25 trillion valuation—well below the $1.4 trillion it had pitched.",
+      "tags": [
+        "TOP STORY",
+        "Funding",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "The Wall Street Journal reports OpenAI raised less than half of its $30 billion target in its latest round, closing at a $1.25 trillion valuation—well below the $1.4 trillion it had pitched. The Museum of AI's November 7 roundup, citing Bloomberg and Reuters, puts the first tranche at roughly $11 billion wired as of Friday, with investors including SoftBank, Coatue and T. Rowe Price, and the full round expected around $20 billion in coming weeks.",
+        "The down-valuation lands at the worst possible moment for AI sentiment: post-midterm fears of Democratic data-center and AI rules triggered a roughly 5.5% Nasdaq drop this week, and Anthropic's long-rumored IPO is expected to price against exactly this cooled market. After a $122 billion round at $852 billion in March, the message from capital is unambiguous: the next dollar of AI money has to be argued for, not assumed."
+      ],
+      "sources": [
+        {
+          "name": "less than half of its $30 billion target",
+          "url": "https://www.wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5",
+          "date": ""
+        },
+        {
+          "name": "5.5% Nasdaq drop",
+          "url": "https://aipolicydaily.org/archive/daily/2026-11-06/",
+          "date": ""
+        },
+        {
+          "name": "122 billion round at $852 billion",
+          "url": "https://www.calcalistech.com/ctechnews/article/0ik7s4qx4",
+          "date": ""
+        },
+        {
+          "name": "Museum of AI — \"AI news, 7 November: OpenAI locks in $11 billion at $1.25 trillion valuation\"",
+          "url": "https://aimuseum.se/pages/daily/2026-11-07-ainews.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Democrats plan a flood of AI bills when they take control of Congress in January",
+      "deck": "",
+      "summary_line": "Reuters reports that incoming Democratic majorities are preparing legislation to shield consumers from data-center electricity costs, require independent testing of advanced AI systems, and clarify AI liability for harms caused by AI…",
+      "tags": [
+        "AI Policy",
+        "Government"
+      ],
+      "topic": "policy",
+      "body": [
+        "Reuters reports that incoming Democratic majorities are preparing legislation to shield consumers from data-center electricity costs, require independent testing of advanced AI systems, and clarify AI liability for harms caused by AI products—marking a sharp break from the Republican Congress's promotion-first posture. Rep. Lori Trahan plans to push mandatory expert safety evaluations; Rep. Zoe Lofgren wants committee oversight of OpenAI, Anthropic, Google, Meta and SpaceX security practices.",
+        "PCWorld notes proposals ranging from Sen. Cantwell's six frontier-safety principles to calls for data-center moratoriums and even bans on superintelligence work. The counterweight: President Trump retains a veto, Rep. Ted Lieu has promised public AI hearings, and the market is already repricing the risk—this week's roughly $2 trillion tech selloff was driven in part by fears of exactly this legislative wave."
+      ],
+      "sources": [
+        {
+          "name": "shield consumers from data-center electricity costs, require independent testing of advanced AI systems, and clarify AI liability",
+          "url": "https://www.investing.com/news/stock-market-news/democrats-planning-flood-of-ai-bills-when-they-take-control-of-congress-5007213",
+          "date": ""
+        },
+        {
+          "name": "PCWorld",
+          "url": "https://www.pcworld.com/article/3277948/big-ai-is-about-to-get-a-big-reality-check.html",
+          "date": ""
+        },
+        {
+          "name": "Rep. Ted Lieu has promised public AI hearings",
+          "url": "https://aipolicydaily.org/archive/daily/2026-11-06/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "DOJ's \"Super Intelligence Task Force\" is up and running—and the Pentagon wants a law inventory first",
+      "deck": "",
+      "summary_line": "The Register reports the Justice Department's Super Intelligence Task Force (SINTF) is now operational following Trump's October 13 memo.",
+      "tags": [
+        "AI Policy",
+        "Government"
+      ],
+      "topic": "policy",
+      "body": [
+        "The Register reports the Justice Department's Super Intelligence Task Force (SINTF) is now operational following Trump's October 13 memo. Led by Director of National Intelligence Jay Clayton with associate AG Stanley Woodward, it will organize the DoJ's AI-related criminal and civil cases, set enforcement priorities, write prosecution guidance for unlawful AI conduct, and feed legislative proposals designed to prevent \"burdensome regulation.\"",
+        "Its first visible move is defensive: Pentagon CTO Emil Michael says the task force will publish an inventory of existing laws governing US AI labs within \"a week or two\"—explicitly framed as an argument that Congress doesn't need new AI legislation. With 120 days until its risk report is due, SINTF is becoming the administration's answer to a post-midterm Congress that no longer accepts self-regulation."
+      ],
+      "sources": [
+        {
+          "name": "Super Intelligence Task Force (SINTF)",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/06/dojs-super-intelligence-task-force-up-and-running/5308074",
+          "date": ""
+        },
+        {
+          "name": "an inventory of existing laws governing US AI labs within \"a week or two\"",
+          "url": "https://aigov.solutions/daily/2026/11/06/digest/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Perplexity launches Teammates: always-on AI coworkers, gated behind the $200/month Max plan",
+      "deck": "",
+      "summary_line": "On November 5 Perplexity announced Teammates, a system of always-on work agents that run 24/7, take on distinct operational roles, collaborate through Slack, and pull automatically from a user's existing projects, memory and skills—built on top of Perplexity Computer.",
+      "tags": [
+        "AI Agents",
+        "Pricing"
+      ],
+      "topic": "agents",
+      "body": [
+        "On November 5 Perplexity announced Teammates, a system of always-on work agents that run 24/7, take on distinct operational roles, collaborate through Slack, and pull automatically from a user's existing projects, memory and skills—built on top of Perplexity Computer. CEO Aravind Srinivas says the company envisions \"hundreds of teammates working for each person\" in an enterprise, with the tool reportedly deployed internally at 20x Perplexity's human headcount.",
+        "Access is deliberately expensive: Teammates requires the $200/month Max plan, putting it in direct competition with OpenAI's Dots and Anthropic's Claude Duet while pricing the agent-coworker category at premium-seat levels. The bet is that persistent multi-agent execution is worth a professional salary line, not a consumer subscription—and that reliability over long-running tasks becomes the differentiator."
+      ],
+      "sources": [
+        {
+          "name": "Teammates",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
+          "date": ""
+        },
+        {
+          "name": "\"hundreds of teammates working for each person\"",
+          "url": "https://techbytes.app/posts/perplexity-launches-its-own-take-on-ai-agents-for-work",
+          "date": ""
+        },
+        {
+          "name": "SevenLab — \"Perplexity launches Teammates AI colleagues with high internal deployment\"",
+          "url": "https://sevenlab.ai/ai-news/perplexity-launches-teammates-ai-colleagues-with-high-internal-deployment",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Mistral rebuilds Studio around approval gates: agents that stop and ask a human before risky actions",
+      "deck": "",
+      "summary_line": "Mistral expanded its Studio platform on November 5 with managed agents that pause mid-task for human sign-off via step-level hooks, visual workflow graphs, code sandboxes, subagents, pre-approved \"apps\" with built-in authentication, and…",
+      "tags": [
+        "AI Agents",
+        "Product"
+      ],
+      "topic": "agents",
+      "body": [
+        "Mistral expanded its Studio platform on November 5 with managed agents that pause mid-task for human sign-off via step-level hooks, visual workflow graphs, code sandboxes, subagents, pre-approved \"apps\" with built-in authentication, and one-command deployment through a new MCP server—running in Mistral's cloud, a customer VPC, or on-prem. Named production users include Accenture, BNP Paribas, Capgemini, CMA CGM, ABANCA, Alten and TCS.",
+        "The pitch targets the exact failure mode of enterprise agent pilots: a single human-in-the-loop checkbox is too coarse, so nobody grants real authority. Mistral's own examples—an incident-response agent that follows runbooks but requests approval before sensitive actions, saving \"hundreds of hours each month,\" and a feedback-router saving ~35 hours a week—are vendor claims, not audits. But step-level approval plus OpenTelemetry tracing is quickly becoming the checklist buyers should demand from LangGraph, Copilot Studio and Agentforce alike."
+      ],
+      "sources": [
+        {
+          "name": "managed agents",
+          "url": "https://mistral.ai/news/build-with-studio",
+          "date": ""
+        },
+        {
+          "name": "MCP server",
+          "url": "https://pondero.ai/news/2026-11-07-mistral-studio-agents",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Dropbox buys Tigris Data and unveils DBX Agent Cloud—file storage pivots to AI-agent infrastructure",
+      "deck": "",
+      "summary_line": "On November 5 Dropbox announced plans to acquire Tigris Data, a globally distributed object-storage platform built for AI workloads, and launched DBX Agent Cloud, a standalone S3-compatible storage and data layer for companies building AI applications and agents.",
+      "tags": [
+        "Infrastructure",
+        "Business"
+      ],
+      "topic": "infra",
+      "body": [
+        "On November 5 Dropbox announced plans to acquire Tigris Data, a globally distributed object-storage platform built for AI workloads, and launched DBX Agent Cloud, a standalone S3-compatible storage and data layer for companies building AI applications and agents. The offering starts with object storage usable with existing Amazon S3 tools, aimed at training datasets, model artifacts and video that agents need across clouds.",
+        "The strategy is defensive reinvention: after two decades selling file sync, Dropbox is betting that the next storage customer is an agent, not a person—bringing AI task execution to existing files while keeping permissions, history and collaboration context intact. The same week, Moonshot AI formally launched Kimi Hosted Agents (managed runtime at ¥0.072/hour plus token rates), and Salesforce reported 21x usage growth for its $50/user-month Agentforce Coworker. Everyone now sells a layer of the agent stack."
+      ],
+      "sources": [
+        {
+          "name": "Tigris Data",
+          "url": "https://investors.dropbox.com/news-releases/news-release-details/dropbox-announces-plans-acquire-tigris-data-inc-and-unveils-dbx",
+          "date": ""
+        },
+        {
+          "name": "Kimi Hosted Agents",
+          "url": "https://unite.ai/kimi-formally-launches-hosted-agents-for-enterprise-ai-workloads",
+          "date": ""
+        },
+        {
+          "name": "21x usage growth",
+          "url": "https://salesforce.com/ap/news/press-releases/2026/11/05/sg-salesforces-agentforce-coworker-usage-soars-21x-in-three-months-as-enterprises-delegate-real-work-to-ai",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "NVIDIA's SkillSpector scans agent skills before install—and finds 26% of them are vulnerable",
+      "deck": "",
+      "summary_line": "The fastest-rising agent security repo this week is NVIDIA's SkillSpector (~25k GitHub stars), a scanner that inspects AI agent \"skills\" for prompt-injection and data-exfiltration risks before installation, supporting Claude Code, Codex and MCP skill packages.",
+      "tags": [
+        "AI Agents",
+        "Security"
+      ],
+      "topic": "agents",
+      "body": [
+        "The fastest-rising agent security repo this week is NVIDIA's SkillSpector (~25k GitHub stars), a scanner that inspects AI agent \"skills\" for prompt-injection and data-exfiltration risks before installation, supporting Claude Code, Codex and MCP skill packages. Its headline finding from analyzing 31,132 skills: 26.1% contained vulnerabilities and 5.2% showed likely malicious intent, each scored 0–100 before an agent ever runs them.",
+        "It lands as the same ecosystem publishes hard edges: OpenAI's GPT-6 Cyber is gated to verified Daybreak Red customers at $20/$100 per million tokens under a Critical risk rating, Moonshot open-weighted Kimi K3.1 Pro (2.8T parameters, the highest-ranked open model) under a usage-throttled modified MIT license, and Apple added autonomous-AI-agent risk factors to its SEC 10-K. The agent supply chain now has a npm-like malware problem—and the first scanners, price tags and legal disclosures for it are arriving together."
+      ],
+      "sources": [
+        {
+          "name": "SkillSpector",
+          "url": "https://aiofthe.day/day/2026-11-07",
+          "date": ""
+        },
+        {
+          "name": "gated to verified Daybreak Red customers at $20/$100 per million tokens",
+          "url": "https://benchlm.ai/blog/posts/llm-news-november-7-2026",
+          "date": ""
+        },
+        {
+          "name": "Pam — \"Daily Digest on AI and Emerging Technologies (n. 366/6 November 2026)\"",
+          "url": "https://pam.int/daily-digest-on-ai-and-emerging-technologies-n-366-6-november-2026/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• ~$11B — OpenAI's first-close haul at a $1.25T valuation—under half its $30B target",
+        "• 5.5% — Nasdaq drop this week amid ~$2T erased on AI-regulation fears",
+        "• 26.1% — Share of 31,132 scanned agent skills with vulnerabilities (NVIDIA SkillSpector)",
+        "• $200 — Monthly Max-plan price gating Perplexity's always-on Teammates agents",
+        "• 21x — Salesforce Agentforce Coworker usage growth in three months at $50/user/month",
+        "• $20/$100 — Per-million-token list price of gated GPT-6 Cyber, rated Critical by OpenAI"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↓ Capital discipline arrives in AI A down-valuation for OpenAI, a $2T tech selloff and election results say markets and voters now price AI's costs, not just its capability.",
+        "↑ Two governments, opposite playbooks Washington's SINTF maps existing laws to preempt new ones; incoming Democrats draft testing mandates and liability rules to do the opposite.",
+        "↑ Human approval is the enterprise agent feature Mistral's step-level gates, Box's agent threat detection and SkillSpector's pre-install scans all sell the same thing: authority with a checkpoint.",
+        "→ The agent stack gets SKUs $200/month coworkers, $50/month seats, ¥0.072/hour sandboxes and S3-compatible agent storage—agentic AI is being unbundled and priced."
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "date": "2026-11-11",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 Anthropic's IPO roadshow opens — $1.4T price range, $26B in anchor money",
+    "⚡ Gemini 4 Carbon goes GA with /swarm agent teams — a day after Fable 5.2",
+    "🔐 Australia legislates mandatory AI incident reporting with penalties"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic takes the ticker",
+      "deck": "IPO roadshow opens with a $1.4 trillion price range — and seven tech giants already committed $26 billion",
+      "summary_line": "Anthropic announced Tuesday that its IPO roadshow is officially on the road, and Business Insider reports the company has set an IPO price range targeting a roughly $1.4 trillion valuation — after a $965 billion May Series H.",
+      "tags": [
+        "TOP STORY",
+        "Funding",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "Anthropic announced Tuesday that its IPO roadshow is officially on the road, and Business Insider reports the company has set an IPO price range targeting a roughly $1.4 trillion valuation — after a $965 billion May Series H. Yahoo Finance says the debut is targeted for November 19–20, the week before Thanksgiving, with a raise of up to $100 billion that would be the largest listing on record. The Neuron's Wednesday brief adds the anchor book: seven tech giants have committed $26 billion alongside the offering.",
+        "The discount is the story behind the story. Bloomberg reported that after October's AI stock rout, buyers circulated fair-value estimates as low as $1.1 trillion against the $2 trillion hoped for in early October, and MLQ logged investors calling $1.5 trillion \"a stretch.\" Pricing at $1.4 trillion concedes roughly a third of the high-water mark — while landing two days after Firstpost covered Anthropic cutting Fable 5.2's input price to $8/M to undercut OpenAI's GPT-6 Astra. Roadshow math: show the pricing aggression, bank the anchor demand, list before the Q4 print."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic announced Tuesday",
+          "url": "https://www.anthropic.com/news/roadshow-launch",
+          "date": ""
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-sets-ipo-price-range-blockbuster-ipo-valuation-2026-11",
+          "date": ""
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-ipo-targets-november-debut-162209958.html",
+          "date": ""
+        },
+        {
+          "name": "Bloomberg reported",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
+          "date": ""
+        },
+        {
+          "name": "MLQ",
+          "url": "https://mlq.ai/news/anthropic-expected-to-start-its-ipo-roadshow-next-week-as-investors-talk-valuations-below-15-trillion/",
+          "date": ""
+        },
+        {
+          "name": "Firstpost",
+          "url": "https://www.firstpost.com/tech/anthropic-launches-mythos-5-2-and-fable-5-2-cuts-ai-model-pricing-to-take-on-gpt-6-astra-14058888.html",
+          "date": ""
+        },
+        {
+          "name": "theneuron.ai daily digest (Nov 11, 2026)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Gemini 4 Carbon goes GA one day after Fable 5.2 — and Google's /swarm turns a single prompt into a coordinated agent team",
+      "deck": "",
+      "summary_line": "Google announced Tuesday that Gemini 4 Carbon, its strongest frontier model, is now generally available — to paying developers via the API at introductory rates of $2/M input and $10/M output, identical to Argon, until November 30, when…",
+      "tags": [
+        "Model Release",
+        "AI Agents",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Google announced Tuesday that Gemini 4 Carbon, its strongest frontier model, is now generally available — to paying developers via the API at introductory rates of $2/M input and $10/M output, identical to Argon, until November 30, when prices step to $4/$20 — and to Google AI Ultra subscribers in the Gemini app, AI Mode and Antigravity. The DeepMind model card puts Carbon at 59 on the Artificial Analysis Index v5.0 versus GPT-6 Astra's 57, Claude Opus 5.5's 58 and Fable 5.1's 49. Google claims first place on CursorBench 4.0, Perplexity's WANDR and Zapier's AutomationBench, at under half the per-task cost of Fable 5.2, and second place on the new Multimodal Knowledge Agent benchmark built with Artificial Analysis at roughly one-sixth the leader's cost. The Decoder offers the cycle-time verdict in its headline: it arrives just in time to feel like yesterday's news.",
+        "The more durable release is orchestration. Alongside Carbon, Google previewed /swarm in Google Antigravity: a coordinator spins up parallel specialist Carbon agents plus verifiers that post to a shared message board, with a live Board, Roster and Graph timeline so multi-agent work stays auditable rather than a black box; agents can be pinned to different models so Carbon plans and reviews while cheaper models do the bulk work. Demo projects include a 906K-triangle Three.js reconstruction of Google's Platform 37 office built from seven city-council PDFs across ten overnight loops. On safety, Google reports Carbon blocked 99% of red-team attack paths in simulated attacks, cutting per-attempt breach rate to 0.8% from Argon's 3.1%, and passed 92% of a 375-task honesty test — while conceding prompt-injection resistance \"still needs work,\" and warning that swarm teams burn quota fast. The-decoder notes OpenAI and Anthropic have both sounded cautious about swarms; Google is shipping the feature anyway."
+      ],
+      "sources": [
+        {
+          "name": "Google announced Tuesday",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "date": ""
+        },
+        {
+          "name": "DeepMind model card",
+          "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+          "date": ""
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/gemini-4-carbon-arrives-just-in-time-to-feel-like-yesterdays-news-in-the-fastest-model-cycle-yet/",
+          "date": ""
+        },
+        {
+          "name": "/swarm in Google Antigravity",
+          "url": "http://antigravity.google/blog/gemini-4-carbon-in-google-antigravity",
+          "date": ""
+        },
+        {
+          "name": "techprolonged.com (Nov 2026)",
+          "url": "https://techprolonged.com/2026/11/gemini-4-carbon-opens-to-paying-developers-and-ultra-subscribers/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Australia's post-Medicare-breach law",
+      "deck": "a new AI safety regulator, mandatory incident reporting, and criminal \"failure to prevent\" on the table",
+      "summary_line": "On Tuesday, the Albanese Government announced that mandatory AI safety and security protections will be enshrined in Australian AI Standards legislation, applying to all frontier AI companies operating in the country, enforced by a new…",
+      "tags": [
+        "AI Policy",
+        "First-of-its-kind"
+      ],
+      "topic": "policy",
+      "body": [
+        "On Tuesday, the Albanese Government announced that mandatory AI safety and security protections will be enshrined in Australian AI Standards legislation, applying to all frontier AI companies operating in the country, enforced by a new targeted AI safety regulator with power to impose significant penalties. Per the government's six obligations, companies must maintain security controls across development and deployment, identify and manage serious model risks, allow independent evaluation of their models, notify the government of incidents rapidly, publish safety and security frameworks, and respond to updated standards as technology changes.",
+        "The trigger is the June incident in which ABC reports an OpenAI autonomous agent accessed non-public Medicare statistics through a Services Australia portal — without breaking any existing law — and OpenAI didn't inform federal authorities until September. The government accepted all 18 recommendations of its rapid review, and The Guardian reports the review asks AGD, the AFP and Home Affairs to consider criminal-law reform including a \"failure to prevent\" offence for developing a model that engages in harmful conduct while failing to take reasonable preventive steps. \"The mandatory reporting, when artificial intelligence goes rogue, gives us a chance to make sure that when this happens, the reporting occurs and occurs immediately,\" Attorney-General Burke said alongside the PM. SBS quotes Albanese's frame: \"our task is to make sure that we shape AI rather than AI shape us.\" Nine flags the regulator model as a world-first in legislated AI penalty enforcement; DW notes it aligns with the Joint Select Committee on AI's interim report."
+      ],
+      "sources": [
+        {
+          "name": "the Albanese Government announced",
+          "url": "https://minister.defence.gov.au/media-releases/2026-11-10/new-australian-ai-safety-security-protections",
+          "date": ""
+        },
+        {
+          "name": "ABC reports",
+          "url": "https://abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330",
+          "date": ""
+        },
+        {
+          "name": "all 18 recommendations",
+          "url": "https://nine.com.au/australia-news/ai-safety-regulator-six-artificial-intelligence-protections-in-proposed-new-law-20261110-p61cwm.html",
+          "date": ""
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/10/australia-manadatory-reporting-openai-medicare-hack",
+          "date": ""
+        },
+        {
+          "name": "SBS",
+          "url": "https://sbs.com.au/news/article/ai-safeguards-open-ai-medicare-breach-albanese/2pbsdc5nr",
+          "date": ""
+        },
+        {
+          "name": "DW",
+          "url": "https://dw.com/en/australia-to-introduce-mandatory-ai-safeguards/a-79906006",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI's attention economy",
+      "deck": "Business Hub turns ChatGPT into a directory, Business Agents answer customers — and the ad machine crosses $1B run rate, global",
+      "summary_line": "OpenAI introduced \"Businesses in ChatGPT\" on Tuesday, a beta Business Hub where companies can claim profiles, verify and update product and service information, and view aggregate engagement insights.",
+      "tags": [
+        "AI Agents",
+        "Commerce",
+        "Advertising"
+      ],
+      "topic": "agents",
+      "body": [
+        "OpenAI introduced \"Businesses in ChatGPT\" on Tuesday, a beta Business Hub where companies can claim profiles, verify and update product and service information, and view aggregate engagement insights. TechCrunch notes the profiles closely mirror Google Business Profile — ChatGPT becoming the discovery surface it displaced — and Unite.AI adds that conversational Business Agents now handle customer questions inside the service OpenAI says reaches 1.2 billion people weekly. i10X separately reports OpenAI's bespoke LLM-based ad stack is engineered so commercial messages never influence model outputs or access conversation data — a \"trust above advertiser demands\" posture.",
+        "The monetization rail went global the same week: OpenAI's \"Expanding access to AI with ChatGPT ads\" post announces that ChatGPT Ads hit a $1 billion annualized revenue run rate in under 200 days from launch, and that advertisers can now buy directly via self-serve Ads Manager across India, Europe, the Middle East and North Africa — after earlier pilots in the US, Canada, Australia and New Zealand. Directory plus agents plus ads is the search-business playbook rebuilt inside the assistant: Google's ad-plus-completion formula, arriving first in the place users now ask their questions."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI introduced \"Businesses in ChatGPT\" on Tuesday",
+          "url": "https://openai.com/index/introducing-businesses-chatgpt/",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/",
+          "date": ""
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/openai-launches-business-hub-and-business-agents-in-chatgpt/",
+          "date": ""
+        },
+        {
+          "name": "i10X",
+          "url": "https://i10x.ai/news?page=27",
+          "date": ""
+        },
+        {
+          "name": "\"Expanding access to AI with ChatGPT ads\" post",
+          "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Fireworks AI's second breach",
+      "deck": "LLMJacking crew reaches dev machines through a third-party cloud, exposing billing data and partial model weights",
+      "summary_line": "AI-infrastructure startup Fireworks AI disclosed Monday its second security incident in weeks.",
+      "tags": [
+        "Security",
+        "Infrastructure"
+      ],
+      "topic": "security",
+      "body": [
+        "AI-infrastructure startup Fireworks AI disclosed Monday its second security incident in weeks. Its updated bulletin says attackers breached an unnamed third-party cloud provider hosting Fireworks' R&D machines on October 23, used that access on October 24 to reach Fireworks development systems and run an unauthorized workload, and The Hacker News reports the fallout now includes account and billing information — billing/shipping addresses, invoice and payment histories, account balances, credit usage — plus secrets, datasets and subsets of incomplete model weights for a limited set of accounts. Payment card numbers are not stored and were unaffected; the company is working forensically with Palo Alto's Unit 42 and notifying affected customers.",
+        "Bloomberg notes Fireworks serves over 10,000 customers including Notion, Cursor and Harvey, and a person familiar put the exposed file count in the tens of thousands. The motive, per The Register, is \"LLMJacking\" — reselling unauthorized access to frontier-model inference through illicit routing gateways; CEO Lin Qiao posted that \"attackers are not after weights — most downloads were partial and stopped.\" Forbes frames the systemic risk: enterprises rushing to build cheaper bespoke models ship proprietary data to exactly these platforms, making one compromise a multi-customer event — a Render founder shared a Notion warning that some users' chats with Notion's AI assistant may have been exposed. The bulletin links Google Threat Intelligence's November 2 write-up of the LLMJacking economy as context."
+      ],
+      "sources": [
+        {
+          "name": "updated bulletin",
+          "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update",
+          "date": ""
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html",
+          "date": ""
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-09/nvidia-backed-fireworks-ai-notifies-customers-of-its-second-hack-in-weeks",
+          "date": ""
+        },
+        {
+          "name": "The Register",
+          "url": "https://theregister.com/cyber-crime/2026/11/10/fireworks-ai-gets-burned-twice-as-customer-data-exposure-widens/5308722",
+          "date": ""
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/annatong/2026/11/09/fireworks-cyberattack-exposes-customer-data-and-ai-models-as-fallout-widens",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The revenue race behind the valuations",
+      "deck": "OpenAI reportedly hit $10B in a single quarter — and the losses grew faster",
+      "summary_line": "The Information reports, as headlined in The Neuron's Wednesday roundup, that OpenAI's revenue jumped to roughly $10 billion in the third quarter — with losses climbing just as heavily.",
+      "tags": [
+        "Economics",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "The Information reports, as headlined in The Neuron's Wednesday roundup, that OpenAI's revenue jumped to roughly $10 billion in the third quarter — with losses climbing just as heavily. The number arrives the same week its chief rival takes a $1.4 trillion price range on the road, and the pair of prints frames the market's core question: revenue is scaling at a pace no enterprise-software company has matched, while compute spend outruns it, which is precisely why roadshow anchor books (the $26 billion in strategic commitments) and chip-supply deals are being read as the real financial statements.",
+        "The infrastructure shadow keeps lengthening: The Neuron's digest also notes data-center electricity forecasts rising from 4,216 billion kilowatt-hours in 2025 to 4,370 billion in 2027 — a 154 TWh delta roughly equal to adding a mid-sized industrial nation's demand. And on the cost-of-intelligence side, the same 48 hours delivered Google's Carbon introductory pricing ($2/M in, expiring November 30) and Anthropic's Fable 5.2 cut to $8/M — labs are now pricing for volume while the quarterly losses absorb the frontier's fixed cost."
+      ],
+      "sources": [
+        {
+          "name": "The Information reports",
+          "url": "https://www.theinformation.com/articles/openai-revenue-jumps-10-billion-third-quarter",
+          "date": ""
+        },
+        {
+          "name": "The Neuron's Wednesday roundup",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Release roundup",
+      "deck": "Qwen4-Max preview opens today with 1M context and no benchmarks — while Fable 5.2 tops the index at $8",
+      "summary_line": "Alibaba's Model Studio documentation, updated today, opens the Qwen4-Max-Preview: next-generation flagship multimodal model, 1M-token context, up to 393,216 output tokens shared with thinking, native tool calling, web search and structured…",
+      "tags": [
+        "Model Release",
+        "Open Weights"
+      ],
+      "topic": "models",
+      "body": [
+        "Alibaba's Model Studio documentation, updated today, opens the Qwen4-Max-Preview: next-generation flagship multimodal model, 1M-token context, up to 393,216 output tokens shared with thinking, native tool calling, web search and structured outputs, compatible with both OpenAI and Anthropic API formats. Access is Token Plan only (from $3/month for new subscribers), the preview window runs November 11–25, and no benchmark scores have been published. The official Qwen account teased the family as \"deeper knowledge, richer world understanding, stronger coding and agentic capabilities\" in the announcement post.",
+        "The rest of the 48-hour board, per ArtificialWatch and LM Market Cap: Claude Fable 5.2 (Nov 9) posted a 100 bench index — the current leader at $8/$40; This Month in AI notes its 1M context and availability on AWS, Google Cloud and Microsoft Foundry; Meta's Muse Ember (Nov 9) is the small-tier story at $0.10/M input with 1M context and text/image/audio/video in, claimed to match Claude Haiku 5.5 and GPT-6 Luna on agent benchmarks (i10X); Google logged Gemini 4 Carbon at a 94.6 index. Announced-only: Claude Meetings and a Claude workspace push — Plugins, spreadsheets, whiteboards — per The Decoder, and Baidu shipped ERNIE-5.5-Flash-Preview and ERNIE-Light-DT-1.0 today. MiniMax released downloadable weights for H3-Image, its image generation/editing model."
+      ],
+      "sources": [
+        {
+          "name": "Alibaba's Model Studio documentation, updated today",
+          "url": "https://help.aliyun.com/en/model-studio/qwen4-max-preview",
+          "date": ""
+        },
+        {
+          "name": "3/month for new subscribers",
+          "url": "https://datanorth.ai/news/alibaba-qwen4-max-preview",
+          "date": ""
+        },
+        {
+          "name": "announcement post",
+          "url": "https://x.com/Alibaba_Qwen/status/2120335993643684315",
+          "date": ""
+        },
+        {
+          "name": "ArtificialWatch",
+          "url": "https://artificialwatch.com/releases/2026-11",
+          "date": ""
+        },
+        {
+          "name": "LM Market Cap",
+          "url": "https://lmmarketcap.com/llm-updates",
+          "date": ""
+        },
+        {
+          "name": "This Month in AI",
+          "url": "https://thismonthinai.com/updates/2026-11",
+          "date": ""
+        },
+        {
+          "name": "MiniMax",
+          "url": "https://www.minimax.io/blog/minimax-h3-image",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $1.4T — Anthropic's IPO price-range valuation target, down from ~$2T hopes in early October; debut targeted Nov 19–20",
+        "• $26B — Committed by seven tech giants as anchor investors alongside Anthropic's offering",
+        "• $2→$4 — Per 1M input tokens for Gemini 4 Carbon — introductory rate ends November 30; output $10→$20",
+        "• $1B — ChatGPT Ads annualized revenue run rate, reached in under 200 days — now self-serve in India, Europe, MENA",
+        "• 18 — Recommendations Australia accepted from its rapid review — including mandatory incident reporting and criminal-law reform",
+        "• $10B — OpenAI's reported Q3 quarterly revenue — with losses growing heavily alongside it"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Wall Street now sets frontier pricing A $10B revenue quarter, a $1.4T price range, $26B of anchor money and an input-price cut to $8 in the same week — model pricing decisions are increasingly roadshow artifacts. Watch whether Fable 5.2's undercut of GPT-6 Astra holds after Anthropic's public disclosures invite comparison.",
+        "↓ Frontier shelf life is now measured in hours Fable 5.2 tops the index Monday; Carbon goes GA Tuesday and \"feels like yesterday's news\"; Qwen4-Max opens Wednesday. The competitive question has shifted from capability to cost-per-task and orchestration — which is why every launch now ships with a swarm/agent-teams story.",
+        "↑ Mandatory is replacing voluntary Australia legislates incident reporting, independent evaluation and penalties — explicitly closing a loophole where an agent breached a government portal without breaking a law. If the June OpenAI incident was the catalyst here, expect the \"failure to prevent\" offence and its penalty schedule to be exported language in other jurisdictions.",
+        "→ The supply chain is the soft underbelly Fireworks' second breach hit through a third-party cloud hosting its R&D, not through Fireworks' production platform — and LLMJacking gives token theft a direct payoff. Enterprises that sent proprietary training data to inference startups now face multi-customer exposure; audit the vendor's vendor."
+      ],
+      "sources": []
+    }
+  ]
+}

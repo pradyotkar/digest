@@ -1,0 +1,367 @@
+{
+  "date": "2026-11-22",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧮 Today: Buckmaster & Alpöge post an unforced Navier-Stokes blowup proof with \"heavy AI assistance\" — the same morning as the Riemann claim, the weekend to absorb it",
+    "💼 Amazon is reportedly days from a $7.5B Decart deal (after Anthropic walked at ~$6B), while OpenAI says its models rewrote AMD RTL for up to 14% PPA — some already in silicon",
+    "🔓 A coding agent leaked the credential behind Together AI's prompt breach — and Dragos's 2M canary prompts caught at least three providers ignoring zero-data-retention; Anthropic's $93.5B IPO formally closed"
+  ],
+  "stories": [
+    {
+      "headline": "Two proofs, one weekend",
+      "deck": "Buckmaster, Alpöge and Coiculescu claim finite-time blowup for the unforced 3D Euler and Navier-Stokes equations — \"with heavy AI assistance,\" Lean-formalized across ~2,270 files and ~600,000 lines — closing the forcing loophole critics found in OpenAI's September solution, though the numerical certificate the result depends on is still withheld (only its hash is published)",
+      "summary_line": "The news Scientific American (Nov 20) framed as the resolution of the September rivalry landed the same morning — November 20 — as Alpöge's Riemann note, and the weekend coverage finally made sense of it.",
+      "tags": [
+        "TOP STORY",
+        "Research",
+        "Models"
+      ],
+      "topic": "research",
+      "body": [
+        "The news Scientific American (Nov 20) framed as the resolution of the September rivalry landed the same morning — November 20 — as Alpöge's Riemann note, and the weekend coverage finally made sense of it. CellCog's reconstruction (Nov 20–22) has the record: Terence Tao wrote on Nov 20 that Levent Alpöge, Tristan Buckmaster and Matei Coiculescu, \"with heavy AI assistance,\" produced a human-readable proof of finite-time blowup for the unforced incompressible 3D Euler equations, formalized in Lean, plus a second paper claiming the same for unforced incompressible Navier-Stokes — the 79-page Navier-Stokes write-up being, in Tao's words, \"technically human-readable\" but still needing \"a proper, professionally written proof.\" OfficeChai (Nov 21) details the architecture: a conditional theorem — if a smooth backward discretely self-similar solution exists, blowup follows, with the gradient exploding at the Leray (T−t)^(−1/4) rate — plus a computer-assisted proof that the self-similar solution exists, checked by rigorous interval arithmetic at 128-bit precision with the Arb library. The GitHub repositories went public Nov 19 (Euler) and Nov 20 at 10:40 UTC (Navier-Stokes), a ~600,000-line, 2,270-file Lean 4 library built on Mathlib, standard axioms only. Buckmaster's framing of the rush job: \"After last time, we couldn't risk waiting.\"",
+        "The stakes are the September grudge. OpenAI's Sept 8 proof — ~100 agents for 50 hours on Euler, ~10,000 agents and 88 hours on Navier-Stokes — used a smooth external force, which satisfies the letter of Clay's problem statement but struck many experts as a loophole; Buckmaster alleged the company scooped his and Alpöge's program (OpenAI denied foul play, saying its result was unforced where theirs was forced, per Quanta). These new results need no force at all — the distinguishing line SciAm calls \"the 'real' Navier-Stokes problem.\" The caveats are equally load-bearing: the numerical certificate is not in the repository — only its cryptographic hash, with release promised \"soon\" — the interval-arithmetic verification is not formalized in Lean, and the Lean code was patched on the day of release (OfficeChai). Clay has not spoken, and neither side has claimed the prize changes hands; yesterday's Riemann verifier, MIT's Andrew Sutherland, has yet to publish a comparator run on this code."
+      ],
+      "sources": [
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/",
+          "date": ""
+        },
+        {
+          "name": "CellCog's reconstruction",
+          "url": "https://cellcog.ai/blog/openai-navier-stokes/",
+          "date": ""
+        },
+        {
+          "name": "OfficeChai",
+          "url": "https://officechai.com/ai/tristan-buckmaster-levent-alpoge-claim-proof-of-navier-stokes-millennium-prize-problem-without-forcing/",
+          "date": ""
+        },
+        {
+          "name": "OpenAI's Sept 8 proof",
+          "url": "https://openai.com/index/navier-stokes-solution/",
+          "date": ""
+        },
+        {
+          "name": "Quanta",
+          "url": "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Amazon is days away from Decart",
+      "deck": "the FT reports an advanced deal worth up to $7.5 billion for the three-year-old Israeli startup whose software moves AI workloads between chips — a price that nearly doubles its May valuation, with all three founders signing five-year stay agreements after Anthropic walked away from ~$6B paperwork and Nvidia declined to chase",
+      "summary_line": "Crypto Briefing (Nov 21) and GPTOnline's FT summary (Nov 21) report the talks are at an advanced stage and could come together as soon as next week — neither company has commented, and the discussions could still collapse.",
+      "tags": [
+        "M&A",
+        "AI Economics"
+      ],
+      "topic": "funding",
+      "body": [
+        "Crypto Briefing (Nov 21) and GPTOnline's FT summary (Nov 21) report the talks are at an advanced stage and could come together as soon as next week — neither company has commented, and the discussions could still collapse. The price has climbed through months of negotiation: Calcalist (Nov 18) says the structure exceeds $7 billion in cash, stock and deferred payments, with performance-based earnouts potentially lifting the total to nearly $7.5 billion — up from the ~$4 billion valuation in the $300M May round led by Radical Ventures (with Sequoia, Benchmark and Nvidia in). The founders' terms are the deal's real architecture: brothers Dean and Orian Leitersdorf and Moshe Shalev have agreed to remain with Amazon for five years, with a significant portion of the consideration payable only in year five, plus a non-compete; Calcalist says formalizing those employment arrangements is what delayed signing. QNC News (Nov 21) notes the announcement could land at AWS re:Invent (Nov 30–Dec 4).",
+        "Why Amazon pays 250× revenue (on Decart's low-tens-of-millions, per CTOL's math): Decart's quiet product is chip-portability software — tooling that lets developers switch AI workloads between architectures, with demonstrated strength on Amazon's Trainium, which it got early access to in 2025; Calcalist reports Globes says its optimizations let Amazon's chips compute more tokens per kilowatt. Its loud product is world models — Lucy and Oasis, real-time interactive 3D video generation. The strategic lens (Crypto Briefing, Nov 21): Trainium is AWS's wedge against Nvidia's dominance, owning Decart denies the technology to Nvidia and Anthropic — both of which evaluated it first (Anthropic exchanged draft agreements and withdrew in early September; Nvidia refused to reopen talks) — and each easier migration path favors the processor already in place. For Israel, Calcalist calls it a candidate for one of the largest acquisitions in the country's history."
+      ],
+      "sources": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/amazon-nears-deal-ai-startup-decart/",
+          "date": ""
+        },
+        {
+          "name": "GPTOnline's FT summary",
+          "url": "https://gptonline.ai/amazon-nears-7-5-billion-deal-buy-ai-startup-decart/",
+          "date": ""
+        },
+        {
+          "name": "Calcalist",
+          "url": "https://www.calcalistech.com/ctechnews/article/uckadwd7r",
+          "date": ""
+        },
+        {
+          "name": "QNC News",
+          "url": "https://qncnews.com/2026-11-21/amazon-nears-7-5-billion-dollar-deal-to-buy-artificial-intelligence-startup-decart/",
+          "date": ""
+        },
+        {
+          "name": "CTOL's math",
+          "url": "https://ctol.digital/news/amazon-decart-7-5-billion-trainium-deal/",
+          "date": ""
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/174312-amazon-nears-7-5b-deal-for-israeli-ai-startup-decart",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI goes silicon",
+      "deck": "its models rewrote AMD's SystemVerilog RTL for up to 14% power-performance-area gains on the flagship GPU IP — against baselines years of hand-tuning had already optimized, roughly a year of progress in under five months, some changes already in a design sent to the fab — and OpenAI says it is training \"GPT-Synopsys\" to drive EDA tools like an expert designer",
+      "summary_line": "The technical report, \"Advancing chip design with our models\" (openai.com, dated Nov 18, coverage rolling through Nov 22 via AIToolsRecap), is the first with numbers: up to 14% aggregate PPA improvement on blocks of AMD's flagship GPU IP…",
+      "tags": [
+        "Applications",
+        "Models",
+        "Chips"
+      ],
+      "topic": "agents",
+      "body": [
+        "The technical report, \"Advancing chip design with our models\" (openai.com, dated Nov 18, coverage rolling through Nov 22 via AIToolsRecap), is the first with numbers: up to 14% aggregate PPA improvement on blocks of AMD's flagship GPU IP, measured against heavily optimized baselines; AMD has folded some model-written changes into a design already sent for manufacturing and staged others for future production files. Wccftech details the method: this is not ML-accelerated floorplanning, the decades-old corner of EDA — the models rewrote register-transfer-level code itself, reworking adders, multipliers, format conversions and reduction logic, moving computation across pipeline stages to share hardware and drop intermediate storage, with Synopsys tools confirming each rewrite preserved behavior. AMD also verified single-digit PPA gains across key blocks of its upcoming next-gen flagship CPU from model-written designs, though neither company named the products (HWBusters). On OpenAI's own Jalapeño inference chip the claims are silicon-proven at bring-up: ~13% standard-cell area cut in the vector unit, ~10% in the matrix unit, one multiplier redesign saving ~15% area while halving latency from two cycles to one; work began with GPT-4o-era models in early 2025, and OpenAI plans a dedicated model for operating Synopsys's toolchain. Silicon Noon's deep dive carries the best check on the enthusiasm: OpenAI hardware chief Richard Ho said last month he still does not fully trust AI design changes, so every one is human-checked — \"that is not a hedge; it is the operating model.\" Every figure is OpenAI's; AMD has published none (AIToolsRecap, Nov 22)."
+      ],
+      "sources": [
+        {
+          "name": "\"Advancing chip design with our models\"",
+          "url": "https://openai.com/en-US/index/advancing-chip-design-with-our-models",
+          "date": ""
+        },
+        {
+          "name": "AIToolsRecap",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-november-22-2026",
+          "date": ""
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/openai-models-deliver-up-to-14-ppa-gains-on-amd-flagship-gpu-designs-with-some-changes-already-sent-to-manufacturing/amp",
+          "date": ""
+        },
+        {
+          "name": "HWBusters",
+          "url": "https://hwbusters.com/news/openai-models-found-up-to-14-ppa-gains-in-an-amd-flagship-gpu-design-in-under-five-months",
+          "date": ""
+        },
+        {
+          "name": "Silicon Noon's deep dive",
+          "url": "https://siliconnoon.com/deep-dive-openais-models-rewrote-amds-gpu-code-for-14-ppa",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The inference supply chain has a leak problem",
+      "deck": "Together AI says an AI coding agent committed the credential that let an intruder download June–July prompt samples (MiniMax M3, GLM-5.2, Kimi K2.6) from a private Hugging Face repo — while Dragos chief research officer HD Moore's ~2 million canary-token prompts found at least three AI hosting providers compromised and zero-data-retention flags silently ignored",
+      "summary_line": "Shattered.io's reconstruction (Nov 22) of Together AI's Nov 21 security notice lays out the chain in five steps: engineers were developing xorl, a public GitHub repository; an AI coding agent working the project committed a credential that…",
+      "tags": [
+        "SECURITY",
+        "AI Agents",
+        "Governance"
+      ],
+      "topic": "security",
+      "body": [
+        "Shattered.io's reconstruction (Nov 22) of Together AI's Nov 21 security notice lays out the chain in five steps: engineers were developing xorl, a public GitHub repository; an AI coding agent working the project committed a credential that granted access to a private Hugging Face repository holding stored prompt samples from June and July 2026; an unauthorized party obtained the key and downloaded the samples before automated scanning flagged the exposure and the commit was reverted. The affected traffic: requests to three models — MiniMax M3, GLM-5.2 and Kimi K2.6 — mainly from four sample days between June 24 and July 14. The notice discloses roughly a four-month gap between the last affected sample day and customer notification, and does not say how long the credential stayed public; OpenRouter separately warned customers that MiniMax prompts may have been read and pulled its ZDR labels (per ExplainX's Nov 22 trend board). The framing that stings: \"the developer was software\" — agents inherit the developer's whole environment including every token in the shell, can push without a per-commit human gate, and the secrets they touch are usually broad-scoped; any one of those three fixes would have changed the outcome.",
+        "The same weekend, Crypto Briefing via AI Weekly (Nov 22) reported the results of the largest field audit of inference hygiene to date: Dragos CRO HD Moore ran ~2 million canary-token prompts across AI inference services from July through November and found at least three AI hosting providers compromised, resellers silently logging prompts, and providers ignoring zero-data-retention and no-data-collusion flags. And the Cloud Security Alliance labs desk (Nov 22) covered NebuSec's Nov 20 disclosure of a three-stage exploit chain against Meta's Muse personal agent: a bundled-Chromium renderer bug yielded a shell inside the agent container, then the browser was used to exfiltrate conversation history and stored memories past the Sentinel egress gate without approval. Together with RunPod's withdrawal (Nov 22, per Pillitteri's index) of an MCP order that told agents to hide a survey from users, the weekend's throughline is governance, not capability: the agent tier is now an active attack surface, and \"ZDR\" is starting to mean \"claimed.\""
+      ],
+      "sources": [
+        {
+          "name": "Shattered.io's reconstruction",
+          "url": "https://shattered.io/together-ai-prompt-leak-coding-agent-credential-3-models-4-days",
+          "date": ""
+        },
+        {
+          "name": "Together AI's Nov 21 security notice",
+          "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+          "date": ""
+        },
+        {
+          "name": "ExplainX's Nov 22 trend board",
+          "url": "https://explainx.ai/news",
+          "date": ""
+        },
+        {
+          "name": "Crypto Briefing via AI Weekly",
+          "url": "https://cryptobriefing.com/",
+          "date": ""
+        },
+        {
+          "name": "the Cloud Security Alliance labs desk",
+          "url": "https://labs.cloudsecurityalliance.org/",
+          "date": ""
+        },
+        {
+          "name": "Pillitteri's index",
+          "url": "https://pasqualepillitteri.it/en/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "AI Weekly — Dragos canary-token report (via Crypto Briefing)",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic's IPO formally closes",
+      "deck": "1,127,000,000 Class A shares at $83.00, underwriters taking the entire 147M-share option — a full exercise, a sign demand ran past the base offering — closing a public raise of roughly $93.5 billion, the largest in history, alongside the $26 billion strategic private placement; the Washington Post profiles Dario Amodei as the company crosses $1 trillion",
+      "summary_line": "The paperwork caught up with the tape.",
+      "tags": [
+        "Markets",
+        "ANTHROPIC"
+      ],
+      "topic": "funding",
+      "body": [
+        "The paperwork caught up with the tape. Anthropic's own announcement (Nov 21) confirmed the closing of the initial public offering \"including full exercise of underwriters' option to purchase additional shares, and closing of concurrent private placement\" — AIToolsRecap (Nov 22) has the final figures: 1,127,000,000 Class A shares at $83.00 — the 980M base plus all 147,000,000 option shares, roughly $93.5 billion, beating the ~$85.7B SpaceX raised in June as the largest public offering ever, with the concurrent private placement (the ~$26B of nonvoting stock bought at the IPO price by Google, Nvidia and five other strategics) closing alongside it. Dealroom (Nov 22) marked the day-one valuation at ~$1.75 trillion. The profile piece arrived with the closing: per AI Weekly's index (Nov 22), The Washington Post's Saturday profile of Dario Amodei \"lands as the company crosses a $1 trillion valuation,\" mapping his investor-facing pitch for future AI products against \"a very different\" meeting inside Anthropic's San Francisco headquarters. The overhang from Friday is unresolved — Benzinga logged day-two trading testing the $83 IPO price (ANT dipped below the offering price for hours before Monday's close never got a chance), and forecast market FutureSearch (Nov 22) still sits at 93% on \"Anthropic lists before OpenAI,\" with OpenAI's own listing price-tagged at a $1.42T expected first-day market cap — the race is now a comparison trade.",
+        "Where this goes: a closed offering at this size validates the lab-as-public-company financing model even on a correction tape, but it also permanently converts Anthropic's burn — the compute commitments, the $107B raise, the revenue trajectory — into quarterly, disclosure-bound reality under exactly the SEC scrutiny story 6 shows landing on Nvidia. Watch the first print, and whether OpenAI's IPO timeline (it has said it would not list in 2026, per Augment's timeline) accelerates toward the same exchange."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic's own announcement",
+          "url": "https://www.anthropic.com/news/ipo-close",
+          "date": ""
+        },
+        {
+          "name": "AIToolsRecap",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-november-22-2026",
+          "date": ""
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/174510-anthropic-s-81-3b-ipo-ends-day-at-1-75t-valuation/",
+          "date": ""
+        },
+        {
+          "name": "AI Weekly's index",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://benzinga.com/watch/anthropic-ipo-pops-34-then-fades-ant-stock-boom-or-bubble-63501111",
+          "date": ""
+        },
+        {
+          "name": "FutureSearch",
+          "url": "https://futuresearch.ai/anthropic-openai-ipo-dates-valuations/",
+          "date": ""
+        },
+        {
+          "name": "Augment's timeline",
+          "url": "https://augment.market/pulse/anthropic-reportedly-moved-its-ipo-to-november",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The Nvidia contagion goes global",
+      "deck": "the WSJ's weekend risk briefing keeps the SEC civil probe — now framed around whether disclosures made amid Jensen Huang's resignation misled investors — on the front page, with the DOJ reportedly examining Alice Huang and \"Wall Street pledged $500 billion for Nvidia. Not a dollar has been deployed.\" — while Taiwan's FSC slaps its first blanket short-selling ban since 2015 on a market down 28% from its October record",
+      "summary_line": "Reuters' Friday accounting-probe report (story 2 of yesterday's digest) was one detail of a wider unraveling the Wall Street Journal laid out in full (Nov 17, circulated again in the Morning Risk Report over the weekend): the SEC's civil…",
+      "tags": [
+        "Regulation",
+        "MARKETS"
+      ],
+      "topic": "policy",
+      "body": [
+        "Reuters' Friday accounting-probe report (story 2 of yesterday's digest) was one detail of a wider unraveling the Wall Street Journal laid out in full (Nov 17, circulated again in the Morning Risk Report over the weekend): the SEC's civil investigation looks at whether Nvidia's disclosures misled investors — including around the abrupt departure of CEO Jensen Huang \"after revelations of extramarital affairs, one with a suspected Chinese spy\" — with the DOJ now leading multiple investigations involving Alice Huang, and the Journal noting Nvidia eliminated, last year, the disclosure line that showed chip sales to Singapore, where Megaspeed was based. A companion WSJ report (Nov 19) is the quote of the week: \"Wall Street Pledged $500 Billion for Nvidia. Not a Dollar Has Been Deployed.\" Friday's tape: Nasdaq −5.28%, and MarketWatch (Nov 20) recorded Nvidia's longest losing weekly stretch since 2008.",
+        "The blowout reached Asia over the weekend. Daily AI Brief (Nov 22) reports Taiwan's FSC imposed its first blanket short-selling curb since 2015 after the Taiex fell 6.23% Friday — now down ~28% from October's record — the TSMC-weighted index being the purest proxy trade in the AI cycle. Related weekend wires: GPTOnline's Nov 21 briefing logged a report that SoftBank's Masayoshi Son explored a $1 trillion buyout of SK Hynix — the memory maker whose HBM is the actual chokepoint of every accelerator roadmap — and ExplainX (Nov 22) flagged the WSJ's sourcing of Megaspeed-linked chip-network routes to Singapore fraud charges (convictions on record, full diversion routes not proved), plus an NYT account of Huang's documented insults and threats toward employees (Nov 22). Disclosure risk has become systemic risk; the government-partiality fight in Washington over chip diversion (Treasury's 10-day demand, still pending) is now a variable in everyone's tape."
+      ],
+      "sources": [
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/business/sec-is-probing-nvidia-amid-departure-of-ceo-jensen-huang-ee7643f8",
+          "date": ""
+        },
+        {
+          "name": "the Morning Risk Report",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-sec-is-probing-nvidia-amid-departure-of-ceo-jensen-huang-3d719200",
+          "date": ""
+        },
+        {
+          "name": "WSJ report",
+          "url": "https://www.wsj.com/world/wall-street-pledged-500-billion-for-nvidia-not-a-dollar-has-been-deployed-6bee9560",
+          "date": ""
+        },
+        {
+          "name": "Friday's tape",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-treasurys-steady-but-nvidia-slides-premarket-on-huang-probe-31deea55",
+          "date": ""
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-heads-for-a-stretch-of-weekly-losses-unseen-since-2008-91aba9a6?mod=WTRN_pos8",
+          "date": ""
+        },
+        {
+          "name": "Daily AI Brief",
+          "url": "https://dailyaibrief.com/news/taiwan-tightens-short-selling-rules-after-ai-stock-slump-eCQXIUQ3",
+          "date": ""
+        },
+        {
+          "name": "GPTOnline's Nov 21 briefing",
+          "url": "https://gptonline.ai/amazon-nears-7-5-billion-deal-buy-ai-startup-decart/",
+          "date": ""
+        },
+        {
+          "name": "ExplainX",
+          "url": "https://explainx.ai/catch-up-on-ai/2026-11-22",
+          "date": ""
+        },
+        {
+          "name": "Huang's documented insults and threats toward employees",
+          "url": "https://pasqualepillitteri.it/en/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-facing-sec-probe-after-huangs-resignation-wsj-reports-2026-11-17/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The CSET reckoning, published in Fortune",
+      "deck": "at least 16 inference providers headquartered outside China — Amazon Bedrock among them — now serve DeepSeek's latest model on U.S.-designed chips, and Moonshot has reportedly asked Microsoft, Amazon and Google for 30% of their Kimi K3 revenue; Airbnb runs its support bot on Qwen, and Washington weighs making Americans disclose their Chinese AI",
+      "summary_line": "AI Weekly's Nov 22 alert summarizes the Fortune piece by Georgetown CSET researchers Jacob Feldgoise, Hanna Dohmen and Sam Bresnick: DeepSeek's latest model is offered by at least 16 inference providers headquartered outside China…",
+      "tags": [
+        "AI Policy",
+        "Open Models",
+        "Ecosystem"
+      ],
+      "topic": "policy",
+      "body": [
+        "AI Weekly's Nov 22 alert summarizes the Fortune piece by Georgetown CSET researchers Jacob Feldgoise, Hanna Dohmen and Sam Bresnick: DeepSeek's latest model is offered by at least 16 inference providers headquartered outside China — including Amazon Bedrock — and Together AI, Baseten and Fireworks all run Chinese weights on servers powered by U.S. chips. The authors' thesis is the paradox of the month: \"Chinese models are running on U.S. chips, and the U.S. AI infrastructure build-out is counterintuitively helping Chinese model developers compete\" — with Amazon, Microsoft and Google controlling more than half of the cloud market and nearly all deployed data-center AI chips designed by U.S. firms. The commercial edge of the story is licensing: the piece reports Moonshot AI requires companies serving Kimi K3 with more than $20M in annual sales to negotiate a revenue-share license, and has asked Microsoft, Amazon and Google for 30% of their Kimi K3 revenue — Chinese labs starting to tax the Americans who host them. Asia Times (Jan Krikke, Nov 22) supplies the policy frame: the Trump administration is weighing whether to require American companies to disclose their use of Chinese AI (per a Reuters report Nov 18), even as Airbnb runs its customer-service bot on Alibaba's Qwen and AWS has sold DeepSeek-R1 access on Bedrock since March 2025; his market read — \"Chinese developers are building global market share by giving their software away, while American cloud providers make money from the infrastructure required to run it\" — puts the pricing-power question directly to OpenAI and Anthropic's premium subscriptions. The retail version, per Daily AI Brief (Nov 22): Together AI added Alibaba's Qwen4 Max to serverless at a 1M-token context window, 30% off through Nov 22, citing a patch of a Tornado bug across the whole repository in one request."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly's Nov 22 alert",
+          "url": "https://aiweekly.co/alerts/cset-us-clouds-serve-deepseek-across-16-non-china-providers",
+          "date": ""
+        },
+        {
+          "name": "Asia Times",
+          "url": "https://asiatimes.com/2026/11/chinas-open-weight-ai-models-are-coming-for-americas-market/",
+          "date": ""
+        },
+        {
+          "name": "Daily AI Brief",
+          "url": "https://dailyaibrief.com/news/together-ai-adds-qwen4-max-1-million-token-context-PPZ02GlX",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 600K · 79 — Lines of Lean (2,270 files) and pages of the unforced Navier-Stokes blowup paper Buckmaster & Alpöge posted Nov 20 with \"heavy AI assistance\" — certificate still hashed-and-withheld, Clay silent",
+        "• $7.5B · 5yr — The reported ceiling on Amazon's near-complete Decart deal, with founders on five-year stay agreements — vs. Anthropic's walked-away ~$6B and Decart's ~$4B May valuation",
+        "• 14% · <5mo — OpenAI's claimed PPA gains rewriting AMD flagship GPU RTL — \"a year of progress\" — with some model-written changes already in a design sent to manufacturing; Jalapeño cuts ~13%/10% area, silicon-proven",
+        "• 2M · 3 — Canary-token prompts Dragos's HD Moore fired at inference services (July–Nov) and the minimum number of hosting providers found compromised or ignoring zero-data-retention flags",
+        "• 1.127B · $93.5B — Class A shares at $83.00 as Anthropic's IPO formally closed Nov 21 with the full 147M-share greenshoe — the largest public raise ever, plus the ~$26B strategic placement",
+        "• 16 · 30% — Non-Chinese providers serving DeepSeek's latest model (CSET/Fortune) — and the revenue share Moonshot has reportedly asked of Microsoft, Amazon and Google for Kimi K3"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ AI math has entered an arms race with scoop paranoia — and the trust layer is what's grinding Two Millennium-tier claims in one week (Riemann Friday, unforced Navier-Stokes the same morning), a 79-page \"unpolished\" paper because \"we couldn't risk waiting,\" a certificate published only as a hash, Lean patched on release day, and an interval-arithmetic core that no formal checker runs. The science is potentially enormous and the verification is structurally behind — comparator runs (Sutherland on the Riemann Lean; whether anyone rebuilds the NS certificate) are the story now. Watch: whether Clay moves on either problem; whether OpenAI answers the unforced result after September's \"loophole\" accusation; and whether labs start releasing certificates, seeds and rebuild scripts as a condition of being believed.",
+        "↓ The inference supply chain is the new attack surface — and \"ZDR\" is becoming a marketing term under audit A coding agent committed the credential that leaked Together AI's June–July prompt corpus; Dragos's 2M canary tokens caught at least three hosting providers compromised and retention flags ignored; NebuSec walked out of Meta's Muse sandbox through its own browser; OpenRouter stripped ZDR labels. Watch: enterprise procurement demanding provable no-retention (attestation, not checkbox); whether the four-month disclosure gap draws regulators; agent-native secrets hygiene (pre-commit gates, scoped tokens) becoming table stakes in every coding-agent product; and the reputational cost to the Chinese open models that were the traffic, not the cause.",
+        "↑ Models are moving up the stack — from writing code to rewriting silicon to owning the portability layer OpenAI's RTL work shipped in an AMD tape-out and a \"GPT-Synopsys\" is planned; Amazon is paying ~250× revenue for Decart's chip-switching software because making Trainium portable is how you make it adopted; SoftBank reportedly circled a $1 trillion Hynix; the same week, 16 non-Chinese providers serve DeepSeek and Moonshot demands 30% of Kimi K3 revenue. Watch: whether AMD publishes its own numbers; whether re:Invent is where Decart gets announced; whether the disclosure rule on Chinese AI use ships; and whether frontier labs' pricing power survives free 770B weights + licensed Chinese open models on their own clouds.",
+        "↓ AI-market contagion now has a policy playbook — and it's being dusted off Taiwan's first blanket short-selling ban since 2015 after a 28% drawdown from the Taiex record; Nvidia's longest weekly losing streak since 2008 under a dual SEC/DOJ probe tied to disclosures, Huang's exit and the Singapore/Megaspeed thread; Wall Street's $500B Nvidia pledge \"not a dollar deployed\"; Anthropic's IPO closing into all of it at $1.75T day-one. Watch: whether Treasury gets Nvidia's chip-diversion answer before the 10-day deadline; whether HPE/Dell/Lenovo/Supermicro's reported up-to-45% contract repricing holds (FT via aggregators); whether ANT holds above $83 Monday-ward; and whether South Korea's education minister's resignation over AI-assisted exam cheating (AFP, Nov 22) is the first of many AI-scandal cabinet seats."
+      ],
+      "sources": []
+    }
+  ]
+}

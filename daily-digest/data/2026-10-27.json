@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-27",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧠 Computer-use capability gets a lower-cost model tier",
+    "🤖 Persistent agents bring new privacy and reliability questions",
+    "🏭 AI economics increasingly depend on infrastructure and utilization"
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI launches GPT-6.1 Terra, targeting cheaper computer-use work",
+      "deck": "",
+      "summary_line": "OpenAI introduced GPT-6.1 Terra on October 26 as a model for visual reasoning, computer use and routine professional tasks.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "OpenAI introduced GPT-6.1 Terra on October 26 as a model for visual reasoning, computer use and routine professional tasks. The company’s announcement describes it as fast and efficient; an industry report lists API rates of $1 per million input tokens and $5 per million output tokens, with cached input at $0.05. Those prices are reported as 50% below GPT-5.6 Terra and GPT-6.1 Sol standard rates.",
+        "The positioning puts cost-per-completed-workflow, not just benchmark leadership, at the center of the agent model race. Real-world economics will still depend on tool-call fees, task success, retries and human review."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI — “Introducing GPT-6.1 Terra”",
+          "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+          "date": ""
+        },
+        {
+          "name": "MLQ.ai — “OpenAI launches GPT-6.1 Terra with cheaper computer use and disclosed agentic limits”",
+          "url": "https://mlq.ai/news/openai-launches-gpt-61-terra-with-cheaper-computer-use-and-disclosed-agentic-limits",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI’s dots put the always-on personal agent into everyday apps",
+      "deck": "",
+      "summary_line": "TechCrunch reports that OpenAI’s dots assistant is available in ChatGPT desktop and mobile apps for Pro-tier subscribers and above, with plans starting at $100 a month.",
+      "tags": [
+        "AI Agents",
+        "Privacy"
+      ],
+      "topic": "agents",
+      "body": [
+        "TechCrunch reports that OpenAI’s dots assistant is available in ChatGPT desktop and mobile apps for Pro-tier subscribers and above, with plans starting at $100 a month. Connected to tools such as email, calendars and a computer, it is designed to work in the background. OpenAI says users can control connected resources and opt out of model training, while the report notes that permission controls are not fully granular.",
+        "Always-on access makes permission scope and predictable behavior product requirements, not fine print. OpenAI’s own product description at DevDay framed dots as agents taking on ongoing responsibilities; practical trust will depend on dependable notifications and precise access boundaries."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “How OpenAI turned its coding tools into dots, an always-on personal assistant”",
+          "url": "https://techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant/",
+          "date": ""
+        },
+        {
+          "name": "OpenAI — “DevDay 2026 Recap”",
+          "url": "https://openai.com/index/devday-2026-recap/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic’s growth story meets the costs of the AI boom",
+      "deck": "",
+      "summary_line": "Reuters reports that Anthropic’s sales growth and steep losses are putting the economics of the AI boom under scrutiny as the company approaches an IPO.",
+      "tags": [
+        "Business",
+        "Economics"
+      ],
+      "topic": "funding",
+      "body": [
+        "Reuters reports that Anthropic’s sales growth and steep losses are putting the economics of the AI boom under scrutiny as the company approaches an IPO. The headline frames the tension facing frontier labs: strong demand can coexist with substantial spending on compute and model development.",
+        "For the sector, revenue growth alone may not settle questions about durability. Investors and customers will be watching whether infrastructure costs, inference pricing and enterprise usage can support sustainable margins."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “Anthropic’s soaring sales, steep losses put AI frenzy to IPO test”",
+          "url": "https://www.reuters.com/legal/transactional/anthropic-opens-books-ais-explosive-growth-staggering-costs-2026-10-26/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "China’s AI market faces a reality check on adoption and valuations",
+      "deck": "",
+      "summary_line": "Reuters’ October 26 report, “In China, the AI bubble has already burst,” points to a shift from exuberant expectations toward questions about commercial reality.",
+      "tags": [
+        "Market",
+        "Adoption"
+      ],
+      "topic": "funding",
+      "body": [
+        "Reuters’ October 26 report, “In China, the AI bubble has already burst,” points to a shift from exuberant expectations toward questions about commercial reality. The headline offers a useful counterpoint to the steady stream of model announcements: a crowded field and technical progress do not automatically translate into durable business demand.",
+        "For AI buyers, the broader signal is to distinguish model availability from sustained adoption—measuring repeat usage, deployment costs and measurable business outcomes rather than launch activity alone."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “In China, the AI bubble has already burst”",
+          "url": "https://www.reuters.com/world/china/china-ai-bubble-has-already-burst-2026-10-26/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Vertiv packages power and cooling for high-density AI deployments",
+      "deck": "",
+      "summary_line": "Vertiv announced a pre-engineered SmartIT architecture for high-density AI deployments, integrating power, cooling, monitoring and controls.",
+      "tags": [
+        "Infrastructure",
+        "Enterprise AI"
+      ],
+      "topic": "infra",
+      "body": [
+        "Vertiv announced a pre-engineered SmartIT architecture for high-density AI deployments, integrating power, cooling, monitoring and controls. The company says the design supports NVIDIA and Open Compute Project rack architectures and is available globally. The announcement highlights the physical deployment work required alongside model and software progress.",
+        "Standardized infrastructure may simplify installation, but capacity, energy availability and facility readiness remain constraints on scaling AI workloads."
+      ],
+      "sources": [
+        {
+          "name": "Vertiv via PR Newswire — “Vertiv Simplifies High-Density AI Infrastructure Deployment Across Data Center Environments”",
+          "url": "https://www.prnewswire.com/news-releases/vertiv-simplifies-high-density-ai-infrastructure-deployment-across-data-center-environments-302919919.html",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $1 / $5 — GPT-6.1 Terra input / output API price per million tokens, per MLQ.ai",
+        "• $0.05 — GPT-6.1 Terra cached input price per million tokens, per MLQ.ai",
+        "• $100+ — Monthly starting plan price reported for access to dots",
+        "• 50% — Reported Terra price reduction versus GPT-5.6 Terra and GPT-6.1 Sol"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Workflow cost becomes a model differentiator Token prices matter, but tool use, retries and review determine real cost per successful task.",
+        "↑ Persistent agents raise the bar for consent Always-on access calls for understandable permissions, clear boundaries and timely alerts.",
+        "→ Growth must meet compute costs Frontier-lab revenue and user interest are weighed against heavy infrastructure spending.",
+        "↑ Power and cooling are part of AI deployment Rack-level integration underscores the physical prerequisites behind software scale."
+      ],
+      "sources": []
+    }
+  ]
+}

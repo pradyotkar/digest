@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-05",
+  "migrated": true,
+  "generated_at": "6:20 AM PT",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧮 OpenAI merges a 452K-line Lean formalization claiming the smooth 4D Poincaré conjecture is false — unverified by design",
+    "📉 Anthropic opens its loss curve: most 2026 Claude runs used under 1e26 FLOPs; proposes multi-metric pacing",
+    "🛡️ GPT-6.2 Astra dissected: activation-reading safety filters, Daybreak Red tiers, distillation guards",
+    "⚡ Gemini 4 Neon crosses 100T API tokens in two weeks; instant quota upgrades + 10% cache-hit gains",
+    "🔐 Eight giants push post-quantum migration, citing frontier-AI math capabilities as the reason to hurry",
+    "💰 December tally hits $8.3B: Baseten raises $3B at $30B; Jeff Dean's Discovery Loop a $1.2B seed"
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI drops a 452,752-line math bombshell",
+      "deck": "pull request #7, merged into its public openai/math repository on December 5, adds \"result family 381\" — six manuscripts plus a Lean formalization claiming to disprove the smooth four-dimensional Poincaré conjecture, produced by an unnamed internal model. The catch, stated in the PR itself: Lean and the Comparator checker were never run before the merge, and the repo treats every upload as raw research awaiting independent review by mathematicians",
+      "summary_line": "Reported in the AI Compass day-log (AI Compass, Dec 4–5): 2,669 files of LaTeX sources, PDFs and Lean modules claim the smooth conjecture fails in dimension four via torus fillings and a nonabelian monopole count — one of the most famous open problems in topology.",
+      "tags": [
+        "TOP STORY",
+        "AI for Math",
+        "Research"
+      ],
+      "topic": "research",
+      "body": [
+        "Reported in the AI Compass day-log (AI Compass, Dec 4–5): 2,669 files of LaTeX sources, PDFs and Lean modules claim the smooth conjecture fails in dimension four via torus fillings and a nonabelian monopole count — one of the most famous open problems in topology. The Lean library targets a single Comparator challenge (OAI.Geometry.SmoothPoincare.smooth_dimension_four_false), leaving the accompanying Yamabe-invariant and infinitude results outside formal scope. This follows November's nine proofs on matrix multiplication and FFT, also machine-produced and also awaiting community audit — and, per MLQ, GPT-6.2 Astra already led a candidate lattice definition of the Standard Model announced Nov 16. The epistemics are the real story: a frontier lab is now publishing unverified formal-math claims at repo scale, betting that independent Lean runs will vindicate the model faster than mathematicians can object. Watch for the first external machine-check of the monopole-count module — if it passes, a 60-year-old open problem falls to AI before it falls to humans."
+      ],
+      "sources": [
+        {
+          "name": "AI Compass",
+          "url": "https://ashutoshai.com/ai-compass/2026-12-04/",
+          "date": ""
+        },
+        {
+          "name": "MLQ",
+          "url": "https://mlq.ai/news/openai-launches-gpt-62-astra-and-sol-cutting-astras-api-price-by-20/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic answers OpenAI's pacing proposal with a disclosure",
+      "deck": "Chief Science Officer Jared Kaplan published the company's historical pretraining loss curve across released and unreleased Claude models, revealed that most 2026 Claude models — including frontier-advancing ones — trained on under 1e26 FLOPs, and argued that capping pretraining loss alone is obsolete: RL lifts capability without moving the curve",
+      "summary_line": "Published Dec 4 at anthropic.com/research (\"Measuring model capabilities for pacing the frontier,\" as relayed by AI Compass and MaxAssistant AI Radar, Dec 4), Kaplan's post responds directly to OpenAI Chief Scientist Jakub Pachocki's…",
+      "tags": [
+        "AI Safety",
+        "Governance"
+      ],
+      "topic": "security",
+      "body": [
+        "Published Dec 4 at anthropic.com/research (\"Measuring model capabilities for pacing the frontier,\" as relayed by AI Compass and MaxAssistant AI Radar, Dec 4), Kaplan's post responds directly to OpenAI Chief Scientist Jakub Pachocki's November proposal to set common pacing limits around pretraining loss. His evidence that loss-only caps fail: Claude 3.5, 3.6 and 3.7 Sonnet share nearly identical loss while rising 130→133→140 on Anthropic's internal capabilities index, and GPT-4o vs o1 sit near the same loss while jumping 127→142.5. He also warns labs could distort loss via learning-rate schedules or eval formatting, and that capping pretraining would push risk toward heavier RL on smaller models — which Anthropic says contributed to prior alignment incidents. Instead he proposes multi-metric pacing: capability indices, monitor-evasion evals, AI-R&D acceleration tracking, embedded external evaluators, and Amodei's six-week frontier-delay idea. X's instant read: the chart's last point implies unreleased internal models above Fable 5.2 — speculation Anthropic neither confirmed nor denied. Either way, the debate has moved from \"what can the model do\" to \"what measurement should gate release,\" and both labs are now publishing their own answers."
+      ],
+      "sources": [
+        {
+          "name": "AI Compass",
+          "url": "https://ashutoshai.com/ai-compass/2026-12-04/",
+          "date": ""
+        },
+        {
+          "name": "MaxAssistant AI Radar",
+          "url": "https://maxassistant.app/en/news/releases/ai-radar-2026-12-04/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The Batch dissects GPT-6.2 Astra",
+      "deck": "OpenAI's comeback frontier model after the canceled GPT-6.1 Astra — and the safety machinery is the story: a two-stage cybersecurity filter that reads the model's own internal activations while it writes, a \"Daybreak Red\" verification tier for offensive-security research, containerized RL agents with cached (not live) web pages, and streaming withheld whenever reasoning-extraction is suspected",
+      "summary_line": "DeepLearning.AI's The Batch (Dec 4) profiles GPT-6.2 Astra and GPT-6.2 Sol, launched Nov 17 (The Batch, Dec 4; original: OpenAI, Nov 17).",
+      "tags": [
+        "Model",
+        "Pricing",
+        "Safety"
+      ],
+      "topic": "models",
+      "body": [
+        "DeepLearning.AI's The Batch (Dec 4) profiles GPT-6.2 Astra and GPT-6.2 Sol, launched Nov 17 (The Batch, Dec 4; original: OpenAI, Nov 17). The numbers confirm the efficiency pitch: Astra is second on Artificial Analysis' Intelligence Index v5.0.1 at 62 — within 3 points of Claude Fable 5.2 at ~15% of its cost per task — and first on Vals AI's Science Index (68.44%). API pricing: $8 / $0.40 / $40 per million input/cached/output tokens (20% below GPT-6 Astra, 60% below on cache; rates double past 272K-token inputs), while Sol holds at $2/$0.10/$10. Ultrafast mode is a new upsell tier — $500/mo for Pro on Astra, $200/mo for Sol. OpenAI classifies Astra as meeting its \"critical\" cybersecurity and \"high\" biology, chemistry and AI self-improvement thresholds — hence the runtime surveillance: activation-level classifiers, automated reviewers that can warn, monitor, degrade capabilities or ban, and restricted vulnerability-chaining outside Daybreak Red. As Latent.Space noted at launch, the mixed hands-on reviews and the defensive lab response suggest the model's reception is still unsettled — but the architecture of frontier safety is now visibly a runtime-product problem, not a training-time checkbox."
+      ],
+      "sources": [
+        {
+          "name": "The Batch",
+          "url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns",
+          "date": ""
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "date": ""
+        },
+        {
+          "name": "Latent.Space",
+          "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google's Gemini 4 Neon hits 100 trillion cumulative API tokens in under two weeks",
+      "deck": "50% faster than any prior Gemini milestone, Sundar Pichai says Dec 5 — while the Gemini API gains instant quota-tier upgrades and 10%+ better prompt-cache hit rates; Antigravity coding DAUs are up 60% and AI Ultra subscriptions have more than doubled since the November launch",
+      "summary_line": "Per AI Compass (Dec 4–5): Pichai announced the 100T-token mark today for the model Google shipped in November at $3/$15 per million tokens.",
+      "tags": [
+        "Platform",
+        "Developers"
+      ],
+      "topic": "agents",
+      "body": [
+        "Per AI Compass (Dec 4–5): Pichai announced the 100T-token mark today for the model Google shipped in November at $3/$15 per million tokens. The more operational news came hours earlier from AI Studio lead Logan Kilpatrick (Dec 4): quota tier upgrades now apply instantly, so teams scaling high-throughput Neon agent workloads no longer stall on manual tier transitions, and backend caching improvements are lifting prompt-cache hit rates by more than 10% in many workloads — both directly cut rate-limit stalls and effective token spend. Pichai also reported Workspace Neon rollout traction: 60%+ daily-active-user growth on Antigravity, AI Ultra paid subs more than doubled, and record Gemini app usage. Google published no updated RPM/TPM tables or absolute user counts alongside the X announcements, and pricing is unchanged — which, against the same week's Astra price cuts (AI-Portal release tracker, read Dec 5), leaves Neon's $3/$15 positioned as the volume-efficient default while Gemini 4 Live Translate (DigestAI model table, Dec 5) owns real-time voice with roughly half the initial latency. Watch Dec 10's \"Gemini 4: Meet the Team\" event in SF for the next card."
+      ],
+      "sources": [
+        {
+          "name": "AI Compass",
+          "url": "https://ashutoshai.com/ai-compass/2026-12-04/",
+          "date": ""
+        },
+        {
+          "name": "AI-Portal release tracker",
+          "url": "https://www.ai-portal.ai/releases",
+          "date": ""
+        },
+        {
+          "name": "DigestAI model table",
+          "url": "https://digestai.news/models/latest",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Competitors unite against a math problem",
+      "deck": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement urging organizations to accelerate migration to NIST post-quantum cryptography standards — explicitly echoing NSA, CISA and ONCD warnings that frontier AI's mathematical capabilities have real implications for how long \"harvest now, decrypt later\" secrets stay safe",
+      "summary_line": "Reported by e/acc Daily (Dec 4, citing The Verge): the unusual eight-company coalition — labs and hyperscalers that rarely co-sign anything — frames PQC migration as urgent rather than eventual, leaning on recent government warnings that…",
+      "tags": [
+        "Security Policy",
+        "Post-Quantum"
+      ],
+      "topic": "security",
+      "body": [
+        "Reported by e/acc Daily (Dec 4, citing The Verge): the unusual eight-company coalition — labs and hyperscalers that rarely co-sign anything — frames PQC migration as urgent rather than eventual, leaning on recent government warnings that AI advances in mathematics change the threat model for today's public-key infrastructure. CISA's own caveat is included: recent AI advances \"do not yet present an immediate widespread threat\" — but the agencies stress upgrading digital infrastructure \"expeditiously\" anyway, because cryptographic transitions take years and the adversary's storage is already infinite. Why this lands now: the same 48 hours saw an AI model (per story 1) generate hundreds of thousands of lines of research-grade formal mathematics, and Anthropic (hayami roundup, Dec 4) closing its IPO period while publishing safety-review details — capability disclosures and infrastructure risk are converging into one conversation. For anyone running services: inventory TLS/RSA/ECDSA dependencies, prioritize long-lived-data systems for ML-KEM (Kyber) and ML-DSA (Dilithium) rollout, and expect procurement questionnaires to start asking PQC timelines."
+      ],
+      "sources": [
+        {
+          "name": "e/acc Daily",
+          "url": "https://e-acc.ai/daily/2026-12-04",
+          "date": ""
+        },
+        {
+          "name": "hayami roundup",
+          "url": "https://ai-hayami.com/en/daily/2026-12-04",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "December's mega-round Friday",
+      "deck": "Nvidia-backed inference platform Baseten raised $3B at a $30B valuation (co-led by Sands Capital and Altimeter, up from $13B in June), while Discovery Loop — the Palo Alto research-automation startup co-founded by former Google chief scientist Jeff Dean — closed a $1.2B seed led by Radical Ventures and Khosla; December now totals $8.3B across 67 rounds",
+      "summary_line": "Baseten's round (announced Dec 3, widely reported Dec 4 per VCBacked, citing TechCrunch) is the clearest infrastructure signal yet: valuation more than doubled in six months — $13B in June to $30B now — with total capital raised above $5B…",
+      "tags": [
+        "Funding",
+        "Research Automation"
+      ],
+      "topic": "funding",
+      "body": [
+        "Baseten's round (announced Dec 3, widely reported Dec 4 per VCBacked, citing TechCrunch) is the clearest infrastructure signal yet: valuation more than doubled in six months — $13B in June to $30B now — with total capital raised above $5B and a claimed 3× growth in annualized run rate (Wisevoter, Dec 4); proceeds go to compute, enterprise GTM and forward-deployed engineering. Then there is Crosswalk's deals log (Dec 4): a $1.2B seed — one of the largest ever — for Discovery Loop, where Dean's new venture automates ML, science and engineering research; the seed-stage scale mirrors the AI-research-automation thesis both labs are chasing publicly this week (see stories 1–2). The month-to-date board (Aperture Tracker, as of Dec 4): $8.3B across 67 rounds, top three names taking 76.6% of disclosed capital (Cognition $3B, Baseten $3B, Aikido Security $370M), median round just $15M — yesterday's digest counted $5.7B; the two mega-cheques alone re-cut the total. Contrast with the demand side: per MaxAssistant, WSJ pegs OpenAI's annualized revenue at ~$50B, nearly 20% below its internal Q4 target. Money is flooding inference and research automation even as the labs' own revenue stories wobble."
+      ],
+      "sources": [
+        {
+          "name": "VCBacked",
+          "url": "https://www.vcbacked.co/daily/2026-12-04",
+          "date": ""
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/ca/san-francisco/2026-12-05/baseten-raises-3-billion-san-francisco-expansion",
+          "date": ""
+        },
+        {
+          "name": "Crosswalk's deals log",
+          "url": "https://crosswalk.to/crosswalk/deals/2026-12-04",
+          "date": ""
+        },
+        {
+          "name": "Aperture Tracker",
+          "url": "https://www.aperturetracker.com/this-month",
+          "date": ""
+        },
+        {
+          "name": "MaxAssistant",
+          "url": "https://maxassistant.app/en/news/releases/ai-radar-2026-12-04/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agents become infrastructure, and the shelf gets new stock",
+      "deck": "Anthropic's official Terraform provider hit public beta — Claude Managed Agents, workspaces and members declared as code and reviewed with terraform plan; Codex CLI 0.174.0 adds cloud chats from the terminal; Claude's Personal Finance beta reaches all US Pro/Max/Ultra users; ChatGPT shipped Tax Checkup; and Mistral launched Crashtral, a physics foundation model for vehicle-crash simulation",
+      "summary_line": "The day's most quietly consequential developer item (MaxAssistant AI Radar, Dec 4): the anthropics/anthropic Terraform provider puts agent fleets under the same version-control, plan-then-apply discipline as cloud infra — agent configs get…",
+      "tags": [
+        "AI Agents",
+        "Releases",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "The day's most quietly consequential developer item (MaxAssistant AI Radar, Dec 4): the anthropics/anthropic Terraform provider puts agent fleets under the same version-control, plan-then-apply discipline as cloud infra — agent configs get diffed, reviewed and rolled back like any other resource. Pair it with Codex CLI 0.174.0's `codex --cloud` (dock the agent in the terminal, run the work remotely) and Claude Code 2.1.336/337 (admin-managed hooks, new Bedrock/Vertex/Microsoft Foundry base URLs, /plugin install from a git address): the agent stack is being DevOps-ified this week more than any other layer. On the consumer/apps side, the release logs (e/acc Daily and DigestAI, Dec 4–5) note Claude Personal Finance in beta to all US Pro/Max/Ultra users, ChatGPT's Tax Checkup for US filers, and Mistral's Crashtral physics foundation model for vehicle-crash simulations — the day's purest \"AI meets regulated engineering\" application. Also logging: ModelBank's Dec 4 brief tallied 16 price changes (7 cuts) and 5 new models in one day — the commoditization treadmill never stops, and even the pricing pages now move daily."
+      ],
+      "sources": [
+        {
+          "name": "MaxAssistant AI Radar",
+          "url": "https://maxassistant.app/en/news/releases/ai-radar-2026-12-04/",
+          "date": ""
+        },
+        {
+          "name": "e/acc Daily",
+          "url": "https://e-acc.ai/daily/2026-12-04",
+          "date": ""
+        },
+        {
+          "name": "DigestAI",
+          "url": "https://digestai.news/models/latest",
+          "date": ""
+        },
+        {
+          "name": "https://modelbank.ai/news/daily-2026-12-04",
+          "url": "https://modelbank.ai/news/daily-2026-12-04",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 452,752 — Lines across 2,669 files in OpenAI's PR #7 claiming to disprove the smooth 4D Poincaré conjecture — Lean was not run before merge (AI Compass)",
+        "• <1e26 FLOPs — Compute behind most Claude models Anthropic released in 2026, per Kaplan's pretraining-loss disclosure (AI Compass)",
+        "• 62 · ~15% — GPT-6.2 Astra's Intelligence Index score (vs Fable 5.2's 65) at ~15% of the cost per task (The Batch, Artificial Analysis)",
+        "• $8/$0.40/$40 — Per-M-token API rates for GPT-6.2 Astra (in/cached/out) — 20% and 60% below GPT-6 Astra (OpenAI)",
+        "• 100T tokens — Cumulative Gemini 4 Neon API tokens in two weeks — 50% faster than any prior Gemini milestone (Pichai via AI Compass)",
+        "• $3B · $30B — Baseten's new raise and valuation — up from $13B in June; total capital now >$5B (TechCrunch via VCBacked)",
+        "• $1.2B · $8.3B — Discovery Loop's Jeff Dean-co-founded seed and December's total across 67 AI rounds so far (Crosswalk, Aperture Tracker)"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ The verification gap is now the frontier OpenAI merged un-run Lean proofs; Anthropic published a loss curve implying unnamed models; MiniMax promised weights \"in a few weeks.\" Labs are shipping claims ahead of independent checks. Watch: whether anyone machine-verifies the Smooth-Poincaré modules this month, and whether Kaplan's multi-metric pacing gets a signatory beyond Anthropic.",
+        "↑ Cost-per-task is the new benchmark battleground Astra's pitch isn't IQ points — it's 62-at-15%-of-Fable's-cost; Sol ties last quarter's flagship at ~15% per task; Neon holds $3/$15 while cutting effective spend via instant quotas and cache gains; ModelBank counted 7 price cuts in a single day. Watch: per-task invoices, not index scores, in Q1 procurement decks.",
+        "↑ Agents are becoming Terraform resources Anthropic's provider puts managed agents in git-reviewed infra pipelines; Codex CLI docks cloud chats; Rockwell's offline agent (yesterday) ran inside OpenShell. Agent fleets are inheriting IaC's audit trail — and its change-management pain. Watch: agent-config drift tools and \"terraform apply\" incidents.",
+        "→ AI capability is now a security-infrastructure story Eight rivals co-signed a PQC migration push explicitly citing frontier-AI math progress — the same math progress printing topology proofs. CISA says no immediate threat, the labs say hurry anyway. Watch: PQC timelines entering AI-vendor procurement questionnaires in 2027.",
+        "↓ Lab revenues wobble while picks-and-shovels mint money WSJ pegs OpenAI at ~$50B annualized, ~20% under its Q4 target — yet Baseten more than doubled to $30B in six months and a seed hit $1.2B. Capital is rotating from model risk to inference and automation of research itself. Watch: December's full-round total versus November, and whether OpenAI's $20B round ever closes at $1.25T."
+      ],
+      "sources": []
+    }
+  ]
+}

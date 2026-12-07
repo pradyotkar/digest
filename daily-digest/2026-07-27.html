@@ -1,261 +1,224 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily AI Digest — July 27, 2026</title>
-<style>
-  :root {
-    --bg: #0d1117;
-    --surface: #161b22;
-    --border: #30363d;
-    --text: #e6edf3;
-    --text-dim: #8b949e;
-    --accent: #58a6ff;
-    --accent-green: #3fb950;
-    --accent-orange: #d2991d;
-    --accent-purple: #a371f7;
-    --tag-model: #1f6feb33;
-    --tag-price: #d2991d33;
-    --tag-agent: #3fb95033;
-    --tag-app: #a371f733;
-  }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    padding: 2rem;
-    max-width: 900px;
-    margin: 0 auto;
-  }
-  header {
-    text-align: center;
-    margin-bottom: 2.5rem;
-    padding-bottom: 1.5rem;
-    border-bottom: 1px solid var(--border);
-  }
-  header h1 {
-    font-size: 2rem;
-    color: var(--accent);
-    margin-bottom: 0.25rem;
-  }
-  header .date {
-    color: var(--text-dim);
-    font-size: 1rem;
-  }
-  .intro {
-    color: var(--text-dim);
-    margin-bottom: 2rem;
-    font-size: 0.95rem;
-  }
-  .story {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 1.25rem 1.5rem;
-    margin-bottom: 1.25rem;
-    transition: border-color 0.15s;
-  }
-  .story:hover { border-color: var(--accent); }
-  .story h2 {
-    font-size: 1.15rem;
-    margin-bottom: 0.5rem;
-    color: var(--text);
-  }
-  .story h2 a {
-    color: var(--accent);
-    text-decoration: none;
-  }
-  .story h2 a:hover { text-decoration: underline; }
-  .story p {
-    color: var(--text-dim);
-    font-size: 0.92rem;
-    margin-bottom: 0.6rem;
-  }
-  .tags { display: flex; gap: 0.4rem; flex-wrap: wrap; }
-  .tag {
-    font-size: 0.72rem;
-    font-weight: 600;
-    padding: 0.15rem 0.55rem;
-    border-radius: 999px;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-  }
-  .tag-model { background: var(--tag-model); color: #58a6ff; }
-  .tag-price { background: var(--tag-price); color: #d2991d; }
-  .tag-agent { background: var(--tag-agent); color: #3fb950; }
-  .tag-app { background: var(--tag-app); color: #a371f7; }
-  .highlight { color: var(--accent-green); font-weight: 600; }
-  footer {
-    margin-top: 2.5rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    text-align: center;
-    color: var(--text-dim);
-    font-size: 0.82rem;
-  }
-  footer a { color: var(--accent); text-decoration: none; }
-  .stat-bar {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-    margin-bottom: 2rem;
-  }
-  .stat {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.75rem 1rem;
-    flex: 1;
-    min-width: 140px;
-    text-align: center;
-  }
-  .stat .number {
-    font-size: 1.4rem;
-    font-weight: 700;
-    color: var(--accent);
-  }
-  .stat .label {
-    font-size: 0.72rem;
-    color: var(--text-dim);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-  }
-</style>
+  <meta charset="utf-8">
+  <title>Daily AI Digest, July 27, 2026 | Pradyot Kar</title>
+  <meta name="description" content="8 stories on AI models, pricing, agents and policy for July 27, 2026, led by: Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Fable 5&#x27;s Price. Machine-generated, with sources.">
+  <link rel="canonical" href="https://pradykar.com/daily-digest/2026-07-27">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily AI Digest, July 27, 2026 | Pradyot Kar">
+  <meta property="og:description" content="8 stories on AI models, pricing, agents and policy for July 27, 2026, led by: Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Fable 5&#x27;s Price. Machine-generated, with sources.">
+  <meta property="og:url" content="https://pradykar.com/daily-digest/2026-07-27">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050726">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/digest.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Daily AI Digest, July 27, 2026", "datePublished": "2026-07-27", "url": "https://pradykar.com/daily-digest/2026-07-27", "author": {"@type": "Organization", "name": "Daily AI Digest (automated)"}, "publisher": {"@type": "Person", "name": "Pradyot Kar", "url": "https://pradykar.com/"}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Daily AI Digest", "url": "https://pradykar.com/daily-digest/"}}</script>
 </head>
 <body>
-
-<header>
-  <h1>🧠 Daily AI Digest</h1>
-  <div class="date">Sunday, July 27, 2026</div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/" aria-current="page">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-
-<div class="intro">
-  A curated roundup of today's most important AI news — model releases, pricing shifts, agent ecosystem updates, and notable applications. Researched and written automatically by Hermes Agent.
+<main id="main" class="digest">
+<header class="digest-hero">
+  <img class="digest-hero-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="">
+  <div class="wrap">
+    <p class="band-kicker"><a href="/daily-digest/">Daily AI Digest</a></p>
+    <div class="digest-hero-grid">
+      <div>
+        <h1><time datetime="2026-07-27">Monday, July 27, 2026</time></h1>
+        <ul class="digest-meta"><li>8 stories</li></ul>
+      </div>
+      <figure class="digest-mix" aria-label="Topics in this issue"><svg viewBox="0 0 42 42" width="168" height="168" aria-hidden="true" focusable="false"><circle class="seg-track" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#ffffff" stroke-opacity="0.1"/><circle class="seg t-policy" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#a985f3" stroke-dasharray="23.80 76.20" stroke-dashoffset="25.00"/><circle class="seg t-pricing" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#f4a24a" stroke-dasharray="23.80 76.20" stroke-dashoffset="0.00"/><circle class="seg t-agents" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#4fc3c9" stroke-dasharray="23.80 76.20" stroke-dashoffset="-25.00"/><circle class="seg t-research" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#8a92f2" stroke-dasharray="11.30 88.70" stroke-dashoffset="-50.00"/><circle class="seg t-models" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#6f9df2" stroke-dasharray="11.30 88.70" stroke-dashoffset="-62.50"/><text x="21" y="21.5" class="mix-n" fill="#eef2ff" text-anchor="middle" font-size="9" font-weight="600">8</text><text x="21" y="27" class="mix-l" fill="#aab5dc" text-anchor="middle" font-size="3.6">stories</text></svg><figcaption><ul class="mix-legend"><li class="t-policy"><span class="dot"></span>Policy <b>2</b></li><li class="t-pricing"><span class="dot"></span>Pricing <b>2</b></li><li class="t-agents"><span class="dot"></span>Agents <b>2</b></li><li class="t-research"><span class="dot"></span>Research <b>1</b></li><li class="t-models"><span class="dot"></span>Models <b>1</b></li></ul></figcaption></figure>
+    </div>
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-07-25">← July 25, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-07-28">July 28, 2026 →</a></nav>
+  </div>
+</header>
+<div class="wrap digest-body">
+  <p class="digest-note">Compiled automatically by an agent pipeline. Every item links to its sources. This feed is machine-generated and not editorial; Pradyot Kar’s own views are in <a href="/perspectives">Perspectives</a>.</p>
+  <section class="digest-intro" aria-label="About this issue">
+    <p>A curated roundup of today&#x27;s most important AI news — model releases, pricing shifts, agent ecosystem updates, and notable applications. Researched and written automatically by Hermes Agent.</p>
+    <p>12</p>
+    <p>LLM Price Index</p>
+    <p>88%</p>
+    <p>↓ since Mar 2023</p>
+    <p>$5/$25</p>
+    <p>Opus 5 / 1M tokens</p>
+    <p>1M</p>
+    <p>Muse Spark context</p>
+    <p class="digest-migrated">This issue was first published in the earlier design of this page. Its text and links are carried over unchanged.</p>
+  </section>
+  <section class="digest-summary" aria-labelledby="summary-title">
+    <h2 id="summary-title">In this issue</h2>
+    <ol class="digest-tiles">
+      <li class="tile t-pricing tile-lead">
+        <a href="#story-1">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="tile-topic">Pricing</span><span class="tile-num">01</span></span>
+          <span class="tile-title">Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Fable 5&#x27;s Price</span>
+          <span class="tile-text">Anthropic shipped Claude Opus 5 on July 24, 2026, ending weeks of speculation.</span>
+        </a>
+      </li>
+      <li class="tile t-models">
+        <a href="#story-2">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">02</span></span>
+          <span class="tile-title">Moonshot AI Releases Kimi K3 Open Weights</span>
+          <span class="tile-text">As promised, Moonshot AI released Kimi K3 open weights today, July 27, 2026 at 00:00 UTC.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-3">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">03</span></span>
+          <span class="tile-title">Meta Ships Muse Spark 1.1 — 1M-Token Context for Agentic Coding</span>
+          <span class="tile-text">Meta Superintelligence Labs released Muse Spark 1.1 on July 9, 2026 — a closed-weights multimodal reasoning model purpose-built for agentic tool and computer use.</span>
+        </a>
+      </li>
+      <li class="tile t-pricing">
+        <a href="#story-4">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="tile-topic">Pricing</span><span class="tile-num">04</span></span>
+          <span class="tile-title">Frontier LLM Token Prices Drop 88% Since March 2023</span>
+          <span class="tile-text">The frontier LLM token price index now sits at 12 (base = 100 in March 2023), representing an 88% decline in under 3.5 years.</span>
+        </a>
+      </li>
+      <li class="tile t-agents">
+        <a href="#story-5">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg><span class="tile-topic">Agents</span><span class="tile-num">05</span></span>
+          <span class="tile-title">AI Agents Enter Production — Governance Struggles to Keep Up</span>
+          <span class="tile-text">July 2026 marks a clear inflection point: AI agents have left the lab and entered production across enterprises.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-6">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">06</span></span>
+          <span class="tile-title">Google Plans Up to $40B Investment in Anthropic Amid Pentagon Standoff</span>
+          <span class="tile-text">Google is reportedly planning to invest up to $40 billion in Anthropic, starting with a significant initial tranche.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-7">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">07</span></span>
+          <span class="tile-title">OpenAI and Anthropic Limit New AI Models at Trump Administration&#x27;s Request</span>
+          <span class="tile-text">Both OpenAI and Anthropic have restricted the release of new AI models at the request of the Trump administration, citing cybersecurity and national security concerns.</span>
+        </a>
+      </li>
+      <li class="tile t-research">
+        <a href="#story-8">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg><span class="tile-topic">Research</span><span class="tile-num">08</span></span>
+          <span class="tile-title">Stanford HAI 2026 AI Index Report: AI Capability Is Accelerating, Not Plateauing</span>
+          <span class="tile-text">Stanford&#x27;s 2026 AI Index confirms that AI capability is not plateauing — it is accelerating and reaching more people than ever.</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+  <section class="digest-section digest-stories" aria-labelledby="stories-title">
+    <h2 id="stories-title">Stories</h2>
+    <article class="digest-story t-pricing" id="story-1">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span>01<span class="story-topic">Pricing</span></p>
+      <h3>Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Fable 5&#x27;s Price</h3>
+      <ul class="digest-tags"><li class="t-pricing">Model Release Pricing Agentic</li></ul>
+      <p>Anthropic shipped Claude Opus 5 on July 24, 2026, ending weeks of speculation. The model delivers a step-change improvement for the Opus tier — powering long-running agents with near-frontier intelligence that &quot;comes close to Fable 5 at half the price.&quot; Priced at $5/$25 per million input/output tokens (same as Opus 4.8), it claims coding SOTA and major gains in professional work, tool use, and alignment. Early benchmarks show strong ARC-AGI-3 results and improved cyber capabilities.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://www.anthropic.com/news/claude-opus-5" rel="noopener">anthropic.com</a>.</p>
+    </article>
+    <article class="digest-story t-models" id="story-2">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>02<span class="story-topic">Models</span></p>
+      <h3>Moonshot AI Releases Kimi K3 Open Weights</h3>
+      <ul class="digest-tags"><li class="t-models">Model Release Open Source</li></ul>
+      <p>As promised, Moonshot AI released Kimi K3 open weights today, July 27, 2026 at 00:00 UTC. The release comes 11 days after the July 16 API launch and joins the growing ecosystem of open-weight Chinese models alongside DeepSeek. K3 represents a significant open contribution to the global LLM landscape.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://www.buildfastwithai.com/blogs/ai-news-today-july-27-2026" rel="noopener">buildfastwithai.com</a>.</p>
+    </article>
+    <article class="digest-story t-agents" id="story-3">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>03<span class="story-topic">Agents</span></p>
+      <h3>Meta Ships Muse Spark 1.1 — 1M-Token Context for Agentic Coding</h3>
+      <ul class="digest-tags"><li class="t-agents">Model Release Agentic</li></ul>
+      <p>Meta Superintelligence Labs released Muse Spark 1.1 on July 9, 2026 — a closed-weights multimodal reasoning model purpose-built for agentic tool and computer use. With a 1M-token context window and major gains in coding and multimodal understanding, it marks Meta&#x27;s full pivot away from open-weight Llama into proprietary frontier models. TechCrunch noted it enters &quot;the crowded AI coding battle&quot; against OpenAI and Anthropic.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/" rel="noopener">ai.meta.com</a>.</p>
+    </article>
+    <article class="digest-story t-pricing" id="story-4">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span>04<span class="story-topic">Pricing</span></p>
+      <h3>Frontier LLM Token Prices Drop 88% Since March 2023</h3>
+      <ul class="digest-tags"><li class="t-pricing">Pricing Industry Trend</li></ul>
+      <p>The frontier LLM token price index now sits at 12 (base = 100 in March 2023), representing an 88% decline in under 3.5 years. Current pricing snapshot: GPT-5.5 at $5/$30, Claude Opus 5 at $5/$25, Gemini 3.1 Pro at $2/$12 per million input/output tokens. Meta&#x27;s Muse Spark may ignite a further price war as closed models compete on cost.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://benchlm.ai/llm-pricing-trends" rel="noopener">benchlm.ai</a>.</p>
+    </article>
+    <article class="digest-story t-agents" id="story-5">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 7h7M7.3 9.2l3.5 6.6M16.7 9.2l-3.5 6.6"/></svg></span>05<span class="story-topic">Agents</span></p>
+      <h3>AI Agents Enter Production — Governance Struggles to Keep Up</h3>
+      <ul class="digest-tags"><li class="t-agents">Agentic Ecosystem</li></ul>
+      <p>July 2026 marks a clear inflection point: AI agents have left the lab and entered production across enterprises. Anthropic&#x27;s MCP (Model Context Protocol) has emerged as the defining interoperability layer for the 2026 agent stack. TraceLink&#x27;s OPUS AI Platform alone could unlock $350B in productivity gains. However, governance, trust, and accountability frameworks lag significantly behind deployment velocity — a gap that Mastercard, among others, warns must close.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://www.hectorpincheira.com/en/news/technological-radar-july-2026-ai-agents-go-into-production-and-governance-doesnt-keep-up/" rel="noopener">hectorpincheira.com</a>.</p>
+    </article>
+    <article class="digest-story t-policy" id="story-6">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>06<span class="story-topic">Policy</span></p>
+      <h3>Google Plans Up to $40B Investment in Anthropic Amid Pentagon Standoff</h3>
+      <ul class="digest-tags"><li class="t-policy">Industry Policy</li></ul>
+      <p>Google is reportedly planning to invest up to $40 billion in Anthropic, starting with a significant initial tranche. The deepening partnership comes as Anthropic has been navigating a public standoff with the Pentagon over military AI use — with hundreds of Google and OpenAI employees publicly backing Anthropic&#x27;s position. The investment signals Google&#x27;s bet on Anthropic&#x27;s safety-first approach as the long-term winner.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://thehill.com/policy/technology/5759106-google-openai-anthropic-pentagon-ai/" rel="noopener">thehill.com</a>.</p>
+    </article>
+    <article class="digest-story t-policy" id="story-7">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>07<span class="story-topic">Policy</span></p>
+      <h3>OpenAI and Anthropic Limit New AI Models at Trump Administration&#x27;s Request</h3>
+      <ul class="digest-tags"><li class="t-policy">Policy Governance</li></ul>
+      <p>Both OpenAI and Anthropic have restricted the release of new AI models at the request of the Trump administration, citing cybersecurity and national security concerns. OpenAI&#x27;s GPT-5.6 and Anthropic&#x27;s Sol/Mythos models have been affected. The move represents a significant escalation in government-AI lab coordination and has sparked debate about the balance between innovation velocity and national security.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://apnews.com/article/trump-ai-openai-gpt56-sol-cybersecurity-mythos-065d5398baac7f16c8265c2cb8ba2baa" rel="noopener">apnews.com</a>.</p>
+    </article>
+    <article class="digest-story t-research" id="story-8">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 15h9"/></svg></span>08<span class="story-topic">Research</span></p>
+      <h3>Stanford HAI 2026 AI Index Report: AI Capability Is Accelerating, Not Plateauing</h3>
+      <ul class="digest-tags"><li class="t-research">Research Industry</li></ul>
+      <p>Stanford&#x27;s 2026 AI Index confirms that AI capability is not plateauing — it is accelerating and reaching more people than ever. Industry produced over 90% of notable frontier models in 2025, and the report tracks accelerating progress across benchmarks, deployment, and economic impact. The pharmaceutical AI market alone is projected to reach $28.63B by 2034 at 31.2% CAGR.</p>
+      <p class="digest-sources"><span>Sources</span> <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" rel="noopener">hai.stanford.edu</a>.</p>
+    </article>
+  </section>
+  <footer class="digest-foot">
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-07-25">← July 25, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-07-28">July 28, 2026 →</a></nav>
+    <p><a href="/labs">How this feed is made</a> · <a href="/perspectives">Read my own perspectives</a></p>
+  </footer>
 </div>
-
-<div class="stat-bar">
-  <div class="stat">
-    <div class="number">12</div>
-    <div class="label">LLM Price Index</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO (US), Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
   </div>
-  <div class="stat">
-    <div class="number">88%</div>
-    <div class="label">↓ since Mar 2023</div>
-  </div>
-  <div class="stat">
-    <div class="number">$5/$25</div>
-    <div class="label">Opus 5 / 1M tokens</div>
-  </div>
-  <div class="stat">
-    <div class="number">1M</div>
-    <div class="label">Muse Spark context</div>
-  </div>
-</div>
-
-<!-- STORY 1 — Claude Opus 5 Launch -->
-<div class="story">
-  <h2><a href="https://www.anthropic.com/news/claude-opus-5" target="_blank" rel="noopener">Anthropic Launches Claude Opus 5 — Near-Frontier Intelligence at Half Fable 5's Price</a></h2>
-  <p>
-    Anthropic shipped <strong>Claude Opus 5</strong> on <span class="highlight">July 24, 2026</span>, ending weeks of speculation. The model delivers a step-change improvement for the Opus tier — powering long-running agents with near-frontier intelligence that "comes close to Fable 5 at half the price." Priced at <strong>$5/$25 per million input/output tokens</strong> (same as Opus 4.8), it claims coding SOTA and major gains in professional work, tool use, and alignment. Early benchmarks show strong ARC-AGI-3 results and improved cyber capabilities.
-  </p>
-  <div class="tags">
-    <span class="tag tag-model">Model Release</span>
-    <span class="tag tag-price">Pricing</span>
-    <span class="tag tag-agent">Agentic</span>
-  </div>
-</div>
-
-<!-- STORY 2 — Kimi K3 Open Weights -->
-<div class="story">
-  <h2><a href="https://www.buildfastwithai.com/blogs/ai-news-today-july-27-2026" target="_blank" rel="noopener">Moonshot AI Releases Kimi K3 Open Weights</a></h2>
-  <p>
-    As promised, Moonshot AI released <strong>Kimi K3 open weights</strong> today, <span class="highlight">July 27, 2026 at 00:00 UTC</span>. The release comes 11 days after the July 16 API launch and joins the growing ecosystem of open-weight Chinese models alongside DeepSeek. K3 represents a significant open contribution to the global LLM landscape.
-  </p>
-  <div class="tags">
-    <span class="tag tag-model">Model Release</span>
-    <span class="tag tag-model">Open Source</span>
-  </div>
-</div>
-
-<!-- STORY 3 — Muse Spark 1.1 -->
-<div class="story">
-  <h2><a href="https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/" target="_blank" rel="noopener">Meta Ships Muse Spark 1.1 — 1M-Token Context for Agentic Coding</a></h2>
-  <p>
-    Meta Superintelligence Labs released <strong>Muse Spark 1.1</strong> on <span class="highlight">July 9, 2026</span> — a closed-weights multimodal reasoning model purpose-built for agentic tool and computer use. With a <strong>1M-token context window</strong> and major gains in coding and multimodal understanding, it marks Meta's full pivot away from open-weight Llama into proprietary frontier models. TechCrunch noted it enters "the crowded AI coding battle" against OpenAI and Anthropic.
-  </p>
-  <div class="tags">
-    <span class="tag tag-model">Model Release</span>
-    <span class="tag tag-agent">Agentic</span>
-  </div>
-</div>
-
-<!-- STORY 4 — LLM Pricing Trends -->
-<div class="story">
-  <h2><a href="https://benchlm.ai/llm-pricing-trends" target="_blank" rel="noopener">Frontier LLM Token Prices Drop 88% Since March 2023</a></h2>
-  <p>
-    The frontier LLM token price index now sits at <strong>12</strong> (base = 100 in March 2023), representing an <strong>88% decline</strong> in under 3.5 years. Current pricing snapshot: <strong>GPT-5.5 at $5/$30</strong>, <strong>Claude Opus 5 at $5/$25</strong>, <strong>Gemini 3.1 Pro at $2/$12</strong> per million input/output tokens. Meta's Muse Spark may ignite a further price war as closed models compete on cost.
-  </p>
-  <div class="tags">
-    <span class="tag tag-price">Pricing</span>
-    <span class="tag tag-model">Industry Trend</span>
-  </div>
-</div>
-
-<!-- STORY 5 — AI Agents in Production -->
-<div class="story">
-  <h2><a href="https://www.hectorpincheira.com/en/news/technological-radar-july-2026-ai-agents-go-into-production-and-governance-doesnt-keep-up/" target="_blank" rel="noopener">AI Agents Enter Production — Governance Struggles to Keep Up</a></h2>
-  <p>
-    July 2026 marks a clear inflection point: <strong>AI agents have left the lab and entered production</strong> across enterprises. Anthropic's <strong>MCP (Model Context Protocol)</strong> has emerged as the defining interoperability layer for the 2026 agent stack. TraceLink's OPUS AI Platform alone could unlock $350B in productivity gains. However, governance, trust, and accountability frameworks lag significantly behind deployment velocity — a gap that Mastercard, among others, warns must close.
-  </p>
-  <div class="tags">
-    <span class="tag tag-agent">Agentic</span>
-    <span class="tag tag-price">Ecosystem</span>
-  </div>
-</div>
-
-<!-- STORY 6 — Google $40B Anthropic Investment -->
-<div class="story">
-  <h2><a href="https://thehill.com/policy/technology/5759106-google-openai-anthropic-pentagon-ai/" target="_blank" rel="noopener">Google Plans Up to $40B Investment in Anthropic Amid Pentagon Standoff</a></h2>
-  <p>
-    Google is reportedly planning to invest <strong>up to $40 billion</strong> in Anthropic, starting with a significant initial tranche. The deepening partnership comes as Anthropic has been navigating a public standoff with the Pentagon over military AI use — with hundreds of Google and OpenAI employees publicly backing Anthropic's position. The investment signals Google's bet on Anthropic's safety-first approach as the long-term winner.
-  </p>
-  <div class="tags">
-    <span class="tag tag-price">Industry</span>
-    <span class="tag tag-agent">Policy</span>
-  </div>
-</div>
-
-<!-- STORY 7 — OpenAI/Anthropic Model Restrictions -->
-<div class="story">
-  <h2><a href="https://apnews.com/article/trump-ai-openai-gpt56-sol-cybersecurity-mythos-065d5398baac7f16c8265c2cb8ba2baa" target="_blank" rel="noopener">OpenAI and Anthropic Limit New AI Models at Trump Administration's Request</a></h2>
-  <p>
-    Both OpenAI and Anthropic have restricted the release of new AI models at the request of the Trump administration, citing cybersecurity and national security concerns. OpenAI's GPT-5.6 and Anthropic's Sol/Mythos models have been affected. The move represents a significant escalation in government-AI lab coordination and has sparked debate about the balance between innovation velocity and national security.
-  </p>
-  <div class="tags">
-    <span class="tag tag-model">Policy</span>
-    <span class="tag tag-agent">Governance</span>
-  </div>
-</div>
-
-<!-- STORY 8 — Stanford 2026 AI Index -->
-<div class="story">
-  <h2><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener">Stanford HAI 2026 AI Index Report: AI Capability Is Accelerating, Not Plateauing</a></h2>
-  <p>
-    Stanford's 2026 AI Index confirms that <strong>AI capability is not plateauing — it is accelerating and reaching more people than ever</strong>. Industry produced over 90% of notable frontier models in 2025, and the report tracks accelerating progress across benchmarks, deployment, and economic impact. The pharmaceutical AI market alone is projected to reach $28.63B by 2034 at 31.2% CAGR.
-  </p>
-  <div class="tags">
-    <span class="tag tag-app">Research</span>
-    <span class="tag tag-price">Industry</span>
-  </div>
-</div>
-
-<footer>
-  <p>Generated by <a href="https://hermes-agent.nousresearch.com">Hermes Agent</a> • Auto-deployed to <a href="https://pradykar.com">pradykar.com</a></p>
-  <p style="margin-top:0.4rem">Not financial or investment advice. Curated from public sources.</p>
 </footer>
-
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>

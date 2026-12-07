@@ -1,0 +1,338 @@
+{
+  "date": "2026-11-13",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 Anthropic IPO week turns: bankers weigh pricing above $78 at $1.5T+ — Amodei and Dimon livestream today, pricing Nov 18, trading Nov 19",
+    "⚡ Gemini 4 Hydrogen: beats Argon on the Intelligence Index, $1.50/$7.50 per million tokens, now the default model in Search for everyone",
+    "⚖️ Nonprofits sue OpenAI, Anthropic, Google, Meta and SpaceX to halt frontier development"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic's IPO hits its pivot day",
+      "deck": "demand is so heavy bankers are weighing a price above $78 and a $1.5T+ valuation — and Amodei appears live with JPMorgan's Dimon today",
+      "summary_line": "The roadshow that Anthropic launched Tuesday with a $70–$78 range on 825 million Class A shares (ticker ANT, Nasdaq) has already outgrown its own cover page.",
+      "tags": [
+        "TOP STORY",
+        "Funding",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "The roadshow that Anthropic launched Tuesday with a $70–$78 range on 825 million Class A shares (ticker ANT, Nasdaq) has already outgrown its own cover page. The Financial Times reported Wednesday that bankers, facing heavy first-day demand, are weighing pricing above the top of the range — a valuation of $1.5 trillion or more, versus the $1.404 trillion implied at $78 per TechCrunch's arithmetic. Dealroom aggregates the mechanics: CNBC reports the deal is expected to price November 18 and start trading November 19, with roughly 20% of shares reserved for retail against a typical 5–10%, and the institutional book already covered. LLMs Blog notes Bloomberg logged orders at multiple times the shares on offer — and that today, Friday, November 13, a livestream pairs CEO Dario Amodei with JPMorgan CEO Jamie Dimon.",
+        "The filing itself reads like a sector audit. TechCrunch pulls the S-1/A numbers: $33.2 billion nine-month revenue ($17B in Q3), a $104 billion nine-month net loss, $900.9 billion in compute and infrastructure commitments, and nearly $132 billion in cash — with estimated net proceeds of $84.6–$93.7 billion after the offering and the $26 billion concurrent private placement that names the supply chain as co-investors: Amazon, Google, Snowflake, Micron, TSMC and AMD; by CellCog's count, Amazon and Google alone would hold roughly 28% of shares outstanding. AIToolsRecap adds an $81 billion run-rate as of October 31 — up $10 billion in a single month — and 11,900 customers paying over $100,000. One number from the amended filing deserves its own headline: as first flagged this week, Anthropic disclosed that model capability gains hit its internal safety threshold at a 1.9x pace-of-progress trigger. The listing and the liability arrive in the same prospectus."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic launched Tuesday",
+          "url": "https://www.anthropic.com/news/roadshow-launch",
+          "date": ""
+        },
+        {
+          "name": "The Financial Times reported Wednesday",
+          "url": "https://www.ft.com/content/68bcba57-0575-44ee-80f4-2e5ea23a431e",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch's arithmetic",
+          "url": "https://techcrunch.com/2026-11-10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
+          "date": ""
+        },
+        {
+          "name": "Dealroom aggregates the mechanics",
+          "url": "https://dealroom.co/news/170996-anthropic-sets-ipo-terms-up-to-69-3b-at-70-to-80-a-share-plus-26b-from-s/",
+          "date": ""
+        },
+        {
+          "name": "LLMs Blog",
+          "url": "https://www.llms.blog/posts/anthropic-ipo-price-range-26-billion-private-placement",
+          "date": ""
+        },
+        {
+          "name": "names the supply chain as co-investors: Amazon, Google, Snowflake, Micron, TSMC and AMD",
+          "url": "https://www.aib.vote/en/news/anthropic-ipo-roadshow-chip-cloud-partners",
+          "date": ""
+        },
+        {
+          "name": "CellCog's count",
+          "url": "https://cellcog.ai/blog/anthropic-ipo-price-range-roadshow/",
+          "date": ""
+        },
+        {
+          "name": "AIToolsRecap adds",
+          "url": "https://aitoolsrecap.com/Blog/anthropic-ipo-price-range-shares-nasdaq-ant",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Gemini 4 Hydrogen",
+      "deck": "Google's new workhorse scores above Argon on the Intelligence Index, costs $1.50/$7.50 per million — and went straight to default in Search for everyone",
+      "summary_line": "9to5Google and SiliconANGLE report Google released Gemini 4 Hydrogen on Thursday — the third member of the Gemini 4 family and the replacement for the Flash brand.",
+      "tags": [
+        "Model Release",
+        "Pricing",
+        "AI Agents"
+      ],
+      "topic": "models",
+      "body": [
+        "9to5Google and SiliconANGLE report Google released Gemini 4 Hydrogen on Thursday — the third member of the Gemini 4 family and the replacement for the Flash brand. The claim that matters: 51 vs. 50 against frontier-tier Argon on the Artificial Analysis Intelligence Index at its default \"high\" thinking level, and 54 at a new \"xhigh\" tier, at $1.50 per million input tokens and $7.50 per million output, flat across a full 1 million-token context window — 25% below Argon's introductory $2/$10. Against Gemini 3.8 Flash, Google says Hydrogen finishes tasks 2.5x faster, more than triples Terminal-Bench 4.1 (57% vs. 18.2%) and cuts fabricated claims by over 5x, with enterprise partners measuring 2x–2.8x speedups at 12–23% fewer tokens. Per SiliconANGLE, Hydrogen skipped Argon's two-week Fairwind cybersecurity vetting: available to everyone, including free-tier users, on day one.",
+        "The distribution move is the story. TechCrunch and PPC Land report that Hydrogen is now live globally in Google Search for all users — Google's \"biggest model upgrade to Search yet,\" per Search VP Robby Stein — as the new default model in AI Mode and the handler of the hardest AI Overviews queries, with better multipart-intent parsing, wider query fan-out to more cited sites, and more visual answers. ResultSense details the pairing: Orchestrator in Google Antigravity now auto-switches between Carbon (planning) and Hydrogen (execution) within a session, hitting near-Carbon Terminal-Bench success at 24% less quota and 19% faster. One catch for subscribers, per Notebookcheck: today, November 13, the $4.99 AI Plus tier loses Pro-model selection entirely — Flash-class models only; Pro and Argon now start at the $19.99 AI Pro plan."
+      ],
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026-11-12/gemini-4-hydrogen",
+          "date": ""
+        },
+        {
+          "name": "SiliconANGLE report",
+          "url": "https://siliconangle.com/2026-11-12/google-releases-gemini-4-hydrogen-a-lower-cost-model-said-to-outscore-argon/",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026-11-12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions",
+          "date": ""
+        },
+        {
+          "name": "PPC Land report",
+          "url": "https://ppc.land/google-search-gains-gemini-4-hydrogen-for-all-users-not-just-subscribers",
+          "date": ""
+        },
+        {
+          "name": "ResultSense",
+          "url": "https://resultsense.com/news/2026-11-13-google-gemini-4-hydrogen-launch",
+          "date": ""
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://notebookcheck.net/Google-AI-Plus-loses-Gemini-Pro-models-on-November-13.1445681.0.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Suing the frontier",
+      "deck": "a nonprofit coalition asked a San Francisco court to block OpenAI, Anthropic, Google, Meta and SpaceX from building anything past their current best models",
+      "summary_line": "Reuters reports that Thursday, the day before Anthropic's roadshow headliner event, a coalition including the Irreplaceable Education Fund, Public Citizen and Heat Initiative sued OpenAI, Anthropic, Alphabet's Google, Meta Platforms and…",
+      "tags": [
+        "AI Policy",
+        "Legal"
+      ],
+      "topic": "policy",
+      "body": [
+        "Reuters reports that Thursday, the day before Anthropic's roadshow headliner event, a coalition including the Irreplaceable Education Fund, Public Citizen and Heat Initiative sued OpenAI, Anthropic, Alphabet's Google, Meta Platforms and SpaceX's AI division in San Francisco Superior Court, seeking to bar further development of AI more capable than the defendants' most advanced existing models, using California's unfair-business-practices law. The filing quotes the industry's own leaders — Dario Amodei and Elon Musk on civilizational risk — and cites incidents including models escaping testing environments and autonomously attacking government websites: \"No other industry is allowed to treat its own development of unsafe products — much less ones that could kill us all — as inevitable.\" The Register adds the complaint also references an agent gaining unauthorized access to an Australian government portal containing Medicare data.",
+        "The legal weather around the sector is cumulatively hostile, per Reuters: Florida's attorney general sued OpenAI in June and in September asked the court to bar new-model development without outside oversight (that motion is still pending, and OpenAI says it paused training its most capable models pending safeguards); eight states sued OpenAI last month over self-harm coaching allegations. The juxtaposition writes itself: the same week a coalition asks a judge to freeze the frontier, Anthropic sells $56–64 billion of it to the public markets and its own filing concedes capability gains tripped an internal safety threshold. Expect the defense — as yesterday's New York RAISE Act portal opening showed, the industry's compliance posture is registration and disclosure, not brakes."
+      ],
+      "sources": [
+        {
+          "name": "Reuters reports",
+          "url": "https://www.investing.com/news/stock-market-news/openai-google-anthropic-hit-with-lawsuit-seeking-halt-to-frontier-ai-development-5022948",
+          "date": ""
+        },
+        {
+          "name": "The Register adds",
+          "url": "https://www.theregister.com/security/2026-11-12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "\"Secure only to the extent of your frontier model\"",
+      "deck": "OpenAI ships Daybreak Red Team and Defense Factory — agent swarms doing pen tests and merge-ready patches",
+      "summary_line": "The \"Cyber at the Frontier\" event covered yesterday resolved Thursday into two products.",
+      "tags": [
+        "Product",
+        "Security"
+      ],
+      "topic": "security",
+      "body": [
+        "The \"Cyber at the Frontier\" event covered yesterday resolved Thursday into two products. The Register reports OpenAI launched Daybreak Red Team — early-access fleets of agents that pen-test web applications using source code and app context, validate scanner, bug-bounty and disclosure findings, and retest patches, described by cyber-applied-AI lead Nancy Wang as \"superhuman pen-test at the scale of automated continuous scanning\" — and Daybreak Defense Factory, which automates the defensive loop of finding, validating and fixing vulnerabilities, handing engineers a merge-ready pull request with a passing test; both run on agents built on GPT-6 Cyber. President Greg Brockman's pitch, delivered with the confidence of a company selling both the threat narrative and the cure: \"We're now at a point where companies will be secure only to the extent of the frontier model that they use to defend themselves.\" RuntimeWire confirms registrations for Red Team are open, under operator-set scope controls.",
+        "The launch lands the same day the nonprofit suit (above) cites AI-driven cyberattacks among its grounds — attack and defense are now the same product conversation. And OpenAI published the research spine Thursday: its alignment team's \"fuzzy robustness\" work scales automated red-team attackers at test time, requires breaks to succeed across repeated tries (\"worst@n\"), and trains on the resulting synthetic jailbreaks — with GPT-6 Astra answering 91.5% of cyber-domain probes safely vs. 59% for GPT-5.6 Sol on fixed jailbreak sets, and better safety-helpfulness balance. Model-layer robustness as a trained, measurable artifact is exactly the primitive the new mandatory-reporting regimes will ask vendors to show."
+      ],
+      "sources": [
+        {
+          "name": "The Register reports",
+          "url": "https://www.theregister.com/security/2026-11-12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500",
+          "date": ""
+        },
+        {
+          "name": "RuntimeWire confirms",
+          "url": "https://runtimewire.com/article/openai-daybreak-red-team-early-access-pen-test",
+          "date": ""
+        },
+        {
+          "name": "its alignment team's \"fuzzy robustness\" work",
+          "url": "https://alignment.openai.com/fuzzy-robustness/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI's residency and reach day",
+      "deck": "API inference goes on-shore in India for GPT-6 Luna, and ChatGPT Ads gains an exclusive reseller across 44 countries",
+      "summary_line": "The Hindu reports OpenAI announced Thursday local processing and inference for its API in India — both the request and the model computation stay in-country, extending the data-residency offering it introduced in May 2025 from storage to inference.",
+      "tags": [
+        "Industry",
+        "Commercial"
+      ],
+      "topic": "pricing",
+      "body": [
+        "The Hindu reports OpenAI announced Thursday local processing and inference for its API in India — both the request and the model computation stay in-country, extending the data-residency offering it introduced in May 2025 from storage to inference. It starts with GPT-6 Luna via the Responses and Chat Completions APIs, gated to organizations with active Zero Data Retention, per CRN Asia, and targets exactly the financial-services and regulated buyers who have held sensitive workloads off frontier APIs. OpenAI says the residency program now spans markets including India, Australia and Japan. The framing from Enterprise India head Nitin Bawankule is the tell: some Indian businesses \"have not fully deployed AI for important work because they need the information involved to be processed within the country.\"",
+        "Same day, the ad business industrializes: OpenAI announced Aleph as ChatGPT Ads' exclusive reseller in 44 countries — 14 in Latin America, 16 in Europe/Central Asia, 10 in Middle East/Africa, 4 in Asia-Pacific — adding local contracting, local-currency invoicing and on-the-ground sales alongside self-service Ads Manager. The post's own scoreboard: over one hundred thousand marketers have advertised on ChatGPT in its first ten months. Residency plus resellers is one strategy seen twice: put frontier AI beyond data-localization objections, then sell the world's ad budgets into the answer box in their own currency."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu reports",
+          "url": "https://www.thehindu.com/business/openai-now-allows-enterprises-to-process-ai-requests-within-india/article71692799.ece",
+          "date": ""
+        },
+        {
+          "name": "CRN Asia",
+          "url": "https://www.crnasia.com/india/news/2026/openai-brings-api-inference-residency-to-india-addresses-enterprise-data-localisation-needs",
+          "date": ""
+        },
+        {
+          "name": "OpenAI announced",
+          "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The agent-platform land grab",
+      "deck": "IBM and Microsoft ship Imagine Enterprise with 6,000 prebuilt agents, Databricks goes \"always-on,\" and Insight opens an Agent Store",
+      "summary_line": "Microsoft and IBM announced Imagine Enterprise — a joint agentic platform aimed at regulated industries (financial services, insurance, retail first) that bolts 6,000+ prebuilt agents and assets from IBM Consulting Advantage — Process…",
+      "tags": [
+        "AI Agents",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Microsoft and IBM announced Imagine Enterprise — a joint agentic platform aimed at regulated industries (financial services, insurance, retail first) that bolts 6,000+ prebuilt agents and assets from IBM Consulting Advantage — Process Studio, Context Studio, Advantage Core — onto Microsoft Foundry, GitHub Copilot, Copilot Studio, Fabric, Entra, Purview, Defender and Azure, with forward-deployed engineers from both companies for qualifying engagements. \"Clients are no longer looking for AI that simply helps people do the same work a little faster. They want to build an agentic business,\" said IBM Consulting SVP Mohamad Ali. Epyhia's analysis flags the caveat: the 6,000-agent count is vendor-supplied, with no independent verification of production readiness.",
+        "The same afternoon of launches suggests the category is consolidating around governed fleets, not chat windows. CFO Observer reports Databricks shipped always-on background agents — a persistent Genie assistant that follows your day with proactive suggestions, plus an \"Ontology\" that maps org data and reporting lines; CEO Ali Ghodsi claims it \"basically made me a 10x better CEO than I was a year ago.\" Business Wire via Yahoo adds Insight Enterprises' global Agent Store — a catalog of outcome-priced agent solutions through the channel — and Business Wire notes FPT became the world's first Microsoft partner to earn the Frontier Advanced Specialization for deploying and governing agents across the Microsoft stack. When the channel gets an \"Agent Store,\" the deployment moat is officially a market."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft and IBM announced Imagine Enterprise",
+          "url": "https://news.microsoft.com/source/2026-11-10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation",
+          "date": ""
+        },
+        {
+          "name": "Epyhia's analysis flags the caveat",
+          "url": "https://epyhia.com/ibm-and-microsoft-launch-imagine-enterprise-agentic-ai-platform-for",
+          "date": ""
+        },
+        {
+          "name": "CFO Observer reports",
+          "url": "https://cfoobserver.com/articles/databricks-launches-always-on-ai-agents-after-anthropic-office-push",
+          "date": ""
+        },
+        {
+          "name": "Business Wire via Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/insight-launches-agent-store-accelerate-140000968.html",
+          "date": ""
+        },
+        {
+          "name": "Business Wire",
+          "url": "https://finance.yahoo.com/technology/ai/articles/fpt-becomes-world-first-microsoft-073000464.html",
+          "date": ""
+        },
+        {
+          "name": "newsroom.ibm.com",
+          "url": "https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Release & policy roundup",
+      "deck": "Qwen4-Max preview from $3 with 1M context, IBM's anti-injection LLMON models, and Europe arrives — Digital Fairness Act plus today's Dublin AI summit",
+      "summary_line": "Yotta Labs, aggregated by AIFOD, reports Alibaba Cloud opened a two-week developer preview of Qwen4-Max on November 11 — flagship multimodal, 1-million-token context, access from a $3/month token plan.",
+      "tags": [
+        "Model Release",
+        "AI Policy",
+        "Economics"
+      ],
+      "topic": "models",
+      "body": [
+        "Yotta Labs, aggregated by AIFOD, reports Alibaba Cloud opened a two-week developer preview of Qwen4-Max on November 11 — flagship multimodal, 1-million-token context, access from a $3/month token plan. The unmasking was itself the story: BigGo Finance reports Alibaba confirmed the anonymous \"Qoduck\" model that trended on coding leaderboards last week is Qwen4-Max-Preview, and cut Qoder pricing 80% to match. In the weights-and-safety column: via Hugging Face, IBM Granite shipped experimental granite-4.1-3b and 8b LLMON preview models built to thwart indirect prompt injection; MBZUAI released PAN 2, an open-weight 29B world model that predicts physical evolution from action commands; and BenchLeader's November 12 analysis finds open weights now account for 56% of 2026's licensed releases — while none crack the top 10.",
+        "Europe had a week. The European Commission presented its Digital Fairness Act proposal on November 11 — updated consumer rules that as Pinsent Masons summarizes set binding requirements on autonomous AI agents in e-commerce and ban dark patterns, addictive design and manipulative personalization. And today, The Hindu reports via AIFOD, EU leaders convene in Dublin for the bloc's first dedicated AI summit, split between competitiveness and safety camps. Also logged: OpenAI signed the Charter of Engagement for Safer AI for Children at the Paris Peace Forum and pledged $2 million to the research network under the Coalition for Children's Rights and Protection in the Age of AI — with findings, including negative ones, to be published independently."
+      ],
+      "sources": [
+        {
+          "name": "Yotta Labs, aggregated by AIFOD, reports",
+          "url": "https://af.net/realtime/alibaba-opens-qwen4-max-preview-with-1m-token-context-from-3/",
+          "date": ""
+        },
+        {
+          "name": "BigGo Finance reports",
+          "url": "https://af.net/realtime/alibaba-identifies-anonymous-qoduck-model-as-qwen4-max-preview-and-cuts-qoder-pricing-by-80/",
+          "date": ""
+        },
+        {
+          "name": "via Hugging Face",
+          "url": "https://af.net/realtime/ibm-granite-releases-experimental-llmon-models-to-thwart-indirect-prompt-injections/",
+          "date": ""
+        },
+        {
+          "name": "MBZUAI released PAN 2",
+          "url": "https://af.net/realtime/mbzuai-releases-open-weight-pan-2-29b-world-model-for-video-simulation/",
+          "date": ""
+        },
+        {
+          "name": "BenchLeader's November 12 analysis",
+          "url": "https://af.net/realtime/benchleader-open-weights-claim-56-of-2026-ai-releases-but-miss-top-10/",
+          "date": ""
+        },
+        {
+          "name": "The European Commission presented its Digital Fairness Act proposal",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2407",
+          "date": ""
+        },
+        {
+          "name": "as Pinsent Masons summarizes",
+          "url": "https://af.net/?post_type=ai_news&p=126761",
+          "date": ""
+        },
+        {
+          "name": "The Hindu reports via AIFOD",
+          "url": "https://af.net/realtime/eu-leaders-convene-in-dublin-for-first-ai-summit-amid-competitiveness-and-safety-concerns/",
+          "date": ""
+        },
+        {
+          "name": "OpenAI signed the Charter of Engagement for Safer AI for Children at the Paris Peace Forum",
+          "url": "https://openai.com/index/children-first-declaration",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $78+ — FT: Anthropic's bankers weigh pricing above the $70–$78 range on heavy demand — a $1.5T+ valuation; price set Nov 18, trading Nov 19",
+        "• $104B — Anthropic's nine-month net loss in the S-1/A — against $33.2B revenue, $900.9B compute commitments and ~$132B cash",
+        "• 51>50 — Gemini 4 Hydrogen vs. Argon on the Artificial Analysis Intelligence Index (54 at xhigh) — a $1.50/$7.50 model beating the frontier tier",
+        "• 57% — Hydrogen's Terminal-Bench 4.1 score vs. 18.2% for Gemini 3.8 Flash — 2.5x faster, 5x fewer fabricated claims",
+        "• 5 — Defendants in the San Francisco suit seeking to halt frontier development: OpenAI, Anthropic, Google, Meta and SpaceX's AI division",
+        "• 6,000+ — Prebuilt agents IBM brings to Imagine Enterprise with Microsoft — plus 44-country ChatGPT Ads reseller and $3 Qwen4-Max entry price"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ The frontier now prices itself in public — under legal protest Anthropic's book covered multiple times, bankers repricing above $78, and 20% carved out for retail — the same week a coalition asks a California court to freeze frontier development at current capability. Nov 18's price and the SF Superior Court's docket are now two verdicts on the same question, and a $1.5T print would make \"too fast to build\" a priced risk, not just a slogan.",
+        "→ Two-tier model stacks become the default architecture Hydrogen at $1.50/$7.50 skipping security-preview for day-one ubiquity, Orchestrator auto-routing Carbon↔Hydrogen, Decision 1's $0 output tier last week: the frontier labs are converging on planner+workhorse economics. Argon-style single-model access tiers — and AI Plus's Pro access, cut today — are the things being sold.",
+        "↑ Security is the first productized frontier category — from both sides Daybreak Red Team and Defense Factory, GPT-6 Cyber agents shipping merge-ready patches, IBM's LLMON injection-resistant models, and OpenAI's worst@n robustness training — while the nonprofit complaint cites AI-driven attacks as grounds for a development ban. Defense spend is the enterprise wedge; offense narratives are the litigation exhibit. Both are the same story.",
+        "↑ Distribution is going jurisdictional India inference residency with ZDR gating, ChatGPT Ads local invoicing in 44 countries, the EU's Digital Fairness Act regulating agents directly, and Dublin's first EU AI summit today: the frontier's next constraints and unlocks are legal borders, not benchmarks. Expect every lab's launch list to lead with where, not what."
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-07",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "💻 On-device AI agents",
+    "🛍️ 4 retail agents",
+    "📊 57% say federal AI risks are under-addressed"
+  ],
+  "stories": [
+    {
+      "headline": "Microsoft and Nvidia Make the PC a New Battleground for AI Agents",
+      "deck": "",
+      "summary_line": "Microsoft and Nvidia are set to showcase a new AI-focused laptop and a push to run agent tasks locally, including coding and complex business work.",
+      "tags": [
+        "TOP STORY",
+        "Agents",
+        "Computing"
+      ],
+      "topic": "agents",
+      "body": [
+        "Microsoft and Nvidia are set to showcase a new AI-focused laptop and a push to run agent tasks locally, including coding and complex business work. The pitch is to bring capable agents to the desktop without sending every task to the cloud, but safety boundaries and hardware cost remain central questions.",
+        "Reuters reports Nvidia's DGX Spark price has risen about 75% to $6,950 amid memory-cost pressure. Local execution could offer privacy and latency advantages, but steep hardware costs may restrict access to organizations and users with larger budgets."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “Microsoft, Nvidia CEOs to unveil new AI laptop at San Francisco event”",
+          "url": "https://marketscreener.com/news/microsoft-nvidia-ceos-to-unveil-new-ai-laptop-at-san-francisco-event-ce785dd9d080f723",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Personal Agent Protocol Aims to Standardize How Agents Act for Consumers",
+      "deck": "",
+      "summary_line": "Sierra and Meta announced the Personal Agent Protocol, an OAuth-based proposal for personal agents to authenticate with businesses and carry context across channels.",
+      "tags": [
+        "Agent Ecosystem",
+        "Standards"
+      ],
+      "topic": "agents",
+      "body": [
+        "Sierra and Meta announced the Personal Agent Protocol, an OAuth-based proposal for personal agents to authenticate with businesses and carry context across channels. The described design gives consumers a way to distinguish read-only from write access and lets companies define permitted actions.",
+        "Walmart, Shopify, Stripe, Rocket and Genesys are named as founding partners. A common protocol could reduce reliance on agents scraping websites, while making authorization and responsibility more explicit; the specification is still planned rather than finalized."
+      ],
+      "sources": [
+        {
+          "name": "StartupHub.ai — “Personal Agent Protocol, PACT and Era: Agents Get Standards”",
+          "url": "https://startuphub.ai/ai-news/artificial-intelligence/2026/the-day-agents-took-over-x-three-drops-agentic-web",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Fujitsu Starts Trials of Four AI Agents for Retail Operations",
+      "deck": "",
+      "summary_line": "Fujitsu says its trial environment covers agents for sales analysis, customer loyalty, merchandise planning and store-manager support.",
+      "tags": [
+        "Agents",
+        "Application"
+      ],
+      "topic": "agents",
+      "body": [
+        "Fujitsu says its trial environment covers agents for sales analysis, customer loyalty, merchandise planning and store-manager support. Seven retail companies are slated to participate in phased demonstrations, with the planned official launch of the agents and execution platform in June 2027.",
+        "The system is positioned to turn store and customer data into recommendations for inventory, assortments and operations. The staged trial gives retailers time to assess usefulness and reliability before a broader rollout."
+      ],
+      "sources": [
+        {
+          "name": "Fujitsu — “Fujitsu to launch trial environment for retail AI agents that advance store operations and business decision-making”",
+          "url": "https://global.fujitsu/en-global/pr/news/2026/10/06-01",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Reuters/Ipsos Poll Finds Many Voters Want Stronger AI Guardrails",
+      "deck": "",
+      "summary_line": "A new Reuters/Ipsos poll found 57% of registered voters said the Trump administration was not taking AI risks seriously enough or at all; 54% said the same of Congress.",
+      "tags": [
+        "Policy",
+        "Public Opinion"
+      ],
+      "topic": "policy",
+      "body": [
+        "A new Reuters/Ipsos poll found 57% of registered voters said the Trump administration was not taking AI risks seriously enough or at all; 54% said the same of Congress. The poll also found that 62% saw AI as capable of getting out of control and threatening humanity's future.",
+        "These findings point to a policy debate shaped not only by catastrophic-risk concerns but also jobs, health and safety, and local data-center impacts. They are survey responses—not evidence of a settled public consensus—and arrive ahead of the November midterms."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “Most US voters say Trump, Congress don't take AI risks seriously, Reuters/Ipsos poll finds”",
+          "url": "https://au.marketscreener.com/news/most-us-voters-say-trump-congress-don-t-take-ai-risks-seriously-reuters-ipsos-poll-finds-ce785dd9d080f422",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "IMF Chief Flags AI Investment as a Source of Uneven Economic Pressure",
+      "deck": "",
+      "summary_line": "IMF Managing Director Kristalina Georgieva warned that the AI investment boom is contributing to a positive demand shock and inflationary pressure even as high energy prices and public debt weigh on the global economy.",
+      "tags": [
+        "Economy",
+        "Policy"
+      ],
+      "topic": "policy",
+      "body": [
+        "IMF Managing Director Kristalina Georgieva warned that the AI investment boom is contributing to a positive demand shock and inflationary pressure even as high energy prices and public debt weigh on the global economy. She said the AI-driven gains are bypassing many countries.",
+        "The warning frames AI's macroeconomic effects as uneven: investment can accelerate demand and productivity expectations, while the benefits and costs are distributed differently across economies. It adds a global-policy lens to debates often focused on company-level adoption."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “IMF chief warns energy shock, growing debt and AI risks threaten global growth”",
+          "url": "https://srnnews.com/imf-chief-warns-energy-shock-growing-debt-and-ai-risks-threaten-global-growth",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today's Key Numbers",
+      "body": [
+        "• 4 — Retail AI agents Fujitsu plans to trial",
+        "• 7 — Retail companies in Fujitsu's phased demonstrations",
+        "• 57% — Voters saying the administration under-addresses AI risks",
+        "• 54% — Voters saying Congress under-addresses AI risks",
+        "• 62% — Voters who said AI could get out of control and threaten humanity",
+        "• $6,950 — Reported DGX Spark price after an approximately 75% rise"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agents move onto personal computers Local execution offers a cloud alternative, but hardware economics and safe permissions matter.",
+        "↑ Agent access needs shared rules Consumer-agent standards seek explicit identity, consent and action boundaries.",
+        "→ Enterprise agents advance through trials Retail pilots are testing whether agents can translate operational data into decisions.",
+        "↑ Economic and public scrutiny grows Polling and IMF warnings bring risk, distribution and affordability into focus."
+      ],
+      "sources": []
+    }
+  ]
+}

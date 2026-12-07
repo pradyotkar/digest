@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-02",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 Gemini 4 Argon arrives with a time-limited introductory price",
+    "🧮 Always-on agent costs are forcing product trade-offs",
+    "🔬 AI's role in scientific discovery raises questions about openness"
+  ],
+  "stories": [
+    {
+      "headline": "Google launches Gemini 4 Argon globally, with introductory API pricing",
+      "deck": "",
+      "summary_line": "Google says Gemini 4 Argon is now available globally to developers and enterprises through its API, and to eligible subscribers through Gemini and Antigravity.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Google says Gemini 4 Argon is now available globally to developers and enterprises through its API, and to eligible subscribers through Gemini and Antigravity. Launch pricing is $2 per million input tokens and $10 per million output tokens, with cached inputs discounted 95%. Google says those rates rise to $4 and $20, respectively, after November 30.",
+        "The near-term discount can make evaluation cheaper, but teams building persistent agents should budget against the higher post-promotion rate and measure full task cost—not just tokens per call."
+      ],
+      "sources": [
+        {
+          "name": "Google Blog — “Gemini 4 Argon: Built to solve your hardest problems”",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "xAI appears to limit Grok Bot after Musk says its operating costs are unsustainable",
+      "deck": "",
+      "summary_line": "Users reported hitting usage limits earlier than expected for Grok Bot, and Elon Musk attributed the change to the always-on agent's costs being “unsustainably high relative to revenue,” The Verge reports.",
+      "tags": [
+        "AI Agents",
+        "Unit Economics"
+      ],
+      "topic": "agents",
+      "body": [
+        "Users reported hitting usage limits earlier than expected for Grok Bot, and Elon Musk attributed the change to the always-on agent's costs being “unsustainably high relative to revenue,” The Verge reports. He did not provide details on the specific throttling or pricing changes.",
+        "The episode highlights a key constraint for autonomous assistants: continuous background work can increase inference and infrastructure costs faster than subscription revenue. Providers may respond with tighter quotas, narrower task scopes, or usage-based fees."
+      ],
+      "sources": [
+        {
+          "name": "The Verge — “Elon Musk appears to have throttled Grok Bot for being ‘unsustainably’ expensive”",
+          "url": "https://theverge.com/ai-artificial-intelligence/1024272/elon-musk-appears-to-have-throttled-grok-bot-for-being-unsustainably-expensive",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI announces new math, computer-science and physics findings with external academic input",
+      "deck": "",
+      "summary_line": "OpenAI announced three results spanning mathematics, computer science and physics, alongside a changed approach to communicating the work.",
+      "tags": [
+        "Research",
+        "Transparency & Safety"
+      ],
+      "topic": "research",
+      "body": [
+        "OpenAI announced three results spanning mathematics, computer science and physics, alongside a changed approach to communicating the work. The company says external experts are helping guide the computer-science and physics results, while material on a math problem is being released for researchers to examine and explain.",
+        "The move responds to a recurring tension: frontier labs can produce technical results quickly, but credible scientific progress depends on independent scrutiny, reproducible reasoning and careful collaboration with the relevant research communities."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI — “Building scientific understanding with academic communities”",
+          "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "HSBC plans a Hong Kong AI institute after its Singapore launch",
+      "deck": "",
+      "summary_line": "HSBC is setting up an artificial intelligence and emerging-technology institute in Hong Kong, Reuters reports, following a Singapore launch.",
+      "tags": [
+        "Enterprise AI",
+        "Applications"
+      ],
+      "topic": "funding",
+      "body": [
+        "HSBC is setting up an artificial intelligence and emerging-technology institute in Hong Kong, Reuters reports, following a Singapore launch. The move signals continued investment by large financial institutions in AI capabilities and expertise across major Asian markets.",
+        "For banks, the difficult work is translating research into governed deployments: protecting sensitive data, validating outputs, and ensuring human accountability in regulated workflows."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “HSBC to open Hong Kong AI Institute following Singapore launch”",
+          "url": "https://www.reuters.com/world/asia-pacific/hsbc-open-hong-kong-ai-institute-following-singapore-launch-2026-11-02",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "TechCrunch asks who is benefiting from workplace AI gains",
+      "deck": "",
+      "summary_line": "A TechCrunch analysis frames a distribution question around corporate AI adoption: technology executives may report efficiency gains, but those benefits may not reach employees doing the day-to-day work equally.",
+      "tags": [
+        "Workplace",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "A TechCrunch analysis frames a distribution question around corporate AI adoption: technology executives may report efficiency gains, but those benefits may not reach employees doing the day-to-day work equally. The piece adds a workforce lens to a news cycle otherwise focused on model capability, availability and cost.",
+        "Organizations assessing AI should therefore track outcomes beyond executive-level productivity claims—including time saved by specific roles, workload changes, quality, and whether workers share in the value created."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “AI can make tech CEOs’ lives easier. What about everyone else?”",
+          "url": "https://techcrunch.com/2026/11/01/ai-can-make-tech-ceos-lives-easier-what-about-everyone-else/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $2 / $10 — Gemini 4 Argon introductory input / output price per million tokens",
+        "• 95% — Discount on cached Argon input tokens at launch",
+        "• Nov 30 — Last day of Argon's introductory pricing, per Google",
+        "• 5 — Developments covered across models, agents, research and enterprise AI"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent economics are a product constraint Background execution may force tighter quotas or changed pricing when costs outpace revenue.",
+        "↑ Model launch discounts need an expiry plan Evaluate agent workloads using the durable price, not just an introductory rate.",
+        "↑ Scientific claims need independent examination External expertise and accessible evidence matter as labs report complex discoveries.",
+        "→ Measure who benefits from workplace AI Track worker-level outcomes as well as aggregate productivity and executive claims."
+      ],
+      "sources": []
+    }
+  ]
+}

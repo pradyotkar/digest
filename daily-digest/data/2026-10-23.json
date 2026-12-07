@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-23",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧰 1.0 TanStack AI core",
+    "☁️ 3 OpenAI models in Google Cloud preview",
+    "🤖 10M+ Meta Muse users"
+  ],
+  "stories": [
+    {
+      "headline": "TanStack AI reaches 1.0, putting a stable foundation under agent apps",
+      "deck": "",
+      "summary_line": "TanStack has released version 1.0 of its provider-agnostic AI toolkit.",
+      "tags": [
+        "TOP STORY",
+        "Developer Tools",
+        "Agents"
+      ],
+      "topic": "agents",
+      "body": [
+        "TanStack has released version 1.0 of its provider-agnostic AI toolkit. The project says the stable core now covers chat, tools, persistence, sandboxes and agents, with 23 provider adapters and support for eight UI frameworks. The release also adds subagents, portable agent skills, computer use and MCP server support.",
+        "A separate agent harness supports long-running sessions, background work and typed agent orchestration, but its APIs remain explicitly experimental. That separation matters: teams can adopt the stable interfaces without treating the newest orchestration layer as production-settled."
+      ],
+      "sources": [
+        {
+          "name": "TanStack Blog — “TanStack AI 1.0: Still Your AI, Still Your Way”",
+          "url": "https://tanstack.com/blog/tanstack-ai-1-0",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google Cloud brings OpenAI models into its enterprise marketplace",
+      "deck": "",
+      "summary_line": "Google Cloud is putting OpenAI models into private preview for selected business customers, including GPT-6 Astra, GPT-6.1 Sol and GPT-6 Luna.",
+      "tags": [
+        "Cloud",
+        "Enterprise",
+        "Model Access"
+      ],
+      "topic": "infra",
+      "body": [
+        "Google Cloud is putting OpenAI models into private preview for selected business customers, including GPT-6 Astra, GPT-6.1 Sol and GPT-6 Luna. Customers will be able to access them through Google Cloud Marketplace and APIs, with usage consolidated on a Google Cloud invoice and applied to eligible cloud commitments.",
+        "Google says prompts, context and outputs will stay within designated data boundaries and will not train foundation models. For buyers, the practical shift is distribution and procurement: compare providers and route workloads while managing spend and controls through an existing cloud relationship."
+      ],
+      "sources": [
+        {
+          "name": "Help Net Security — “Google opens its cloud to rival OpenAI, promises business data won’t train models”",
+          "url": "https://www.helpnetsecurity.com/2026/10/23/google-cloud-openai-models-private-preview/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia expands its local AI stack from personal agents to multi-system clusters",
+      "deck": "",
+      "summary_line": "Nvidia used GTC Berlin to frame a broader local-AI lineup: RTX Spark for personal agents, DGX Spark for developers and DGX Station for enterprise workloads.",
+      "tags": [
+        "Hardware",
+        "Local AI"
+      ],
+      "topic": "infra",
+      "body": [
+        "Nvidia used GTC Berlin to frame a broader local-AI lineup: RTX Spark for personal agents, DGX Spark for developers and DGX Station for enterprise workloads. The event coverage reports RTX Spark shipments beginning worldwide, a new local desktop agent called Underdog, and 64GB DGX Spark systems starting to roll out on October 23.",
+        "DGX Spark can now be configured in clusters of up to eight systems, according to the report, while software updates target local model setup and faster agentic inference. This pushes more experimentation and deployment toward privately run hardware, though the real trade-off remains capability and operating cost versus cloud flexibility."
+      ],
+      "sources": [
+        {
+          "name": "Tech-Critter — “NVIDIA @ GTC Berlin 2026: Big upgrades to DGX Spark + Station and RTX Spark”",
+          "url": "https://www.tech-critter.com/nvidia-gtc-berlin-local-ai-rtx-spark-dgx-spark-station/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Meta says Muse has passed 10 million users as it explores commerce fees",
+      "deck": "",
+      "summary_line": "Meta CEO Mark Zuckerberg said more than 10 million people in the U.S.",
+      "tags": [
+        "Consumer Agents",
+        "Business Model"
+      ],
+      "topic": "agents",
+      "body": [
+        "Meta CEO Mark Zuckerberg said more than 10 million people in the U.S. and Canada have set up Muse agents since the September 8 launch, according to the company’s October 21 earnings call. Meta says consumer use will be free within limits, with charges possible for additional tokens or more advanced models.",
+        "The company is also considering a fee for businesses when Muse helps complete a sale. That points to a commerce-based monetization path for personal agents: adoption could be subsidized for consumers while merchants pay for attributed transactions. The user figure and plans are company-reported, not independently audited."
+      ],
+      "sources": [
+        {
+          "name": "Fortune — “Mark Zuckerberg says over 10 million people used Meta’s Muse—and demand was so high, he had to get Stripe to raise credit limits”",
+          "url": "https://fortune.com/2026/10/22/mark-zuckerberg-meta-muse-stripe-credit-limit-shopping",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI opens a low-cost Decisions API for structured, high-volume calls",
+      "deck": "",
+      "summary_line": "OpenAI’s Decisions API became broadly available to users with API access on October 22, according to Gate News.",
+      "tags": [
+        "API",
+        "Pricing",
+        "Developer Tools"
+      ],
+      "topic": "agents",
+      "body": [
+        "OpenAI’s Decisions API became broadly available to users with API access on October 22, according to Gate News. Rather than returning prose, the endpoint is designed for structured outputs such as probabilities, choices and scores, for tasks like routing, classification and repeated micro-decisions.",
+        "The report lists a price of $0.10 per million input tokens with no output-token charge, and says it runs on GPT-6 Luna. If the price and performance hold for real workloads, this could make frequent lightweight decisions cheaper to delegate to a model—while still requiring teams to test accuracy and failure handling."
+      ],
+      "sources": [
+        {
+          "name": "Gate News — “OpenAI Opens Decisions API to All Users at $0.10 Per Million Tokens”",
+          "url": "https://gate.com/news/detail/openai-opens-decisions-api-to-all-users-at-010-per-million-tokens-25139214",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 23 — Provider adapters in TanStack AI 1.0",
+        "• 3 — OpenAI models in Google Cloud private preview",
+        "• 8 — DGX Spark systems supported in a cluster, per event coverage",
+        "• 10M+ — Meta-reported Muse agent setups in the U.S. and Canada",
+        "• $0.10 — Decisions API input price per million tokens, as reported"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent tooling is hardening Stable framework cores are emerging, while harnesses and persistent orchestration remain experimental.",
+        "↑ Cloud becomes a multi-model broker Enterprise buyers can access competing models through existing cloud procurement and billing.",
+        "↑ AI moves closer to the device Local agents and expandable workstation clusters offer control and privacy, with hardware trade-offs.",
+        "→ Agents seek sustainable business models Consumer adoption metrics are now paired with proposals for token charges and transaction fees."
+      ],
+      "sources": []
+    }
+  ]
+}

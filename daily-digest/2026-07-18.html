@@ -1,167 +1,277 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daily AI Digest — July 18, 2026</title>
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f7; color: #1a1a2e; line-height: 1.6; }
-  .container { max-width: 900px; margin: 0 auto; padding: 20px; }
-  .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #fff; padding: 30px; border-radius: 12px 12px 0 0; }
-  .header h1 { font-size: 24px; margin-bottom: 4px; }
-  .header .date { color: #8888aa; font-size: 13px; }
-  .section { background: #fff; border: 1px solid #e0e0e0; border-top: none; padding: 24px; }
-  .section:last-child { border-radius: 0 0 12px 12px; margin-bottom: 20px; }
-  .section-title { font-size: 16px; font-weight: 600; color: #1a1a2e; border-bottom: 2px solid #e0e0e0; padding-bottom: 8px; margin-bottom: 16px; }
-  .story { margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid #f0f0f0; }
-  .story:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-  .story h3 { font-size: 15px; color: #2d2d4a; margin-bottom: 4px; }
-  .story p { font-size: 13px; color: #666; }
-  .tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 3px; margin-right: 4px; margin-top: 4px; }
-  .tag-model { background: #e3f2fd; color: #1565c0; }
-  .tag-funding { background: #e8f5e9; color: #2e7d32; }
-  .tag-policy { background: #fff3e0; color: #e65100; }
-  .tag-research { background: #f3e5f5; color: #7b1fa2; }
-  .tag-business { background: #e0f2f1; color: #00695c; }
-  .table-wrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0; }
-  th { background: #f0f0f5; padding: 8px 10px; text-align: left; font-weight: 600; color: #444; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
-  td { padding: 8px 10px; border-bottom: 1px solid #eee; }
-  .price-up { color: #2e7d32; }
-  .price-down { color: #c62828; }
-  .badge { display: inline-block; font-size: 10px; padding: 1px 5px; border-radius: 2px; font-weight: 600; }
-  .badge-new { background: #4caf50; color: #fff; }
-  .badge-update { background: #2196f3; color: #fff; }
-  .badge-warn { background: #ff9800; color: #fff; }
-  @media (max-width: 600px) { .container { padding: 10px; } .header { padding: 20px; } .section { padding: 16px; } }
-</style>
+  <meta charset="utf-8">
+  <title>Daily AI Digest, July 18, 2026 | Pradyot Kar</title>
+  <meta name="description" content="10 stories on AI models, pricing, agents and policy for July 18, 2026, led by: GPT-5.6 Sol Solves All 6 IMO 2026 Problems. Machine-generated, with sources.">
+  <link rel="canonical" href="https://pradykar.com/daily-digest/2026-07-18">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Daily AI Digest, July 18, 2026 | Pradyot Kar">
+  <meta property="og:description" content="10 stories on AI models, pricing, agents and policy for July 18, 2026, led by: GPT-5.6 Sol Solves All 6 IMO 2026 Problems. Machine-generated, with sources.">
+  <meta property="og:url" content="https://pradykar.com/daily-digest/2026-07-18">
+  <meta property="og:image" content="https://pradykar.com/assets/img/og-card.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050726">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=6">
+  <link rel="stylesheet" href="/assets/css/digest.css?v=6">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Daily AI Digest, July 18, 2026", "datePublished": "2026-07-18", "url": "https://pradykar.com/daily-digest/2026-07-18", "author": {"@type": "Organization", "name": "Daily AI Digest (automated)"}, "publisher": {"@type": "Person", "name": "Pradyot Kar", "url": "https://pradykar.com/"}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Daily AI Digest", "url": "https://pradykar.com/daily-digest/"}}</script>
 </head>
 <body>
-<div class="container">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">Pradyot Kar</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/daily-digest/" aria-current="page">AI Digest</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="digest">
+<header class="digest-hero">
+  <img class="digest-hero-art" src="/assets/img/brand/network-dark.jpg" width="1600" height="746" alt="">
+  <div class="wrap">
+    <p class="band-kicker"><a href="/daily-digest/">Daily AI Digest</a></p>
+    <div class="digest-hero-grid">
+      <div>
+        <h1><time datetime="2026-07-18">Saturday, July 18, 2026</time></h1>
+        <ul class="digest-meta"><li>10 stories</li></ul>
+      </div>
+      <figure class="digest-mix" aria-label="Topics in this issue"><svg viewBox="0 0 42 42" width="168" height="168" aria-hidden="true" focusable="false"><circle class="seg-track" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#ffffff" stroke-opacity="0.1"/><circle class="seg t-policy" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#a985f3" stroke-dasharray="18.80 81.20" stroke-dashoffset="25.00"/><circle class="seg t-funding" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#45c98d" stroke-dasharray="48.80 51.20" stroke-dashoffset="5.00"/><circle class="seg t-pricing" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#f4a24a" stroke-dasharray="18.80 81.20" stroke-dashoffset="-45.00"/><circle class="seg t-models" cx="21" cy="21" r="15.915" fill="none" stroke-width="4.2" stroke="#6f9df2" stroke-dasharray="8.80 91.20" stroke-dashoffset="-65.00"/><text x="21" y="21.5" class="mix-n" fill="#eef2ff" text-anchor="middle" font-size="9" font-weight="600">10</text><text x="21" y="27" class="mix-l" fill="#aab5dc" text-anchor="middle" font-size="3.6">stories</text></svg><figcaption><ul class="mix-legend"><li class="t-policy"><span class="dot"></span>Policy <b>2</b></li><li class="t-funding"><span class="dot"></span>Business <b>5</b></li><li class="t-pricing"><span class="dot"></span>Pricing <b>2</b></li><li class="t-models"><span class="dot"></span>Models <b>1</b></li></ul></figcaption></figure>
+    </div>
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-05-29">← May 29, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-07-21">July 21, 2026 →</a></nav>
+  </div>
+</header>
+<div class="wrap digest-body">
+  <p class="digest-note">Compiled automatically by an agent pipeline. Every item links to its sources. This feed is machine-generated and not editorial; Pradyot Kar’s own views are in <a href="/perspectives">Perspectives</a>.</p>
+  <section class="digest-intro" aria-label="About this issue">
+    <p class="digest-migrated">This issue was first published in the earlier design of this page. Its text and links are carried over unchanged.</p>
+  </section>
+  <section class="digest-summary" aria-labelledby="summary-title">
+    <h2 id="summary-title">In this issue</h2>
+    <ol class="digest-tiles">
+      <li class="tile t-models tile-lead">
+        <a href="#story-1">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg><span class="tile-topic">Models</span><span class="tile-num">01</span></span>
+          <span class="tile-title">GPT-5.6 Sol Solves All 6 IMO 2026 Problems</span>
+          <span class="tile-text">OpenAI&#x27;s GPT-5.6 Sol achieved a historic milestone — solving all 6 problems from the 2026 International Mathematical Olympiad, demonstrating frontier reasoning capabilities that rival the world&#x27;s best young mathematicians.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-2">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">02</span></span>
+          <span class="tile-title">Anthropic Brings Back Claude Fable 5 After Export Controls Lifted</span>
+          <span class="tile-text">Anthropic restored access to Claude Fable 5 on July 1 after US export controls were lifted.</span>
+        </a>
+      </li>
+      <li class="tile t-funding">
+        <a href="#story-3">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="tile-topic">Business</span><span class="tile-num">03</span></span>
+          <span class="tile-title">Google Gemini 3.5 Pro Delayed — Months Behind Schedule</span>
+          <span class="tile-text">Bloomberg reports Google is months behind on Gemini 3.5 Pro, its most powerful flagship AI model.</span>
+        </a>
+      </li>
+      <li class="tile t-pricing">
+        <a href="#story-4">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="tile-topic">Pricing</span><span class="tile-num">04</span></span>
+          <span class="tile-title">Claude Sonnet 5 vs GPT-5.6 Sol vs Gemini 3.5 Pro: July 2026 Comparisons</span>
+          <span class="tile-text">Claude Sonnet 5 launched Jul 1 at $2/$10 per million tokens with improved agentic coding and multimodal capabilities.</span>
+        </a>
+      </li>
+      <li class="tile t-policy">
+        <a href="#story-5">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span class="tile-topic">Policy</span><span class="tile-num">05</span></span>
+          <span class="tile-title">Anthropic Claude Fable &amp; Mythos Models Suspended by US Gov (Recap)</span>
+          <span class="tile-text">In a landmark AI governance action, Claude Fable 5 and Mythos 5 were temporarily suspended days after their Jun 9 launch over export control concerns.</span>
+        </a>
+      </li>
+      <li class="tile t-pricing">
+        <a href="#story-6">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="tile-topic">Pricing</span><span class="tile-num">06</span></span>
+          <span class="tile-title">DeepSeek V4 Flash: Cheapest API at $0.14/MTok</span>
+          <span class="tile-text">DeepSeek&#x27;s V4 Flash model remains the most cost-effective API at $0.14 per million tokens — 18× cheaper than GPT-5.5.</span>
+        </a>
+      </li>
+      <li class="tile t-funding">
+        <a href="#story-7">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="tile-topic">Business</span><span class="tile-num">07</span></span>
+          <span class="tile-title">Mastercard &quot;Agent Pay for Machines&quot; — AI Agents Can Now Transact</span>
+          <span class="tile-text">Mastercard launched &quot;Agent Pay for Machines,&quot; enabling autonomous AI agents to transact without human intervention.</span>
+        </a>
+      </li>
+      <li class="tile t-funding">
+        <a href="#story-8">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="tile-topic">Business</span><span class="tile-num">08</span></span>
+          <span class="tile-title">NVIDIA Halos for Robotics — First Full-Stack Safety System</span>
+          <span class="tile-text">NVIDIA unveiled Halos, its first comprehensive robotics safety platform.</span>
+        </a>
+      </li>
+      <li class="tile t-funding">
+        <a href="#story-9">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="tile-topic">Business</span><span class="tile-num">09</span></span>
+          <span class="tile-title">Apple Siri AI Unveiled at WWDC 2026</span>
+          <span class="tile-text">Apple unveiled its next-generation Siri AI at WWDC 2026, powered by on-device LLMs and cloud-based fallback for complex queries.</span>
+        </a>
+      </li>
+      <li class="tile t-funding">
+        <a href="#story-10">
+          <span class="tile-head"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="tile-topic">Business</span><span class="tile-num">10</span></span>
+          <span class="tile-title">7 Microsoft MAI Models Launched at Build 2026</span>
+          <span class="tile-text">Microsoft launched 7 new MAI (Microsoft AI) models at Build 2026, covering a range from small on-device SLMs to large-scale frontier models.</span>
+        </a>
+      </li>
+    </ol>
+  </section>
+  <section class="digest-section" aria-labelledby="table-1-title">
+    <h2 id="table-1-title">Model Pricing Table</h2>
+    <p class="table-note">Prices in $/MTok as of Jul 18, 2026</p>
+    <div class="table-scroll">
+      <table class="digest-table">
+        <thead><tr><th scope="col">Provider</th><th scope="col">Model</th><th scope="col">Input</th><th scope="col">Output</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr><td>OpenAI</td><td>GPT-5.6 Sol</td><td>$15</td><td>$60</td><td>Frontier reasoning, IMO-level math</td></tr>
+          <tr><td>OpenAI</td><td>GPT-5.5 Turbo</td><td>$10</td><td>$40</td><td>Previous gen, widely deployed</td></tr>
+          <tr><td>Anthropic</td><td>Claude Opus 4.8</td><td>$15</td><td>$75</td><td>Best for coding &amp; agentic tasks</td></tr>
+          <tr><td>Anthropic</td><td>Claude Sonnet 5</td><td>$2</td><td>$10</td><td>New, strong multimodal</td></tr>
+          <tr><td>Google</td><td>Gemini 3.5 Pro</td><td>—</td><td>—</td><td>Delayed, no pricing yet</td></tr>
+          <tr><td>DeepSeek</td><td>V4 Pro</td><td>$0.50</td><td>$2.00</td><td>Best value enterprise</td></tr>
+          <tr><td>DeepSeek</td><td>V4 Flash</td><td>$0.07</td><td>$0.14</td><td>Cheapest API available</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="digest-section" aria-labelledby="table-2-title">
+    <h2 id="table-2-title">Week at a Glance</h2>
+    <p class="table-note">Daily AI Digest · July 18, 2026 Powered by Bayshore Intelligence Solutions · NEO Domain B · Hermes</p>
+    <div class="table-scroll">
+      <table class="digest-table">
+        <thead><tr><th scope="col">Day</th><th scope="col">Highlight</th></tr></thead>
+        <tbody>
+          <tr><td>Mon Jul 14</td><td>GPT-5.6 Sol begins wider API rollout</td></tr>
+          <tr><td>Tue Jul 15</td><td>NVIDIA Halos robotics safety platform announced</td></tr>
+          <tr><td>Wed Jul 16</td><td>Google Gemini 3.5 Pro delay confirmed by Bloomberg</td></tr>
+          <tr><td>Thu Jul 17</td><td>Claude Opus 4.8 benchmarks released — leads in coding</td></tr>
+          <tr><td>Fri Jul 18</td><td>GPT-5.6 Sol solves IMO 2026 — historic AI milestone</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="digest-section digest-stories" aria-labelledby="stories-title">
+    <h2 id="stories-title">Stories</h2>
+    <article class="digest-story t-models" id="story-1">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 9v9m0-9 8-4.5M12 12 4 7.5"/></svg></span>01<span class="story-topic">Models</span></p>
+      <h3>GPT-5.6 Sol Solves All 6 IMO 2026 Problems</h3>
+      <ul class="digest-tags"><li class="t-general">Top Stories</li><li class="t-general">OpenAI</li><li class="t-general">IMO</li></ul>
+      <p>OpenAI&#x27;s GPT-5.6 Sol achieved a historic milestone — solving all 6 problems from the 2026 International Mathematical Olympiad, demonstrating frontier reasoning capabilities that rival the world&#x27;s best young mathematicians. The model was previewed on Jul 9 after a US government-requested delay.</p>
 
-<div class="header">
-  <h1>Daily AI Digest</h1>
-  <p class="date">Saturday, July 18, 2026 · Week 29</p>
+    </article>
+    <article class="digest-story t-policy" id="story-2">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>02<span class="story-topic">Policy</span></p>
+      <h3>Anthropic Brings Back Claude Fable 5 After Export Controls Lifted</h3>
+      <ul class="digest-tags"><li class="t-general">Top Stories</li><li class="t-general">Anthropic</li><li class="t-policy">Export Controls</li></ul>
+      <p>Anthropic restored access to Claude Fable 5 on July 1 after US export controls were lifted. The model, originally launched Jun 9, surpasses previous generally-available Claude models. Meanwhile, Claude Opus 4.8 was also released with stronger coding and agentic capabilities.</p>
+
+    </article>
+    <article class="digest-story t-funding" id="story-3">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>03<span class="story-topic">Business</span></p>
+      <h3>Google Gemini 3.5 Pro Delayed — Months Behind Schedule</h3>
+      <ul class="digest-tags"><li class="t-general">Top Stories</li><li class="t-general">Google</li><li class="t-general">Delay</li><li class="t-funding">Stock Impact</li></ul>
+      <p>Bloomberg reports Google is months behind on Gemini 3.5 Pro, its most powerful flagship AI model. The team is taking extra time to improve coding capabilities. The delay caused Alphabet shares to slide. Originally expected Jun, now pushed to Jul/Aug 2026.</p>
+
+    </article>
+    <article class="digest-story t-pricing" id="story-4">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span>04<span class="story-topic">Pricing</span></p>
+      <h3>Claude Sonnet 5 vs GPT-5.6 Sol vs Gemini 3.5 Pro: July 2026 Comparisons</h3>
+      <ul class="digest-tags"><li class="t-general">Top Stories</li><li class="t-general">Comparison</li><li class="t-pricing">Pricing</li></ul>
+      <p>Claude Sonnet 5 launched Jul 1 at $2/$10 per million tokens with improved agentic coding and multimodal capabilities. GPT-5.6 Sol emphasizes cybersecurity and multi-step reasoning with limited public access. Gemini 3.5 Pro remains delayed.</p>
+
+    </article>
+    <article class="digest-story t-policy" id="story-5">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 8h18l-9-5ZM5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></span>05<span class="story-topic">Policy</span></p>
+      <h3>Anthropic Claude Fable &amp; Mythos Models Suspended by US Gov (Recap)</h3>
+      <ul class="digest-tags"><li class="t-general">Top Stories</li><li class="t-policy">Governance</li><li class="t-general">Anthropic</li></ul>
+      <p>In a landmark AI governance action, Claude Fable 5 and Mythos 5 were temporarily suspended days after their Jun 9 launch over export control concerns. The models were restored Jul 1 after controls were lifted, setting a precedent for US frontier AI oversight.</p>
+
+    </article>
+    <article class="digest-story t-pricing" id="story-6">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></span>06<span class="story-topic">Pricing</span></p>
+      <h3>DeepSeek V4 Flash: Cheapest API at $0.14/MTok</h3>
+      <ul class="digest-tags"><li class="t-general">Top Stories</li><li class="t-pricing">Pricing</li><li class="t-general">DeepSeek</li></ul>
+      <p>DeepSeek&#x27;s V4 Flash model remains the most cost-effective API at $0.14 per million tokens — 18× cheaper than GPT-5.5. Meanwhile, Gemini 2.5 Flash price increased from $0.15 to $0.30. DeepSeek V4 Pro continues to offer a strong price-performance ratio for enterprise workloads.</p>
+
+    </article>
+    <article class="digest-story t-funding" id="story-7">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>07<span class="story-topic">Business</span></p>
+      <h3>Mastercard &quot;Agent Pay for Machines&quot; — AI Agents Can Now Transact</h3>
+      <ul class="digest-tags"><li class="t-funding">Industry &amp; Business</li><li class="t-funding">Payments</li><li class="t-funding">Fintech</li></ul>
+      <p>Mastercard launched &quot;Agent Pay for Machines,&quot; enabling autonomous AI agents to transact without human intervention. The system issues agent-specific credentials with programmable spending limits, marking a major step toward agentic commerce.</p>
+
+    </article>
+    <article class="digest-story t-funding" id="story-8">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>08<span class="story-topic">Business</span></p>
+      <h3>NVIDIA Halos for Robotics — First Full-Stack Safety System</h3>
+      <ul class="digest-tags"><li class="t-funding">Industry &amp; Business</li><li class="t-general">NVIDIA</li><li class="t-infra">Robotics</li></ul>
+      <p>NVIDIA unveiled Halos, its first comprehensive robotics safety platform. The system covers perception, planning, and control with layered safety guarantees, targeting autonomous vehicles and industrial robots.</p>
+
+    </article>
+    <article class="digest-story t-funding" id="story-9">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>09<span class="story-topic">Business</span></p>
+      <h3>Apple Siri AI Unveiled at WWDC 2026</h3>
+      <ul class="digest-tags"><li class="t-funding">Industry &amp; Business</li><li class="t-agents">Apple</li><li class="t-general">WWDC</li></ul>
+      <p>Apple unveiled its next-generation Siri AI at WWDC 2026, powered by on-device LLMs and cloud-based fallback for complex queries. The system integrates deeply with iOS, macOS, and visionOS, marking Apple&#x27;s most significant AI push to date.</p>
+
+    </article>
+    <article class="digest-story t-funding" id="story-10">
+      <p class="story-num" aria-hidden="true"><span class="story-badge"><svg class="topic-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>10<span class="story-topic">Business</span></p>
+      <h3>7 Microsoft MAI Models Launched at Build 2026</h3>
+      <ul class="digest-tags"><li class="t-funding">Industry &amp; Business</li><li class="t-general">Microsoft</li><li class="t-general">Build 2026</li></ul>
+      <p>Microsoft launched 7 new MAI (Microsoft AI) models at Build 2026, covering a range from small on-device SLMs to large-scale frontier models. The models are integrated across Azure, Copilot, and Microsoft 365, competing directly with OpenAI&#x27;s GPT lineup.</p>
+
+    </article>
+  </section>
+  <footer class="digest-foot">
+    <nav class="digest-pager" aria-label="Other issues"><a class="pager-prev" href="/daily-digest/2026-05-29">← May 29, 2026</a><a class="pager-all" href="/daily-digest/">All issues</a><a class="pager-next" href="/daily-digest/2026-07-21">July 21, 2026 →</a></nav>
+    <p><a href="/labs">How this feed is made</a> · <a href="/perspectives">Read my own perspectives</a></p>
+  </footer>
 </div>
-
-<div class="section">
-  <div class="section-title">Top Stories</div>
-
-  <div class="story">
-    <h3>GPT-5.6 Sol Solves All 6 IMO 2026 Problems</h3>
-    <p>OpenAI's GPT-5.6 Sol achieved a historic milestone — solving all 6 problems from the 2026 International Mathematical Olympiad, demonstrating frontier reasoning capabilities that rival the world's best young mathematicians. The model was previewed on Jul 9 after a US government-requested delay.</p>
-    <span class="tag tag-model">OpenAI</span>
-    <span class="tag tag-research">IMO</span>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">Pradyot Kar</p>
+        <p>CEO (US), Bayshore Intelligence Solutions<br>San Francisco Bay Area</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/perspectives">Perspectives</a></li>
+          <li><a href="/daily-digest/">Daily AI Digest</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/labs">Lab notes</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/p-kar/">LinkedIn</a></li>
+        <li><a href="https://www.bayshoreintel.com/">Bayshore Intelligence Solutions</a></li>
+        <li><a href="mailto:pradyot.k@bayshoreintel.com">pradyot.k@bayshoreintel.com</a></li>
+      </ul>
+    </div>
+    <p class="footer-base">© <span data-year>2026</span> Pradyot Kar</p>
   </div>
-
-  <div class="story">
-    <h3>Anthropic Brings Back Claude Fable 5 After Export Controls Lifted</h3>
-    <p>Anthropic restored access to Claude Fable 5 on July 1 after US export controls were lifted. The model, originally launched Jun 9, surpasses previous generally-available Claude models. Meanwhile, Claude Opus 4.8 was also released with stronger coding and agentic capabilities.</p>
-    <span class="tag tag-model">Anthropic</span>
-    <span class="tag tag-policy">Export Controls</span>
-  </div>
-
-  <div class="story">
-    <h3>Google Gemini 3.5 Pro Delayed — Months Behind Schedule</h3>
-    <p>Bloomberg reports Google is months behind on Gemini 3.5 Pro, its most powerful flagship AI model. The team is taking extra time to improve coding capabilities. The delay caused Alphabet shares to slide. Originally expected Jun, now pushed to Jul/Aug 2026.</p>
-    <span class="tag tag-model">Google</span>
-    <span class="tag tag-business">Delay</span>
-    <span class="tag tag-down">Stock Impact</span>
-  </div>
-
-  <div class="story">
-    <h3>Claude Sonnet 5 vs GPT-5.6 Sol vs Gemini 3.5 Pro: July 2026 Comparisons</h3>
-    <p>Claude Sonnet 5 launched Jul 1 at $2/$10 per million tokens with improved agentic coding and multimodal capabilities. GPT-5.6 Sol emphasizes cybersecurity and multi-step reasoning with limited public access. Gemini 3.5 Pro remains delayed.</p>
-    <span class="tag tag-model">Comparison</span>
-    <span class="tag tag-business">Pricing</span>
-  </div>
-
-  <div class="story">
-    <h3>Anthropic Claude Fable &amp; Mythos Models Suspended by US Gov (Recap)</h3>
-    <p>In a landmark AI governance action, Claude Fable 5 and Mythos 5 were temporarily suspended days after their Jun 9 launch over export control concerns. The models were restored Jul 1 after controls were lifted, setting a precedent for US frontier AI oversight.</p>
-    <span class="tag tag-policy">Governance</span>
-    <span class="tag tag-model">Anthropic</span>
-  </div>
-
-  <div class="story">
-    <h3>DeepSeek V4 Flash: Cheapest API at $0.14/MTok</h3>
-    <p>DeepSeek's V4 Flash model remains the most cost-effective API at $0.14 per million tokens — 18× cheaper than GPT-5.5. Meanwhile, Gemini 2.5 Flash price increased from $0.15 to $0.30. DeepSeek V4 Pro continues to offer a strong price-performance ratio for enterprise workloads.</p>
-    <span class="tag tag-business">Pricing</span>
-    <span class="tag tag-model">DeepSeek</span>
-  </div>
-</div>
-
-<div class="section">
-  <div class="section-title">Model Pricing Table</div>
-  <div class="table-wrap">
-  <table>
-    <tr><th>Provider</th><th>Model</th><th>Input</th><th>Output</th><th>Notes</th></tr>
-    <tr><td>OpenAI</td><td>GPT-5.6 Sol</td><td>$15</td><td>$60</td><td>Frontier reasoning, IMO-level math</td></tr>
-    <tr><td>OpenAI</td><td>GPT-5.5 Turbo</td><td>$10</td><td>$40</td><td>Previous gen, widely deployed</td></tr>
-    <tr><td>Anthropic</td><td>Claude Opus 4.8</td><td>$15</td><td>$75</td><td>Best for coding &amp; agentic tasks</td></tr>
-    <tr><td>Anthropic</td><td>Claude Sonnet 5</td><td>$2</td><td>$10</td><td>New, strong multimodal</td></tr>
-    <tr><td>Google</td><td>Gemini 3.5 Pro</td><td>—</td><td>—</td><td>Delayed, no pricing yet</td></tr>
-    <tr><td>DeepSeek</td><td>V4 Pro</td><td>$0.50</td><td>$2.00</td><td><span class="price-up">Best value enterprise</span></td></tr>
-    <tr><td>DeepSeek</td><td>V4 Flash</td><td>$0.07</td><td>$0.14</td><td><span class="price-up">Cheapest API available</span></td></tr>
-  </table>
-  </div>
-  <p style="font-size:11px;color:#999;margin-top:8px">Prices in $/MTok as of Jul 18, 2026</p>
-</div>
-
-<div class="section">
-  <div class="section-title">Industry &amp; Business</div>
-
-  <div class="story">
-    <h3>Mastercard "Agent Pay for Machines" — AI Agents Can Now Transact</h3>
-    <p>Mastercard launched "Agent Pay for Machines," enabling autonomous AI agents to transact without human intervention. The system issues agent-specific credentials with programmable spending limits, marking a major step toward agentic commerce.</p>
-    <span class="tag tag-business">Payments</span>
-    <span class="tag tag-model">Fintech</span>
-  </div>
-
-  <div class="story">
-    <h3>NVIDIA Halos for Robotics — First Full-Stack Safety System</h3>
-    <p>NVIDIA unveiled Halos, its first comprehensive robotics safety platform. The system covers perception, planning, and control with layered safety guarantees, targeting autonomous vehicles and industrial robots.</p>
-    <span class="tag tag-model">NVIDIA</span>
-    <span class="tag tag-research">Robotics</span>
-  </div>
-
-  <div class="story">
-    <h3>Apple Siri AI Unveiled at WWDC 2026</h3>
-    <p>Apple unveiled its next-generation Siri AI at WWDC 2026, powered by on-device LLMs and cloud-based fallback for complex queries. The system integrates deeply with iOS, macOS, and visionOS, marking Apple's most significant AI push to date.</p>
-    <span class="tag tag-model">Apple</span>
-    <span class="tag tag-update">WWDC</span>
-  </div>
-
-  <div class="story">
-    <h3>7 Microsoft MAI Models Launched at Build 2026</h3>
-    <p>Microsoft launched 7 new MAI (Microsoft AI) models at Build 2026, covering a range from small on-device SLMs to large-scale frontier models. The models are integrated across Azure, Copilot, and Microsoft 365, competing directly with OpenAI's GPT lineup.</p>
-    <span class="tag tag-model">Microsoft</span>
-    <span class="tag tag-business">Build 2026</span>
-  </div>
-</div>
-
-<div class="section">
-  <div class="section-title">Week at a Glance</div>
-  <div class="table-wrap">
-  <table>
-    <tr><th>Day</th><th>Highlight</th></tr>
-    <tr><td>Mon Jul 14</td><td>GPT-5.6 Sol begins wider API rollout</td></tr>
-    <tr><td>Tue Jul 15</td><td>NVIDIA Halos robotics safety platform announced</td></tr>
-    <tr><td>Wed Jul 16</td><td>Google Gemini 3.5 Pro delay confirmed by Bloomberg</td></tr>
-    <tr><td>Thu Jul 17</td><td>Claude Opus 4.8 benchmarks released — leads in coding</td></tr>
-    <tr><td>Fri Jul 18</td><td>GPT-5.6 Sol solves IMO 2026 — historic AI milestone</td></tr>
-  </table>
-  </div>
-</div>
-
-<div class="section" style="border-radius:12px;margin-bottom:20px;border:1px solid #e0e0e0">
-  <div style="font-size:11px;color:#999;text-align:center">
-    <p style="margin-bottom:4px">Daily AI Digest · July 18, 2026</p>
-    <p>Powered by Bayshore Intelligence Solutions · NEO Domain B · Hermes</p>
-  </div>
-</div>
-
-</div>
+</footer>
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>

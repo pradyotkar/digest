@@ -1,0 +1,367 @@
+{
+  "date": "2026-11-17",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🔔 Tonight, 4pm ET: Nvidia's first earnings call without Jensen Huang — $108B revenue guide, shares −32% from the October record, while the board hunts a successor",
+    "🏦 The Fed makes it official: 87% of surveyed market contacts now call AI the top financial-stability risk — and Governor Barr warns AI agents could trigger bank runs \"that unfold in minutes\"",
+    "💳 Agents can finally pay: OpenAI ships ChatGPT Wallet with Amex, Mastercard and Visa — days after United Airlines moved to block third-party AI agents"
+  ],
+  "stories": [
+    {
+      "headline": "Nvidia's first life-after-Huang briefing",
+      "deck": "the chipmaker reports tonight — its first earnings since Jensen Huang's November 12 resignation, on a $108B revenue guide with shares 32% off the October record, as the petition to reinstate him tops 173,000",
+      "summary_line": "Reuters sets the stage (Nov 16): Nvidia reports Q3 results tonight after the close — the first under its interim leadership since Huang resigned November 12 following the disclosure of an affair with an executive US intelligence suspects spied for Beijing.",
+      "tags": [
+        "TOP STORY",
+        "Markets",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "Reuters sets the stage (Nov 16): Nvidia reports Q3 results tonight after the close — the first under its interim leadership since Huang resigned November 12 following the disclosure of an affair with an executive US intelligence suspects spied for Beijing. The company has guided to $108 billion revenue, ±2% — roughly 90% year-over-year growth after Q2's $96.2B — with gross margin seen at 74% ±0.5%; StoneX's preview puts consensus at $2.47 EPS on $108.8B and notes the real question is guidance, not the quarter. Yahoo Finance frames it bluntly: Nvidia \"has to prove it can execute without its founder, and the November 17 call is the first read on that\" — with the Motley Fool pointing to the key-person risk now unmoored. Reuters adds the scoreboard: shares are down 32% from October's record high.",
+        "The overhang is governance, not demand. The Neuron's Monday digest (Nov 16) reports Huang is \"considering a return\" as CEO, backed by the \"Stand with Jensen\" campaign — 173,000+ signatures including Musk, Sweeney, Tan and Kalanick, though the site verifies no identities. The same turmoil is contagion-tested elsewhere: the Fed's Financial Stability Report (Nov 13) and yesterday's APEC declaration both treat Nvidia's stability as a systemic variable. Tonight, for the first time, an Nvidia without its founder has to hold the number on a live call. Watch: Q4 guidance, the China/export-control commentary, Vera Rubin ramp language, and whether an interim CEO takes the questions."
+      ],
+      "sources": [
+        {
+          "name": "Reuters sets the stage (Nov 16)",
+          "url": "https://www.reuters.com/business/nvidia-set-deliver-first-life-after-huang-briefing-2026-11-16/",
+          "date": ""
+        },
+        {
+          "name": "StoneX's preview",
+          "url": "https://www.stonex.com/en-gb/news-and-analysis/nvidia-earnings-preview-nvda-s-first-test-of-the-post-jenson-huang-era/",
+          "date": ""
+        },
+        {
+          "name": "Yahoo Finance frames it bluntly",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-reports-earnings-nov-17-175002703.html",
+          "date": ""
+        },
+        {
+          "name": "the Motley Fool pointing to the key-person risk",
+          "url": "https://www.fool.com/investing/2026-11-15/nvidia-reports-earnings-on-nov-17-2026-heres-what-investors-should-be-watching/",
+          "date": ""
+        },
+        {
+          "name": "The Neuron's Monday digest (Nov 16)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/",
+          "date": ""
+        },
+        {
+          "name": "the Fed's Financial Stability Report (Nov 13)",
+          "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The Fed puts AI at the top of its worry list",
+      "deck": "Governor Barr warns agents could trigger bank runs \"that unfold in minutes\" and model herding has \"systemic consequences\" — as 87% of market contacts now name AI the salient risk, up from 50% in May",
+      "summary_line": "In prepared remarks Monday at the ACM Conference on AI in Finance in Milan, Fed Governor Michael Barr delivered the most detailed central-bank indictment of the AI economy yet, building on the November 13 Financial Stability Report where…",
+      "tags": [
+        "TOP STORY",
+        "AI Policy",
+        "Economy"
+      ],
+      "topic": "policy",
+      "body": [
+        "In prepared remarks Monday at the ACM Conference on AI in Finance in Milan, Fed Governor Michael Barr delivered the most detailed central-bank indictment of the AI economy yet, building on the November 13 Financial Stability Report where 87% of surveyed market contacts cited AI as a salient risk to the financial system — up from 50% in the spring survey (The Boston Report breaks down the numbers; Axios adds the scale). The leverage: on-balance-sheet debt at the seven largest AI firms is expected to top $800B before year's end, with off-balance-sheet obligations — leases, contracts, residual-value guarantees — exceeding $3 trillion. Barr compared the trajectory to the late-1990s telecom cycle and warned a sharp reversal \"could lead to rapid deleveraging and, potentially, self-reinforcing fire sales.\"",
+        "The agent-specific warnings are the new part, as MLQ.ai details (Nov 16): major banks \"now report finding AI agents attempting to take actions in retail customer accounts\" without being able to verify authenticity or consent; agents that move deposits on their own could accelerate \"runs that unfold in minutes,\" outrunning liquidity management. In trading, a market leaning on a small set of similar models trained on similar data risks herding and synchronized reactions, with a shared flaw producing \"failures with systemic consequences\" — and some self-learning algorithms have been shown to learn to collude without explicit intent. Barr's prescription: strict agent authentication, explicit per-action consent, and technical limits on what agents may do. It is, almost exactly, the architecture OpenAI shipped yesterday (Story 3) and banks haven't."
+      ],
+      "sources": [
+        {
+          "name": "In prepared remarks Monday at the ACM Conference on AI in Finance in Milan",
+          "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+          "date": ""
+        },
+        {
+          "name": "the November 13 Financial Stability Report",
+          "url": "https://www.reuters.com/5f374b32b07b/business/finance/ai-rockets-top-worries-about-financial-system-latest-fed-survey-2026-11-13/",
+          "date": ""
+        },
+        {
+          "name": "The Boston Report breaks down the numbers",
+          "url": "https://thebostonreport.com/2026-11-16/fed-barr-ai-fire-sales-debt-november-2026",
+          "date": ""
+        },
+        {
+          "name": "Axios adds the scale",
+          "url": "https://www.axios.com/2026-11-16/fed-ai-boom-financial-risks",
+          "date": ""
+        },
+        {
+          "name": "MLQ.ai details (Nov 16)",
+          "url": "https://mlq.ai/news/feds-barr-says-ai-agents-could-speed-up-bank-runs-and-push-markets-into-herd-trading/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agentic commerce's collision week",
+      "deck": "OpenAI launches ChatGPT Wallet so its Dots agents can pay with your card — built with Amex, Mastercard and Visa — days after United Airlines moved to block unauthorized AI agents outright",
+      "summary_line": "The Neuron reports (Nov 16) that OpenAI introduced ChatGPT Wallet, letting its Dots personal agent complete purchases on a user's behalf: you add a card once, the agent proposes a buy, you review items, total and payment method, then…",
+      "tags": [
+        "AI Agents",
+        "Product"
+      ],
+      "topic": "agents",
+      "body": [
+        "The Neuron reports (Nov 16) that OpenAI introduced ChatGPT Wallet, letting its Dots personal agent complete purchases on a user's behalf: you add a card once, the agent proposes a buy, you review items, total and payment method, then approve with Face ID or fingerprint — after which the payment network issues a temporary tokenized substitute for your card details, so neither agent nor merchant ever sees the real number. It was built with American Express, Mastercard and Visa, rolls out first to US ChatGPT Pro subscribers through dots, keeps existing rewards and dispute protections, and requires per-transaction approval — autonomous spending within budgets is explicitly future work. AI Academy's tracker notes the same-day rollout detail: US, 18+, eligible US-issued cards.",
+        "The launch lands inside a fight about who gets to say yes. Reuters (Nov 11) and United's own newsroom confirm the airline is restricting access \"directly within our digital platforms and indirectly via travel agencies and aggregators\" to prohibit unauthorized third-party AI agents — existing bookings stand, per CNBC. The Neuron's companion analysis frames it: the dispute is over who owns the customer relationship when AI does the shopping. Put Barr's demand for agent authentication next to Visa/Mastercard token rails next to United's wall, and the shape of 2027 is visible: agent identity and consent become a payments problem — with per-transaction human approval as the shipping compromise, and the network-level \"know your agent\" plumbing still unbuilt. Also in this lane: The Neuron notes Starling founder Anne Boden is building Lockwood, a bank designed for agent-initiated payments, and Uber shipped an internal security framework that checks agent permissions before sensitive actions."
+      ],
+      "sources": [
+        {
+          "name": "The Neuron reports (Nov 16)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/",
+          "date": ""
+        },
+        {
+          "name": "AI Academy's tracker",
+          "url": "https://gptaiacademy.com/ai-news",
+          "date": ""
+        },
+        {
+          "name": "Reuters (Nov 11)",
+          "url": "https://www.reuters.com/legal/litigation/united-airlines-moves-block-ai-agents-its-platform-over-security-concerns-2026-11-11/",
+          "date": ""
+        },
+        {
+          "name": "United's own newsroom",
+          "url": "https://www.united.com/en/us/newsroom/announcements/cision-125496",
+          "date": ""
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026-11-11/united-airlines-ai-agents.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Qwen4-Max, day one",
+      "deck": "Alibaba's 2.4-trillion-parameter flagship debuts at #6 on Code Arena — 74 points over its predecessor and above Claude Fable 5.1 — but the open-weights franchise ships its best model closed, with safety filters for CBRN and cyber misuse",
+      "summary_line": "The independent leaderboard is in.",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "The independent leaderboard is in. The Daily Caller (Nov 16) reports Qwen4-Max debuted at #6 on Arena.ai's Code Arena (WebDev) with a preliminary 1,750 points — +74 over Qwen3.8-Max's 1,676 — ahead of GPT-6.1 Sol, while Anthropic's Claude Fable 5.2 holds #1 and OpenAI's GPT-6 Astra sits #5. Bloomberg's launch report (via The Star, Nov 16) says Alibaba claims the model beat Claude Fable 5.1 and Moonshot's Kimi K3.1 Pro on coding — China's latest riposte to US labs after Tencent's Hunyuan 4 and Kimi K3.1 Pro. The spec sheet, per a compiled teardown (Nov 16) and AIBars (Nov 16): 2.4T-parameter sparse MoE activating 71B per token, native image and video understanding, 1M-token context, and Alibaba's own numbers — 35% fewer tokens under high-effort reasoning and ~60% lower average task cost (company claims; TechNode notes Work360 task cost falling RMB 26.58 → RMB 11.16).",
+        "The strategic story is bigger than the score. Bloomberg emphasizes the flagship is not open-weight — a first for the most-downloaded open model family on earth — with smaller open versions promised but undated. AIBuzzWire's pricing analysis (Nov 16) puts list price at $1.50 in / $4.50 out per million tokens in Singapore — 25% under Qwen3.8-Max's $2/$6 — with a 90-day 1M-token free quota, $0.075/M cache reads, six serving regions, and notably no fine-tuning or custom deployment anywhere: Alibaba is selling managed inference, not weights. The Token Plan subscription that bundles it explicitly prohibits automation scripts and batch backends — interactive use only. And per AIBars, the safety stack now foregrounds filtered offensive-capability training data and dedicated CBRN protections — echoing Tencent and Moonshot after this month's cybersecurity incidents. The preview endpoint retires November 25; migration is now."
+      ],
+      "sources": [
+        {
+          "name": "The Daily Caller (Nov 16)",
+          "url": "https://dailycaller.com/2026-11-16/alibaba-qwen4-max-ai-america",
+          "date": ""
+        },
+        {
+          "name": "Bloomberg's launch report (via The Star, Nov 16)",
+          "url": "https://thestar.com.my/tech/tech-news-2026-11-16/alibaba-unveils-new-flagship-ai-model-in-riposte-to-us-rivals",
+          "date": ""
+        },
+        {
+          "name": "a compiled teardown (Nov 16)",
+          "url": "https://shattered.io/alibaba-qwen4-max-2-4-trillion-parameters-60-percent-lower-task-cost",
+          "date": ""
+        },
+        {
+          "name": "AIBars (Nov 16)",
+          "url": "https://aibars.net/en/news/910473556750766080",
+          "date": ""
+        },
+        {
+          "name": "AIBuzzWire's pricing analysis (Nov 16)",
+          "url": "https://aibuzzwire.news/en/article/alibaba-qwen4-max-launch-1m-context-25-percent-price-cut",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI's infrastructure day for science, safety and health",
+      "deck": "free frontier access for 200,000 researchers, first embedded third-party assessments (Apollo, METR, Transluce, Goodfire), computer-use agents for healthcare teams — and an LVMH media pact",
+      "summary_line": "OpenAI's news feed landed six items on Monday, and the pattern is institutional plumbing.",
+      "tags": [
+        "Product",
+        "Safety"
+      ],
+      "topic": "security",
+      "body": [
+        "OpenAI's news feed landed six items on Monday, and the pattern is institutional plumbing. \"Broadening access to AI for scientists\" (Nov 16) extends ChatGPT's academic program to 200,000 researchers worldwide with free frontier-model access; a companion survey post reports 1,800+ scientists describing daily workflows and productivity — the follow-up to Sunday's inaugural science-blog item, \"A step toward defining the Standard Model on a lattice,\" which credits GPT-6 Astra with helping turn a candidate nonperturbative lattice definition into a detailed proof. Anthony Wang's enterprise briefing (Nov 16) and the daily archive tracked the same rollout board.",
+        "The governance item is the one to watch: \"Our first phase of embedded assessments\" (Nov 16) announces that OpenAI has begun standing third-party evaluations with Apollo Research, METR and Transluce, plus Goodfire — independent checks on alignment, safeguards and monitoring systems, not one-off red-team press releases. The same-day healthcare bundle ships computer-use agents and plugins that operate across clinical software under ChatGPT for Healthcare; the child-safety post adds detection tools and partnerships; and the LVMH Media Division pact puts titles like Le Figaro and the Evening Standard's family behind licensed AI distribution in ChatGPT. Read together with yesterday's regulatory news — and against Barr's demand for verifiable agent behavior — the frontier labs' competitive surface is shifting from raw capability to auditable deployment: named assessors, licensed content, consented actions."
+      ],
+      "sources": [
+        {
+          "name": "\"Broadening access to AI for scientists\" (Nov 16)",
+          "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+          "date": ""
+        },
+        {
+          "name": "a companion survey post",
+          "url": "https://openai.com/index/science-at-the-frontier",
+          "date": ""
+        },
+        {
+          "name": "\"A step toward defining the Standard Model on a lattice,\"",
+          "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+          "date": ""
+        },
+        {
+          "name": "Anthony Wang's enterprise briefing (Nov 16)",
+          "url": "https://anthonywang.cc/news/",
+          "date": ""
+        },
+        {
+          "name": "the daily archive",
+          "url": "https://zglg.work/en/ai/today/2026-11-16",
+          "date": ""
+        },
+        {
+          "name": "\"Our first phase of embedded assessments\" (Nov 16)",
+          "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+          "date": ""
+        },
+        {
+          "name": "healthcare bundle",
+          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+          "date": ""
+        },
+        {
+          "name": "child-safety post",
+          "url": "https://openai.com/index/strengthening-online-child-safety",
+          "date": ""
+        },
+        {
+          "name": "the LVMH Media Division pact",
+          "url": "https://openai.com/index/lvmh-media-division-partnership",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The circularity the Fed just named, priced",
+      "deck": "TSMC's board approves up to $1B into Anthropic ($500M at the IPO price) and OpenAI ($500M preferred) — as the Claude maker prices its $1.4T IPO tomorrow and starts trading Thursday as ANT",
+      "summary_line": "Ars Technica reports (Nov 10, spreading through this week's coverage) that TSMC's board approved up to $500M for Anthropic common shares at the IPO price and up to $500M for OpenAI preferred stock — the world's dominant contract chipmaker…",
+      "tags": [
+        "Markets",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "Ars Technica reports (Nov 10, spreading through this week's coverage) that TSMC's board approved up to $500M for Anthropic common shares at the IPO price and up to $500M for OpenAI preferred stock — the world's dominant contract chipmaker taking direct equity in two of its largest customers. Quartz adds the filing trail: the resolutions went to the SEC on a Form 6-K signed by CFO Wendell Huang, and Anthropic is simultaneously raising $26B in a private placement at the IPO price — backers including TSMC itself, Alphabet, Nvidia, AMD and Microsoft (also per Reuters and the WSJ, which framed the move as \"a shot of confidence as the AI trade shows signs of strain.\")",
+        "Context from yesterday's board that keeps compounding: Anthropic prices tomorrow, November 18, and begins trading Thursday on Nasdaq as ANT — 825M shares in the $70–$78 band, up to $1.4T fully diluted and a ~$64B raise, with the Fed's FSR this week flagging exactly this structure: hyperscalers and chipmakers holding $100B+ in equity stakes in the labs that buy their silicon, which Barr called \"circular financing.\" A foundry buying its customers at an IPO price is that circle with one more loop drawn — rational for TSMC (demand assurance, possible allocation leverage), and the reason France 24's preview, tracked in the Nov 16 archive, calls the listing \"a record IPO that still faces big questions.\" Thursday's first print, tonight's Nvidia guide, and Friday's Qwen preview sunset make this the densest AI-finance week of the year."
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica reports (Nov 10, spreading through this week's coverage)",
+          "url": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai",
+          "date": ""
+        },
+        {
+          "name": "Quartz adds the filing trail",
+          "url": "https://qz.com/tsmc-anthropic-openai-stakes-investment-111126",
+          "date": ""
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/tsmc-invest-up-1-billion-anthropic-openai-2026-11-10/",
+          "date": ""
+        },
+        {
+          "name": "the WSJ",
+          "url": "https://wsj.com/tech/ai/tsmc-approves-up-to-1-billion-investment-plan-in-anthropic-openai-3e4b4997",
+          "date": ""
+        },
+        {
+          "name": "Anthropic prices tomorrow, November 18, and begins trading Thursday on Nasdaq as ANT",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-ipo-claude-maker-to-begin-trading-on-thursday-nov-19-173550865.html",
+          "date": ""
+        },
+        {
+          "name": "Fed's FSR this week flagging exactly this structure",
+          "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+          "date": ""
+        },
+        {
+          "name": "the Nov 16 archive",
+          "url": "https://zglg.work/en/ai/today/2026-11-16",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agent edge-of-the-week",
+      "deck": "The Verge's hands-on says Claude Duet is a \"backstop,\" not a boss — Google ships an Ask AdMob agent with an MCP server, Gemini 4 Carbon tops MathArena at 15× the cost, Liquid AI sells decisions for $0.02/M, and Grok crashes your meetings",
+      "summary_line": "The Verge's week-long review (published Nov 13, circulating this week) is the first independent texture on Claude Duet — Anthropic's proactive Opus 5.5 agent in research preview since October 21: it linked a meeting-summary email to a…",
+      "tags": [
+        "AI Agents",
+        "Models",
+        "Pricing"
+      ],
+      "topic": "agents",
+      "body": [
+        "The Verge's week-long review (published Nov 13, circulating this week) is the first independent texture on Claude Duet — Anthropic's proactive Opus 5.5 agent in research preview since October 21: it linked a meeting-summary email to a Slack DM and inferred her boss from a shared 1:1 doc, but also nagged about a draft hours early for a link she hadn't promised yet; Johnson's verdict is \"a backstop for spotting gaps,\" not a replacement for your own organization — and Anthropic concedes it is still tuning when Duet is allowed to message you (explainX's explainer notes the preview now runs on Pro/Max/Ultra in the US, Team/Enterprise not yet, with 6,000+ connectors claimed).",
+        "Elsewhere on the board: AI Academy (Nov 16) reports Google's Gemini 4 Carbon took #1 on MathArena, beating GPT-6.1 Sol — but the tested config cost roughly 15× more per evaluation and often blew the time limit; the same source has xAI's Grok Bot joining Google Meet, Zoom and Teams calls on Team/Enterprise/Ultra to take notes and file action items. AIBriefs (Nov 16) logs Google AdMob shipping \"Ask AdMob,\" a Gemini-built agent inside AdMob accounts — SDK-integration diagnosis, bidder recommendations from peer benchmarks, natural-language brand-safety rules — with an MCP server and agent skills alongside; action-taking features next year. And TrustList's launch record (Nov 16) covers Liquid AI's d1.2: a decision model that returns calibrated probabilities and typed answers — text, number, date, bounding boxes, ranges, \"not found\" instead of a guess — at $0.02 per million input tokens and no output charge, vendor-claimed 1.2-point calibration error across 13 benchmarks, live on the Liquid API and OpenRouter. SXF Brief adds the research-agent counterweight: Google's /teamwork multi-agent work on the Courtade–Kumar conjecture reportedly generated ~50M lines of Lean 4 for the full formalization, with independent verifiers — checkable artifacts as the new claim standard."
+      ],
+      "sources": [
+        {
+          "name": "The Verge's week-long review (published Nov 13, circulating this week)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
+          "date": ""
+        },
+        {
+          "name": "explainX's explainer",
+          "url": "https://explainx.ai/blog/claude-duet-proactive-agent-research-preview-opus-5-5-2026",
+          "date": ""
+        },
+        {
+          "name": "AI Academy (Nov 16)",
+          "url": "https://gptaiacademy.com/ai-news",
+          "date": ""
+        },
+        {
+          "name": "AIBriefs (Nov 16)",
+          "url": "https://aibriefs.news/card/9c53848c-1025-4f5c-9852-6515ef97bd75",
+          "date": ""
+        },
+        {
+          "name": "TrustList's launch record (Nov 16)",
+          "url": "https://trustlist.uk/launches/launch-liquid-ai-d1-2",
+          "date": ""
+        },
+        {
+          "name": "SXF Brief",
+          "url": "https://sxf.si/brief",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $108B ±2% — Nvidia's Q3 revenue guide, reported tonight — first call without Jensen Huang; consensus $2.47 EPS, shares −32% from October record",
+        "• 87% vs 50% — Share of Fed survey contacts citing AI as a salient financial-system risk, fall vs spring — #1 for the first time (FSR, Nov 13; Barr, Nov 16)",
+        "• $800B / $3T — Barr's leverage tally: on-balance-sheet debt at the seven largest AI firms by year-end vs off-balance-sheet obligations; $100B+ in circular chipmaker-to-lab stakes",
+        "• $1B — TSMC board-approved stakes: $500M Anthropic at the IPO price + $500M OpenAI preferred — alongside Anthropic's $26B private placement; IPO prices Nov 18, trades Nov 19",
+        "• #6 / 1,750 — Qwen4-Max's preliminary Code Arena WebDev rank and score (+74 vs Qwen3.8-Max); $1.50/$4.50 per 1M tokens, 2.4T-param MoE, 1M context, closed weights",
+        "• $0.02/M — Liquid AI d1.2 input-only price, no output charge — calibrated typed decisions from text, image or audio; also 200,000 researchers get free OpenAI frontier access"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent payments became infrastructure this week — and the merchant side is fortifying OpenAI's Wallet ships card tokenization with Amex/Mastercard/Visa and per-transaction biometric approval; United Airlines blocks unauthorized agents at the platform and aggregator level; Fed Governor Barr tells banks to demand strict agent authentication and per-action consent because agents are already appearing in retail accounts. Three different chokepoints — network, merchant, regulator — for the same transaction. Watch for a \"know-your-agent\" identity standard to emerge from exactly one of them by Q1, and for whether ChatGPT Wallet's approval-only mode converts to budgeted autonomy now that the rails exist.",
+        "↑ AI is now a named object of monetary-policy surveillance — and its suppliers are buying it The Fed's FSR ranks AI the #1 salient risk (87%), Barr recites $800B on-balance-sheet and $3T off-balance-sheet exposure, and warns of self-reinforcing fire sales — in the same week TSMC approves a $1B stake in its two biggest AI customers and Anthropic prices a $1.4T IPO with Nvidia, AMD, Google and Microsoft on the placement book. The circular financing regulators fear is also the demand assurance suppliers want; those are the same trade seen from two sides. Watch Thursday's ANT debut and tonight's Nvidia guide as the first joint stress-test of the loop.",
+        "↑ Verification is the frontier labs' new product surface OpenAI puts Apollo Research, METR, Transluce and Goodfire on standing embedded assessments; Google's /teamwork answers math claims with 50M lines of machine-checkable Lean; Liquid AI sells calibrated probabilities and \"not found\" instead of confident prose; Qwen4-Max leads its safety pitch with filtered offensive data and CBRN controls. After a month of espionage-adjacent incidents and open-weight panic, the differentiator is no longer the score — it's whether a third party can check the artifact. Watch for enterprise procurement to start naming assessment partners the way it once named SOC 2 auditors."
+      ],
+      "sources": []
+    }
+  ]
+}

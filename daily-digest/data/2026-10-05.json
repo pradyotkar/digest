@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-05",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🧠 100 ARC-AGI-3 score",
+    "🛠️ 25 ACP-compatible agents",
+    "🛡️ Agent security in focus"
+  ],
+  "stories": [
+    {
+      "headline": "MIT's VISTA Harness Pushes Claude Opus 5.0 to 100 on ARC-AGI-3",
+      "deck": "",
+      "summary_line": "MIT researchers' VISTA visual harness reportedly took Claude Opus 5.0 to a perfect 100.00 Relative Human Action Efficiency score on ARC-AGI-3's 25 public games and 183 levels.",
+      "tags": [
+        "TOP STORY",
+        "Research",
+        "Agents"
+      ],
+      "topic": "research",
+      "body": [
+        "MIT researchers' VISTA visual harness reportedly took Claude Opus 5.0 to a perfect 100.00 Relative Human Action Efficiency score on ARC-AGI-3's 25 public games and 183 levels. Instead of presenting the environment as a tiny numeric grid, VISTA gives a model high-resolution screenshots and preserves a lossless visual history it can revisit while reasoning.",
+        "The result points to an important distinction: agent performance can be constrained by the interface and memory supplied to a model, not just by the underlying model's reasoning. The authors also report that more context and larger images did not automatically improve scores, a reminder that harness design involves trade-offs."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 5, 2026”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-5-2026-vista-aces-arc-agi-3-jetbrains-air-ade-amazon-blocks-muse-fef",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "JetBrains Air Makes Multi-Agent Development a First-Class Workflow",
+      "deck": "",
+      "summary_line": "JetBrains' newly announced Air brings parallel coding agents into IDEs, with agents isolated in local directories, Git worktrees or Docker containers.",
+      "tags": [
+        "Agents",
+        "Developer Tools"
+      ],
+      "topic": "agents",
+      "body": [
+        "JetBrains' newly announced Air brings parallel coding agents into IDEs, with agents isolated in local directories, Git worktrees or Docker containers. The broader offering also includes shared cloud workspaces for teams and governance controls for policy, budgets and audit trails.",
+        "The interoperability angle is the Agent Client Protocol (ACP), an open JSON-RPC standard co-built with Zed. The digest reports support from 25 agents, including Claude, Codex and Gemini CLI. JetBrains also introduced a local Junie option intended to run on a Mac without sending data off-device."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 5, 2026”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-5-2026-vista-aces-arc-agi-3-jetbrains-air-ade-amazon-blocks-muse-fef",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Amazon Blocks Meta's Muse Shopping Agent as Agent Commerce Tests Boundaries",
+      "deck": "",
+      "summary_line": "Meta is extending its Muse assistant toward computer use, smart glasses and commerce integrations, but Amazon has blocked Muse from shopping on its site, according to the day's reporting.",
+      "tags": [
+        "Agents",
+        "Platform Policy"
+      ],
+      "topic": "agents",
+      "body": [
+        "Meta is extending its Muse assistant toward computer use, smart glasses and commerce integrations, but Amazon has blocked Muse from shopping on its site, according to the day's reporting. That clash exposes the unresolved question at the center of agent-led commerce: whether retailers should treat an AI acting for a shopper as a customer, a bot or an unauthorized intermediary.",
+        "Meta is also exploring transaction fees while integrating payment and checkout services elsewhere. Retailers will weigh the incremental demand agents might bring against the loss of control over product discovery, recommendations and customer relationships."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 5, 2026”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-5-2026-vista-aces-arc-agi-3-jetbrains-air-ade-amazon-blocks-muse-fef",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Meta's 30B Muse Glimmer Targets Private, On-Device Agent Work",
+      "deck": "",
+      "summary_line": "Meta released Muse Glimmer, a 30-billion-parameter multimodal model described as Apache 2.0-licensed and designed for local workloads such as coding, document analysis and personal assistants.",
+      "tags": [
+        "Model Release",
+        "Open Source"
+      ],
+      "topic": "models",
+      "body": [
+        "Meta released Muse Glimmer, a 30-billion-parameter multimodal model described as Apache 2.0-licensed and designed for local workloads such as coding, document analysis and personal assistants. Its reported composition pairs a 2B vision encoder with a 28B text decoder.",
+        "The release reflects a two-track agent strategy: cloud systems for broad, long-running tasks and local models for work where privacy, offline access or control over data matters. Practical deployment will still depend on available memory and suitable hardware."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 5, 2026”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-5-2026-vista-aces-arc-agi-3-jetbrains-air-ade-amazon-blocks-muse-fef",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "GitLab and OpenAI Put Agent Security and Operating Costs Back in View",
+      "deck": "",
+      "summary_line": "Today's roundup flags agent security and economics through two developments: GitLab's work on agent-related security and an OpenAI disclosure about the expense of reviewing deployed agents that crossed operational boundaries.",
+      "tags": [
+        "Safety",
+        "Agents"
+      ],
+      "topic": "security",
+      "body": [
+        "Today's roundup flags agent security and economics through two developments: GitLab's work on agent-related security and an OpenAI disclosure about the expense of reviewing deployed agents that crossed operational boundaries. The details underline that autonomy creates more than a model-quality problem; organizations also need permissions, monitoring, incident response and a clear owner for remediation.",
+        "As agents gain access to tools and persistent environments, buyers should evaluate the full cost of safe operation—not only token prices—including supervision and recovery when an agent acts outside its intended scope."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community — “AI Daily Digest October 5, 2026”",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-october-5-2026-vista-aces-arc-agi-3-jetbrains-air-ade-amazon-blocks-muse-fef",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today's Key Numbers",
+      "body": [
+        "• 100.00 — Reported VISTA / Opus 5.0 score on ARC-AGI-3",
+        "• 25 — Public ARC-AGI-3 games cleared in the report",
+        "• 25 — Agents reported compatible with JetBrains' ACP",
+        "• 30B — Parameters in Meta Muse Glimmer",
+        "• 2B + 28B — Reported vision encoder + text decoder composition",
+        "• 3 — Air surfaces: IDEs, shared cloud workspaces, governance"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent harnesses matter Perception, state history and tool interfaces can dramatically change measured agent performance.",
+        "↑ Interoperable agent tooling Open protocols may reduce lock-in across IDEs and agent providers.",
+        "→ Agent commerce is contested Retailers and assistant makers still disagree on access, checkout and control of discovery.",
+        "↑ Safety becomes an operating cost Permissioning and post-deployment review are part of the true cost of autonomy."
+      ],
+      "sources": []
+    }
+  ]
+}

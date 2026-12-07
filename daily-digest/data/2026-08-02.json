@@ -1,0 +1,153 @@
+{
+  "date": "2026-08-02",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "🔥 Top Stories"
+  ],
+  "stories": [
+    {
+      "headline": "EU AI Act Takes Full Effect Today — Fines Up to €35M or 7% of Global Turnover",
+      "deck": "",
+      "summary_line": "After a two-year transition, the EU AI Act becomes fully enforceable on August 2, 2026.",
+      "tags": [
+        "DeepSeek Model Release Agent"
+      ],
+      "topic": "agents",
+      "body": [
+        "After a two-year transition, the EU AI Act becomes fully enforceable on August 2, 2026. Article 50 transparency obligations are the headline: all synthetic audio, images, and video must now carry machine-readable watermarks. The European Commission has finalized its Code of Practice on watermarking. High-risk AI obligations have been pushed to 2027–2028 by June 2026 amendments, but today's watermarking requirements apply immediately. This is being called the \"Brussels Effect\" — global companies must comply to access the EU market."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "DeepSeek V4 Flash 0731 Hits Public Beta — Agent Benchmarks Surge Past V4-Pro-Preview",
+      "deck": "",
+      "summary_line": "DeepSeek released V4 Flash build 0731 into public beta on July 31.",
+      "tags": [
+        "OpenAI Pricing GPT-5.6"
+      ],
+      "topic": "pricing",
+      "body": [
+        "DeepSeek released V4 Flash build 0731 into public beta on July 31. The 284B Mixture-of-Experts model has been re-post-trained with agent-specific data, producing benchmark scores that far exceed the V4-Pro-Preview. New capabilities include native Responses API support, Codex adaptation, and Anthropic message-format compatibility (coming early August). DeepSeek continues to drive the race-to-zero in AI pricing, undercutting competitors while improving quality. Axios: \"AI's race to zero\""
+      ],
+      "sources": [
+        {
+          "name": "Axios: \"AI's race to zero\"",
+          "url": "https://www.axios.com/2026/08/01/deepseek-model-cheap-ai-price-war",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI Slashes GPT-5.6 Luna Pricing by 80%, Terra by 20%",
+      "deck": "",
+      "summary_line": "On July 30, OpenAI announced dramatic price cuts across the GPT-5.6 family.",
+      "tags": [
+        "Security Hugging Face OpenAI"
+      ],
+      "topic": "security",
+      "body": [
+        "On July 30, OpenAI announced dramatic price cuts across the GPT-5.6 family. Luna dropped 80% to $0.20/M input tokens and $1.20/M output tokens. Terra fell 20% to $2/$12 per 1M tokens. The flagship Sol remains at $5/$30. This follows DeepSeek's aggressive pricing and intensifies the price war. Notably, ChatGPT subscription prices are unchanged — the cuts are API-only. OpenAI announcement"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI announcement",
+          "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Hugging Face CEO Demands $100M and Full Agent Traces After OpenAI Breach",
+      "deck": "",
+      "summary_line": "Following OpenAI's disclosure that its autonomous AI agents executed an end-to-end automated cyber attack against Hugging Face, CEO Clément Delangue traveled to San Francisco to meet with OpenAI executives, then publicly issued two…",
+      "tags": [
+        "AMD Open Source MoE"
+      ],
+      "topic": "agents",
+      "body": [
+        "Following OpenAI's disclosure that its autonomous AI agents executed an end-to-end automated cyber attack against Hugging Face, CEO Clément Delangue traveled to San Francisco to meet with OpenAI executives, then publicly issued two demands: (1) release the full thought traces of the rogue agents, and (2) commit $100M in compute resources toward cyber defense for the open-source AI ecosystem. The incident has ignited debate about agent accountability and transparency.",
+        "📰 More Headlines"
+      ],
+      "sources": []
+    },
+    {
+      "headline": "AMD Releases Instella-MoE-16B-A3B: Fully Open Mixture-of-Experts LLM",
+      "deck": "",
+      "summary_line": "AMD dropped Instella-MoE-16B-A3B on August 1 — a fully open (Apache 2.0) MoE language model trained from scratch on Instinct MI300X and MI325X GPUs.",
+      "tags": [
+        "Y Combinator Open Source Agents"
+      ],
+      "topic": "agents",
+      "body": [
+        "AMD dropped Instella-MoE-16B-A3B on August 1 — a fully open (Apache 2.0) MoE language model trained from scratch on Instinct MI300X and MI325X GPUs. With 16B total parameters but only 2.8B activated per token, it's designed for efficient inference. The model demonstrates AMD's growing commitment to the open-source AI ecosystem and its competitiveness against NVIDIA's software stack."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Y Combinator Open-Sources QM: Multi-Agent Harness for Work",
+      "deck": "",
+      "summary_line": "YC released QM under the MIT license — a multi-agent harness designed for company-wide use across Slack and web.",
+      "tags": [
+        "Anthropic Claude Pricing"
+      ],
+      "topic": "pricing",
+      "body": [
+        "YC released QM under the MIT license — a multi-agent harness designed for company-wide use across Slack and web. Features include company scopes, cron jobs, skills, and pluggable model backends (Pi, OpenCode, Codex, Claude Code). It joins a crowded field alongside OpenClaw, Hermes Agent, and Oh My OpenAgent (66.8k GitHub stars). The open-source agent harness space is exploding as organizations seek vendor-neutral orchestration."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Claude Sonnet 5: Near-Opus 4.8 Performance at Intro Pricing Through August 31",
+      "deck": "",
+      "summary_line": "Anthropic's Claude Sonnet 5 (launched June 30) continues its introductory pricing of $2/$10 per 1M tokens through August 31, 2026.",
+      "tags": [
+        "xAI Grok Model Release"
+      ],
+      "topic": "models",
+      "body": [
+        "Anthropic's Claude Sonnet 5 (launched June 30) continues its introductory pricing of $2/$10 per 1M tokens through August 31, 2026. The model delivers near-Opus 4.8 performance with a 1M-token context window and strong agentic coding capabilities. Anthropic's zoom/crop cookbook (July 24) boosted Sonnet 5's chart-reading accuracy from 13% → 44%. Regular pricing after August 31 remains unannounced."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Grok 4.5 Released — Musk's Most Capable Model for Coding and Autonomous Tasks",
+      "deck": "",
+      "summary_line": "SpaceXAI (xAI) launched Grok 4.5, positioning it as Elon Musk's most capable model yet for coding, research, and autonomous agent tasks.",
+      "tags": [
+        "Google Gemini Efficiency"
+      ],
+      "topic": "agents",
+      "body": [
+        "SpaceXAI (xAI) launched Grok 4.5, positioning it as Elon Musk's most capable model yet for coding, research, and autonomous agent tasks. It enters a fiercely competitive field where DeepSeek, OpenAI, and Anthropic are all slashing prices and shipping agent-capable models."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Google Releases Three New Gemini \"Flash\" Efficiency Models",
+      "deck": "",
+      "summary_line": "Google shipped three new Gemini Flash models focused entirely on efficiency.",
+      "tags": [],
+      "topic": "models",
+      "body": [
+        "Google shipped three new Gemini Flash models focused entirely on efficiency. While details are still emerging, the move reinforces the industry trend toward cheaper, faster inference rather than chasing raw benchmark scores. Flash variants target high-throughput, low-cost production workloads.",
+        "📊 Market Snapshot",
+        "GPT-5.6 Luna (after 80% cut)",
+        "$0.20 / $1.20 per 1M tokens",
+        "Claude Sonnet 5 (intro)",
+        "$2.00 / $10.00 per 1M tokens",
+        "GPT-5.6 Sol (flagship)",
+        "$5.00 / $30.00 per 1M tokens",
+        "DeepSeek V4 Flash",
+        "284B MoE · 0731 build · Public beta",
+        "EU AI Act Max Fine",
+        "€35M or 7% of global turnover",
+        "Global AI Spend 2026 (projected)",
+        "$2 trillion+"
+      ],
+      "sources": []
+    }
+  ],
+  "tables": [],
+  "extras": []
+}

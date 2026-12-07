@@ -1,0 +1,130 @@
+{
+  "date": "2026-08-03",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "TL;DR — Today's Headlines",
+    "Alibaba drops Qwen 3.8-Max: 2.4T-param MoE, multimodal, beats GPT-5.6 Sol on benchmarks. Open weights next week.",
+    "DeepSeek V4 Flash exits preview — MIT-licensed, 82.7% Terminal-Bench, $0.14/M tokens.",
+    "EU AI Act enforcement goes live today for OpenAI, Google, and Anthropic.",
+    "OpenAI publishes 10 major math breakthroughs, including disproof of the Erdős unit-distance conjecture."
+  ],
+  "stories": [
+    {
+      "headline": "Alibaba Releases Qwen 3.8-Max — 2.4 Trillion Parameters, Beats GPT-5.6 Sol",
+      "deck": "📅 August 3, 2026 · 🏢 Alibaba Qwen Team",
+      "summary_line": "Alibaba's Qwen team has officially released Qwen 3.8-Max, the most capable model in the Qwen family to date.",
+      "tags": [
+        "Model Release",
+        "Open Weights",
+        "Multimodal",
+        "MoE"
+      ],
+      "topic": "models",
+      "body": [
+        "Alibaba's Qwen team has officially released Qwen 3.8-Max, the most capable model in the Qwen family to date. Built on Qwen 3.5's architecture, it scales to 2.4 trillion parameters using a Mixture-of-Experts design. The model accepts text, images, and video as input and returns text output — a true multimodal flagship.",
+        "On benchmarks, Qwen 3.8-Max beats OpenAI's GPT-5.6 Sol (running at max reasoning) and Claude Fable 5 across coding agents, general agent work, and general capabilities. A smaller Qwen 3.8-27B checkpoint is also going open-weights.",
+        "⚡ Open weights for Qwen 3.8-Max ship next week — marking the first time Alibaba open-sources a Max-class model."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "DeepSeek V4 Flash Exits Preview — MIT-Licensed, Agentic Gains",
+      "deck": "📅 July 31, 2026 · 🏢 DeepSeek",
+      "summary_line": "DeepSeek V4 Flash 0731 has graduated from preview to official public-beta release.",
+      "tags": [
+        "Model Release",
+        "MIT License",
+        "Agentic AI",
+        "Open Source"
+      ],
+      "topic": "models",
+      "body": [
+        "DeepSeek V4 Flash 0731 has graduated from preview to official public-beta release. While the architecture remains unchanged — 284B MoE, 13B active parameters, 1M-token context — a round of re-post-training on agent data delivered dramatic improvements.",
+        "Terminal-Bench 2.1 jumped from 61.8% to 82.7%, beating even DeepSeek's own V4-Pro-Preview (72.1%). Priced at just $0.14/M tokens, the model is fully open-sourced under the MIT license. It ships with the DSpark speculative decoding module for faster inference.",
+        "🔥 82.7% on Terminal-Bench — highest among all open-weight models. Faster and cheaper than the Pro variant."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "EU AI Act Enforcement Goes Live — Real Penalties Now in Play",
+      "deck": "📅 August 3, 2026 · 🌍 European Union",
+      "summary_line": "As of today, the EU AI Act's enforcement provisions are fully active for the largest AI providers.",
+      "tags": [
+        "Regulation",
+        "EU AI Act",
+        "Compliance",
+        "OpenAI"
+      ],
+      "topic": "policy",
+      "body": [
+        "As of today, the EU AI Act's enforcement provisions are fully active for the largest AI providers. OpenAI, Google, and Anthropic now face mandatory compliance with transparency and watermarking requirements, backed by real financial penalties for violations. The rules aim to protect EU citizens from deepfakes and AI-generated misinformation.",
+        "This represents the world's most comprehensive AI regulation going into effect, and it will shape how frontier models are developed, documented, and deployed globally."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "OpenAI Publishes 10 Major Advances in Mathematics & Theoretical CS",
+      "deck": "📅 August 1, 2026 · 🏢 OpenAI",
+      "summary_line": "OpenAI published \"Ten Advances in Mathematics and Theoretical Computer Science\", showcasing AI-generated discoveries evaluated with an unreleased model.",
+      "tags": [
+        "Mathematics Research OpenAI Breakthrough"
+      ],
+      "topic": "research",
+      "body": [
+        "OpenAI published \"Ten Advances in Mathematics and Theoretical Computer Science\", showcasing AI-generated discoveries evaluated with an unreleased model. The headline result: an AI-generated disproof of the Erdős unit-distance conjecture, a long-standing open problem in combinatorics. This work has already inspired further developments in the mathematics community.",
+        "This marks a significant milestone for AI in pure research — moving beyond code generation and chat into genuine mathematical discovery."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Frontier Model Forum Tightens Anti-Theft Coordination",
+      "deck": "📅 Late July 2026 · 🏢 Frontier Model Forum",
+      "summary_line": "OpenAI, Anthropic, and Google, through the Frontier Model Forum industry nonprofit, are tightening coordination against unauthorized copying of advanced AI systems.",
+      "tags": [
+        "Security",
+        "Frontier Models",
+        "Industry Collaboration"
+      ],
+      "topic": "security",
+      "body": [
+        "OpenAI, Anthropic, and Google, through the Frontier Model Forum industry nonprofit, are tightening coordination against unauthorized copying of advanced AI systems. The forum's threat-sharing framework now allows member companies to exchange intelligence on model theft attempts, security breaches, and adversarial access patterns.",
+        "This comes amid rising concerns about state-sponsored efforts to exfiltrate frontier model weights and training methodologies."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "AI Agent Ecosystem Surges — $2 Trillion Spending in 2026",
+      "deck": "📅 August 2026 · 📊 Industry Report",
+      "summary_line": "Global AI spending is projected to cross $2 trillion in 2026, up from $1.5 trillion in 2025.",
+      "tags": [
+        "AI Agents",
+        "Industry Trends",
+        "Enterprise AI",
+        "Market Growth"
+      ],
+      "topic": "agents",
+      "body": [
+        "Global AI spending is projected to cross $2 trillion in 2026, up from $1.5 trillion in 2025. Google Cloud's AI Agent Trends 2026 report highlights the \"agent leap\" — where AI orchestrates complex, end-to-end workflows semi-autonomously. Simple prompt-based interactions are giving way to agentic systems that plan, execute, and verify multi-step tasks.",
+        "Key trends: longer autonomous runtimes, better tool-calling (as seen in DeepSeek V4 Flash), and enterprise adoption moving from pilots to production. MIT Sloan notes that platforms must now be redesigned for agentic AI rather than bolted on."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Steep Model Price Cuts Continue Across Providers",
+      "deck": "📅 August 2026 · 💵 Multiple Providers",
+      "summary_line": "The August 2026 AI roundup confirms a continuing trend of steep price cuts across major model providers.",
+      "tags": [
+        "Pricing API Costs Market Trends"
+      ],
+      "topic": "funding",
+      "body": [
+        "The August 2026 AI roundup confirms a continuing trend of steep price cuts across major model providers. DeepSeek's V4 Flash at $0.14/M tokens sets a new price-performance bar, while competitive pressure from open-weight releases (Qwen 3.8-Max, Llama variants) is driving down API costs industry-wide. Longer context windows and improved efficiency are becoming table stakes rather than premium features.",
+        "For developers, the cost of running state-of-the-art models has dropped by an order of magnitude compared to early 2025, making AI-native applications economically viable at scale."
+      ],
+      "sources": []
+    }
+  ],
+  "tables": [],
+  "extras": []
+}

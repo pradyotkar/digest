@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-08",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "⚡ Haiku 5.5 launches",
+    "🖥️ Interactive ChatGPT rollout",
+    "🛡️ New safety research"
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic Adds Haiku 5.5, Its New Low-Cost Small Model",
+      "deck": "",
+      "summary_line": "Anthropic introduced Claude Haiku 5.5 for high-volume, speed-sensitive work such as summaries, classification, database queries, browser use and customer support.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Anthropic introduced Claude Haiku 5.5 for high-volume, speed-sensitive work such as summaries, classification, database queries, browser use and customer support. The company positions it as the fastest, cheapest and most capable Haiku yet, and says it costs roughly 75% less to run than Haiku 4.5.",
+        "It rounds out the Claude 5.5 family after Opus and Sonnet. Haiku's role is not to replace a top-end model on every hard task, but to make routine tasks and agent sub-steps economical at scale."
+      ],
+      "sources": [
+        {
+          "name": "The Indian Express — “Anthropic unveils Haiku 5.5, its third AI model in a month ahead of planned IPO”",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-launches-claude-haiku-5-5-price-benchmarks-gpt-6-luna-10912255",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI Brings GPT-6 and Interactive Answers to ChatGPT",
+      "deck": "",
+      "summary_line": "OpenAI says GPT-6 is rolling out globally in ChatGPT alongside Intelligent UI, which can pair text with visuals and interactive elements instead of defaulting to a plain text response.",
+      "tags": [
+        "Product",
+        "Application"
+      ],
+      "topic": "agents",
+      "body": [
+        "OpenAI says GPT-6 is rolling out globally in ChatGPT alongside Intelligent UI, which can pair text with visuals and interactive elements instead of defaulting to a plain text response. The product announcement says the service reaches more than 1.2 billion weekly users.",
+        "The shift makes the interface itself part of the model experience: responses may present information in a format suited to the task. OpenAI's release is a product rollout, not an announcement of a new API model family."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI — “GPT-6 and Intelligent UI for everyone”",
+          "url": "https://openai.com/index/gpt-6-for-everyone",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Cloudflare Opens Its Clef Decision Models and RL Tuning",
+      "deck": "",
+      "summary_line": "Cloudflare released two decision models, Clef and Clef-flash, under Apache 2.0 and made them available through Workers AI and Hugging Face.",
+      "tags": [
+        "Agent Ecosystem",
+        "Open Weights"
+      ],
+      "topic": "agents",
+      "body": [
+        "Cloudflare released two decision models, Clef and Clef-flash, under Apache 2.0 and made them available through Workers AI and Hugging Face. Unlike a general chatbot, these models focus on bounded structured decisions; Cloudflare says they are compatible with Jev's API.",
+        "The company also introduced a reinforcement-learning fine-tuning service so customers can adapt models to their own use cases. This pairs model release with infrastructure for deploying and specializing narrow decision components in agent workflows."
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare Blog — “Introducing Clef: our open-source decision models, and new RL fine-tuning platform”",
+          "url": "https://blog.cloudflare.com/clef-decision-models",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Mistral Previews Large 4 Ahead of an Open-Weight Release",
+      "deck": "",
+      "summary_line": "Mistral opened a public preview of Mistral Large 4, describing it as a push on open-weight performance.",
+      "tags": [
+        "Model Release",
+        "Open Weights"
+      ],
+      "topic": "models",
+      "body": [
+        "Mistral opened a public preview of Mistral Large 4, describing it as a push on open-weight performance. The company says it will share more about architecture, benchmarks and post-training as it works toward releasing the weights.",
+        "The staged preview is notable: developers can begin evaluating the model through Mistral's service, while a self-hostable release and the fuller technical picture remain forthcoming."
+      ],
+      "sources": [
+        {
+          "name": "Mistral AI — “Introducing Mistral Large 4”",
+          "url": "https://mistral.ai/news/mistral-large-4/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Cloudflare's Clef Adds a New Open-Weight Option for Agent Routing",
+      "deck": "",
+      "summary_line": "Cloudflare's move targets a common agent subtask: classifying an incoming state or choosing among permitted actions, rather than generating open-ended prose.",
+      "tags": [
+        "Agents",
+        "Infrastructure"
+      ],
+      "topic": "agents",
+      "body": [
+        "Cloudflare's move targets a common agent subtask: classifying an incoming state or choosing among permitted actions, rather than generating open-ended prose. The Register reports Clef and Clef-flash can answer yes/no, multiple-choice and ranking questions, with the larger model also handling image and video inputs.",
+        "If specialist decision models deliver adequate accuracy at lower latency or cost, agent builders may route routine choices away from large general-purpose models. Benchmark comparisons cited by the vendor are early claims and warrant independent testing."
+      ],
+      "sources": [
+        {
+          "name": "The Register — “Cloudflare tries to outplay Jev with open-weight Clef models”",
+          "url": "https://theregister.com/a/5300649",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "New Safety Work Tests Model Defenses Beyond Plain-Text Prompts",
+      "deck": "",
+      "summary_line": "A paper surfaced today proposing LADE, a method that uses differences in first-token probability distributions to identify latent safety signals across models.",
+      "tags": [
+        "Safety",
+        "Research"
+      ],
+      "topic": "security",
+      "body": [
+        "A paper surfaced today proposing LADE, a method that uses differences in first-token probability distributions to identify latent safety signals across models. The authors describe it as a model-agnostic defense intended to reduce jailbreak success while avoiding an excessive safety-versus-helpfulness trade-off.",
+        "The finding is early research, not a deployed safeguard. Its practical value will depend on independent replication across model families, attack styles and real-world settings."
+      ],
+      "sources": [
+        {
+          "name": "AI News Brief — “Safeguarding LLMs via Model-Agnostic Latent Safety Signals from Dark Knowledge”",
+          "url": "https://www.ai-news-brief.info/safeguarding-llms-via-model-agnostic-latent-safety-signals-from-dark-knowledge/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today's Key Numbers",
+      "body": [
+        "• 75% — Anthropic-reported lower cost to run Haiku 5.5 vs. Haiku 4.5",
+        "• 1.2B+ — Weekly ChatGPT users cited by OpenAI",
+        "• 2 — Clef decision-model sizes launched by Cloudflare",
+        "• Apache 2.0 — License for Cloudflare's Clef model weights",
+        "• Oct 6 — Mistral Large 4 public preview date",
+        "• 2026-10-08 — LADE safety paper's posted date"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Cheaper model tiers Small models are being positioned for high-volume production work and agent substeps.",
+        "↑ Interfaces become model output Chat products increasingly render interactive artifacts, not just paragraphs.",
+        "↑ Specialized models for agents Decision-focused models offer a narrower alternative for routing and classification.",
+        "→ Open release, staged access Previews precede weights and full technical disclosures; independent evaluation remains key."
+      ],
+      "sources": []
+    }
+  ]
+}

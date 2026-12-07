@@ -1,0 +1,551 @@
+{
+  "date": "2026-05-29",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "This Week's Highlights: Anthropic drops Claude Opus 4.8 • OpenAI races toward historic IPO • Google I/O unveils Gemini 3.5 Flash & Omni • BadHost vulnerability threatens millions of AI agents • Fireworks AI targets $15B valuation • DeepSeek V4-Pro promo ends May 31"
+  ],
+  "stories": [
+    {
+      "headline": "LLM Model Pricing",
+      "deck": "",
+      "summary_line": "All prices in USD per 1 million tokens.",
+      "tags": [],
+      "topic": "pricing",
+      "body": [
+        "All prices in USD per 1 million tokens. Verified May 29, 2026."
+      ],
+      "sources": []
+    },
+    {
+      "headline": "Claude Opus 4.8 Drops — Same Price, Smarter Model",
+      "deck": "May 28, 2026 · Anthropic",
+      "summary_line": "Anthropic shipped Claude Opus 4.8 on May 28 with unchanged pricing from Opus 4.7: $5/$25 per million tokens.",
+      "tags": [
+        "Model News"
+      ],
+      "topic": "models",
+      "body": [
+        "Anthropic shipped Claude Opus 4.8 on May 28 with unchanged pricing from Opus 4.7: $5/$25 per million tokens. A new Fast Mode at $10/$50 delivers 2.5× faster responses at 2× the cost. The model is already available on GitHub Copilot and shows modest but tangible improvements across coding, reasoning, and instruction-following benchmarks. Simon Willison called it \"a modest but tangible improvement.\""
+      ],
+      "sources": [
+        {
+          "name": "Anthropic Announcement",
+          "url": "https://www.anthropic.com/news/claude-opus-4-8",
+          "date": ""
+        },
+        {
+          "name": "Simon Willison Review",
+          "url": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI Files for Historic IPO",
+      "deck": "May 20, 2026 · WSJ / CNBC / Axios",
+      "summary_line": "OpenAI is preparing to confidentially file its IPO prospectus, in what could be one of the largest tech public offerings in history.",
+      "tags": [
+        "Model News"
+      ],
+      "topic": "models",
+      "body": [
+        "OpenAI is preparing to confidentially file its IPO prospectus, in what could be one of the largest tech public offerings in history. The Wall Street Journal first reported the timing, with CNBC confirming the confidential draft filing was expected as soon as Friday, May 22. This follows SpaceX's own S-1 filing and signals a wave of AI companies racing to public markets in 2026."
+      ],
+      "sources": [
+        {
+          "name": "WSJ Exclusive",
+          "url": "https://www.wsj.com/tech/ai/openai-ipo-filing-date-0ec95af5",
+          "date": ""
+        },
+        {
+          "name": "CNBC Report",
+          "url": "https://www.cnbc.com/2026/05/20/openai-ipo-filing.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google I/O 2026: Gemini 3.5 Flash & Omni World Model",
+      "deck": "May 19–20, 2026 · Google",
+      "summary_line": "Google I/O 2026 brought major Gemini announcements: Gemini 3.5 Flash is now the default model ($1.50/$9.00 per MTok, 1M context, 76.2% on Terminal-Bench 2.1), Gemini Omni debuts as a world model for video generation, and Antigravity 2.0 ships alongside Android XR updates.",
+      "tags": [
+        "Model News"
+      ],
+      "topic": "models",
+      "body": [
+        "Google I/O 2026 brought major Gemini announcements: Gemini 3.5 Flash is now the default model ($1.50/$9.00 per MTok, 1M context, 76.2% on Terminal-Bench 2.1), Gemini Omni debuts as a world model for video generation, and Antigravity 2.0 ships alongside Android XR updates. Google also launched 24/7 AI agent \"Spark\" to 900M+ users globally."
+      ],
+      "sources": [
+        {
+          "name": "Full I/O Coverage",
+          "url": "https://techstartups.com/2026/05/20/google-launches-gemini-3-5-flash-and-omni-world-model-at-i-o-2026-as-ai-race-with-openai-heats-up/",
+          "date": ""
+        },
+        {
+          "name": "Gemini 3.5 Flash Review",
+          "url": "https://aitoolsrecap.com/Blog/gemini-3-5-flash-review-benchmarks-pricing-2026",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic Commits $45B to SpaceX Compute Over 3 Years",
+      "deck": "May 2026 · SpaceX S-1 Filing",
+      "summary_line": "SpaceX's IPO prospectus revealed that Anthropic will pay $1.25 billion per month for cloud computing services — totaling nearly $45 billion over three years.",
+      "tags": [
+        "Model News"
+      ],
+      "topic": "models",
+      "body": [
+        "SpaceX's IPO prospectus revealed that Anthropic will pay $1.25 billion per month for cloud computing services — totaling nearly $45 billion over three years. The deal funds SpaceX's AI infrastructure buildout while giving Anthropic the compute muscle to train and serve its Claude models at scale. This is one of the largest AI infrastructure commitments ever disclosed."
+      ],
+      "sources": [
+        {
+          "name": "Full Details",
+          "url": "https://www.pws.io/spacexs-45-billion-anthropic-deal-could-fund-its-ai-buildout-three-times-over",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "GPT-5.5 Instant Update & OpenAI Model Retirements",
+      "deck": "May 28, 2026 · OpenAI",
+      "summary_line": "OpenAI updated GPT-5.5 Instant on May 28 with unspecified improvements.",
+      "tags": [
+        "Model News"
+      ],
+      "topic": "models",
+      "body": [
+        "OpenAI updated GPT-5.5 Instant on May 28 with unspecified improvements. Meanwhile, the company confirmed the retirement of GPT-4o, GPT-4.1, GPT-4.1-mini, and GPT-4.1-nano from the API, effectively consolidating its lineup around the GPT-5.x family and o-series reasoning models."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI Release Notes",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "\"BadHost\" Vulnerability Threatens Millions of AI Agents",
+      "deck": "CVE-2026-48710 · Severity 7/10 (High) · May 22, 2026",
+      "summary_line": "A critical host-header injection flaw in Starlette (the ASGI core behind FastAPI) lets unauthenticated attackers bypass path-based authentication middleware.",
+      "tags": [
+        "AI Agent Ecosystem"
+      ],
+      "topic": "agents",
+      "body": [
+        "A critical host-header injection flaw in Starlette (the ASGI core behind FastAPI) lets unauthenticated attackers bypass path-based authentication middleware. Dubbed BadHost, the vulnerability affects virtually the entire Python AI serving stack: vLLM, LiteLLM, MCP servers, FastAPI agent frameworks, and model management dashboards. Fixed in Starlette 1.0.1 — all agent builders should update immediately."
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica Coverage",
+          "url": "https://arstechnica.com/information-technology/2026/05/millions-of-ai-agents-imperiled-by-critical-vulnerability-in-open-source-package/",
+          "date": ""
+        },
+        {
+          "name": "Technical Deep Dive",
+          "url": "https://byteiota.com/cve-2026-48710-badhost-starlette-fastapi-ai-agents/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Alipay Launches Payment Tools for AI Shopping Agents",
+      "deck": "May 2026 · SCMP",
+      "summary_line": "Alipay introduced two flagship products: the AI Wallet — a consumer-facing interface for users to monitor, manage, and authorize tasks carried out by AI agents during transactions — and agent-facing payment APIs.",
+      "tags": [
+        "AI Agent Ecosystem"
+      ],
+      "topic": "agents",
+      "body": [
+        "Alipay introduced two flagship products: the AI Wallet — a consumer-facing interface for users to monitor, manage, and authorize tasks carried out by AI agents during transactions — and agent-facing payment APIs. This infrastructure could unlock an entire economy of autonomous AI shoppers, travel bookers, and service negotiators."
+      ],
+      "sources": [
+        {
+          "name": "SCMP Report",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3354876/alipay-launches-payment-tools-ai-agents-shop-you",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google Bets Distribution Over Habit for AI Agent Adoption",
+      "deck": "May 2026 · AI Weekly",
+      "summary_line": "Google's strategy for AI agent adoption relies on distribution through existing surfaces (Search, Gmail, YouTube, Android) rather than building new habits.",
+      "tags": [
+        "AI Agent Ecosystem"
+      ],
+      "topic": "agents",
+      "body": [
+        "Google's strategy for AI agent adoption relies on distribution through existing surfaces (Search, Gmail, YouTube, Android) rather than building new habits. If Gemini agent adoption lags through Q3 2026, Google faces advertiser scrutiny over whether AI-native surfaces cannibalize Search click-through revenue without replacing it. The company launched 24/7 AI agent \"Spark\" to 900M+ users at I/O."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly Analysis",
+          "url": "https://aiweekly.co/alerts/google-bets-distribution-over-habit-to-push-ai-agents",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Study: Why AI Agent Teams Often Fail to Work Together",
+      "deck": "May 2026 · Science News",
+      "summary_line": "New research highlights that multi-agent AI systems frequently break down in real-world settings despite performing well in controlled benchmarks.",
+      "tags": [
+        "AI Agent Ecosystem"
+      ],
+      "topic": "agents",
+      "body": [
+        "New research highlights that multi-agent AI systems frequently break down in real-world settings despite performing well in controlled benchmarks. The study identifies coordination failures, priority conflicts, and \"agent hallucination cascades\" as key failure modes when agents must collaborate on complex tasks. Findings are particularly relevant as enterprises rush to deploy agent swarms for finance, science, and operations."
+      ],
+      "sources": [
+        {
+          "name": "Science News Article",
+          "url": "https://www.sciencenews.org/article/ai-agent-teams-fail-succeed-bots-chaos",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The Agent Ecosystem Is Maturing Toward Benchmarked Components",
+      "deck": "May 2026 · r/AI_Agents / DEV Community",
+      "summary_line": "Reddit's AI agent builder community is shifting from handcrafted agent behaviors toward evaluated, benchmarked, portable components.",
+      "tags": [
+        "AI Agent Ecosystem"
+      ],
+      "topic": "agents",
+      "body": [
+        "Reddit's AI agent builder community is shifting from handcrafted agent behaviors toward evaluated, benchmarked, portable components. Discussions center on standardized evaluation frameworks, reusable agent building blocks, and interoperability between agent platforms. The signal: the agent ecosystem is entering its \"npm moment\" — moving from custom craftsmanship to composable, testable modules."
+      ],
+      "sources": [
+        {
+          "name": "DEV Community Analysis",
+          "url": "https://dev.to/elva_copeland_20fbeb03ee6/the-ai-agent-signal-on-reddit-10-threads-builders-actually-argued-over-in-early-may-2026-3i2i",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Fireworks AI Targets $15B Valuation — 4× Jump in 7 Months",
+      "deck": "May 27, 2026 · Bloomberg",
+      "summary_line": "Fireworks AI, the inference infrastructure startup, is in talks to raise new funding at a $15 billion valuation — nearly 4× its $4B Series C valuation from October 2025.",
+      "tags": [
+        "Notable AI Applications & Funding"
+      ],
+      "topic": "funding",
+      "body": [
+        "Fireworks AI, the inference infrastructure startup, is in talks to raise new funding at a $15 billion valuation — nearly 4× its $4B Series C valuation from October 2025. The jump reflects surging enterprise demand for managed inference outside the hyperscalers, as companies seek vendor-neutral model serving infrastructure in an increasingly multi-model world."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg Report",
+          "url": "https://www.bloomberg.com/news/articles/2026-05-27/fireworks-ai-in-talks-for-funding-at-15-billion-valuation",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "KPMG Integrates Claude Across 276,000-Strong Workforce",
+      "deck": "May 19, 2026 · Anthropic",
+      "summary_line": "KPMG announced a strategic alliance with Anthropic, deploying Claude across its core business and workforce of more than 276,000 professionals.",
+      "tags": [
+        "Notable AI Applications & Funding"
+      ],
+      "topic": "funding",
+      "body": [
+        "KPMG announced a strategic alliance with Anthropic, deploying Claude across its core business and workforce of more than 276,000 professionals. This represents one of the largest enterprise AI rollouts to date, bringing frontier AI capabilities to audit, tax, and advisory services at unprecedented scale."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic Newsroom",
+          "url": "https://www.anthropic.com/news",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "SpaceX IPO Filing Reveals Massive AI Compute Business",
+      "deck": "May 2026 · Multiple Sources",
+      "summary_line": "SpaceX's S-1 filing ahead of its own IPO revealed a booming AI compute business, with the $45B Anthropic deal as the anchor tenant.",
+      "tags": [
+        "Notable AI Applications & Funding"
+      ],
+      "topic": "funding",
+      "body": [
+        "SpaceX's S-1 filing ahead of its own IPO revealed a booming AI compute business, with the $45B Anthropic deal as the anchor tenant. The filing positions SpaceX not just as a launch company but as a major AI infrastructure provider, leveraging its Starlink network and data center investments to compete with AWS, Azure, and GCP in the AI cloud market."
+      ],
+      "sources": [
+        {
+          "name": "NYT DealBook",
+          "url": "https://www.nytimes.com/2026/05/21/business/dealbook/spacex-openai-anthropic-ipo.html",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "LLM Model Pricing: OpenAI",
+      "note": "",
+      "columns": [
+        "Model",
+        "Input / MTok",
+        "Output / MTok",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "GPT-5.5 Pro",
+          "$30.00",
+          "$180.00",
+          "🏆 Flagship reasoning · 6× base price"
+        ],
+        [
+          "GPT-5.5",
+          "$5.00",
+          "$30.00",
+          "1.05M context · 128K max output"
+        ],
+        [
+          "GPT-5.5 Instant",
+          "$2.50",
+          "$15.00",
+          "⚡ Updated May 28 · Speed-optimized"
+        ],
+        [
+          "o3 (reasoning)",
+          "$10.00",
+          "$40.00",
+          "Deep reasoning model"
+        ],
+        [
+          "o4-mini (reasoning)",
+          "$1.10",
+          "$4.40",
+          "Fast affordable reasoning"
+        ],
+        [
+          "GPT-4o",
+          "$2.50",
+          "$10.00",
+          "⚠️ Retired from API Feb 2026"
+        ],
+        [
+          "GPT-4.1",
+          "$2.00",
+          "$8.00",
+          "⚠️ Retired May 2026"
+        ],
+        [
+          "GPT-4.1-mini",
+          "$0.40",
+          "$1.60",
+          "⚠️ Retired May 2026"
+        ],
+        [
+          "GPT-4.1-nano",
+          "$0.10",
+          "$0.40",
+          "⚠️ Retired May 2026"
+        ]
+      ]
+    },
+    {
+      "title": "Anthropic (Claude)",
+      "note": "All Claude models: output tokens = 5× input. Prompt caching available, up to 90% discount on cache hits.",
+      "columns": [
+        "Model",
+        "Input / MTok",
+        "Output / MTok",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Claude Opus 4.8 🆕",
+          "$5.00",
+          "$25.00",
+          "🔥 NEW May 28 · Fast mode $10/$50"
+        ],
+        [
+          "Claude Opus 4.7",
+          "$5.00",
+          "$25.00",
+          "Previous flagship · Still available"
+        ],
+        [
+          "Claude Opus 4.6",
+          "$3.00",
+          "$15.00",
+          "Legacy Opus"
+        ],
+        [
+          "Claude Sonnet 4.6",
+          "$3.00",
+          "$15.00",
+          "Balanced workhorse"
+        ],
+        [
+          "Claude Haiku 4.5",
+          "$1.00",
+          "$5.00",
+          "Fast & efficient"
+        ]
+      ]
+    },
+    {
+      "title": "Google Gemini",
+      "note": "Free tier via AI Studio: up to 1M tokens/day. Context caching: ~90% discount on reused prompts. Batch processing at 50% discount.",
+      "columns": [
+        "Model",
+        "Input / MTok",
+        "Output / MTok",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Gemini 3.5 Flash 🆕",
+          "$1.50",
+          "$9.00",
+          "🔥 New default · I/O 2026 · 1M context"
+        ],
+        [
+          "Gemini 2.5 Pro",
+          "$1.25 – $2.50",
+          "$10.00 – $15.00",
+          "Tiered by context length (≤200K / >200K)"
+        ],
+        [
+          "Gemini 2.5 Flash",
+          "$0.30",
+          "$2.50",
+          "Cost-efficient speed"
+        ],
+        [
+          "Gemini 2.5 Flash-Lite",
+          "$0.10",
+          "$0.30",
+          "Ultra low-cost · Preview"
+        ]
+      ]
+    },
+    {
+      "title": "DeepSeek",
+      "note": "Legacy deepseek-chat / deepseek-reasoner deprecating July 24, 2026. Cache miss pricing shown.",
+      "columns": [
+        "Model",
+        "Input / MTok",
+        "Output / MTok",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "deepseek-v4-flash",
+          "$0.14",
+          "$0.28",
+          "Cache hit: $0.014 · 1M context"
+        ],
+        [
+          "deepseek-v4-pro",
+          "$1.74 $0.435",
+          "$3.48 $0.87",
+          "⏰ 75% OFF ends May 31 (2 days!)"
+        ]
+      ]
+    },
+    {
+      "title": "Kimi / Moonshot",
+      "note": "K2 series being gradually phased toward K2.6 as default. K2.5 recommended for multimodal workloads.",
+      "columns": [
+        "Model",
+        "Input / MTok",
+        "Output / MTok",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "kimi-k2.6",
+          "$0.95",
+          "$4.00",
+          "Flagship · 262K context · Vision"
+        ],
+        [
+          "kimi-k2.5",
+          "$0.60",
+          "$3.00",
+          "Balanced · Cached: $0.16 input"
+        ]
+      ]
+    },
+    {
+      "title": "Alibaba Qwen (Notable Addition)",
+      "note": "",
+      "columns": [
+        "Model",
+        "Input / MTok",
+        "Output / MTok",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Qwen 3.7-Max 🆕",
+          "$0.55",
+          "$2.20",
+          "🔥 Released May 2026 · 1M context"
+        ]
+      ]
+    },
+    {
+      "title": "Quick Stats & This Week by the Numbers",
+      "note": "",
+      "columns": [
+        "🔺 Price Increases",
+        "None this week"
+      ],
+      "rows": [
+        [
+          "🆕 New Models",
+          "Claude Opus 4.8 (May 28), Gemini 3.5 Flash (May 19), Qwen 3.7-Max (May), Gemini Omni (May 19)"
+        ],
+        [
+          "⚠️ Retired Models",
+          "GPT-4o, GPT-4.1, GPT-4.1-mini, GPT-4.1-nano (OpenAI, May 2026)"
+        ],
+        [
+          "💰 Major Funding",
+          "Fireworks AI $15B valuation (May 27), SpaceX/Anthropic $45B compute deal"
+        ],
+        [
+          "🏛️ IPO Watch",
+          "OpenAI confidential filing, SpaceX S-1 filed, Anthropic reportedly exploring"
+        ],
+        [
+          "🔐 Security",
+          "BadHost (CVE-2026-48710) — update Starlette to ≥1.0.1"
+        ],
+        [
+          "⏰ Upcoming Deadline",
+          "DeepSeek V4-Pro 75% promo pricing ends May 31, 2026 (2 days)"
+        ]
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Quick Stats & This Week by the Numbers",
+      "body": [
+        "1",
+        "New Flagship Model (Claude Opus 4.8)",
+        "$45B",
+        "Anthropic → SpaceX 3-Year Compute Deal",
+        "$15B",
+        "Fireworks AI New Valuation",
+        "75% OFF",
+        "DeepSeek V4-Pro Ends May 31",
+        "🧠 Daily AI Digest • Friday, May 29, 2026 pradykar.com/daily-digest/2026-05-29.html Pricing verified from official API docs and trusted third-party aggregators as of May 29, 2026. Prices subject to change. Not financial advice."
+      ],
+      "sources": []
+    }
+  ]
+}

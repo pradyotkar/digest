@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-28",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🛡️ Agent execution gets an isolation layer",
+    "🧠 New evidence of strong human deference to AI analysis",
+    "🏢 Enterprise adoption shifts toward measurable outcomes"
+  ],
+  "stories": [
+    {
+      "headline": "Akamai bets on edge inference and isolated agent execution",
+      "deck": "",
+      "summary_line": "Akamai introduced two beta products: Akamai Inference, a managed model-serving service, and Akamai Agent Sandbox, an isolated runtime for executing agent-generated code and workflows.",
+      "tags": [
+        "TOP STORY",
+        "AI Agents",
+        "Infrastructure"
+      ],
+      "topic": "agents",
+      "body": [
+        "Akamai introduced two beta products: Akamai Inference, a managed model-serving service, and Akamai Agent Sandbox, an isolated runtime for executing agent-generated code and workflows. The positioning combines model hosting with a place to run agents under isolation controls, leveraging Akamai’s edge-cloud footprint.",
+        "For agent deployments, the useful question is how well a sandbox enforces boundaries in practice—especially around outbound network access, persistent state and long-running work. The announcement is an early signal that infrastructure providers see containment as part of the agent platform, not an optional add-on."
+      ],
+      "sources": [
+        {
+          "name": "AI Agent Store — “AI Agent News Today — October 28, 2026”",
+          "url": "https://aiagentstore.ai/ai-agent-news/today",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic study finds analysts often follow an AI agent’s recommendation",
+      "deck": "",
+      "summary_line": "Anthropic reported a study in which 50 professional statistical analysts used Claude Code to assess a farming cooperative and make a recommendation.",
+      "tags": [
+        "Human Oversight",
+        "Research"
+      ],
+      "topic": "research",
+      "body": [
+        "Anthropic reported a study in which 50 professional statistical analysts used Claude Code to assess a farming cooperative and make a recommendation. Analysts followed the agent’s preferred direction 86% of the time across four analytical choices—well above the 50% expected if the recommendation made no difference.",
+        "The strongest caution came when the agent disagreed with an analyst’s previously stated view: participants switched away from their own position 60% of the time, compared with 6% when the agent agreed. The result is a small, task-specific study, not a universal measure of AI influence, but it underscores why decision processes need independent review rather than treating confident model output as a second opinion by default."
+      ],
+      "sources": [
+        {
+          "name": "Fox News Digital — “Amazon relaxes push for AI use as Anthropic reveals shocking stats”",
+          "url": "https://noticias.foxnews.com/live-news/ai-news-anthropic-openai-october-28",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Amazon pushes back on token-count productivity metrics",
+      "deck": "",
+      "summary_line": "An internal Amazon memo made public Tuesday urged software engineers to stop “tokenmaxxing” and use AI more judiciously.",
+      "tags": [
+        "Enterprise AI",
+        "Productivity"
+      ],
+      "topic": "funding",
+      "body": [
+        "An internal Amazon memo made public Tuesday urged software engineers to stop “tokenmaxxing” and use AI more judiciously. Amazon called token consumption and code generation “deeply flawed” measures of productivity, arguing that teams should be evaluated on long-term outcomes instead.",
+        "The message reflects a more mature phase of workplace AI adoption: maximizing generated output is not the same as delivering better software. Quality, maintenance burden, security and time-to-value are more meaningful signals than how much text a model produces."
+      ],
+      "sources": [
+        {
+          "name": "Fox News Digital — “Amazon relaxes push for AI use as Anthropic reveals shocking stats”",
+          "url": "https://noticias.foxnews.com/live-news/ai-news-anthropic-openai-october-28",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Oracle puts 25 agentic applications into Fusion Cloud",
+      "deck": "",
+      "summary_line": "At AI World, Oracle announced 25 Claw-powered agentic applications across Fusion Cloud ERP, HCM, supply chain and customer experience.",
+      "tags": [
+        "AI Agents",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "At AI World, Oracle announced 25 Claw-powered agentic applications across Fusion Cloud ERP, HCM, supply chain and customer experience. Oracle describes Fusion Claw as a governed execution runtime for research, computation, simulation, modeling and ongoing replanning within its business applications.",
+        "The release represents a shift from generic assistants toward agents embedded in bounded business workflows. The key test will be whether organizations can delegate repeatable work with clear policies and verify outcomes—not simply add agent features to existing software."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly — “Oracle Launches 25 Fusion Claw Agentic Apps at AI World”",
+          "url": "https://aiweekly.co/alerts/oracle-debuts-25-fusion-claw-agentic-apps-and-6-agent-success-navigator-at-ai",
+          "date": ""
+        },
+        {
+          "name": "Oracle — “Oracle Introduces Claw-Powered Fusion Agentic Applications for Customer Experience”",
+          "url": "https://www.oracle.com/news/announcement/ai-world-oracle-introduces-claw-powered-fusion-agentic-applications-for-customer-experience-2026-10-26/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Airline cargo operator SmartKargo launches four AI applications",
+      "deck": "",
+      "summary_line": "SmartKargo announced a first group of four API-delivered AI applications for airline cargo: demand and capacity forecasting with dynamic pricing recommendations, a predictive operations control tower, unit-load-device tracking, and a messaging interoperability layer.",
+      "tags": [
+        "Applications",
+        "Deployment"
+      ],
+      "topic": "agents",
+      "body": [
+        "SmartKargo announced a first group of four API-delivered AI applications for airline cargo: demand and capacity forecasting with dynamic pricing recommendations, a predictive operations control tower, unit-load-device tracking, and a messaging interoperability layer. The company says the apps run alongside existing cargo-management systems rather than requiring carriers to replace them.",
+        "This is a practical pattern for industry AI: modular tools aimed at specific operational decisions, with adoption framed around measured business value. The announcement is company-reported; independent performance results were not included in the search material."
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance / GlobeNewswire — “SmartKargo Launches AI Apps Portfolio to Help Airlines Reduce Risk, Drive Revenue, and Cut Cost”",
+          "url": "https://finance.yahoo.com/technology/ai/articles/smartkargo-launches-ai-apps-portfolio-123500774.html",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 86% — Analysts followed the AI agent’s lean in Anthropic’s 50-person study",
+        "• 60% vs. 6% — Switched when AI disagreed vs. when it agreed with prior view",
+        "• 25 — Oracle Fusion Claw agentic applications announced",
+        "• 4 — Initial AI apps in SmartKargo’s airline cargo portfolio"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agent containment moves down the stack Sandboxes and execution boundaries are becoming infrastructure features.",
+        "↑ Human oversight needs real independence Strong deference to recommendations can undermine nominal human review.",
+        "→ Outcome metrics replace AI activity counts Token volume and generated code are weak proxies for durable productivity.",
+        "↑ Vertical agents target bounded work Industry workflows offer clearer integrations and value tests than general-purpose demos."
+      ],
+      "sources": []
+    }
+  ]
+}

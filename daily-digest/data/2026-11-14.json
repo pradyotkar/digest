@@ -1,0 +1,359 @@
+{
+  "date": "2026-11-14",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🚀 Nvidia after Huang: DOJ opens multiple probes, the first earnings without its founder lands Nov 17, and AP says the scandal is sharpening the U.S.–China AI race ahead of Trump's visit",
+    "⚡ ChatGPT Wallet: OpenAI's 'dots' agents can now pay — tokenized AmEx/Mastercard/Visa rails, biometric check per purchase — while Gemini goes read-only into Google Wallet",
+    "📈 Anthropic roadshow sells safety: Amodei's \"we're very paranoid\" with JPMorgan's Dimon, as METR clocks the lab at roughly 2x its historical pace of capability gains"
+  ],
+  "stories": [
+    {
+      "headline": "Nvidia without its founder",
+      "deck": "Huang's shock resignation now reverberates into courtrooms and geopolitics — DOJ probes opened, first-ever earnings call Nov 17 under an interim CEO, and the scandal becoming a U.S.–China flashpoint",
+      "summary_line": "The company's own release was brutally short: Jensen Huang — President, CEO and director since 1993 — resigned Thursday, November 12, effective immediately, no reason given.",
+      "tags": [
+        "TOP STORY",
+        "Policy",
+        "Industry"
+      ],
+      "topic": "policy",
+      "body": [
+        "The company's own release was brutally short: Jensen Huang — President, CEO and director since 1993 — resigned Thursday, November 12, effective immediately, no reason given. CFO Colette Kress, at Nvidia since 2013 with prior finance stints at Cisco and Microsoft, keeps her job while serving as interim CEO with no timeline for a successor, and longtime director Harvey C. Jones, former CEO of Synopsys, becomes the company's first-ever board chair — a governance post Nvidia never needed in 33 years. NPR filed the departure \"amid spy scandal,\" a reference to the October 29 New York Times report tying Huang to an executive at Megaspeed, a Singapore-based customer that U.S. officials suggested — never proven publicly — may work for Chinese intelligence, and to a second affair with a direct report reported November 11 that triggered a board investigation. Markets did the rest: a detailed read of the 8-K and tape puts the stock down more than 13% at Thursday's open, wiping out roughly half a trillion dollars in value — Bloomberg's tally via IT Home says as much as 14%, dragging AI-linked names — though Yahoo's coverage noted a bounce since, and Bloomberg's bottom line was that Wall Street remains unworried about the AI investment boom itself.",
+        "Today the story turned geopolitical. The Associated Press reports this morning that the scandal is heightening America's AI rivalry with China ahead of President Trump's visit — the chips Huang personally sold are the contested terrain. NineZenith's Saturday brief, citing Semafor, adds that the Justice Department has opened multiple investigations into Nvidia — an antitrust probe plus two inquiries involving Megaspeed and Super Micro — with no criminal charges indicated so far; the same brief flags two high-severity local privilege-escalation flaws in Nvidia's Linux GPU driver (NvRoot, CVE-2026-47591) that could let GPU renters break into cloud hosts. House Foreign Affairs chair Brian Mast says Huang could testify as soon as next week, subpoena notwithstanding. And Tuesday, November 17, Kress takes the podium for the first fiscal-Q3 earnings call in Nvidia history without Huang — at roughly 6% of the S&P 500, the succession question is now a market-structure question.",
+        "📎 NVIDIA Investor Relations (investor.nvidia.com, Nov 12) · NPR (npr.org, Nov 12) · AP via Yahoo News (Nov 14) · NineZenith/Semafor (ninezenith.com, Nov 14) · Bloomberg via KuCoin Flash (Nov 14) · GuruFocus via Yahoo Finance (Nov 12–14) — Retrieved November 14, 2026."
+      ],
+      "sources": [
+        {
+          "name": "company's own release",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx",
+          "date": ""
+        },
+        {
+          "name": "NPR filed the departure \"amid spy scandal,\"",
+          "url": "https://www.npr.org/2026-11-12/nx-s1-6037833/jensen-huang-nvidia-stepped-down",
+          "date": ""
+        },
+        {
+          "name": "a detailed read of the 8-K and tape",
+          "url": "https://pasqualepillitteri.it/en/news/32533/jensen-huang-resigns-nvidia-ceo-colette-kress-interim",
+          "date": ""
+        },
+        {
+          "name": "Bloomberg's tally via IT Home says as much as 14%",
+          "url": "https://kucoin.com/news/flash/wall-street-unworried-about-ai-investment-hype-despite-huang-s-nvidia-ceo-exit",
+          "date": ""
+        },
+        {
+          "name": "Yahoo's coverage",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-ceo-jensen-huang-steps-230604329.html",
+          "date": ""
+        },
+        {
+          "name": "The Associated Press reports this morning",
+          "url": "https://yahoo.com/news/politics/articles/nvidia-scandal-heightening-americas-ai-051745792.html?fr=sycsrp_catchall",
+          "date": ""
+        },
+        {
+          "name": "NineZenith's Saturday brief, citing Semafor",
+          "url": "https://ninezenith.com/en/insights/daily-ai-20261114.html",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The agents get a wallet",
+      "deck": "OpenAI launches ChatGPT Wallet with AmEx, Mastercard and Visa so 'dots' can pay — with a biometric gate on every purchase — while Google points Gemini at Google Wallet, read-only",
+      "summary_line": "Reuters and CNBC report OpenAI announced ChatGPT Wallet on Friday, letting its always-on \"dots\" agents complete online purchases on a user's behalf after explicit approval.",
+      "tags": [
+        "Product",
+        "AI Agents",
+        "Commerce"
+      ],
+      "topic": "agents",
+      "body": [
+        "Reuters and CNBC report OpenAI announced ChatGPT Wallet on Friday, letting its always-on \"dots\" agents complete online purchases on a user's behalf after explicit approval. The design is deliberately conservative: built with American Express, Mastercard and Visa, it uses payment tokens so neither the agent nor the merchant ever sees the user's actual card details, requires a biometric check such as Face ID for every transaction, and preserves existing card rewards and protections. Access starts with U.S. ChatGPT Pro subscribers aged 18+ with eligible cards, extending to agents in ChatGPT Work and Codex; OpenAI says it is not taking a cut of transactions at launch — though CNBC notes the plumbing could seed a new revenue stream — and is publishing guidance so businesses can accept agent-led checkouts without breaking existing systems. Seeking Alpha adds the friction: some merchants may simply block agents.",
+        "Google's answer moves the money question one notch back. Museum of AI's Saturday brief and the Nov 14 news briefing report an optional U.S. link between the Gemini app and Google Wallet: tag @Google Wallet to review past spending, catch forgotten subscriptions, generate budget charts or plan holiday buys, with deeper insight by linking bank and card accounts via Plaid — strictly read-only: Gemini cannot move money, pay, or manage accounts, and the link is revocable at any time. Two philosophies of agentic finance shipped in 24 hours: an agent that spends under a biometric gate versus an assistant that only reads. The rails business agrees the spend era is coming: CX Network notes machine-readable loyalty-payments platform Imprint raised $130M (Khosla-led, with Thrive and Ribbit) explicitly positioning for agentic commerce.",
+        "📎 Reuters (reuters.com, Nov 13) · CNBC (cnbc.com, Nov 13) · Seeking Alpha (Nov 13) · Museum of AI (aimuseum.se, Nov 14) · AI News Briefing (news-insight-ai.web.app, Nov 14) · CX Network (cxnetwork.com, Nov 13) — Retrieved November 14, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/openai-launches-chatgpt-wallet-letting-ai-agents-pay-purchases-2026-11-13/",
+          "date": ""
+        },
+        {
+          "name": "CNBC report",
+          "url": "https://www.cnbc.com/2026-11-13/openai-chatgpt-wallet-dot-purchases.html",
+          "date": ""
+        },
+        {
+          "name": "Seeking Alpha adds the friction",
+          "url": "https://seekingalpha.com/news/4672438-openai-launches-chatgpt-wallet-that-lets-agents-make-purchases",
+          "date": ""
+        },
+        {
+          "name": "Museum of AI's Saturday brief",
+          "url": "https://aimuseum.se/pages/daily/2026-11-14-ainews.html",
+          "date": ""
+        },
+        {
+          "name": "the Nov 14 news briefing",
+          "url": "https://news-insight-ai.web.app/en/news/20261114_ai-news-daily",
+          "date": ""
+        },
+        {
+          "name": "CX Network notes",
+          "url": "https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-november-13/amp",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Selling safety to the street",
+      "deck": "Amodei told JPMorgan's Dimon \"we're very paranoid\" as the Anthropic roadshow closed its first week — with METR's estimate that the lab runs at 2x its historical pace now part of the pitch",
+      "summary_line": "TechXplore reports today that Friday's headliner event paired CEO Dario Amodei with JPMorgan CEO Jamie Dimon — JPM being a lead underwriter — where Amodei pitched investors on AI safety and a strict \"no jerks\" hiring culture: \"We're very paranoid,\" he said, days before the debut.",
+      "tags": [
+        "Funding",
+        "Safety"
+      ],
+      "topic": "funding",
+      "body": [
+        "TechXplore reports today that Friday's headliner event paired CEO Dario Amodei with JPMorgan CEO Jamie Dimon — JPM being a lead underwriter — where Amodei pitched investors on AI safety and a strict \"no jerks\" hiring culture: \"We're very paranoid,\" he said, days before the debut. The corrected prospectus, as compiled here, offers 825 million Class A shares at $70–$78 (about $64.4B at the top; Anthropic sells 801.4M of them, ticker ANT on Nasdaq) and is expected to price before Thanksgiving. Reuters' roadshow read: investors are flooding in — but openly question the durability of the AI lead behind the numbers, with the schedule running through next Wednesday.",
+        "The report card Amodei is selling against is external and fresh. The Verge notes the METR risk assessment, submitted November 3 after a process running from mid-August, finds Anthropic is \"likely improving the capabilities of their models on well-specified tasks at around twice the rate\" of its March 2024–October 2025 baseline — likely thanks to extensive AI-for-R&D — a range METR puts at 1.3x–3x. The analysis adds that such acceleration could bring meaningful progress toward recursive self-improvement by 2027, the AI Futures Project's median estimate for a superhuman AI researcher now also sits in 2027, and the S-1 filings indicate the company could soon reach the Responsible Scaling Policy threshold tied to AI-accelerated progress. Co-founder Sam McCandlish says Anthropic will publish its own internal measurement of the speed of AI progress. The irony the roadshow has to manage: Amodei's September \"We Must Pace the Frontier\" essay is now a selling feature — safety as brand — on the way to one of the largest listings ever.",
+        "📎 TechXplore (techxplore.com, Nov 14) · Reuters (reuters.com, Nov 13) · The Verge (theverge.com, Nov 13) · METR (metr.org, Nov 5 blog) · Unbiased Headlines (Nov 13) — Retrieved November 14, 2026."
+      ],
+      "sources": [
+        {
+          "name": "TechXplore reports today",
+          "url": "https://techxplore.com/news/2026-11-anthropic-ceo-investors-safety-jerks.html",
+          "date": ""
+        },
+        {
+          "name": "as compiled here",
+          "url": "https://unbiasedheadlines.com/article/anthropic-puts-amodei-and-dimon-on-noon-livestream-to-sell-ipo-priced-at-70",
+          "date": ""
+        },
+        {
+          "name": "Reuters' roadshow read",
+          "url": "https://www.reuters.com/business/finance/investors-flock-anthropic-ipo-question-durability-ai-lead-2026-11-13",
+          "date": ""
+        },
+        {
+          "name": "The Verge notes",
+          "url": "https://theverge.com/archives/news/2026/11/13",
+          "date": ""
+        },
+        {
+          "name": "METR risk assessment",
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/#executive-summary",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The AI office war goes live",
+      "deck": "Claude Meetings rolls out — Claude joins Google Meet calls, drafts plans mid-conversation and writes the notes — as Anthropic's full suite (Sheets, Whiteboards, Data, connectors) squares up to Microsoft and Google",
+      "summary_line": "TechCrunch and Axios report Claude Meetings is rolling out in beta on Team and Enterprise plans: Claude joins a Google Meet call as a visible participant, follows the conversation and starts producing during it — drafting the plan being…",
+      "tags": [
+        "AI Agents",
+        "Product"
+      ],
+      "topic": "agents",
+      "body": [
+        "TechCrunch and Axios report Claude Meetings is rolling out in beta on Team and Enterprise plans: Claude joins a Google Meet call as a visible participant, follows the conversation and starts producing during it — drafting the plan being discussed, mapping timelines, answering questions in chat, and pulling last year's figures from connected work apps — with notes, action items and artifacts waiting on a post-call meeting page in claude.ai. Guardrails are explicit: Claude identifies itself in chat, won't join calls with external guests without admin authorization and automatically leaves when an external guest joins; beta exclusions cover ZDR, HIPAA-ready and CMEK organizations. Anthropic's own post says notes, transcripts and most in-call answers are free during beta, with in-call artifacts free through February 10, 2027 — and that transcript hand-offs to Gong, Granola, Fireflies, Otter, Attention and Plaud are coming. Axios' interview detail: after ~two months of internal testing, Claude is now \"a participant in nearly all\" of Anthropic's own meetings. VentureBeat prices the base: Team seats $20–25/user/month; Enterprise $20/seat with a 20-seat minimum and usage at API rates.",
+        "The Verge's verdict: \"Anthropic has its own AI-powered office suite now\" — Claude Meetings plus Sheets, Whiteboards, generally available Claude Data (ex-Dashboards), Docs/Slides/Design/Motion and interactive connectors that open full Adobe, Atlassian and HubSpot apps inside Claude. The launch landed Tuesday the same hours Anthropic opened its IPO roadshow, and it is aimed squarely at Microsoft's Facilitator in Teams and Google's Gemini meeting notes, with Meta's Muse agent building mini-apps on the other flank. The strategic tell for the roadshow (above): the pitch isn't a model company anymore, it's a workplace system of record — and the free-until-February artifacts are the classic land-grab pricing.",
+        "📎 TechCrunch (techcrunch.com, Nov 10) · Axios (axios.com, Nov 10) · Anthropic/Claude.com (beta announcement, live Nov 14) · VentureBeat (Nov 10–11) · The Verge (theverge.com, Nov 10) — Retrieved November 14, 2026."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026-11-10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
+          "date": ""
+        },
+        {
+          "name": "Axios report",
+          "url": "https://www.axios.com/2026-11-10/anthropic-claude-meetings-knowledge-work",
+          "date": ""
+        },
+        {
+          "name": "Anthropic's own post",
+          "url": "https://claude.com/resources/articles/claude-meetings",
+          "date": ""
+        },
+        {
+          "name": "VentureBeat prices the base",
+          "url": "https://venturebeat.com/technology/anthropic-brings-claude-into-google-meet-to-draft-documents-and-whiteboards-during-your-meetings",
+          "date": ""
+        },
+        {
+          "name": "The Verge's verdict",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "November's model wave, priced",
+      "deck": "five frontier-tier APIs in twelve days — Fable 5.2 at 20% less than its predecessor, Gemini 4 Carbon/Hydrogen now GA — and an AI system just proved a quantum conjecture open since 2008",
+      "summary_line": "Beevr's November tracker counts five text/multimodal models shipped to APIs between November 1 and 13: Anthropic's Claude Fable 5.2 and gated Mythos 5.2 (Nov 9, both $8/$40 per million tokens, 1M-token context), OpenAI's approved-orgs-only…",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Beevr's November tracker counts five text/multimodal models shipped to APIs between November 1 and 13: Anthropic's Claude Fable 5.2 and gated Mythos 5.2 (Nov 9, both $8/$40 per million tokens, 1M-token context), OpenAI's approved-orgs-only GPT-6-Cyber (Nov 5, $20/$100), and Google's Gemini 4 Carbon (GA Nov 10, $2/$10 until November 30, then $4/$20) and Hydrogen (GA Nov 12, $1.50/$7.50). RealPython's weekly runs the Fable numbers: 20% cheaper than Fable 5.1, replies up to 30% faster, an optional fast mode at double the price ($16/$80) for up to 2.5x speed, and a jump on the BenchCAD 2.1 hardware-engineering test from 44.4 to 83.5 — while HelloGrowth's timeline pegs the Nov 9–10 enterprise wave (Claude Sheets/Whiteboards/connectors, ChatGPT Business Hub, the November Search core update) to the same week. Worth noting Anthropic's own advice: start on Opus 5.5 and move to Fable 5.2 only when higher-effort evals still fall short — a lab telling customers not to default-upgrade.",
+        "The application headline: RealPython also flags that PSI's research system — running a non-public Anthropic model — proved the Aaronson-Ambainis conjecture, open in quantum computing since 2008, and the proof was accepted by the Lean proof assistant, with the paper and proofs public — the checkmark that matters: machine-verifiable, not vibes. RealPython's framing is the one to keep: AI can now settle named open problems, which is a different category of claim from any leaderboard score above.",
+        "📎 Beevr.ai (beevr.ai, Nov 13 roundup) · RealPython (realpython.com, Nov 13) · PSI (psi.inc/research/aaronson-ambainis) · HelloGrowth (hellogrowth.ai, Nov) — Retrieved November 14, 2026."
+      ],
+      "sources": [
+        {
+          "name": "Beevr's November tracker",
+          "url": "https://beevr.ai/blog/ai-model-releases-november-2026",
+          "date": ""
+        },
+        {
+          "name": "RealPython's weekly",
+          "url": "https://realpython.com/ai-news-weekly-2026-11-13",
+          "date": ""
+        },
+        {
+          "name": "HelloGrowth's timeline",
+          "url": "https://hellogrowth.ai/en/blog/ai-news-november-2026",
+          "date": ""
+        },
+        {
+          "name": "the paper and proofs public",
+          "url": "https://psi.inc/research/aaronson-ambainis/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "The agent stack gets IPO-scale money",
+      "deck": "LangChain at $3B, Mirendil's $1B Series A to automate AI research, Cohere's double close — and Palo Alto reportedly in talks to buy agent-security's first big prize",
+      "summary_line": "AI Weekly's Saturday board leads with LangChain's $300M Series C at a $3B valuation led by Alphabet's CapitalG (GIC, DFJ Growth, IVP, Sapphire) — more than double its $1.25B mark from a year ago — with its LangSmith agent-ops platform now…",
+      "tags": [
+        "Funding",
+        "AI Agents"
+      ],
+      "topic": "funding",
+      "body": [
+        "AI Weekly's Saturday board leads with LangChain's $300M Series C at a $3B valuation led by Alphabet's CapitalG (GIC, DFJ Growth, IVP, Sapphire) — more than double its $1.25B mark from a year ago — with its LangSmith agent-ops platform now past 7,000 customers including Nvidia, Toyota, Salesforce, Harvey and Rippling (TechCrunch, Nov 13). Bigger: WSJ Pro reports Mirendil raised a $1B Series A led by Kleiner Perkins and Clearlake (Battery, Google, M13, Pear VC, S32 participating) — six months after a $200M seed, roughly a 5x mark-up, company release here — to automate frontier AI R&D itself; founded by Anthropic/OpenAI/DeepMind/xAI alumni, it ships Fern 0.1, a 10M-token-context model, and Lor, which orchestrates hundreds of autonomous coding and experiment agents. Outside reporting pegs post-money near $5B.",
+        "BetaKit reports Cohere closed two acquisitions Friday — AI code-review startup Cubic and Czech cybersecurity firm Aisle, the latter becoming \"Cohere Cyber\" — its third and fourth deals of 2026 after Reliant AI and the near-complete Aleph Alpha merger, funded by a Series E targeting up to CAD $7B at a CAD $35.7B valuation as it opens a Japanese entity for sovereign-AI demand. CX Network's Friday ledger adds the pattern: Palo Alto Networks is reportedly in talks to acquire agent-security startup Clutch Security for ~$500M cash plus milestones — its seventh deal this year — alongside Imprint's $130M, Future Secure AI's $82M round making it Australia's newest unicorn at $1.2B (ARR approaching $100M, ASX listing floated for 2027), WhiteMatter's $20M and Plurai's $13M seed for agent-failure simulation. The Journal's Nov 13 tally also notes a German AI robotics startup at an $8.5B valuation after new fundraising. Count the layers being bought — orchestration, governance, security, research automation — and the agent economy is consolidating faster than the models under it.",
+        "📎 AI Weekly (aiweekly.co, Nov 14) · TechCrunch (techcrunch.com, Nov 13) · WSJ Pro (wsj.com, Nov 13–14) · PR Newswire/Mirendil · BetaKit (betakit.com, Nov 13–14) · CX Network (cxnetwork.com, Nov 13) · ACROFAN/Cohere Japan (Nov 13) · Journal of the AI Universe (aiuniversejournal.org, Nov 13) — Retrieved November 14, 2026."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly's Saturday board",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "TechCrunch, Nov 13",
+          "url": "https://techcrunch.com/2026-11-13/ai-agent-startup-langchain-hits-3b-valuation/",
+          "date": ""
+        },
+        {
+          "name": "WSJ Pro reports",
+          "url": "https://www.wsj.com/pro/venture-capital/this-startup-raised-1-billion-to-build-ai-faster-and-with-fewer-humans-f7f07a59",
+          "date": ""
+        },
+        {
+          "name": "company release here",
+          "url": "https://prnewswire.com/news-releases/mirendil-raises-1b-to-democratize-frontier-ai-rd-302937248.html",
+          "date": ""
+        },
+        {
+          "name": "BetaKit reports",
+          "url": "https://betakit.com/cohere-buys-ai-code-review-startup-cubic-as-acquisition-spree-continues",
+          "date": ""
+        },
+        {
+          "name": "Series E targeting up to CAD $7B at a CAD $35.7B valuation",
+          "url": "https://us.acrofan.com/detail.php?number=1025684",
+          "date": ""
+        },
+        {
+          "name": "CX Network's Friday ledger",
+          "url": "https://www.cxnetwork.com/cx-experience/news/every-cx-start-up-funding-deal-you-need-to-know-november-13/amp",
+          "date": ""
+        },
+        {
+          "name": "The Journal's Nov 13 tally",
+          "url": "https://aiuniversejournal.org/projects/47-ai-startups-and-investment/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Policy round-up",
+      "deck": "the White House floats a 12-month liability shield for AI incident disclosure, the EU publishes its sandbox rulebook, New York's frontier registry opens — and 40% of game developers now use generative AI",
+      "summary_line": "AI Weekly, citing Bloomberg: at the Trump AI task force's second meeting on November 12, officials recommended federal agencies grant at least a year of regulatory flexibility to AI companies that voluntarily disclose cyber vulnerabilities…",
+      "tags": [
+        "AI Policy",
+        "Industry"
+      ],
+      "topic": "policy",
+      "body": [
+        "AI Weekly, citing Bloomberg: at the Trump AI task force's second meeting on November 12, officials recommended federal agencies grant at least a year of regulatory flexibility to AI companies that voluntarily disclose cyber vulnerabilities or incidents in good faith, calling existing enforcement standards a \"chilling effect\" on information sharing; the non-binding guidance also backs a voluntary incident-reporting pipeline feeding defensive data back to industry and reauthorizing the 2015 Cybersecurity Information Sharing Act — without overriding public health or safety obligations. Central Intelligence's governance briefing covers the EU side: the Commission published common operating rules for AI regulatory sandboxes (adopted Nov 10) — every Member State must stand up at least one sandbox by August 2, 2027, complete applications assessed within three months, exit reports in 45 working days, recognized across borders but conferring no market-entry certification. The same briefing relays, with an unverified flag, that New York has opened registration ahead of its RAISE Act's January 1 start: frontier developers with >$500M annual revenue would register, publish safety frameworks and report critical incidents within 72 hours, at penalties up to $1M (first violation) and $3M after.",
+        "And the creative industries have voted: Agentdex's Saturday pulse cites GDC's November survey of 2,600+ game workers finding 40% now use generative AI at work, up from 36% last year — while GamesRadar reports Crimson Desert maker Pearl Abyss telling Q3 earnings shareholders it is implementing AI \"throughout our entire development pipeline\" — repetitive tasks, content support, test optimization — with core gameplay kept human-made and its creature-collector DokeV now targeted for late 2028. Adoption with an apology attached: the backlash-priced compromise is now the standard corporate sentence.",
+        "📎 Bloomberg via AI Weekly (bloomberg.com/aiweekly.co, Nov 14) · Central Intelligence AI Governance Briefing (centralintelligence.co, Nov 13) · GDC State of the Game Industry (gdconf.com, Nov 2026) · GamesRadar (gamesradar.com, Nov 13, via Agentdex, Nov 14) — Retrieved November 14, 2026."
+      ],
+      "sources": [
+        {
+          "name": "AI Weekly, citing Bloomberg",
+          "url": "https://aiweekly.co/ai-news-today",
+          "date": ""
+        },
+        {
+          "name": "Central Intelligence's governance briefing",
+          "url": "https://centralintelligence.co/aigov/briefings/20261113",
+          "date": ""
+        },
+        {
+          "name": "Agentdex's Saturday pulse",
+          "url": "https://agentdex.app/news/2026-11-14",
+          "date": ""
+        },
+        {
+          "name": "GDC's November survey",
+          "url": "https://gdconf.com/state-of-the-game-industry-november-2026/",
+          "date": ""
+        },
+        {
+          "name": "GamesRadar reports",
+          "url": "https://www.gamesradar.com/games/open-world/despite-crimson-deserts-ai-backlash-pearl-abyss-is-now-implementing-the-tech-throughout-our-entire-development-pipeline-including-for-upcoming-pokemon-like-dokev/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 33 yrs — Huang's tenure, ended Nov 12 — Kress interim CEO, Jones first board chair, earnings Nov 17, stock down up to ~14% at the open before a partial recovery",
+        "• 2x — METR: Anthropic's likely pace of capability gains on well-specified tasks vs. its 2024–25 baseline (range 1.3x–3x; possible RSI progress by 2027)",
+        "• $64.4B — Anthropic's offering at the top of the $70–$78 range — 825M shares, ticker ANT, pricing expected before Thanksgiving",
+        "• $1B — Mirendil's Series A (~$5B post-money) to automate frontier AI R&D — six months after its $200M seed; LangChain raised $300M at $3B",
+        "• 72 hrs — Reported critical-incident reporting window under New York's RAISE Act as its frontier-AI registration portal opens ahead of Jan 1 (unverified detail)",
+        "• 40% — GDC survey: game workers now using generative AI, up from 36% — Pearl Abyss pushing AI \"throughout our entire development pipeline\""
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agentic commerce got its treasury — and its first consent architecture ChatGPT Wallet's tokenized cards plus a biometric gate per purchase, Gemini's deliberately read-only Wallet link, Imprint's machine-readable loyalty rails, and merchant checkout guidance shipped in one news cycle. The labs are discovering that spending money is the surface where regulators, card networks and users all get a veto — so the conservative defaults are the product. Watch for the first agent transaction dispute, and for who arbitrates it.",
+        "↑ Nvidia's succession is now state infrastructure DOJ probes, a testimony-or-subpoena week in Congress, AP framing the scandal as a U.S.–China flashpoint before Trump's visit, and two CVEs in the driver that AI's GPU clouds run on: the chip company is being governed externally because it can no longer be governed internally alone. Nov 17's earnings call — Kress's first as CEO — sets the template for how much of AI's capex story survives being keyed to one person.",
+        "→ Safety is roadshow language; METR is the ticker Amodei selling \"we're very paranoid\" to Dimon's audience while an independent assessor puts his lab's own acceleration at ~2x — and the RSP threshold approaching in the S-1 — fuses the risk conversation to the valuation conversation. The White House's proposed 12-month liability shield for disclosure, New York's 72-hour incident clock and the EU sandbox rulebook complete the picture: safety now has a term sheet, and it prices.",
+        "↑ The agent stack consolidates before the IPO window shuts LangChain at $3B on 7,000 governance customers, Mirendil's $1B to automate the research layer, Cohere's fourth deal of the year, Palo Alto circling a $500M agent-security acquisition: every layer above the model — orchestration, ops, security, R&D — is being priced as if the agent economy is permanent. Claude Meetings' free-until-February artifacts are the same bet from the lab side: capture the meeting before the bill."
+      ],
+      "sources": []
+    }
+  ]
+}

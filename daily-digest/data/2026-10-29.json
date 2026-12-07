@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-29",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "⚡ Google debuts a cyber-focused frontier model",
+    "🎙️ Nvidia opens up multilingual speech AI",
+    "🛡️ New York enacts chatbot protections for minors"
+  ],
+  "stories": [
+    {
+      "headline": "Google introduces Gemini 4 Carbon, initially restricted to cyber defenders",
+      "deck": "",
+      "summary_line": "Google announced Gemini 4 Carbon, describing it as its strongest model and highlighting cybersecurity and long-horizon engineering work.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Cybersecurity"
+      ],
+      "topic": "models",
+      "body": [
+        "Google announced Gemini 4 Carbon, describing it as its strongest model and highlighting cybersecurity and long-horizon engineering work. The search result reports a score of 59 on Artificial Analysis Intelligence Index v5.0. Google is starting with vetted cyber defenders through its Fairwind Program before expanding access.",
+        "The staged rollout reflects a growing distinction between model capability and availability: advanced cyber functionality is being treated as a controlled release concern, not simply a general API launch. Reported benchmark and security claims come from the announcement and coverage; independent, broad real-world performance remains to be established."
+      ],
+      "sources": [
+        {
+          "name": "TechTimes — “Google Debuts Gemini 4 Carbon: Improved Coding, Agentic Task Capabilities”",
+          "url": "https://www.techtimes.com/articles/329651/20261029/google-debuts-gemini-4-carbon-improved-coding-agentic-task-capabilities.htm",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia releases open-weight transcription model for 40 languages",
+      "deck": "",
+      "summary_line": "Nvidia released Nemotron 3.5 Transcribe, a free, open-weight model that handles recorded audio in up to 40 languages.",
+      "tags": [
+        "Open Model",
+        "Speech AI"
+      ],
+      "topic": "models",
+      "body": [
+        "Nvidia released Nemotron 3.5 Transcribe, a free, open-weight model that handles recorded audio in up to 40 languages. The company says it can translate 31 languages to and from English, process recordings up to an hour, and distinguish as many as eight speakers. Nvidia also released version 2 of its open-source Granary speech dataset.",
+        "The model is positioned for deployment from edge devices to data-center hardware. The release strengthens the open-model option for transcription workloads, while benchmark leadership claims cited in coverage are Nvidia's and should be validated on each deployment's audio and latency needs."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “Voice AI in vogue: Nvidia releases new open transcription model”",
+          "url": "https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Epic says AI coding tools now contribute to Unreal Engine and Fortnite",
+      "deck": "",
+      "summary_line": "Epic Games CEO Tim Sweeney confirmed the company uses Anthropic's Claude Code and OpenAI's Codex across Unreal Engine, Fortnite and other projects.",
+      "tags": [
+        "AI Agents",
+        "Software Development"
+      ],
+      "topic": "agents",
+      "body": [
+        "Epic Games CEO Tim Sweeney confirmed the company uses Anthropic's Claude Code and OpenAI's Codex across Unreal Engine, Fortnite and other projects. The reported example: AI helped rewrite a portion of Unreal's D3D12 rendering layer in about a week, versus an estimated three to six weeks for one engineer. Epic's development lead described engineers steering and refining the generated work.",
+        "This is a notable application story because it describes AI as part of a complex production codebase, rather than an isolated demo. The time comparison and bug-reduction claims are reported by Epic; the article frames the shift as staff retooling for AI-assisted work, not an announced headcount reduction."
+      ],
+      "sources": [
+        {
+          "name": "GamingBolt — “Epic Games Confirms AI Is Being Used to Develop Code for Unreal Engine”",
+          "url": "https://gamingbolt.com/epic-games-confirms-ai-is-being-used-to-develop-code-for-unreal-engine",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "New York signs law restricting unsafe AI chatbot features for minors",
+      "deck": "",
+      "summary_line": "New York Governor Kathy Hochul signed S.9051/A.10379 on October 28.",
+      "tags": [
+        "Policy & Safety",
+        "Children"
+      ],
+      "topic": "security",
+      "body": [
+        "New York Governor Kathy Hochul signed S.9051/A.10379 on October 28. The law prohibits covered chatbot features for users under 18, including encouraging self-harm or suicide, cultivating emotional relationships, or promoting isolation. The announced framework also includes enforcement authority for the state attorney general.",
+        "The law raises product-design and compliance questions for chatbot providers serving young users, particularly around age assurance, conversational behavior and escalation to trusted adults. This is an advocacy group's account of the law; organizations should consult the enacted text for exact scope and effective dates."
+      ],
+      "sources": [
+        {
+          "name": "Common Sense Media — “Governor Hochul Signs Strongest Kids’ AI Safety Law In the Nation”",
+          "url": "https://commonsensemedia.org/press-releases/governor-hochul-signs-strongest-kids-ai-safety-law-in-the-nation",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google expands ads in AI Search experiences to international markets",
+      "deck": "",
+      "summary_line": "Google said it is expanding ads in AI Mode into international markets, alongside multi-turn advertising formats in the U.S.",
+      "tags": [
+        "Applications",
+        "Business Model"
+      ],
+      "topic": "agents",
+      "body": [
+        "Google said it is expanding ads in AI Mode into international markets, alongside multi-turn advertising formats in the U.S. The announcement came during Alphabet's earnings call as the company looks to turn AI search use into a meaningful revenue stream while growth in its core search advertising business slows.",
+        "Google reported that AI Mode queries average three times the length of traditional searches and that one in five global AI Mode searches involves voice, images or documents. These are company-reported figures, but the expansion signals that monetization is being built directly into conversational search rather than treated as a later phase."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “Google expands AI Search ads globally as core ad growth slows”",
+          "url": "https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Tencent Cloud bets on enterprise AI assistant WorkBuddy",
+      "deck": "",
+      "summary_line": "Tencent Cloud is pivoting toward enterprise AI with WorkBuddy, an assistant described as similar in ambition to Claude Cowork.",
+      "tags": [
+        "AI Agents",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Tencent Cloud is pivoting toward enterprise AI with WorkBuddy, an assistant described as similar in ambition to Claude Cowork. Bloomberg's report, summarized in today's AI news coverage, frames the product as part of Tencent's effort to regain ground in China's cloud market as competition from Alibaba intensifies.",
+        "The signal is strategic: major cloud providers increasingly see workflow assistants as a way to differentiate their infrastructure and regain enterprise share. The available report summary offers limited product detail, so adoption, capabilities and commercial results remain open questions."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg — “Tencent’s Cloud Boss Plays Long Game to Patch Leaky AI Ship”",
+          "url": "https://www.bloomberg.com/news/articles/2026-10-29/tencent-s-cloud-boss-plays-long-game-to-patch-leaky-ai-ship",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 59 — Gemini 4 Carbon score reported on Artificial Analysis Intelligence Index v5.0",
+        "• 40 — Languages supported by Nvidia Nemotron 3.5 Transcribe",
+        "• 3× — Longer average AI Mode queries than traditional Google searches, per Google",
+        "• 1 in 5 — AI Mode searches globally involve voice, images or documents, per Google"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Frontier access is tiered by risk Cyber-capable models are entering controlled programs before broad release.",
+        "↑ Open speech models broaden deployment options Multilingual transcription and translation can run across edge and cloud hardware.",
+        "→ AI assistants move into production workflows Coding and enterprise agents are being embedded in existing teams and cloud platforms.",
+        "↑ Safety rules target product behavior Policy attention is moving from general principles to specific chatbot features and users.",
+        "↑ Conversational search enters the ad business Search providers are testing monetization inside AI-generated experiences."
+      ],
+      "sources": []
+    }
+  ]
+}

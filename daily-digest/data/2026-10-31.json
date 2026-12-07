@@ -1,0 +1,149 @@
+{
+  "date": "2026-10-31",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🌐 Major AI providers back a shared web training preference",
+    "🛡️ OpenAI updates behavior guidance as autonomy grows",
+    "🛒 Real-world agent commerce remains nascent"
+  ],
+  "stories": [
+    {
+      "headline": "Four AI companies back a shared website opt-out signal for model training",
+      "deck": "",
+      "summary_line": "OpenAI, Google, Microsoft and Anthropic say they will support a common “policy token” that publishers can place in robots.txt to express AI-training preferences across providers, rather than maintaining separate rules for each crawler.",
+      "tags": [
+        "TOP STORY",
+        "Policy & Safety",
+        "Web Publishing"
+      ],
+      "topic": "security",
+      "body": [
+        "OpenAI, Google, Microsoft and Anthropic say they will support a common “policy token” that publishers can place in robots.txt to express AI-training preferences across providers, rather than maintaining separate rules for each crawler. Google says it plans to support the control in 2027; OpenAI says implementation is expected in the coming months, while The Verge reports Anthropic has already adopted it.",
+        "This is a voluntary shared signal, not a new binding standard or a guarantee that every crawler will honor it immediately. Google says existing provider-specific controls remain available, so site owners can combine the broad preference with more granular choices."
+      ],
+      "sources": [
+        {
+          "name": "The Verge — “The biggest names in AI are backing a new way to opt out of scraping”",
+          "url": "https://theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
+          "date": ""
+        },
+        {
+          "name": "Google Search Central — “Supporting a shared AI training control for websites”",
+          "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI revises its Model Spec with clearer principles for capable, agentic systems",
+      "deck": "",
+      "summary_line": "OpenAI’s October 29 Model Spec revision organizes intended behavior around five values: faithfulness to human intent, harm minimization, honesty and transparency, human agency, and care.",
+      "tags": [
+        "Policy & Safety",
+        "Model Behavior"
+      ],
+      "topic": "security",
+      "body": [
+        "OpenAI’s October 29 Model Spec revision organizes intended behavior around five values: faithfulness to human intent, harm minimization, honesty and transparency, human agency, and care. The update adds guidance on context and memory, personalization, oversight, and how models should control and communicate side effects.",
+        "The document is a public description of intended behavior—not evidence that deployed systems fully satisfy each principle. Its emphasis on authorization, oversight and communicating actions is especially relevant as models gain more ability to use tools and act beyond chat."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI Help Center — “Model Release Notes” (Model Spec update, October 29, 2026)",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes?read=full",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Mistral publishes open weights for its 1-trillion-parameter Large 4 model",
+      "deck": "",
+      "summary_line": "Mistral’s Large 4, nicknamed “Le Chonk,” is a multimodal mixture-of-experts model with 1 trillion total parameters and 52 billion active per token, according to the company.",
+      "tags": [
+        "Model Release",
+        "Open Weights",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Mistral’s Large 4, nicknamed “Le Chonk,” is a multimodal mixture-of-experts model with 1 trillion total parameters and 52 billion active per token, according to the company. Mistral announced open weights under a modified MIT-style license and lists API pricing at $0.70 per million input tokens.",
+        "The headline parameter count is not the same as the compute used for each token, and reported performance benchmarks are company claims. Mistral also said it withheld a security-focused variant for contractual vetting after seeing potential for misuse, underscoring the tension between open access and risk controls."
+      ],
+      "sources": [
+        {
+          "name": "Mistral AI — “Mistral Large 4 (Le Chonk) is now open weight”",
+          "url": "https://mistral.ai/news/mistral-large-4-oss/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "DoorDash says third-party AI agents have placed only several hundred orders",
+      "deck": "",
+      "summary_line": "DoorDash CEO Tony Xu told analysts that third-party agents have generated “several hundred” orders in total so far.",
+      "tags": [
+        "AI Agents",
+        "Applications"
+      ],
+      "topic": "agents",
+      "body": [
+        "DoorDash CEO Tony Xu told analysts that third-party agents have generated “several hundred” orders in total so far. TechCrunch contrasts that with roughly three million daily deliveries reported by the company for 2025. DoorDash says it is open to learning how to work with agent makers, even as most customers continue ordering in its own app.",
+        "The gap is a useful reality check on claims that agents are already transforming consumer commerce: integration and access remain uneven, and early activity is tiny beside established channels. Adoption and the economics of referrals or advertising will be worth watching."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch — “DoorDash said it’s only received ‘several hundred’ orders from AI agents”",
+          "url": "https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic expands its AI-for-science program to 20 research partners",
+      "deck": "",
+      "summary_line": "Anthropic highlighted 20 scientific foundations, institutions and research groups joining an expansion of its AI for Science program, which provides Claude credits for researchers working on high-impact projects.",
+      "tags": [
+        "Applications",
+        "Research"
+      ],
+      "topic": "agents",
+      "body": [
+        "Anthropic highlighted 20 scientific foundations, institutions and research groups joining an expansion of its AI for Science program, which provides Claude credits for researchers working on high-impact projects. The initiative extends the application of general-purpose models into research settings through institutional partnerships rather than a standalone model launch.",
+        "The announcement signals continued investment in science workflows, but credits and partnerships alone do not establish scientific impact. The meaningful measures will be reproducible results, time saved, and whether researchers can validate model contributions."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic — “AI for Science expands to foundations and research institutions”",
+          "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• 4 — AI providers backing a shared website training-preference signal",
+        "• 1T / 52B — Mistral Large 4 total / active parameters, per Mistral",
+        "• $0.70 — Mistral Large 4 input price per million tokens, per company listing",
+        "• Hundreds — Third-party agent orders reported by DoorDash to date"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Publishers want portable AI controls A shared preference could reduce one-provider-at-a-time policy management, if crawler operators implement it consistently.",
+        "↑ Agent design is increasingly tied to authorization Model behavior guidance is paying more attention to scope, oversight and side effects.",
+        "→ Open weights widen access—and scrutiny Model availability, deployment costs and safeguards are advancing together.",
+        "→ Agent usage still needs proof in the wild Enterprise and consumer deployments must demonstrate reliable execution and meaningful adoption.",
+        "↑ Science is an active application frontier Partnerships are multiplying; independent validation will determine their lasting value."
+      ],
+      "sources": []
+    }
+  ]
+}

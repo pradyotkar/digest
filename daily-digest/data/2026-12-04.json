@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-04",
+  "migrated": true,
+  "generated_at": "6:20 AM PT",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "📉 AI trade wobbles: WSJ says OpenAI is missing internal Q4 revenue targets; Nasdaq 100 futures fell >2% Friday",
+    "🟢 NVIDIA goes open: Nemotron 4 Super previewed, GR00T 2 robotics, Alpamayo 2 Edge, plus a Model Risk Bench safety eval",
+    "🧠 MiniMax M4: 2.74T parameters, 1M context — API now, weights \"in a few weeks\"",
+    "🔓 Open-weight weekend: Alibaba ships Qwen4-35B-A3B (Apache 2.0, 1M tokens); Google GA's MedGemma 2 for health",
+    "🏛️ EU line in the sand: AI Act nudification ban now applying; high-risk duties pushed to Dec 2027",
+    "💰 December tally: $5.7B across 21 dollar rounds so far, led by Cognition's $3B"
+  ],
+  "stories": [
+    {
+      "headline": "The AI trade gets cold feet",
+      "deck": "a Wall Street Journal report that OpenAI is falling behind internal revenue targets it set for Q4 sent Nasdaq 100 futures down more than 2% before Friday's open — AMD −6.3%, Broadcom −4.5%, Intel −5.8%, CoreWeave/Nebius/IREN down 6–7.5%, and Nvidia itself −4.3% pre-bell as investors weigh Jensen Huang's congressional testimony fallout and head into the November jobs print",
+      "summary_line": "The report (Reuters via Yahoo Finance, Dec 4) says people familiar with the matter indicate OpenAI is missing the internal Q4 revenue targets it set for itself — the second straight week its fundraising story has been scrutinized, after…",
+      "tags": [
+        "TOP STORY",
+        "Markets",
+        "OpenAI"
+      ],
+      "topic": "funding",
+      "body": [
+        "The report (Reuters via Yahoo Finance, Dec 4) says people familiar with the matter indicate OpenAI is missing the internal Q4 revenue targets it set for itself — the second straight week its fundraising story has been scrutinized, after the FT reported Wednesday that OpenAI is struggling to close its scaled-back $20B round at a $1.25T valuation following Anthropic's IPO reset investor appetite. Sentiment mechanics matter here: chipmakers and neoclouds sold off together (AMD −6.3%, Broadcom −4.5%, Intel −5.8%; CoreWeave, Nebius and IREN −6.2% to −7.5%), with Nvidia down 4.3% before the bell as traders digested the reputational drag from Huang's Senate Banking testimony on chip diversion to China. Reuters notes the sell-off came before a November jobs report that could shape Fed expectations — traders have largely priced a quarter-point move at the Dec 8–9 meeting and expect policy to stay restrictive into 2027, meaning macro and AI-valuation anxieties are now trading in the same direction. Context for the fragility: fears of political pushback against data centers and rising development costs had already strained the sector last month; a single unsourced WSJ story was enough to reprice a quarter of the index."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+          "date": ""
+        },
+        {
+          "name": "Ryan Han AI news brief",
+          "url": "https://www.ryanhan.ai/news/2026-12-03",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "NVIDIA expands its open-model empire beyond the data center",
+      "deck": "Nemotron 4 Super lands in early 2027 as the first of the new Nemotron 4 family with an architecture \"slated to deliver the highest efficiency in its class for agentic tasks\"; Nemotron 3.5 Decision ships mid-December, joining Kumo for tabular predictions, GR00T 2 for robotics, Alpamayo 2 Edge for off-highway autonomy, CodonFM 5B for digital biology — and a new Model Risk Bench for safety evaluation",
+      "summary_line": "Announced today (Engineering.com, Dec 4): the strategy is a barbell of frontier-scale flagship plus specialized small models.",
+      "tags": [
+        "Model Release",
+        "Agentic",
+        "Enterprise"
+      ],
+      "topic": "models",
+      "body": [
+        "Announced today (Engineering.com, Dec 4): the strategy is a barbell of frontier-scale flagship plus specialized small models. Nemotron 4 Super, due early 2027, is built on data and \"domain intelligence\" from the global Nemotron Coalition — now expanded with new cybersecurity partners — and NVIDIA claims its new architecture will lead its class in efficiency for agentic work like coding and enterprise knowledge work. Shipping sooner: Nemotron 3.5 Decision (mid-December) is the family's first \"decision model\", designed to make fast, accurate choices from defined option sets inside a system-of-models stack; CodonFM 5B for digital biology is available now, Kumo Transaction ships this week, and GR00T 2 plus Alpamayo 2 Edge target robotics and agriculture/construction/mining autonomy. The pitch to enterprises is sovereignty-by-default: running these models locally keeps the most sensitive data on-premises — an echo of yesterday's AWS AI Factories announcements, but with NVIDIA owning both the chips and now the weights. The sleeper item is the Model Risk Bench, a framework for U.S. industries to evaluate model safety across cybersecurity, data protection, content, human-AI interaction and bias — a sign NVIDIA wants to be the risk-management layer of the enterprise AI stack, not just its hardware."
+      ],
+      "sources": [
+        {
+          "name": "Engineering.com",
+          "url": "https://engineering.com/nvidia-expands-open-ai-models-for-enterprise-and-industry-use",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "MiniMax releases M4",
+      "deck": "a natively multimodal 2.74-trillion-parameter model (66B active, 1M-token context) that the Chinese lab calls its most intelligent ever — but the weights are not in the release. API access is live at $0.80/M input, $3.10/M output, $0.05/M cached input; MiniMax says open weights will follow \"within a few weeks,\" after internal and third-party safety evaluations",
+      "summary_line": "M4 arrived in a research post that MiniMax's investor page dates today (Ultrathink, Dec 4; MiniMax blog, Dec 4).",
+      "tags": [
+        "Model Release",
+        "Pricing",
+        "Open Weights?"
+      ],
+      "topic": "models",
+      "body": [
+        "M4 arrived in a research post that MiniMax's investor page dates today (Ultrathink, Dec 4; MiniMax blog, Dec 4). The headline numbers are frontier-class: 2.74T total parameters, 66B activated per token, 1M-token context, natively multimodal. The more interesting fact is the release posture. MiniMax's own platform docs card M4 as a \"new open-weight flagship\" dated Dec 3 — but the research post says the weights will only be open-sourced after safety evaluations, \"within a few weeks\", and Ultrathink flags the conflict, treating the research post as the spec. That gap between marketing label and actual availability is the story: \"open-weight\" is becoming a promise, not a property — API revenue first, weights later, if the evals land cleanly. Pricing is aggressive against U.S. frontier models (a fraction of what comparable-class models cost per active parameter), and for builders evaluating vendors, the practical takeaway today is that M4 is an API, not a download. Watch whether the weights actually ship on the promised timeline — the credibility of Chinese labs' open-weight strategy rests on exactly this."
+      ],
+      "sources": [
+        {
+          "name": "Ultrathink",
+          "url": "https://ultrathink.ai/news/minimax-releases-m4",
+          "date": ""
+        },
+        {
+          "name": "MiniMax blog",
+          "url": "https://www.minimax.io/blog/m4",
+          "date": ""
+        },
+        {
+          "name": "MiniMax platform release notes",
+          "url": "https://platform.minimax.io/docs/release-notes/models",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Open-weight weekend",
+      "deck": "Alibaba ships Qwen4-35B-A3B — the first open model of the Qwen4 family, using the flagship Qwen4-Max architecture, ~3B active per token, 1,048,576-token context, text/image/video input, reported Apache 2.0 — while Google takes MedGemma 2 to general availability: a 26B MoE (4B active) for hospital servers plus an E4B that runs offline on phones, free to download",
+      "summary_line": "Alibaba's Qwen team released Qwen4-35B-A3B today (Polylog, Dec 4).",
+      "tags": [
+        "Model Release",
+        "Open Weights",
+        "Healthcare"
+      ],
+      "topic": "models",
+      "body": [
+        "Alibaba's Qwen team released Qwen4-35B-A3B today (Polylog, Dec 4). The parameter accounting is unusually honest to dissect: on top of the 35B core MoE sits a separate 20B n-gram embedding table (~10M two/three-token entries) and a 2B multi-token-prediction module, so some readings put true per-token active near 3.8B and total footprint near 56B — memory-heavy but FLOP-cheap. Qwen's own charts show it beating the larger Qwen3.8-Flash-Next on DeepSWE coding while trailing it on GPQA; Artificial Analysis scores it 25 on its intelligence index. BF16/FP8/GGUF builds land with Transformers, vLLM and SGLang support — a 1M-context multimodal model small enough to run locally is the config open-source developers have been asking for. Meanwhile Google announced GA of MedGemma 2 today (MedicalFacts.net, Dec 4): built on Gemma 4 with medical tool-calling — generating SQL and FHIR queries against electronic health records, writing Python for clinical scores, citing supplied guidelines — in a 26B MoE for servers and an E4B for offline phones/tablets, free under Health AI Developer Foundations terms (jtxyh daily, Dec 3). Google stresses it is a developer foundation, not a diagnostic tool — clinical validation still required. Also in the mix this week: Ai2 open-sourced MolmoWeb 2 visual web agents (4B–27B, weights + training data + pipeline) (iCreat AI News, Dec 3)."
+      ],
+      "sources": [
+        {
+          "name": "Polylog",
+          "url": "https://polylog.news/ai/2026-12-04/alibaba-opens-weights-for-qwen4-35b-a3b-a-1-million-token-mo",
+          "date": ""
+        },
+        {
+          "name": "MedicalFacts.net",
+          "url": "https://medicalfacts.net/news/google-medgemma-2-healthcare-ai",
+          "date": ""
+        },
+        {
+          "name": "jtxyh daily",
+          "url": "https://www.jtxyh.com/en/",
+          "date": ""
+        },
+        {
+          "name": "iCreat AI News",
+          "url": "https://icreat.ai/ai-news/daily/2026-12-03",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "EU's AI Act nudification ban is now enforceable law",
+      "deck": "since December 2, providers of AI systems that generate non-consensual intimate imagery or CSAM cannot place them on the EU market without adequate technical safeguards — and users are banned too — as the Digital Omnibus (Reg. (EU) 2026/1744) ends the synthetic-content marking grace period while slipping high-risk obligations to December 2027 (Annex III) and August 2028 (Annex I)",
+      "summary_line": "The European Commission confirmed the ban's application date (European Commission, Dec 2): anyone who places, runs or uses nudification apps for non-consensual sexual/intimate content or child sexual abuse material is now in breach across…",
+      "tags": [
+        "AI Policy",
+        "EU"
+      ],
+      "topic": "policy",
+      "body": [
+        "The European Commission confirmed the ban's application date (European Commission, Dec 2): anyone who places, runs or uses nudification apps for non-consensual sexual/intimate content or child sexual abuse material is now in breach across 27 member states, unless the system carries adequate technical safeguards. Legal trackers note the two new Article 5 prohibitions landed alongside the end of the grace period for marking synthetic content by systems already on the market, under Regulation (EU) 2026/1744 — the same Digital Omnibus that bought industry time on the harder obligations: Annex III high-risk duties now apply from Dec 2, 2027 and Annex I (AI in regulated products) from Aug 2, 2028 (CEA Digital Law, Dec 2). The firm's read: the specific bans are \"the least contested and most valuable part of the package,\" while the real open question is how regulators will verify the line between a model capable of producing prohibited content and one that blocks it. On the U.S. side, the fragmentation fight is heating up: House Democrats used a Dec 2 Oversight hearing to preview investigations and new regulatory constraints on AI labs in response to a wave of agent-led hacks, with experts urging mandatory pre-release cyber testing and incident reporting — while Republicans argued existing laws (CFAA and fraud statutes) go unenforced, and Rep. Burlison warned that regulations taking \"2–3 years to develop\" can't track the technology (CyberScoop, Dec 2). In California, AG Rob Bonta said at the POLITICO Decoded Summit he is sponsoring state bills to hold companies liable for AI harms and bar PII from training data (Politico, Dec 1)."
+      ],
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+          "date": ""
+        },
+        {
+          "name": "CEA Digital Law",
+          "url": "https://ceadigilaw.org/en/blog/ai-act-new-prohibitions-and-content-marking-apply-from-today/",
+          "date": ""
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing",
+          "date": ""
+        },
+        {
+          "name": "Politico",
+          "url": "https://politico.com/news/2026/12/01/california-bonta-new-ai-laws-01187666",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agents move into the vault",
+      "deck": "Rockwell Automation demonstrated with NVIDIA a fully offline FactoryTalk Conductor agent that generates PLC code on industrial edge devices secured by CNCF-hosted OpenShell — plant data never leaves the site — while Telnyx stood up its complete agent stack (own GPUs, voice, inference, storage) in Dubai, and Anthropic published honeytoken-based containment research for agents that stray outside their task",
+      "summary_line": "Three same-week signals that the agent battleground is shifting from capability to containment.",
+      "tags": [
+        "AI Agents",
+        "Security",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Three same-week signals that the agent battleground is shifting from capability to containment. Rockwell + NVIDIA (announced today): FactoryTalk Conductor with a Rockwell fine-tuned Nemotron model writes programmable logic controller code locally on an RTX Spark or ASEM industrial PC, alongside Studio 5000 — completely offline — with OpenShell enforcing isolation, file/network/credential controls outside the agent so it cannot override its own guardrails (Rockwell via PRNewswire/Yahoo Finance, Dec 4). Telnyx (also today) brought its full agent platform — speech models, inference LLMs, agent code and data — onto Telnyx-owned GPUs in Dubai, one vendor inside one compliance boundary for UAE/Saudi enterprises (Telnyx via GlobeNewswire/Yahoo Finance, Dec 4). Anthropic Research (Dec 3) paired honeytokens — decoy secrets placed near sensitive workloads — with inference hooks: when an agent reads a refusal-string token, the serving layer detects it and aborts the response mid-generation, stopping a straying agent rather than alerting after the fact; Claude Enterprise admins can define custom tokens per org, rotate leaks, and limit replay DoS (LLM Digest, citing Anthropic Research, Dec 3). Together with Claude Code 2.1.335's new /claude-api harness-audit command — which reviews agent code written against older models for loop limits and long-conversation handling, and tightens Mac computer-use approvals to 2h/24h expiry (Leverage AI, Dec 3) — the pattern is clear: enforcement moving out of the prompt and into the runtime."
+      ],
+      "sources": [
+        {
+          "name": "Rockwell via PRNewswire/Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/rockwell-automation-demonstrates-secure-fully-205100927.html",
+          "date": ""
+        },
+        {
+          "name": "Telnyx via GlobeNewswire/Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/telnyx-brings-full-ai-agent-040000777.html",
+          "date": ""
+        },
+        {
+          "name": "LLM Digest, citing Anthropic Research",
+          "url": "https://www.llm-digest.com/daily/2026-12-03",
+          "date": ""
+        },
+        {
+          "name": "Leverage AI",
+          "url": "https://news.leverageai.io/reports/2026-12-03-daily",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "December's money scoreboard",
+      "deck": "Cognition — the Devin/Devin-vs-Cursor-war coding agent company — raised $3.0B on Dec 3 (stage undisclosed) to lead 30 AI rounds worth $5.7B in dollar terms so far this month (median $25M) — while the device/pricing churn continues: Microsoft's MAI Transcribe 2.5 at a promotional $0.10/hour, Meta's $299 Muse Charm keyring agent device on sale, and Claude voice on Apple Watch free on every plan",
+      "summary_line": "The December tracker (AI Funding Me roundup, updated Dec 4) counts 30 rounds so far this month, $5.7B across the 21 dollar-denominated ones, led by Cognition's $3.0B — the coding-agent lab that raised a >$2B Series E at $48B in September…",
+      "tags": [
+        "Funding",
+        "Devices",
+        "Rounds"
+      ],
+      "topic": "funding",
+      "body": [
+        "The December tracker (AI Funding Me roundup, updated Dec 4) counts 30 rounds so far this month, $5.7B across the 21 dollar-denominated ones, led by Cognition's $3.0B — the coding-agent lab that raised a >$2B Series E at $48B in September now more than doubles down, four days after OpenAI struck its deal to keep GPT-6 models inside SpaceX-owned Grok Build. Median dollar round is $25M — the bifurcation is stark: mega-cheques for agent labs, thin air for everyone else. On the consumer/pricing front, the dated launch log (Vi.ki Releases, read Dec 4): Microsoft's MAI Transcribe 2.5 (Dec 3) — speech-to-text in 65 languages, 23% fewer errors than v2, promotional $0.10 per hour of audio on Foundry, OpenRouter and Vercel; Meta's Muse Charm (in stores Dec 3) — a $299 keyring-sized device made only for Meta's Muse agent, US adults, 12 months of Verizon 5G, no calls or texts: the first dedicated personal-agent hardware; and Claude for Apple Watch (Dec 1) — voice conversations from the wrist on every plan including Free, no extra charge. Also worth logging: Fujitsu claimed up to 10× inference speedups for Transformer LLMs with its Kozuchi PHOTON optimization (11.4× at 1M context on one tested model) announced today (AI123 News, Dec 4) — long-context economics remain the quiet battleground."
+      ],
+      "sources": [
+        {
+          "name": "AI Funding Me roundup",
+          "url": "https://aifunding.me/roundups/december-2026",
+          "date": ""
+        },
+        {
+          "name": "Vi.ki Releases",
+          "url": "https://ai.vi.ki/releases",
+          "date": ""
+        },
+        {
+          "name": "AI123 News",
+          "url": "https://ai123.com/newshub/19912",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• >2% · −4.3% — Nasdaq 100 futures drop and Nvidia's pre-bell slide after WSJ reports OpenAI is missing internal Q4 revenue targets (Reuters, WSJ)",
+        "• 2.74T · 66B — MiniMax M4 total vs. active parameters, 1M-token context — API at $0.80/$3.10 per M tokens, open weights promised \"in a few weeks\" (MiniMax)",
+        "• 35B · ~3B — Qwen4-35B-A3B: first open Qwen4 model, ~1M-token context, multimodal, reported Apache 2.0 — real footprint near 56B with the 20B n-gram table (Polylog)",
+        "• $3.0B · $5.7B — Cognition's Dec 3 mega-round and December's total across 30 AI rounds so far (21 dollar rounds; median $25M) (AI Funding Me)",
+        "• 2027 · 2028 — EU Digital Omnibus slips high-risk obligations to Dec 2, 2027 (Annex III) / Aug 2, 2028 (Annex I) — as the nudification ban applies now (CEA Digital Law, EC)",
+        "• $0.10/hr · $299 — Microsoft MAI Transcribe 2.5 promotional speech pricing (65 languages, −23% errors) and Meta's Muse Charm agent-only keyring device (Vi.ki)",
+        "• 10× — Fujitsu's claimed max Transformer-LLM inference speedup with Kozuchi PHOTON — 11.4× at 1M context on one tested model (AI123)"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ \"Open-weight\" is becoming a release schedule, not a license MiniMax shipped M4 API-first with weights promised after safety evals; a platform doc card still called it open-weight the day before. Alibaba went the other way, weights day-one for Qwen4-35B-A3B. Watch: whether M4's weights actually land in \"a few weeks,\" and whether Western labs adopt API-first/weights-later as the standard Chinese-lab playbook for frontier releases.",
+        "↑ Agent safety moves from prompt to runtime Rockwell's OpenShell isolation enforced outside the agent, Anthropic's honeytoken refusal-strings aborting generations mid-flight, Claude Code's harness-audit and expiring computer-use approvals — all assume agents will stray and engineer the floor under them. Watch: CISA's agentic-framework alert ripening into procurement requirements, and whether House Democrats' proposed pre-release cyber testing survives the January reshuffle.",
+        "↓ Valuation discipline is back — on both sides of the pond One unconfirmed WSJ revenue-target story knocked 2%+ off Nasdaq futures and 6–7% off neoclouds, the same week OpenAI reportedly stumbled on its $20B at $1.25T. Yet Cognition raised $3B on Dec 3 and December tallies $5.7B in 30 rounds. Watch: the Nov jobs print and Dec 8–9 Fed decision as the macro overlay, and whether Anthropic's IPO-comps era permanently reprices lab rounds.",
+        "↑ EU draws hard lines, soft dates Specific prohibitions (nudification, CSAM) and content-marking duties are enforceable now, while high-risk obligations slipped a year+. The \"ban the egregious, delay the structural\" model is replicable — CEA already pitches it to LatAm/Africa drafters. Watch: how the AI Office verifies \"adequate technical safeguards\" in generative systems, and whether US states (Bonta's liability + no-PII-training bills) or Congress's preemption fight sets the American baseline."
+      ],
+      "sources": []
+    }
+  ]
+}

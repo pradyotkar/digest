@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-01",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🖥️ Computer-use models are reaching lower price points",
+    "🤖 Agent interfaces are moving from demos into APIs and prototypes",
+    "🛡️ Lawmakers are pressing for incident reporting"
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI rolls out GPT-6.1 Terra for computer use at a lower API price",
+      "deck": "",
+      "summary_line": "OpenAI’s release notes say GPT-6.1 Terra is rolling out in ChatGPT Work and Codex, with visual reasoning, computer use and writing among its supported tasks.",
+      "tags": [
+        "TOP STORY",
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "OpenAI’s release notes say GPT-6.1 Terra is rolling out in ChatGPT Work and Codex, with visual reasoning, computer use and writing among its supported tasks. The API listing is gpt-6.1-terra, priced at $1 per million input tokens and $5 per million output tokens, according to the contemporaneous weekly roundup.",
+        "The notable shift is the combination of interface interaction and a lower-cost model tier. Real-world reliability still depends on task-specific evaluation, permissions, and how carefully tools confirm consequential actions."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI Help Center — “ChatGPT release notes” (GPT-6.1 Terra entry dated October 26, 2026)",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "date": ""
+        },
+        {
+          "name": "TrustLoud — “AI News This Week for Builders: Oct 26–Nov 1, 2026”",
+          "url": "https://trustloud.com/ai-news-this-week-oct-26-nov-1-2026/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Google makes Gemini API Computer Use generally available",
+      "deck": "",
+      "summary_line": "Google’s Gemini API documentation changelog appeared among the recent developer updates, and a November 1 roundup reports that Computer Use became generally available on October 30.",
+      "tags": [
+        "AI Agents",
+        "Developer Tools"
+      ],
+      "topic": "agents",
+      "body": [
+        "Google’s Gemini API documentation changelog appeared among the recent developer updates, and a November 1 roundup reports that Computer Use became generally available on October 30. The feature lets a model interpret a visual interface and interact with controls such as buttons and text fields, extending agent workflows to applications without direct API integrations.",
+        "GUI automation can broaden coverage but also raises the stakes of misclicks, unintended submissions, and unauthorized access. Production use should constrain the action space and require confirmation for high-impact operations."
+      ],
+      "sources": [
+        {
+          "name": "Google AI for Developers — “Release notes | Gemini API” (update reported October 30, 2026)",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "date": ""
+        },
+        {
+          "name": "AIdapted — “AI News Nov 1, 2026: GIA, OpenAI, DeepSeek, Meta CMA Probe”",
+          "url": "https://aidapted.ro/en/articles/ai-news-gia-deepseek-openai-november-1-2026/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "DeepSeek’s coding-agent prototype puts the harness in focus",
+      "deck": "",
+      "summary_line": "A November 1 briefing reports that DeepSeek’s Harness team published an open-source prototype of a more autonomous coding agent and described an architecture for an always-on “super-agent.” Rather than just a model checkpoint, the reported…",
+      "tags": [
+        "AI Agents",
+        "Open Source"
+      ],
+      "topic": "agents",
+      "body": [
+        "A November 1 briefing reports that DeepSeek’s Harness team published an open-source prototype of a more autonomous coding agent and described an architecture for an always-on “super-agent.” Rather than just a model checkpoint, the reported work highlights orchestration and long-running task management as key parts of the agent product.",
+        "The report characterizes this as a prototype, not a mature production release. Independent performance and safety evidence will matter more than headline comparisons to established coding agents."
+      ],
+      "sources": [
+        {
+          "name": "AIBriefs — “AI News Briefing for Sunday, November 1, 2026”",
+          "url": "https://aibriefs.news/briefing/2026-11-01",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "House committee leaders seek rapid reporting of frontier-model safety incidents",
+      "deck": "",
+      "summary_line": "Democratic leaders of three House committees asked five leading frontier AI companies to report misalignment and safety incidents to Congress within 48 hours of detection, according to the committee press release.",
+      "tags": [
+        "Policy & Safety",
+        "U.S. Policy"
+      ],
+      "topic": "security",
+      "body": [
+        "Democratic leaders of three House committees asked five leading frontier AI companies to report misalignment and safety incidents to Congress within 48 hours of detection, according to the committee press release. They also requested a retrospective accounting by November 11 and faster notice if critical infrastructure is implicated.",
+        "The request is not itself a binding reporting rule. It sharpens the policy debate over voluntary disclosure, consistent definitions of an incident, and how quickly governments should learn about failures uncovered in testing."
+      ],
+      "sources": [
+        {
+          "name": "House Committee on Science, Space, and Technology — “House Democratic Committee Leaders Request Frontier AI Companies Report Misalignment & Safety Incidents to ",
+          "url": "https://democrats-science.house.gov/news/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report-misalignment-and-safety-incidents-to-congress-within-48-hours",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Romania adds a conversational AI assistant to its public-services portal",
+      "deck": "",
+      "summary_line": "Romania’s Authority for the Digitalization launched GIA, an AI assistant integrated into the Ghișeul.ro public-services app, according to a November 1 news roundup citing AGERPRES.",
+      "tags": [
+        "Applications",
+        "Public Services"
+      ],
+      "topic": "agents",
+      "body": [
+        "Romania’s Authority for the Digitalization launched GIA, an AI assistant integrated into the Ghișeul.ro public-services app, according to a November 1 news roundup citing AGERPRES. The assistant is intended to help users find information through a conversational interface.",
+        "It is an applied deployment rather than a new foundation model. Its value will depend on answer accuracy, privacy protections, and making clear when the system is providing guidance versus completing an official administrative action."
+      ],
+      "sources": [
+        {
+          "name": "AIdapted — “AI News Nov 1, 2026: GIA, OpenAI, DeepSeek, Meta CMA Probe”",
+          "url": "https://aidapted.ro/en/articles/ai-news-gia-deepseek-openai-november-1-2026/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• $1 / $5 — GPT-6.1 Terra input / output API price per million tokens, per roundup",
+        "• Oct 30 — Reported Gemini API Computer Use general-availability date",
+        "• 48 hours — Incident-notification window requested by House committee leaders",
+        "• 3 — House committees whose Democratic leaders signed the request"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Computer use is becoming a standard agent capability Model access and UI control are converging; safe execution needs constrained permissions.",
+        "↑ Agent engineering is about the harness, too Prototypes increasingly foreground orchestration, persistence and tool coordination.",
+        "↑ Safety reporting is becoming a policy pressure point The debate is shifting toward incident definitions, disclosure speed and shared oversight.",
+        "→ Public-sector assistants need clear boundaries Information support should be distinguished from authoritative decisions or transactions."
+      ],
+      "sources": []
+    }
+  ]
+}

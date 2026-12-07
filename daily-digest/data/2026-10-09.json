@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-09",
+  "migrated": true,
+  "generated_at": "",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🤖 Enterprise agents move forward",
+    "📉 Revenue scrutiny hits AI valuations",
+    "⚙️ Smaller models reach new devices"
+  ],
+  "stories": [
+    {
+      "headline": "Google Cloud Introduces a Gemini Agent for Cross-App Work",
+      "deck": "",
+      "summary_line": "Google Cloud introduced a workplace-oriented Gemini agent designed to research information, write code and complete multistep work across web, mobile and desktop.",
+      "tags": [
+        "TOP STORY",
+        "Agents",
+        "Enterprise"
+      ],
+      "topic": "agents",
+      "body": [
+        "Google Cloud introduced a workplace-oriented Gemini agent designed to research information, write code and complete multistep work across web, mobile and desktop. The announcement describes connections to enterprise systems including Salesforce, ServiceNow, Jira, BigQuery, Snowflake and Slack, with reusable skills for longer-running tasks.",
+        "The pitch reflects a shift from chat-based copilots toward agents that can operate across business tools. The practical test will be whether permissions, auditability and reliability keep pace with broader access to company systems."
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE — “Google Cloud introduces Gemini agent to change enterprise work”",
+          "url": "https://siliconangle.com/2026/10/08/google-cloud-introduces-gemini-agent-to-change-enterprise-work/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI Revenue Reporting Puts AI Infrastructure Economics Under a Microscope",
+      "deck": "",
+      "summary_line": "A Financial Times report cited by Reuters says OpenAI told investors its September annualized revenue was nearly $50 billion, below the roughly $70 billion figure previously signaled.",
+      "tags": [
+        "Business",
+        "Industry"
+      ],
+      "topic": "funding",
+      "body": [
+        "A Financial Times report cited by Reuters says OpenAI told investors its September annualized revenue was nearly $50 billion, below the roughly $70 billion figure previously signaled. Annualized revenue extrapolates a current run rate; it is not realized full-year revenue, and the comparison does not by itself establish a collapse in sales.",
+        "The report nevertheless sharpened investor questions about the pace of AI infrastructure spending and the revenue that will support it. The distinction between bookings, annualized run rate and recognized revenue matters as AI companies make large compute commitments."
+      ],
+      "sources": [
+        {
+          "name": "Reuters — “OpenAI's annualized revenue $20 billion less than previously signaled, FT reports”",
+          "url": "https://www.reuters.com/business/openais-annualized-revenue-20-billion-less-than-previously-signaled-ft-reports-2026-10-08/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia Pledges $1 Billion Over Five Years for U.S. Scientific Research",
+      "deck": "",
+      "summary_line": "Nvidia announced a $1 billion, five-year commitment to support U.S.",
+      "tags": [
+        "Applications",
+        "Infrastructure"
+      ],
+      "topic": "agents",
+      "body": [
+        "Nvidia announced a $1 billion, five-year commitment to support U.S. scientific research, with reported focus areas including quantum computing, healthcare and energy security. The effort includes helping universities access computing infrastructure and supporting research-related cloud capacity.",
+        "It is a multi-year commitment, not an immediate $1 billion spending injection or a measure of new chip sales. The initiative underscores how AI infrastructure vendors are seeking a broader role in research funding and national science priorities."
+      ],
+      "sources": [
+        {
+          "name": "TechFlow US Stocks — “October 9: OpenAI annualized revenue lower than reported, AI supply chain under pressure”",
+          "url": "https://m.techflowpost.com/en-US/article/34420",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Samsung Researchers Report Sub-One-Bit LLM Compression",
+      "deck": "",
+      "summary_line": "A report on LittleBit-2 describes a model-compression approach targeting roughly 0.1 to 1 bit per weight, aiming to shrink language models substantially without adding inference overhead.",
+      "tags": [
+        "Research",
+        "Efficiency"
+      ],
+      "topic": "research",
+      "body": [
+        "A report on LittleBit-2 describes a model-compression approach targeting roughly 0.1 to 1 bit per weight, aiming to shrink language models substantially without adding inference overhead. The report frames the work as a route to running larger models under tighter memory and hardware constraints.",
+        "These are reported research results, not evidence that every model can be compressed to that range without meaningful quality loss. Independent evaluations across model sizes and practical workloads will determine how useful the technique is."
+      ],
+      "sources": [
+        {
+          "name": "AI Minor — “Ultra-Compression of LLMs Under 1 Bit! Samsung Labs Unveils ‘LittleBit-2’”",
+          "url": "https://ai-minor.com/blog/en/2026-10-09-1791476933262-sub_1_bit_llm_compression_via_latent_factorization",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "A Nokia Feature Phone Becomes a Test Bed for On-Device AI Agents",
+      "deck": "",
+      "summary_line": "A developer project reported today puts an AI agent on a Nokia 110 4G, exposing simple phone functions such as the flashlight and calling through agent-controlled actions.",
+      "tags": [
+        "Agents",
+        "Application"
+      ],
+      "topic": "agents",
+      "body": [
+        "A developer project reported today puts an AI agent on a Nokia 110 4G, exposing simple phone functions such as the flashlight and calling through agent-controlled actions. It is a small-scale demonstration rather than a general-purpose phone assistant, but it highlights how interfaces to low-cost devices can be adapted for tool use.",
+        "For real deployments, narrow permissions and user confirmation would be essential: controlling basic functions is a useful prototype, while reliable action-taking on communication devices raises security and consent questions."
+      ],
+      "sources": [
+        {
+          "name": "AI Minor — “AI Agent Operates on Nokia 110 4G! Controls Flashlight and Calls!”",
+          "url": "https://ai-minor.com/blog/en/2026-10-09-1791490041006-show_hn__i_put_an_ai_agent_on_a_nokia_110",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Today's Key Numbers",
+      "body": [
+        "• $50B — OpenAI September annualized revenue reported by Reuters, citing FT",
+        "• $1B — Nvidia's five-year U.S. research commitment",
+        "• 0.1–1 — Bits per weight targeted by LittleBit-2 compression",
+        "• 5+ — Enterprise services named in Google's Gemini agent coverage"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Agents cross enterprise boundaries The value proposition is shifting from answering questions to finishing work across connected systems.",
+        "↑ Capital discipline matters Investors are comparing AI infrastructure commitments against more carefully defined revenue measures.",
+        "↑ Efficiency expands deployment options Compression research and narrow device agents could extend AI to memory- and hardware-constrained settings.",
+        "→ Trust remains the gating factor Broader tool access makes permission boundaries and reliable confirmation part of the product."
+      ],
+      "sources": []
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-02",
+  "migrated": true,
+  "generated_at": "6:20 AM PT",
+  "intro": [
+    "Curated AI news for pradykar.com — model releases, pricing, agents & policy",
+    "🏛️ Enforcement day: the EU's ban on nudifier apps and mandatory machine-readable AI-content labelling take effect today — with DSA information requests sent to Apple, Google and Meta",
+    "📦 Amazon goes open-weight: Ergo, its first in-house model, is 1.1T parameters (55B active) at $1 per million tokens, self-hostable via vLLM/SGLang",
+    "🛡️ Cyber models land on AWS: OpenAI announces GPT-6.2 Cyber with up to $25M in AWS credits for essential-services security teams",
+    "💲 Price anchor holds: Z.ai's GLM-5.4 API opens today at exactly GLM-5.3 rates — $1.40 in / $4.40 out per 1M tokens"
+  ],
+  "stories": [
+    {
+      "headline": "The EU's AI Act prohibitions bite today",
+      "deck": "nudifier apps and AI-generated CSAM are banned across the bloc, machine-readable labelling of synthetic content becomes mandatory even for systems placed on the market before August 2026, and the Commission has already sent Digital Services Act information requests to Apple, Google and Meta — with fines up to €35M or 7% of global turnover for violations",
+      "summary_line": "From December 2, 2026, the Article 5 amendments adopted under the Digital Omnibus apply: AI systems that generate or manipulate realistic sexual or intimate content of identifiable people without consent — \"nudifier\" apps chief among them…",
+      "tags": [
+        "TOP STORY",
+        "AI Policy",
+        "Regulation"
+      ],
+      "topic": "policy",
+      "body": [
+        "From December 2, 2026, the Article 5 amendments adopted under the Digital Omnibus apply: AI systems that generate or manipulate realistic sexual or intimate content of identifiable people without consent — \"nudifier\" apps chief among them — can no longer be placed on the EU market, run, or used for that purpose, and AI-generated child sexual abuse material is banned outright, including photorealistic fictional depictions (European Commission, Dec 2; Euronews, Dec 2; Anadolu Agency, Dec 2). The scope isn't limited to standalone apps: any system where such generation is \"an intended purpose or a reasonably foreseeable and reproducible outcome\" is covered (EU Perspectives, Dec 2). The ban traces directly to the Grok-generated non-consensual nudes scandal that drew global outrage earlier this year (Euronews).",
+        "The second half of today's milestone is mandatory machine-readable marking of synthetic content — the transition period ends, so generative systems launched before Aug 2, 2026 must now embed metadata or equivalent technical signals in images, video, audio and text; professional deepfake labelling and public-interest-text disclosure have applied since August. Penalties: up to €35M or 7% of global turnover for prohibited practices, €15M or 3% for transparency breaches (whichever is higher), enforced mainly by national market-surveillance authorities with the AI Office covering GPAI-model systems. In parallel, Executive Vice-President Henna Virkkunen confirmed DSA requests for information to Apple, Google (Play + Search) and Meta on how they're stopping nudifier dissemination — a step that can escalate to formal probes and fines — and the Commission opened a consultation on draft prohibited-practices guidelines running Dec 2 to Jan 8, 2027 (Euronews; European Commission — consultation, Dec 2). Parliament President Roberta Metsola: \"A clear line has been drawn.\""
+      ],
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+          "date": ""
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026-12-02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect",
+          "date": ""
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/europe/eu-begins-enforcing-ban-on-ai-generated-non-consensual-sexual-images/4145029",
+          "date": ""
+        },
+        {
+          "name": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/eu-ai-act-deepfake-content-labelling-rules-2-december-2026/",
+          "date": ""
+        },
+        {
+          "name": "European Commission — consultation",
+          "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Amazon ships its first in-house open-weight model at re:Invent",
+      "deck": "Ergo is a 1.1-trillion-parameter agentic reasoning model activating 55B parameters per token, free to download and self-host with day-one vLLM/SGLang support, priced at roughly $1 per million tokens on Bedrock (cached input $0.03) with zero data retention and 400+ tokens/sec on Trainium3",
+      "summary_line": "Announced Tuesday at AWS re:Invent in Las Vegas: Amazon Ergo, the company's first internally developed open-weight AI model — 1.1T total parameters, 55B active per token — pitched as \"an agentic reasoning model built for real-world work\"…",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Announced Tuesday at AWS re:Invent in Las Vegas: Amazon Ergo, the company's first internally developed open-weight AI model — 1.1T total parameters, 55B active per token — pitched as \"an agentic reasoning model built for real-world work\" and tuned for long-horizon agent tasks (Mashable, Dec 1–2). Because the weights are open, enterprises can run Ergo on their own infrastructure via SGLang or vLLM rather than through an API; the hosted path runs on Trainium3 inside Bedrock at over 400 output tokens/second (OmniTools model-release feed, Dec 2, citing TechCrunch). Pricing reported by MLQ.ai: about $1 per million tokens, with cached input at $0.03/1M and zero data retention — prompts and outputs are neither stored nor used for training (MLQ.ai, Dec 1).",
+        "The ecosystem angle: Amazon says Ergo works out of the box in Claude Code, Codex, OpenCode and Kiro, and can be fine-tuned and hosted on SageMaker (MLQ.ai). It lands one day after AWS put Anthropic's Claude into customer data centers for the first time (yesterday's lead) — the pattern at re:Invent is Amazon selling both ends of the frontier: open weights you own and proprietary frontier models quarantined by Nitro. Benchmark claims are Amazon's own pending independent leaderboard runs."
+      ],
+      "sources": [
+        {
+          "name": "Mashable",
+          "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
+          "date": ""
+        },
+        {
+          "name": "OmniTools model-release feed",
+          "url": "https://www.omnitools.ai/news?category=model",
+          "date": ""
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/amazon-releases-ergo-an-open-weights-coding-model-priced-at-1-per-million-tokens/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI announced GPT-6.2 Cyber at re:Invent",
+      "deck": "its \"unprecedented cybersecurity\" model ships via early access through the API, Codex and Amazon Bedrock — in an expanded AWS partnership carrying up to $25M in OpenAI-funded AWS credits ($50K per essential-services customer), a link between AWS Continuum and OpenAI's Daybreak program, and joint forward-deployed engineers, with JPMorgan already using OpenAI cyber models for red teaming",
+      "summary_line": "Posted by OpenAI on X at 00:23 UTC today and covered from Dec 1: GPT-6.2 Cyber is OpenAI's cyber-specialised variant of the GPT-6.2 line (Astra/Sol shipped Nov 18), with \"unprecedented cybersecurity capabilities and more efficient token…",
+      "tags": [
+        "Model Release",
+        "AI Agents",
+        "Security"
+      ],
+      "topic": "models",
+      "body": [
+        "Posted by OpenAI on X at 00:23 UTC today and covered from Dec 1: GPT-6.2 Cyber is OpenAI's cyber-specialised variant of the GPT-6.2 line (Astra/Sol shipped Nov 18), with \"unprecedented cybersecurity capabilities and more efficient token use,\" offered as early access for eligible customers through the OpenAI API, Codex and Amazon Bedrock — no general-availability date, no published benchmarks or price (OpenAI, Dec 1; Business Upturn, Dec 2; Sulat, Dec 2).",
+        "The commercial package: up to $25M in AWS credits, $50K per eligible customer in essential-services sectors, redeemable on qualifying Daybreak models until March 31, 2027 (About Amazon, Dec 1). GPT-6 Cyber is already available through Daybreak Red and GPT-6 Sol/Luna through Daybreak Blue; AWS Continuum will run both GPT-6 Cyber and GPT-6.2 Cyber for code vulnerabilities, checking Codex scan findings against the customer's AWS environment before proposing fixes, and the two companies will staff joint forward-deployed engineers inside customer accounts. Sam Altman used the re:Invent keynote Tuesday to promise OpenAI will ship each cyber model on its own platform and on Bedrock the same day (Business Upturn). JPMorgan Chase's security team is running OpenAI cyber models on Bedrock for red teaming and penetration testing (OpenAI). Amazon Bedrock Managed Agents for OpenAI also entered public preview — the counterweight to yesterday's Claude Managed Agents announcement."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "date": ""
+        },
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/technology/cyber-security/openai-announces-gpt-6-2-cyber-and-offers-25-million-in-aws-credits/",
+          "date": ""
+        },
+        {
+          "name": "Sulat",
+          "url": "https://news.sulat.com/2026-12-02/openai-aws-cyber-partnership/",
+          "date": ""
+        },
+        {
+          "name": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "date": ""
+        },
+        {
+          "name": "CellCog",
+          "url": "https://cellcog.ai/blog/openai-gpt-6-2-cyber/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Z.ai opened the GLM-5.4 API today at exactly GLM-5.3 prices",
+      "deck": "$1.40 in / $4.40 out per million tokens — nine days after the Loop-Transformer flagship debuted behind its coding subscription; the 750B-base model reruns 28 layers twice to chase \"2T–3T parameter\" intelligence with a 1M-token context, while open weights still wait on a security assessment",
+      "summary_line": "Z.ai posted today that GLM-5.4 is live on its API platform and partner ecosystems — $1.40/1M input, $0.26 cached input (storage free for a limited time), $4.40/1M output, rates unchanged from GLM-5.3 (Z.ai on X, Dec 2; OrcaRouter, Dec 2).",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "topic": "models",
+      "body": [
+        "Z.ai posted today that GLM-5.4 is live on its API platform and partner ecosystems — $1.40/1M input, $0.26 cached input (storage free for a limited time), $4.40/1M output, rates unchanged from GLM-5.3 (Z.ai on X, Dec 2; OrcaRouter, Dec 2). The model, first shipped Nov 23 inside Z.ai Chat, ZCode and the $18/month GLM Coding Plan, is the lab's first flagship on a Loop Transformer architecture: 28 layers run twice per forward pass, adding depth and per-token compute without adding parameters — Z.ai claims intelligence \"comparable to 2T–3T parameter models\" from a 750B base, with gains concentrated in math, scientific reasoning and long-context work (VentureBeat). Specs: 1M-token context, 128K max output, multimodal inputs (text, image, file, video) versus GLM-5.3's text-only — though the headline loop-efficiency evidence comes from a 30B test model, not GLM-5.4 itself (VentureBeat; Sirumors, Dec 2).",
+        "Two loose ends: open weights remain promised \"after safety hardening\" with no date, and the API's debut was itself gated on completing that security assessment (Sirumors). Also today, Multiverse Computing became a founding member of the Z.ai Sovereign Program with early access to future GLM models and GLM-5.4 already served through its CompactifAI API, which compresses large models while preserving performance (GlobeNewswire, Dec 2). Aggregator thehype.news lists GLM-5.4 as December 2's release of the day, ahead of yesterday's CellGemma and DR-Tulu2 (thehype.news release calendar)."
+      ],
+      "sources": [
+        {
+          "name": "Z.ai on X",
+          "url": "https://x.com/Zai_org/status/2127978422441767192",
+          "date": ""
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://orcarouter.ai/blog/glm-5-4-api-live-pricing",
+          "date": ""
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice",
+          "date": ""
+        },
+        {
+          "name": "Sirumors",
+          "url": "https://sirumors.com/n/s-6ec213d85b0d",
+          "date": ""
+        },
+        {
+          "name": "GlobeNewswire",
+          "url": "https://globenewswire.com/news-release/2026-12-02/3413627/0/en/multiverse-computing-and-z-ai-partner-to-bring-efficient-and-accountable-open-weight-ai-to-developers-and-companies-worldwide.html",
+          "date": ""
+        },
+        {
+          "name": "thehype.news release calendar",
+          "url": "https://thehype.news/calendar/releases/",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "On ChatGPT's fourth anniversary every frontier lab asked to be regulated within hours of each other",
+      "deck": "Amodei's \"Pace the Frontier, Part 2,\" the Altman–Brockman capability-cap memo, Hassabis endorsing a global humans-in-control pact and Suleyman's \"no path forward without regulation\" — and Axios's verdict eleven weeks after the White House accord: no new laws, no real enforcement, while David Sacks calls it regulatory capture",
+      "summary_line": "Axios's Dec 2 analysis ties Monday's duelling essays together: Anthropic's CEO proposed mandatory pre-training risk assessments, independent audits with block authority, embedded government evaluators, and a 60–90-day waiting period before…",
+      "tags": [
+        "AI Policy",
+        "Safety"
+      ],
+      "topic": "policy",
+      "body": [
+        "Axios's Dec 2 analysis ties Monday's duelling essays together: Anthropic's CEO proposed mandatory pre-training risk assessments, independent audits with block authority, embedded government evaluators, and a 60–90-day waiting period before a frontier model can be used to build its successor — declaring \"the only way to ensure universal compliance is to mandate it in law\" — while Altman and Brockman warned that \"something vastly beyond our understanding may also be beyond our control\" absent shared capability thresholds, Demis Hassabis backed UK PM Andy Burnham's call for a global pact that humans must always control AI, and Microsoft AI CEO Mustafa Suleyman said regulation is the only path (Axios, Dec 2).",
+        "The sober counterweights Axios flags: eleven weeks after Amodei's September manifesto and the Sept 29 voluntary White House accord signed by six AI CEOs, Congress has passed nothing; White House science-council co-chair David Sacks dismisses the plan as \"regulatory capture\" — fixed compliance costs big labs absorb but the long tail of small and enterprise models can't bear; and per Axios reporting before Thanksgiving, many OpenAI and Anthropic employees believe their most powerful internal models can't be safely released today, with some wanting training halted entirely — a claim Amodei partly confirmed by disclosing the six-week pre-training delay and 100+ staff reassigned to safety. The story's real tension: labs are simultaneously announcing record capability releases (GPT-6.2 Cyber, Ergo, GLM-5.4 this very week) and asking governments to slow the race down."
+      ],
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026-12-02/anthropic-openai-google-ai-regulation-plea",
+          "date": ""
+        },
+        {
+          "name": "AI Weekly — Anthropic",
+          "url": "https://aiweekly.co/ai-news-today/anthropic-news",
+          "date": ""
+        },
+        {
+          "name": "AI Release Tracker",
+          "url": "https://aireleasetracker.com/latest",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "DeepMind released CellGemma, an open drug-screening foundation model built on Gemma 4 E4B and trained on 564 million cell states",
+      "deck": "it runs virtual perturbation experiments on a single workstation GPU, and in its own demo screened 15,000 drugs across ~20,000 genes to find CAR-T targets that, combined with drug pretreatment, eliminated solid-tumor cells in the lab",
+      "summary_line": "Launched Dec 1 (thehype.news; AI Release Tracker): CellGemma predicts how human cells respond to candidate drugs and gene perturbations, letting labs run large virtual experiments before committing to wet-lab work.",
+      "tags": [
+        "Model Release",
+        "Science"
+      ],
+      "topic": "models",
+      "body": [
+        "Launched Dec 1 (thehype.news; AI Release Tracker): CellGemma predicts how human cells respond to candidate drugs and gene perturbations, letting labs run large virtual experiments before committing to wet-lab work. Design: a whole-gene vocabulary, biological context conditioning, and a focus on treatment-specific deltas that Google says captures nearly 50% more true biological signal than a statistical-average baseline; it fits on one workstation GPU, so sensitive data stays in-house (Emergent, Dec 2, summarising Google's blog).",
+        "The showcase is preclinical but pointed: for solid tumors — where CAR-T therapy has stalled — CellGemma ran over a million simulations across ~20,000 genes plus a 15,000-drug screen to find compounds that raise the GPNMB antigen on tumor cells; pretreating cells with those drugs before adding GPNMB CAR-T cells eliminated the tumor cells, where CAR-T alone failed. Google's own testing, not independently reproduced — early signal, not a new therapy (Emergent). Download location and license terms weren't in the source summary; check Google's blog post. It extends the small-open-science-model trend Ai2 started with Olmicro's hybrid-architecture kit on Nov 30 (OmniTools, Dec 1)."
+      ],
+      "sources": [
+        {
+          "name": "thehype.news",
+          "url": "https://thehype.news/calendar/releases/",
+          "date": ""
+        },
+        {
+          "name": "AI Release Tracker",
+          "url": "https://aireleasetracker.com/latest",
+          "date": ""
+        },
+        {
+          "name": "Emergent",
+          "url": "https://emergent.sh/news/cellgemma-deepmind-s-open-model-drug",
+          "date": ""
+        },
+        {
+          "name": "OmniTools",
+          "url": "https://www.omnitools.ai/news?category=model",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "headline": "Ai2's DR Tulu 2 is the most capable truly-open deep-research agent yet",
+      "deck": "a 4-billion-parameter model with no distillation that beats every open baseline on 9 of 10 research benchmarks — including outperforming a Nemotron 3 Super 120B agent by 8+ points — trained entirely in locally simulated search environments via the open DR-Anything framework, eliminating the ~$5K-per-run commercial search-API bills that throttled the original",
+      "summary_line": "Released Dec 1 as the second of four drops in Ai2's \"Beyond the Model\" transparency week: DR-Tulu2-4B sets the open-agent SOTA on 9 of 10 benchmarks spanning general web, financial and scientific research, beating Tongyi DeepResearch (with…",
+      "tags": [
+        "Model Release",
+        "AI Agents",
+        "Open Source"
+      ],
+      "topic": "models",
+      "body": [
+        "Released Dec 1 as the second of four drops in Ai2's \"Beyond the Model\" transparency week: DR-Tulu2-4B sets the open-agent SOTA on 9 of 10 benchmarks spanning general web, financial and scientific research, beating Tongyi DeepResearch (with page summarizer) by 9.7 points on average despite being far smaller (Ai2 blog, Dec 1). The method is the story: RL training traditionally outsources the search environment to commercial APIs — one training run fires ~10 million queries, roughly $5,000 in fees for the original DR Tulu, with rate limits making the API, not compute, the bottleneck. DR-Anything instead pre-collects web pages and serves them locally as simulated environments, and Ai2 reports zero observed sim-to-real gap when the trained agents switch to the live web.",
+        "Sample behavior: on a TDP-43/stress-granule biology question the 4B agent ran 24 searches, read 26 pages and wrote a ~3,200-word answer scoring 10/10 across all five runs (Ai2). Model weights, methodology, the DR-Anything training infrastructure and the simulated environments are all released so others can reproduce and build domain environments (finance, science) of their own. Context: the same week, Cloudflare opened the weights of its Clairic System One extraction model (OmniTools, Dec 1) — open-weight deep-research infrastructure is becoming a shared public layer just as closed labs push agents into customer racks."
+      ],
+      "sources": [
+        {
+          "name": "Ai2 blog",
+          "url": "https://allenai.org/blog/dr-tulu2",
+          "date": ""
+        },
+        {
+          "name": "OmniTools",
+          "url": "https://www.omnitools.ai/news?category=model",
+          "date": ""
+        },
+        {
+          "name": "thehype.news release calendar",
+          "url": "https://thehype.news/calendar/releases/",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "extras": [
+    {
+      "title": "Key Numbers",
+      "body": [
+        "• €35M · 7% — Max EU AI Act fine for violating the nudifier/CSAM prohibitions taking effect Dec 2 (transparency breaches: €15M/3%); older systems must now machine-label AI content (EU Perspectives, Commission)",
+        "• 1.1T · 55B — Amazon Ergo's total vs. per-token active parameters — Amazon's first in-house open-weight model, ~$1/M tokens, 400+ tok/s on Trainium3 (Mashable, MLQ.ai)",
+        "• $25M — OpenAI-funded AWS credits for essential-services cyber teams ($50K each, valid to Mar 31, 2027) around GPT-6.2 Cyber's early-access launch (OpenAI, About Amazon)",
+        "• $1.40/$4.40 — GLM-5.4 API per-1M-token rates, identical to GLM-5.3, live today on Z.ai's platform and partners (Z.ai on X, OrcaRouter)",
+        "• 564M · 4B — Cell states behind DeepMind's CellGemma (one-GPU drug screening), and Ai2 DR-Tulu2-4B's parameter count topping 9/10 open deep-research benchmarks (Emergent, Ai2)",
+        "• 10M · $5K — Search queries and API fees for one original DR Tulu training run — zeroed out by DR-Anything's simulated environments (Ai2)"
+      ],
+      "sources": []
+    },
+    {
+      "title": "Trends to Watch",
+      "body": [
+        "↑ Open weights went from insurgent tactic to incumbent product line Amazon's first in-house model is open-weight (Ergo), Z.ai held prices flat while shipping a Loop-Transformer flagship, and DeepMind and Ai2 opened science/research models within 48 hours — next to Cloudflare's Clairic and Ai2's Olmicro drops. Proprietary labs answer with proximity, not secrecy: Claude in your data center (Nitro v7), GPT-6.2 Cyber on Bedrock, Multiverse-compressed GLM under a \"Sovereign Program.\" Watch: whether Ergo's $1/M open-weights-plus-hosted ladder forces Gemini 4 and Claude Fable 5.2 list-price moves in Q1.",
+        "↑ Regulation-by-calendar is now a shipping constraint — and today proved it The EU made Dec 2 a hard date two ways: prohibitions live, labeling mandatory, DSA RFIs to Apple/Google/Meta already out the door, and a guideline consultation running to Jan 8. Layer on Amodei/Altman/Hassabis/Suleyman jointly begging for federal speed limits on ChatGPT's fourth anniversary while their labs post record releases the same week. Watch: whether the year-end defense bill picks up the chip-export and pacing provisions, and whether first nudifier-ban enforcement actions land before the Jan 8 consultation closes.",
+        "→ Cyber became the model line, not a feature GPT-6 Cyber/Sol/Luna are shipping through named Daybreak Red/Blue programs, GPT-6.2 Cyber promises same-day release parity between OpenAI and Bedrock, AWS Continuum now consumes Codex scan findings against live customer environments, and $25M of credits is being spent to seed essential-services adoption — with JPMorgan as the anchor case. The pattern: security is where labs monetize \"find it, prove it, patch it\" autonomy fastest. Watch: the GA date and price for GPT-6.2 Cyber, and whether Anthropic answers with its own cyber-specific tier."
+      ],
+      "sources": []
+    }
+  ]
+}
