@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-08",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "The AI crypto crack meets the NSA",
+      "deck": "Anthropic and OpenAI's Dec 5 joint statement said unreleased models found weaknesses in some of the cryptography that protects the internet; the New York Times reported Monday the target is elliptic-curve cryptography, with Anthropic first finding it in October and OpenAI largely replicating it in November, and Reuters reported the NSA asked OpenAI, Anthropic and Google to pause AI-powered cryptography research while it weighs formal limits.",
+      "summary_line": "AI models found weaknesses in internet encryption; the NSA asked three labs to pause crypto research while both labs move to post-quantum by H1 2027.",
+      "tags": [
+        "Safety",
+        "Research",
+        "Policy"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The joint statement from Anthropic and OpenAI (Dec 5) said researchers at each company separately found weaknesses in some widely used internet cryptography while testing unreleased models, that the findings do not affect NIST's post-quantum standards, pose no immediate public threat, were reported to the US government, and that methods and exact timelines are being withheld; both labs said they are bringing their own migration to post-quantum standards forward to the first half of 2027, with critical systems finishing earlier. Neither lab has confirmed which systems are affected; The New York Times, citing people familiar with the matter (Dec 7), reported the weakness is a serious mathematical attack on elliptic-curve cryptography, a practical attack on today's computers touching curves such as the web's P-256 and Bitcoin's secp256k1, though one source said only a weaker form of ECC appeared exposed.",
+        "The government's response moved faster than the disclosure cycle: Reuters reported (relayed by Cryptonews, Dec 8) that the NSA asked OpenAI, Anthropic and Google to pause AI-driven cryptography research and is weighing formal limits described as the strictest since the 1990s, that Anthropic had been holding similar work since October and Google brought its own to a standstill in November, and that eight companies, including OpenAI, Anthropic, Apple, Amazon, Microsoft, Google, Cloudflare and Oracle, publicly backed the NSA's post-quantum adoption call. Decrypt notes Google said last week Chrome will stop trusting certificate-authority keys using P-256 from March 15, 2027; Google security VP Heather Adkins says Google's own post-quantum timeline moved up to 2029."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic, joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "date": "Dec 5, 2026"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "name": "Cryptonews via Yahoo Finance",
+          "url": "https://yahoo.com/news/politics/articles/nsa-weighs-strictest-cryptography-limits-081454394.html",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Decrypt via Yahoo Finance",
+          "url": "https://tech.yahoo.com/cybersecurity/articles/anthropic-openai-found-flaw-weaker-101257347.html",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "The Times takes Grok to court",
+      "deck": "Filed Monday in the Northern District of California (5:26-cv-15533), the complaint accuses SpaceX Super Intelligence of training and grounding Grok on millions of unlicensed Times articles, cites 16 million unique Times records in Common Crawl alone, and seeks billions in damages plus destruction of models and datasets that incorporate Times works.",
+      "summary_line": "The New York Times sued SpaceX's AI arm on Dec 7 over Grok training, the first US-news-outlet case against the Musk-owned company.",
+      "tags": [
+        "Legal",
+        "Copyright",
+        "Models"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The complaint (CourtListener, Dec 7), brought by Susman Godfrey for the Times, pleads two counts, direct copyright infringement under 17 U.S.C. § 501 and removal of copyright-management information under the DMCA, and says the Times owns over 10 million registered works, with exhibits attached. Its quantified center: Common Crawl contains at least 16 million unique records of Times content across News, Cooking, Wirecutter and The Athletic, and more than 66 million total records, and Grok models were also distilled from OpenAI models that the Times says were trained on its unlicensed works, citing Elon Musk's April 2026 deposition on the point. Screenshots alleged in the complaint show Grok 4.5, 4.6 and 4.7 completing Times articles verbatim from their openings, and grounding from paywalled pages, including one step where Grok describes browsing a page directly to bypass the paywall.",
+        "Reuters (Dec 7) called it the first US-news-outlet suit over AI training against SpaceXSI, the entity formed when SpaceX acquired xAI in February 2026 in a deal that valued xAI at $250 billion (complaint; xAI was rebranded SpaceXAI in July 2026 and SpaceXSI in October 2026), and reported the Times seeks billions in damages, with SpaceXSI spokespeople not immediately responding. The prayer for relief includes a permanent injunction and destruction under § 503(b) of Grok models and training sets incorporating Times works. The suit lands on Grok-1's third public-release anniversary and extends the publisher-copyright playbook to the one major AI lab that had, until now, avoided a direct newsroom filing."
+      ],
+      "sources": [
+        {
+          "name": "Complaint, N.D. Cal.",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "CourtListener docket",
+          "url": "https://www.courtlistener.com/docket/75434550/new-york-times-company-v-spacex-super-intelligence-llc/",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+          "date": "Dec 7, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Four companies, one portability pledge",
+      "deck": "An open letter published Monday commits OpenAI, Microsoft, Nvidia and Notion to standards that let knowledge bases, skills and agent-made files move between AI tools, building on Anthropic's MCP, AGENTS.md, Agent Skills and Agent Plugins, but with no new specification, no timeline, and neither Anthropic nor Google among the signatories.",
+      "summary_line": "OpenAI, Microsoft, Nvidia and Notion pledged portable agent context via MCP on Dec 7, without Anthropic or Google, and with memories left out of scope.",
+      "tags": [
+        "Agents",
+        "Standards"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The Interoperable Context letter (Dec 7) defines context as what makes an agent useful, \"our habits and preferences, the sources we trust, how we work, what a good email looks like,\" and says users should be able to move knowledge bases, plugins, skills, instructions and documents across agents, per MLQ.ai's account (Dec 8). The signatories call the four existing standards a starting point and commit to developing new ones where gaps remain; Bloomberg first reported the effort and Reuters confirmed the letter's contents. The letter itself publishes no protocol, technical specification or timeline, and invites other companies to join a working group by email.",
+        "Two omissions carry the politics: Anthropic created MCP, Google created the Agent2Agent protocol, and neither is a founding signatory, as aitoolsrecap notes (Dec 8), and the letter explicitly carves out conversation histories, memories and personalization, which \"may reasonably\" stay private inside each platform, TNW points out (Dec 8). Read against yesterday's Dots-to-Plus story and OpenAI's move under the Linux Foundation's Agentic AI Foundation, the agent-standards fight is now openly a governance fight: who writes the formats your agent stack inherits."
+      ],
+      "sources": [
+        {
+          "name": "Interoperable Context, joint letter",
+          "url": "https://interoperable-context.org/letter",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/nvidia-microsoft-openai-and-notion-pledge-shared-standards-for-ai-agents/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "AIToolsRecap",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-december-08-2026",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Sacramento drafts the pause button",
+      "deck": "Assemblymember Bauer-Kahan's AB 1 would let California's emergency office suspend a frontier model's training, use or release and embed state evaluators inside large labs, while Senator McNerney unveiled a two-bill package on Monday to pause recursive self-improvement work until safeguards exist.",
+      "summary_line": "Two California bills unveiled this week would let the state pause frontier models, embed evaluators, and halt self-improving-AI work.",
+      "tags": [
+        "Policy",
+        "Safety",
+        "Governance"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "AB 1, the ASSURE Act, builds on SB 53 (The Latent Daily, Dec 8; TopFive, Dec 8): it would broaden \"frontier model\" to any system with dangerous capabilities rather than only the largest training runs, lower the catastrophic-risk trigger from 50 deaths or serious injuries to one, cut critical-incident reporting from 15 days to 24 hours, or one hour when lives are at imminent risk, add loss-of-control incidents, require testing before internal use, station state-assigned evaluators inside large frontier developers, and give the Office of Emergency Services power to suspend a model's training, use or release. A Senate companion from Josh Becker would let the state cap compute for frontier research; Attorney General Rob Bonta sponsors both, and full text and hearings are expected before January.",
+        "Separately, Senator Jerry McNerney announced his two-bill package on Dec 7 (his own office announcement, relayed by AI Parabellum): one bill pauses development of recursive self-improvement until safeguards are in place, the other expands the independent-verification-organization regime from his SB 813 with continuous human oversight, unfettered IVO access to frontier developers, the state's first AI safety standards, and mandatory shutdown and containment protocols. Both packages trace to the 85-page November report from Newsom's administration and a September executive order, and both bind exactly the cohort SB 53 already covers, developers above 10^26 training operations and $500M revenue, meaning OpenAI, Anthropic, Google, Meta and a handful of others, most of them Californian, would answer to Sacramento first."
+      ],
+      "sources": [
+        {
+          "name": "The Latent Daily",
+          "url": "https://thelatentdaily.com/news/california-ab-1-assure-act-embedded-ai-safety-evaluators/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Office of Sen. Jerry McNerney",
+          "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "AI Parabellum",
+          "url": "https://aiparabellum.com/california-mcnerney-bill-pause-self-improving-ai/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "TopFive",
+          "url": "https://topfive.ai/2026/12/08/",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Speedometers installed, brakes unbolted",
+      "deck": "OpenAI and Anthropic are now publishing their own pacing metrics but disagree on the unit of measurement and the threshold for slowing, while Google discloses nothing; both labs have already paused some training after security incidents, and Dario Amodei puts the odds of a China-inclusive global pause at \"very low.\"",
+      "summary_line": "OpenAI and Anthropic disclosed rival AI progress speedometers but disagree on when to brake; Google has disclosed no metrics.",
+      "tags": [
+        "Safety",
+        "Research",
+        "Governance"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "AFP's roundup of the debate (Euronews, Dec 8) notes Anthropic revealed its figures on Friday, calling them unprecedented; chief scientist Jared Kaplan wrote that \"labs rarely share this kind of data\" and called OpenAI's own disclosure a \"valuable contribution,\" while OpenAI chief scientist Jakub Pachocki told MIT Technology Review the numbers are normally commercially guarded. The metrics are not directly comparable, and per plainnewsbyai (Dec 8), Anthropic considers OpenAI's indicator easy to game; former OpenAI researcher Daniel Kokotajlo called the effort \"too little,\" saying it would not slow development more than a few months without Google, which has not disclosed metrics and points instead to Demis Hassabis's July essay favoring an industry-watchdog-style coordinated slowdown.",
+        "The brakes are already being touched selectively: OpenAI suspended part of its August and September training runs and Anthropic delayed its next development sprint to January, both after security incidents, while new model releases continued (AFP, Dec 8). Anthropic CEO Dario Amodei wrote on X on Sunday that he would back a global pause only if China takes part, rates that outcome \"very low,\" and argues instead for regulation and restrictions on chips sold to China, the same pacing frame his Nov 30 \"We Must Pace the Frontier\" essay laid out. Pair that with yesterday's Parliament standoff over the redacted METR report, and the labs have now agreed on the premise that pacing needs a measurement, and disagreed on everything else."
+      ],
+      "sources": [
+        {
+          "name": "Euronews (AFP)",
+          "url": "https://euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Yahoo Finance (AFP)",
+          "url": "https://finance.yahoo.com/news/politics/articles/openai-anthropic-unveil-ai-speedometers-070007275.html",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Plain News by AI (AFP)",
+          "url": "https://plainnewsbyai.com/stories/en/2026/12/openai-and-anthropic-reveal-ai-slowdown-metrics-20011.html",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Meta's Muse lands in the EU",
+      "deck": "Meta made its personal AI agent available across the EU on Dec 7 to adults 18 and over, on iOS, Android, muse.ai and WhatsApp, free for most use with optional subscriptions, bringing autonomous tasks like booking travel and handling email to a second major regulated market.",
+      "summary_line": "Meta's Muse personal agent went live in the EU on Dec 7 for adults on apps and WhatsApp, free for most use, with approval controls.",
+      "tags": [
+        "Agents",
+        "Consumer",
+        "Policy"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Meta's own announcement (Dec 7, about.fb.com) opens Muse to EU users 18+, on iOS, Android, muse.ai and WhatsApp, with free access for most use and optional subscriptions, per Reuters' account (relayed by join.dev, Dec 8); TopFive notes an agent that sends email and books travel is now \"one chat away\" in the bloc, and flags the approval rules, not the model, as the part to read. The rollout follows Meta's Dec 3 Muse Charm, its first dedicated companion device, and lands five days after OpenAI moved its Dots agents to ChatGPT Plus worldwide, including the EU.",
+        "The competitive shape of the week is now legible: two US labs have shipped consumer-grade autonomous agents into Europe within days of each other, after Google kept its Gemini Spark agent out of the region in September, and the EU's Digital Services Act and GDPR regimes, plus the UK's ICO monitoring scheme around OpenAI's launch, become the first live regulatory tests of always-on personal agents at consumer scale. Meta's free default puts price pressure on the Plus-tier agent bundles the moment the next story, standards portability, gets traction."
+      ],
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "Meta Newsroom, Muse Charm",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "name": "join.dev",
+          "url": "https://join.dev/news/ai/2026-12-08/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "TopFive",
+          "url": "https://topfive.ai/2026/12/08/",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Release day: open ASR, 45-second video, YandexGPT 4",
+      "deck": "Cohere shipped Transcribe 2 (2B) and Nano (450M) open weights at Apache 2.0 with a 4.39% English word error rate; Alibaba launched HappyWan, generating videos up to 45 seconds from 0.3 yuan per second; Yandex released YandexGPT 4 Pro and Lite with reasoning and 4x longer context.",
+      "summary_line": "Cohere open-sourced Transcribe 2 speech at Apache 2.0 as Alibaba's HappyWan hit 45-second video and Yandex shipped GPT 4 with reasoning.",
+      "tags": [
+        "Model Release",
+        "Open Weights",
+        "Pricing"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Cohere's changelog (Dec 7) puts Transcribe 2 at a 4.39% word error rate across seven public English test sets, with 14 languages, automatic language detection, word-level timestamps, and verbatim or cleaned transcripts; e-acc's daily adds the sizes (2B and 450M), local or vLLM/Model Vault deployment, and Apache 2.0 for both. The practical effect, as TopFive (Dec 8) frames it: anyone paying per minute for transcription now has a current open model they can run on their own hardware. On the video side, SCMP and Pandaily (via the AI eNews digest, Dec 8) report Alibaba formally launched HappyWan, stretching AI-generated clips to 45 seconds, ahead of rivals, from 0.3 yuan per second. Yandex released YandexGPT 4 Pro and Lite (its press release via AKM, Dec 8): chain-of-thought reasoning, four times the prior generation's input window (~60 pages), RAG factual-error rate cut from 4% to 2.1%, about 2x faster answers, API now in Yandex Cloud with the Pro model coming to Alice.",
+        "Also logged: Vidu S3's three-model interactive video system, with the researchers announcing Dec 7 availability of model files and code and reporting real-time 1080p generation on consumer GPUs (The Neuron, Dec 8); Spirit AI's open-sourced Spirit v1.8 robot-learning model, whose Moz1 demos coffee-making and sofa-hair removal, though its own 970-trial test showed a 40.4% success rate on unseen tasks (The Neuron, Dec 8); InfiX-V1's open weights at 209B total / 14B active (Jiufeng's tracker, Dec 7); and Subquadratic's SubQ Snap 1.3 (BenchLM, Dec 7)."
+      ],
+      "sources": [
+        {
+          "name": "Cohere changelog",
+          "url": "https://docs.cohere.com/changelog/transcribe-2",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "e-acc AI Daily",
+          "url": "https://e-acc.ai/daily/2026-12-08",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "AI eNews Digest",
+          "url": "https://aienews.org/digest/2026-12-08/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "AKM (Yandex press release)",
+          "url": "https://www.akm.ru/eng/press/yandex-launches-a-new-generation-of-yandexgpt-4-language-models-they-have-learned-to-reason-and-proc/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "The Neuron digest",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Jiufeng release tracker",
+          "url": "https://blog.jiufeng.ai/releases",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "BenchLM",
+          "url": "https://benchlm.ai/model-updates/releases/december-2026",
+          "date": "Dec 7, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia's filing watch, and the money behind the agents",
+      "deck": "Reuters, citing Semafor, reported Monday that Nvidia's board is weighing a further delay of its already-late 10-Q due Wednesday Dec 9; WPP Media put generative-search advertising at $9.8B this year rising above $120B by 2030; and Microsoft's Brad Smith asked Congress for federal AI safety legislation with mandatory pre-release evaluations.",
+      "summary_line": "Nvidia weighs delaying its Dec 9 10-Q again, while WPP forecasts $9.8B generative-search ads this year and Microsoft lobbies Congress on AI rules.",
+      "tags": [
+        "Business & Markets",
+        "Policy",
+        "Agents"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Nvidia notified the SEC on Dec 4 that its 10-Q for the quarter ended Oct 25 would be late under Rule 12b-25(b), with the extended deadline landing Wednesday, Dec 9 (CFODive; Seeking Alpha); Reuters, citing Semafor (Dec 8), reported directors are mulling a further delay, which would be the first such slip since 2006 becoming a second act, after Friday's disclosure of material weaknesses in internal controls (see Thursday's issue). Motley Fool (Dec 7) frames the filing itself as this week's key AI-stock event: a clean submission without restatement would matter more than the numbers.",
+        "On the demand side, WPP Media's end-of-year forecast, covered by The Neuron and AIToolsRecap (Dec 8), raised 2026 worldwide advertising revenue growth from 8.9% to 11%, excluding US political, to about $1.3 trillion, and projects generative-search advertising more than doubling from $9.8B this year to $22.9B in 2027 before passing $120B in 2030, the cleanest number yet for where answer-engine money is going. Also in the day's ledger: Microsoft President Brad Smith asked Congress on Dec 8 to pass comprehensive AI safety legislation in the first half of 2027, including mandatory government evaluations of advanced frontier models before release (Unite AI, via the AI eNews digest); Silverfort reported that across 200+ controlled enterprise-like runs, autonomous agents reached compromise in a median under 12 minutes from initial foothold (join.dev); Cursor added multiplayer steering of Cloud Agents across Slack, Teams, Linear, GitHub and Jira; the Eclipse Foundation beta-launched an AI Registry with 1,500+ agent components and per-organization approval trails; and China Telecom opened its first overseas self-built AI data center in Hong Kong, above 100 megawatts planned, with the XingChen TokenHub international model gateway (The Neuron)."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "CFODive",
+          "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/",
+          "date": "Dec 4, 2026"
+        },
+        {
+          "name": "The Neuron digest",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "AIToolsRecap",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-december-08-2026",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "join.dev",
+          "url": "https://join.dev/news/ai/2026-12-08/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "AI eNews Digest",
+          "url": "https://aienews.org/digest/2026-12-08/",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "ECC · H1 2027",
+      "label": "The cryptography family the NYT says Anthropic's and OpenAI's models cracked into, and both labs' post-quantum migration deadline",
+      "source_name": "Anthropic/OpenAI, NYT",
+      "source_url": ""
+    },
+    {
+      "value": "16M · 66M",
+      "label": "Unique and total Times content records the complaint says sit in Common Crawl used for Grok training",
+      "source_name": "CourtListener complaint",
+      "source_url": ""
+    },
+    {
+      "value": "1 hour · 24 hours",
+      "label": "California AB 1's proposed incident-reporting deadlines, down from SB 53's 15 days, with pause powers for the emergency office",
+      "source_name": "The Latent Daily",
+      "source_url": ""
+    },
+    {
+      "value": "4 signatories",
+      "label": "OpenAI, Microsoft, Nvidia and Notion back the Interoperable Context letter; Anthropic, the MCP's creator, is not one",
+      "source_name": "Interoperable Context",
+      "source_url": ""
+    },
+    {
+      "value": "$9.8B → $120B",
+      "label": "WPP Media's generative-search ad revenue estimate for 2026 and its projection past 2030",
+      "source_name": "WPP Media",
+      "source_url": ""
+    },
+    {
+      "value": "4.39% · Apache 2.0",
+      "label": "Cohere Transcribe 2's English word error rate and its license, weights downloadable on day one",
+      "source_name": "Cohere",
+      "source_url": ""
+    },
+    {
+      "value": "Dec 9",
+      "label": "Nvidia's extended 10-Q deadline, which its board is reportedly weighing delaying again",
+      "source_name": "Reuters, CFODive",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "States write the pause clause",
+      "text": "AB 1's embedded evaluators and OES suspension power, McNerney's RSI moratorium, Becker's compute cap and Slotkin's federal pause roadmap all landed inside 48 hours, aimed squarely at the SB 53 cohort of California labs.",
+      "watch": "January hearings, whether the full AB 1 text survives committee, and federal preemption counter-moves in Congress."
+    },
+    {
+      "direction": "up",
+      "title": "Cryptography becomes AI governance",
+      "text": "The NSA asked three labs to pause crypto research while eight companies endorsed its post-quantum call; Chrome's P-256 sunset date is already on the calendar for March 15, 2027.",
+      "watch": "Whether the NSA's formal limits arrive as export-style rules, and whether any lab ever confirms the curve."
+    },
+    {
+      "direction": "flat",
+      "title": "Pacing metrics without a referee",
+      "text": "OpenAI and Anthropic now publish rival speedometers, disagree on units and thresholds, and call each other's metrics gameable, while Google abstains; both labs paused specific runs but kept shipping.",
+      "watch": "Whether a shared unit emerges before the next capability jump, and the pending collusion suits over voluntary pacing."
+    },
+    {
+      "direction": "down",
+      "title": "The unlicensed-internet era closes",
+      "text": "The Times made SpaceXSI the fourth major AI defendant in its playbook and treats paywall-bypassing grounding as infringement, not fair use, with model destruction in the prayer.",
+      "watch": "SpaceXSI's answer, whether other publishers file against it, and licensing terms in any settlement."
+    },
+    {
+      "direction": "up",
+      "title": "Agent plumbing gets vendors",
+      "text": "Interoperable Context, Eclipse's AI Registry beta, Saviynt's agent identity provider, Cursor's multiplayer agents and Meta's EU rollout all shipped this week, standardizing memory, identity, approvals and distribution.",
+      "watch": "Whether the IC working group produces an actual spec, and MCP governance now that its creator is outside the letter."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}
