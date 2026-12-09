@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
-  "date_long": "Tuesday, December 8, 2026",
-  "story_count": 8,
+  "date": "2026-12-09",
+  "date_long": "Wednesday, December 9, 2026",
+  "story_count": 9,
   "headlines": [
-    "The AI crypto crack meets the NSA",
-    "The Times takes Grok to court",
-    "Four companies, one portability pledge"
+    "Nvidia's 10-Q clock runs out today",
+    "The Times sues Musk's SpaceXSI over Grok, and asks the court to destroy models",
+    "Google's Gemini business agent goes global, and won't only run on Google"
   ],
-  "issue_count": 78
+  "issue_count": 79
 }
