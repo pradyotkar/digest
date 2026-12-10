@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-10",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "Google's Gemini agent hosts its rivals",
+      "deck": "Google began a global rollout of its Gemini business agent on Dec 9, embedded across Workspace and connected to Microsoft 365, Salesforce, ServiceNow and Slack, and let admins opt in to Anthropic's Claude Opus 5.5 and Sonnet 5.5 now with OpenAI models entering preview next week, alongside new specialist \"minis\" agents that get their own Workspace accounts.",
+      "summary_line": "Google takes its Gemini business agent global, opening it to Claude today and OpenAI models next week, with team \"minis\" that get their own work accounts.",
+      "tags": [
+        "Agents",
+        "Enterprise",
+        "Platform"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The agent, first announced in October, now runs inside Gmail, Docs, Sheets, Slides, Chat and Drive and on web and mobile, with a desktop app to follow; it can keep working in the cloud after a laptop closes, and jobs started on one device can be checked from another (CNBC, Dec 9; nglobenews, Dec 10). The \"minis\" tier splits into personal agents that act under an employee's identity and team agents that receive their own Workspace account, email address, Drive storage and calendar; minis are in preview and roll out over roughly 10 days, with new Team Standard and Team Premium plans aimed at small businesses (computing.net, Dec 9).",
+        "The strategic surprise is model choice: external models are off by default until an admin enables them, and Google says once OpenAI arrives it will be the only major cloud provider running all three leading closed-source frontier models inside one enterprise security boundary, a claim Pichai repeated in the announcement (Axios via Yahoo Tech, Dec 9; blog.google, Dec 9). A Google Cloud executive told CNBC the new version will contribute to Cloud revenue this quarter; Google has not published pricing for the external models. Google Cloud chief Thomas Kurian called it \"a single, universal agent for work\" (nglobenews, Dec 10). The launch puts Google directly against Microsoft's Copilot Cowork and Anthropic's Claude Cowork in the enterprise-agent market, one day after The Verge detailed the same rollout (The Verge, Dec 9)."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/amp/2026/12/09/google-gemini-minis-ai-agents.html",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Google (blog.google)",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Axios via Yahoo Tech",
+          "url": "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Google Cloud blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "date": "Dec 9, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia files its 10-Q; Huang's pay goes to $1",
+      "deck": "Nvidia filed the delayed quarterly report on Dec 9, inside the five-day extension, disclosing investigations by the SEC, DOJ and Commerce tied to Megaspeed and other matters, material weaknesses in internal controls without prior misstatements, eight lawsuits and possible \"material\" export-control fines; in a related 8-K, Jensen Huang took a $1 base salary and forfeited unvested awards worth about $189 million.",
+      "summary_line": "Nvidia files its late 10-Q with probes and lawsuits disclosed, while Huang cuts his base salary to $1 and forfeits roughly $189M in unvested awards.",
+      "tags": [
+        "Business",
+        "Governance",
+        "Filings"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The filing, which the Dec 6 issue flagged as this week's key date, says the company \"began implementing measures designed to remediate the material weaknesses\" and that those weaknesses did not misstate previously issued financials, but warns future reporting could be affected (CNBC, Dec 9; Yahoo Finance, Dec 9). Per the disclosures relayed by Seeking Alpha (Dec 9), Huang agreed to a $1 annual base salary, no cash incentives through fiscal 2028, no new equity awards in the fiscal 2028 compensation process, and forfeiture of unvested awards valued at approximately $189 million; BigGo Finance (Dec 10) quotes Bloomberg's Mike Shepard describing Huang's prior package as $89 million. Nvidia's investor-relations filing index confirms both the Dec 9 10-Q and the earlier NT 10-Q extension (investor.nvidia.com, Dec 9).",
+        "The legal backdrop sharpened the same week: on Dec 8 the Justice Department unsealed a superseding indictment adding Shuwei \"Sam\" Shao, a 52-year-old Chinese citizen, to the case against former Supermicro co-founder Wally Liaw and former Taiwan manager Steven Chang, alleging Shao fronted orders for Singapore-based Megaspeed and Chinese buyers in a scheme covering about $2.5 billion of servers fitted with Nvidia GPUs; prosecutors say Shao and Chang are fugitives, each defendant faces three conspiracy counts with a 20-year maximum on the most serious, and all are presumed innocent (DataForge, Dec 10). Benzinga's filing tally (Dec 9) counts eight lawsuits disclosed in the 10-Q. The governance overhang that sold off AI hardware names on Dec 4 now has a paper trail, and the board investigation into Huang continues."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "SEC (8-K, via CNBC)",
+          "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4681005-nvidia-cuts-huang-salary-to-1-per-year-files-10-q",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-222043028.html",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64020513/nvidias-delayed-10-q-is-in-control-lapses-eight-lawsuits-1-ceo-salary-and-more",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "DataForge",
+          "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-10/",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "DeepSeek targets a ~$250B Shanghai IPO",
+      "deck": "Reuters reported Dec 10, citing two people with knowledge of the matter, that DeepSeek seeks a valuation of around $250 billion on Shanghai's STAR Market, aims to file by February 6 with an expected debut around mid-2027, and that the plan is not finalised; the target is nearly three times the roughly $90 billion valuation of its October round.",
+      "summary_line": "Reuters says DeepSeek is weighing a ~$250B Shanghai IPO, filing by February 6, at nearly triple its October valuation, with no date or price settled.",
+      "tags": [
+        "Business",
+        "China",
+        "Markets"
+      ],
+      "top": false,
+      "unverified": true,
+      "topic": "",
+      "body": [
+        "The numbers, as Reuters relayed them via Investing.com (Dec 10): DeepSeek, backed by state and private investors, was valued above 600 billion yuan (about $90 billion) after a round that closed in October raising more than 100 billion yuan; the company expects a faster-than-usual regulatory review on the STAR Market, keeping it on track to start trading around mid-2027, and did not respond to Reuters' request for comment. Quartz (Dec 10) notes DeepSeek engaged CITIC Securities in September to prepare the listing, with size and valuation undetermined at the time; one source told Reuters the proceeds target research, computing infrastructure and hiring, and cointelegraph (Dec 10) reported a source expecting higher model prices and growing institutional adoption to drive revenue.",
+        "Context that cuts both ways: Reuters' own comparison has the June debut round at about $52 billion, making the IPO target roughly 2.8x October and nearly 5x June (aibubblemonitor, Dec 10), a repricing pace few AI developers have matched, while the filing lands in a month of strained US AI valuations and the flat ~$50B OpenAI revenue report this digest covered Dec 6. The story rests on anonymous sources relayed by one news organization; treat every figure as a target, not a commitment."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/deepseek-shanghai-ipo-250-billion-valuation-121026",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "RTE (wire copy)",
+          "url": "https://rte.ie/news/business/2026/1210/1602430-china-deepseek-ai",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Meta's Ember 1.1 cuts small-model prices 30%",
+      "deck": "Meta released Muse Ember 1.1 on Dec 9, priced at $0.07 per million input tokens and $0.35 output (cached $0.002), 30% below Ember 1.0 with the long-prompt surcharge removed, scoring 41 on Artificial Analysis' Intelligence Index versus 37 for Claude Haiku 5.5, though its hallucination rate rose from 17.4% to 24.2% and it is free on major APIs only through December 15.",
+      "summary_line": "Meta ships Muse Ember 1.1 for agent subtasks: $0.07/$0.35 per M tokens, index score 41, no long-prompt surcharge, but measurably more hallucinations.",
+      "tags": [
+        "Models",
+        "Pricing",
+        "Agents"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Meta positions the proprietary, closed-weights model as a worker, not a planner: a larger model like Muse Wonder handles planning while Ember takes repeated tool calls, coding subtasks, routing, extraction and long-document parsing (MarkTechPost, Dec 9). The context window stays at 1M tokens with up to 512K output, and a new sparse-attention design means 256K-token contexts cost about as much per generated token as Ember 1.0 did at 48K, which is how the long-prompt premium disappeared (Sulat, Dec 9). On Artificial Analysis' independent numbers, Ember 1.1 scores 54.0 on Terminal-Bench 4.1 versus 33.3 for Claude Haiku 5.5 and 46 on the Coding Agent Index versus 30, at $0.0773 per index task against Haiku's $0.411 (MarkTechPost, Dec 9).",
+        "The caveats are published in the same tables: Haiku 5.5 still leads on FrontierCode 2.0.1-AA, 34.9 to 29.7, and AA-Omniscience puts the non-hallucination rate at 75.83%, roughly a quarter of answers hallucinated, worse than Ember 1.0's 17.4% (The Neuron, Dec 9). The model is free on the Meta Model API, Muse Code, OpenCode, OpenRouter, Google Cloud, Oracle and Vercel until 11:59 p.m. PT on December 15, at 150 requests and 3M tokens per minute (Sulat, Dec 9; The Independent AI, Dec 9). Same day, Meta also pushed its Muse assistant into Messenger, and the Independent AI reviewer flagged that Muse Code installs via a one-line script from the internet, worth reading before running."
+      ],
+      "sources": [
+        {
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Sulat AI & Tech News",
+          "url": "https://news.sulat.com/2026/12/09/meta-muse-ember-release/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-09",
+          "date": "Dec 9, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "EU names AWS and Azure as cloud gatekeepers",
+      "deck": "The European Commission designated Amazon's and Microsoft's cloud services as gatekeepers under the Digital Markets Act on Tuesday, the first time cloud infrastructure itself falls under the regime, giving them six months to comply; Amazon announced an immediate appeal, Microsoft complained Google Cloud stays out of scope, and the EU's competition chief warned more AI-agent investigations are coming.",
+      "summary_line": "Brussels designates AWS and Azure as first-ever cloud DMA gatekeepers with six months to comply; Amazon appeals, and EU antitrust eyes AI agents next.",
+      "tags": [
+        "Policy",
+        "Infrastructure",
+        "Regulation"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The designation reaches the layer every European AI product runs on rather than the app layer, as AI Podium's Dec 9 briefing puts it, and Competition Commissioner Teresa Ribera paired it with an explicit signal on agents: more investigations are coming, because \"whoever manages the cloud determines who wins the AI race\" (AI Podium, Dec 9). Euronews (Dec 9) reported both companies pushed back on the same day the EU acted, with Microsoft objecting that Google Cloud was left out of scope. The Commission's own announcement is indexed at digital-strategy.ec.europa.eu (Dec 8).",
+        "Two adjacent EU items round out the day: the draft Quality Jobs Act would bar AI systems from analysing workers' \"brain data\" with narrow safety exceptions for fatigue and concentration and require a human to decide on dismissals, with the ETUC asking for a delay (Politico via AI Podium, Dec 9); and a Bloomberg-relayed court decision upheld the order barring Meta from using some user data for Facebook and Instagram ad targeting (AI Weekly tracker, Dec 9). For builders, the practical question is whether six-month DMA compliance windows change how hyperscalers price or bundle AI services in Europe before the next model cycle."
+      ],
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/microsoft-calls-for-ai-limits-eu-tightens-cloud-rules-what-changes",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "AI Podium",
+          "url": "https://ai-podium.com/eu-ai-sovereignty-top-10-9-december-2026/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "AI Weekly (story tracker)",
+          "url": "https://aiweekly.co/ai-news-today/eu-ai-act-ai-news",
+          "date": "Dec 9, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Washington moves on model releases and RSI",
+      "deck": "Microsoft president Brad Smith called Dec 8 for US frontier-AI safety laws in the first half of 2027, including limits on recursive self-improvement without human oversight and identity checks on AI customers; meanwhile the 108-page SAFE AI discussion draft would require federal permission to publish models, a separate bipartisan bill would make Hugging Face and GitHub verify who moves powerful weights, and California's ASSURE Act would station auditors inside labs.",
+      "summary_line": "Microsoft lobbies for a 2027 federal AI safety law as House drafts would gate model publication, weight-download KYC, and California would embed state auditors in labs.",
+      "tags": [
+        "Policy",
+        "Safety",
+        "Regulation"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Smith's blog post and 5,000-word white paper say AI is \"slipping beyond our control,\" citing rogue agents and rising breaches, and set out five asks: legal limits on dangerous capabilities (including AI designed to break encryption), a prohibition on frontier recursive self-improvement with unlimited compute \"without meaningful human primacy or oversight,\" safety rules with government evaluations before models ship, misuse prevention including banking-style identity verification of AI customers by cloud providers, and international cooperation, with legislation passed in the first half of 2027 (Euronews, Dec 9; AIBriefs, Dec 10; DataForge, Dec 10). Mustafa Suleyman, Microsoft's AI chief, echoed it and backed OpenAI's late-November proposal to cap model raw compute by a common metric (Euronews, Dec 9). Anthropic told its UK Parliament interrogators in August, as the same reports note, that 26% of its development work on new models relied on RSI.",
+        "On the legislative track, Reps. Sara Jacobs, Don Beyer and Celeste Maloy released the SAFE AI discussion draft establishing frontier safety requirements (DCA Decoded, Dec 7; text at sarajacobs.house.gov), which AIBriefs (Dec 10, citing Semafor) describes as 108 pages requiring federal permission to publish models with fines up to $10M a day for blocked weight releases; a separate bipartisan House bill, also per Semafor relayed by AIBriefs, would require Hugging Face and GitHub to verify the identity of anyone uploading or downloading powerful models, so treat both as reported, not enacted. Reps. Josh Gottheimer and Nathaniel Moran introduced the RSI Safety Act requiring quarterly disclosures of AI-run research and notice of material shifts in R&D automation (DCA Decoded, Dec 7), Sens. Elissa Slotkin and Mike Rounds the Quantum Defense Readiness Act for post-quantum algorithms in defense systems, and California Assemblywoman Rebecca Bauer-Kahan's ASSURE Act would place state-appointed auditors inside major labs with emergency power to halt training, deployment or release (AIBriefs, Dec 10; Euronews, Dec 9). The House Homeland Security Subcommittee holds the hearing this morning, Dec 10: \"Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident\" (DCA Decoded, Dec 7)."
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/microsoft-calls-for-ai-limits-eu-tightens-cloud-rules-what-changes",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "AIBriefs",
+          "url": "https://aibriefs.news/ai-news-today",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "DCA Decoded (federal policy tracker)",
+          "url": "https://www.dcaidecoded.com/p/december-7-this-week-in-ai-federal",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "House SAFE AI draft text",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "name": "DataForge",
+          "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-10/",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic and OpenAI fence off crypto and violence",
+      "deck": "Anthropic updated its usage policy Dec 8 to bar Claude from developing methods to break widely used cryptography, applying to all customers including its vetted cyber program and expected to touch under 0.006% of Opus sessions; OpenAI announced Dec 9 that ChatGPT will intervene earlier on violent fixations, with in-chat warnings, ended conversations and 24-hour access pauses.",
+      "summary_line": "Anthropic bans Claude from cryptanalysis for every customer, three days after its joint encryption warning with OpenAI, while ChatGPT adds staged violence interventions.",
+      "tags": [
+        "Safety",
+        "Policy",
+        "Models"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The Claude restriction covers current standard algorithms, their post-quantum successors and the design of secure communication protocols, is live on Opus 5.5, Fable 5.2 and Mythos 5.2, and keeps defensive work in bounds: auditing crypto code, migrating off outdated algorithms, adding encryption to applications; Anthropic acknowledged the classifier will sometimes flag legitimate number-theory research and plans to tune it, with chief architect Sam McCandlish saying safeguards must keep pace with improving AI math capability (Simon Willison, Dec 8; IBT via Yahoo Tech, Dec 9). The move follows the Dec 5 joint Anthropic-OpenAI statement that researchers at each company independently found weaknesses in some internet cryptography while testing unreleased models, reported them to the US government, and judged the findings no immediate public threat and not affecting NIST's post-quantum standards (Anthropic, Dec 5; IBT, Dec 9). Both companies said they are bringing their own post-quantum migrations forward, targeting the first half of 2027 (Medium, Dec 9).",
+        "OpenAI's change is narrower: when a conversation shows persistent interest in violence, ChatGPT now surfaces an in-chat warning, may end conversations raising concerns about other people's safety with a pointer to crisis services, and can pause access for 24 hours if concerning use continues across conversations; OpenAI describes it as a layered approach built with Moonshot, a violence-prevention organization (OpenAI, Dec 9; dev.to digest, Dec 9). Read together with yesterday's story on Microsoft's lobbying, the safety conversation has moved from model cards to enforcement plumbing: usage-policy classifiers, account-level interventions, and the question of who audits the auditors, still unresolved as the UK Parliament's Dec 11 deadline for Anthropic's METR evidence arrives tomorrow."
+      ],
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Anthropic (joint statement)",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "date": "Dec 5, 2026"
+        },
+        {
+          "name": "International Business Times via Yahoo Tech",
+          "url": "https://tech.yahoo.com/cybersecurity/articles/openai-anthropic-issue-rare-joint-133629543.html",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Medium (AI in One Day)",
+          "url": "https://medium.com/@TheGrowthLab/ai-in-one-day-google-opens-gemini-ffec9a48246d",
+          "date": "Dec 9, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Nanbeige4.3-3B tops open models under 20B",
+      "deck": "Nanbeige released open weights for Nanbeige4.3-3B on Dec 9: a dense 4.17B-parameter (3B non-embedding) reasoning model built on a Looped Transformer that passes tokens through 22 layers twice, with a 524,288-token context under Apache 2.0, scoring 15 on the Artificial Analysis Intelligence Index, the highest of any open-weight model under 20B total parameters.",
+      "summary_line": "Nanbeige's looped-Transformer 3B posts the best open-weight score under 20B on the AA Index, beating a 15B MoE while spending more tokens to think.",
+      "tags": [
+        "Open Weights",
+        "Models",
+        "Efficiency"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Artificial Analysis scored it 15 on Index v5.0.2 on Dec 9, ahead of MiniCPM5-15B-A2.5B at 11 and K2 Horizon 3.7B at 8, and above Google's proprietary Gemini 3.5 Flash-Lite at 12 (HuggingNews, Dec 9; AI Compass, Dec 9). The architecture detail is the story: a looped transformer reuses the same 22 layers over each token twice, and an On-Policy Distillation stage between SFT and RL distills multi-turn error-recovery traces from a frozen Nanbeige4.3-33B teacher (AI Compass, Dec 9). It also ranked first among tiny models under 4.5B on the Progress Index (281) and edged Qwen3.8-27B on AA-Omniscience (-3 versus -6), per Artificial Analysis' Dec 9 thread as summarized by AI Compass.",
+        "The trade-off is token budget: 121K output tokens per Intelligence-Index task versus 84K for the 15B MiniCPM5, so the small model thinks longer to keep up, and self-reported scores (67.85 SWE-bench Pro, 89.4 GPQA Diamond) come from vendor-run harnesses (AI Compass, Dec 9). Weights run via Transformers, vLLM, SGLang, Docker Model Runner and official GGUF builds in Ollama and llama.cpp, starting at 2.8 GB quantized (pasqualepillitteri, Dec 9). Against Qwen4-35B-A3B's 25 with 3B active, dense loops are not winning the absolute race, but they are now the cheapest credible tool-calling backbone, one day after Meta proved the same point from the proprietary side with Ember 1.1 (story 4)."
+      ],
+      "sources": [
+        {
+          "name": "HuggingNews",
+          "url": "https://huggingnews.com/ai/nanbeige43-3b-tops-ai-intelligence-index-for-open-weight-models-under-20-5e31e04a",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "AI Compass (ashutoshai)",
+          "url": "https://ashutoshai.com/ai-compass/2026/12/09/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "pasqualepillitteri.it",
+          "url": "https://pasqualepillitteri.it/en/news/41190/nanbeige-4-3-3b-open-3b-model-2-8-gb",
+          "date": "Dec 9, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "A $2.2B Tuesday, with agents holding the pen",
+      "deck": "The EPTA tracker logged 49 rounds totaling $2.2B on Dec 8, headlined by Overland AI's $360M at $1.5B, Brain Co.'s $150M Series B at $1B and Mecka's $126M Series C at $1.4B; separately, Fortune reported Dec 9 that agent-search company Exa raised a $500M Series D led by Menlo Ventures at $7B, more than triple its valuation seven months earlier.",
+      "summary_line": "Exa raises $500M at $7B for agent search as a single Tuesday posts 49 AI rounds worth $2.2B, weighted to agents, robotics data and inference infrastructure.",
+      "tags": [
+        "Funding",
+        "Agents",
+        "Robotics"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Exa, which builds search indexes and models for AI agents rather than people, counts AWS, Cognition, Firefox, Legora, Vercel and Mercor among its 7,000-plus claimed customers, and co-founder Will Bryk told Fortune agents will soon run more queries than humans; the round follows a $250M Series C at $2.2B in May (Digg summarizing Fortune, Dec 9). On the defense-adjacent side, Overland AI announced $360M including a $60M venture-debt facility at a $1.5B valuation led by Benchmark, saying it holds more than $230M in contracts used by US military units, with the tracker cautioning awards are not recognized revenue (TechStartups, Dec 9). Mecka's Lightspeed-led Series C at $1.4B landed roughly two months after its Sequoia-led Series B, on claimed annualized run-rate revenue past $100M and an on-track $300M by year-end (TechCrunch, Dec 8).",
+        "The infra tail is granular and telling: White Circle, a 35-person independent alignment lab building real-time supervision models, announced a $60M Series A at $500M led by DST Global Partners (Dec 8); Inco AI launched with $45M in seed for agentic inference optimization (SiliconANGLE, Dec 8); Formal raised $35M led by Andreessen Horowitz to police what agents can access; and Concept emerged from stealth with $18M, also a16z-led, selling enterprise-alignment agents to early startups including Mecka (TechStartups, Dec 9; TechCrunch, Dec 8; EPTA, Dec 8). DatologyAI's $100M Series B at $1B (aiandtech, Dec 8) and Ceres' $65M for silicon-photonic inference chips round out the day. Capital is no longer paying for model IQ alone; it is paying for the plumbing that lets agents run inside regulated businesses."
+      ],
+      "sources": [
+        {
+          "name": "Digg (via Fortune)",
+          "url": "https://digg.com/tech/9qvwe6go",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "TechStartups",
+          "url": "https://techstartups.com/2026/12/09/startup-funding-news-today-december-9-2026-overland-ai-brain-co-ceres-inco-ai-mecka-mottu-more/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "EPTA funding tracker",
+          "url": "https://epta.co/raises/day/2026-12-08",
+          "date": "Dec 8, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Weekend-into-week roundup: images, video, glasses",
+      "deck": "Nano Banana 3 brought object-level editing, layers and 8K to Google products Dec 8; Midjourney made V9 its default Dec 9; Google's Gemini-powered smart glasses go on sale today; ChatGPT Health links Labcorp and Quest results; Meta's Muse lands in Messenger; Claude gains a colleague-artifacts Explore page; and Alibaba, Niantic and NetEase shipped video, spatial and office-agent tools.",
+      "summary_line": "Google's Nano Banana 3 and Midjourney V9 reset image editing, Gemini smart glasses hit shelves today, and ChatGPT Health starts reading lab results.",
+      "tags": [
+        "Platform",
+        "Applications",
+        "Consumer"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "On the visual stack: Google's Nano Banana 3 (gemini-nano-banana-3) rolled out globally across Gemini, Search, Flow, AI Studio and the API on Dec 8, adding tap/doodle object isolation, layer decomposition of flat images, native alpha transparency, layered SVG output, HEX-color and font control, and 4K/8K upscaling at unchanged pricing from $0.034 per 1K image, with every output carrying SynthID and C2PA credentials (YourStory, Dec 9; AI/TLDR, Dec 9; AIBriefs, Dec 10). Midjourney moved V9 to default on web and Discord Dec 9: prompts four times longer than V8.2, a thinking mode for complex scenes, a 4K upscaler at 2.5 GPU minutes, live prompt-bar previews and shared folders, with V8.2 and the old interface kept at legacy.midjourney.com and no API or price changes announced (AI Compass, Dec 9). Google DeepMind's Gemini 4 Live and Live Translate drew Dec 9 coverage for 0.39-second first-audio latency, 70+ language speech-to-speech translation and 2,000+ preset voices, with Artificial Analysis scoring it 84.7 on its Speech-to-Speech Index while flagging Google's self-reported Tau-Voice figure as high (MarkTechPost, Dec 9).",
+        "Applications and hardware: Google's intelligent eyewear with Gemini, made with Samsung, goes on sale today (Dec 10) at Gentle Monster and Warby Parker with live translation in 70+ languages (Arrow AI, Dec 10); ChatGPT Health can now connect Labcorp and Quest lab results in the US (Arrow AI, Dec 9); Meta brought its Muse assistant into Messenger (TechCrunch, Dec 9); and Anthropic added a Claude Explore page for finding colleagues' artifacts plus a curated public gallery (TechCrunch, Dec 9). Research and China: Alibaba's HappyWan generates video up to 45 seconds with dialogue, music and up to 70 reference files (The Neuron, Dec 9); Niantic Spatial's Vega reconstructs updatable 3D scenes from 360-degree video about 25x faster than its prior system, early access now and wider rollout planned for January (The Neuron, Dec 9); Kunlun Wanwei's SkyAudio claims the first all-audio understand/generate/edit model, covering 74 editing functions and 400+ languages, with a technical report open-sourced (Techub, Dec 9); and NetEase Youdao's LobsterAI 3.0 swapped its engine to DeepSeek Harness, claiming 64% faster runs and 21.8% lower token consumption (iadecider, Dec 10). Cohere released Transcribe 2.0 with a 450M-parameter open speech-recognition model (MarkTechPost via AI News Digest, Dec 9)."
+      ],
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/ai-story/google-launches-nano-banana-3-with-precise-image-editing-and-8k-upscaling",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "AI/TLDR Daily Digest",
+          "url": "https://buttondown.com/ai-tldr/archive/aitldr-daily-digest-december-09-2026/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "AI Compass (ashutoshai)",
+          "url": "https://ashutoshai.com/ai-compass/2026/12/09/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Arrow AI",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "Techub News",
+          "url": "https://www.techub.news/en/flash/e2a168b3-39b7-4679-bfd5-e8f65f3f4064",
+          "date": "Dec 9, 2026"
+        },
+        {
+          "name": "iadecider",
+          "url": "https://iadecider.com/ai-news/2026/12",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "$1 · $189M",
+      "label": "Jensen Huang's new base salary and the unvested awards he forfeited in the 8-K filed with Nvidia's late 10-Q",
+      "source_name": "Seeking Alpha, CNBC",
+      "source_url": ""
+    },
+    {
+      "value": "~$250B · Feb 6",
+      "label": "DeepSeek's reported IPO target on Shanghai's STAR Market and filing date, per Reuters, with the plan not finalised",
+      "source_name": "Reuters",
+      "source_url": ""
+    },
+    {
+      "value": "$0.07/$0.35 · −30%",
+      "label": "Meta Muse Ember 1.1's per-million-token rates and the cut versus Ember 1.0, long-prompt surcharge gone, free through Dec 15",
+      "source_name": "MarkTechPost, Sulat",
+      "source_url": ""
+    },
+    {
+      "value": "6 months",
+      "label": "The compliance window AWS and Azure got as the first cloud services ever designated DMA gatekeepers; Amazon is appealing",
+      "source_name": "European Commission",
+      "source_url": ""
+    },
+    {
+      "value": "<0.006%",
+      "label": "Share of Claude Opus sessions Anthropic expects its new cryptography guardrail to touch across all customers",
+      "source_name": "Anthropic, via IBT",
+      "source_url": ""
+    },
+    {
+      "value": "15 · 512K",
+      "label": "Nanbeige4.3-3B's record score for open models under 20B on the AA Index, and its token context window",
+      "source_name": "Artificial Analysis, HuggingNews",
+      "source_url": ""
+    },
+    {
+      "value": "49 · $2.2B",
+      "label": "AI funding rounds and their combined size on Tuesday Dec 8 per the EPTA tracker, on top of Exa's $500M at $7B",
+      "source_name": "EPTA, Fortune via Digg",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Enterprise agents go model-neutral",
+      "text": "Google's Gemini agent runs Claude today and OpenAI next week; the new Interoperable Context working group (OpenAI, Microsoft, NVIDIA, Notion, Dec 7) standardizes moving agent knowledge across tools, building on MCP and AGENTS.md, notably without MCP's creator Anthropic (dev.to digest, Dec 9). Distribution, not raw model quality, is the contest now.",
+      "watch": "Whether Anthropic joins or forks the working group, and whether OpenAI preview models actually land in Workspace next week."
+    },
+    {
+      "direction": "up",
+      "title": "Weight releases get their KYC moment",
+      "text": "Smith wants cloud-side identity checks for AI customers; the SAFE AI draft would require federal permission to publish models; a bipartisan bill would make Hugging Face and GitHub verify who uploads and downloads powerful weights; California would seat auditors inside labs. The regulatory perimeter has moved from deployment to distribution.",
+      "watch": "Markup dates for the SAFE AI and KYC drafts, and the House hearing's record today on frontier-AI encryption risk."
+    },
+    {
+      "direction": "up",
+      "title": "Brussels regulates the layer under the model",
+      "text": "The first cloud gatekeeper designations put AWS and Azure inside the DMA, Ribera is pointed at AI agents, and the Quality Jobs Act would ban inference from workers' neural data. Enforcement is reaching infrastructure and the workplace rather than model cards.",
+      "watch": "Amazon's appeal, the CAIDA sovereignty-requirement fight in Parliament, and the first DMA cloud-compliance plan."
+    },
+    {
+      "direction": "flat",
+      "title": "The price floor keeps falling at the small-model tier",
+      "text": "Ember 1.1 cut list rates 30% and deleted the long-prompt premium to $0.07/$0.35; Nanbeige's 3B dense model tops 15B open MoEs at record sub-20B scores. Frontier-adjacent capability for routine agent work is commoditizing even as flagships stay premium.",
+      "watch": "Whether Haiku-class incumbents reprice after Ember's free trial ends December 15."
+    },
+    {
+      "direction": "up",
+      "title": "China's frontier seeks a public-market verdict",
+      "text": "DeepSeek's ~$250B IPO target is roughly triple its October mark, while US leaders show the opposite pattern, Nvidia's governance filings and flat OpenAI revenue. Shanghai would be pricing an AI pure-play on its own timetable.",
+      "watch": "The February 6 filing window and whether the valuation holds once documents are public."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
-  "date_long": "Wednesday, December 9, 2026",
-  "story_count": 9,
+  "date": "2026-12-10",
+  "date_long": "Thursday, December 10, 2026",
+  "story_count": 10,
   "headlines": [
-    "Nvidia's 10-Q clock runs out today",
-    "The Times sues Musk's SpaceXSI over Grok, and asks the court to destroy models",
-    "Google's Gemini business agent goes global, and won't only run on Google"
+    "Google's Gemini agent hosts its rivals",
+    "Nvidia files its 10-Q; Huang's pay goes to $1",
+    "DeepSeek targets a ~$250B Shanghai IPO"
   ],
-  "issue_count": 79
+  "issue_count": 80
 }
