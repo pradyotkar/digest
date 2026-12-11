@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-10",
-  "date_long": "Thursday, December 10, 2026",
-  "story_count": 10,
+  "date": "2026-12-11",
+  "date_long": "Friday, December 11, 2026",
+  "story_count": 9,
   "headlines": [
-    "Google's Gemini agent hosts its rivals",
-    "Nvidia files its 10-Q; Huang's pay goes to $1",
-    "DeepSeek targets a ~$250B Shanghai IPO"
+    "Anthropic calls automated AI R&D risk 'uncertain' and delays its next pretraining run",
+    "Claude Duet leaves the preview pen, in 150+ countries",
+    "Nvidia stops selling the box: Huang's landlord model for AI compute"
   ],
-  "issue_count": 80
+  "issue_count": 81
 }
