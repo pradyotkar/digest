@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-11",
-  "date_long": "Friday, December 11, 2026",
-  "story_count": 9,
+  "date": "2026-12-12",
+  "date_long": "Saturday, December 12, 2026",
+  "story_count": 5,
   "headlines": [
-    "Anthropic calls automated AI R&D risk 'uncertain' and delays its next pretraining run",
-    "Claude Duet leaves the preview pen, in 150+ countries",
-    "Nvidia stops selling the box: Huang's landlord model for AI compute"
+    "OpenAI ships GPT-6.3 Astra: the same price, a quarter of the bill",
+    "Model 7's fine print: 13% evasion and a gap around rogue copies",
+    "A deadline passes quietly in Westminster; London pitches a US-China accord"
   ],
-  "issue_count": 81
+  "issue_count": 82
 }
