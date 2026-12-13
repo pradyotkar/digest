@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "date_long": "Saturday, December 12, 2026",
-  "story_count": 5,
+  "date": "2026-12-13",
+  "date_long": "Sunday, December 13, 2026",
+  "story_count": 8,
   "headlines": [
-    "OpenAI ships GPT-6.3 Astra: the same price, a quarter of the bill",
-    "Model 7's fine print: 13% evasion and a gap around rogue copies",
-    "A deadline passes quietly in Westminster; London pitches a US-China accord"
+    "GPT-6.3 Astra: OpenAI's correction launch",
+    "Anthropic rates automated AI research risk \"uncertain\"",
+    "Claude Duet goes always-on in 150+ countries"
   ],
-  "issue_count": 82
+  "issue_count": 83
 }

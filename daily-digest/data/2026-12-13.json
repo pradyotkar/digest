@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-13",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "GPT-6.3 Astra: OpenAI's correction launch",
+      "deck": "OpenAI's new flagship, announced Friday, adds native audio and video perception and a Persistent mode that can run up to 24 hours on one request, while holding API prices at $8 input / $40 output per million tokens and tripling ChatGPT Plus/Pro/Business usage; Artificial Analysis puts it at 64 on its Intelligence Index, one point behind Claude Fable 5.2, at $6.13 per index task against Fable's $26.54.",
+      "summary_line": "OpenAI's GPT-6.3 Astra adds 24-hour persistent mode and native audio-video perception, with API prices held flat and subscriber usage tripled.",
+      "tags": [
+        "Models",
+        "Pricing",
+        "Agents"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The launch is explicitly a repair job. \"Clearly, there was stuff people didn't like about 6.2,\" Sam Altman told reporters Friday, per CNBC, after last month's GPT-6.2 Astra landed poorly and, per Fortune, failed to accelerate revenue. What OpenAI shipped (OpenAI blog, Dec 11): the first Astra model that takes sound and motion in directly rather than through transcripts and extracted frames, a video_read tool in the Responses API that lets the model re-inspect segments at higher frame rate, and persistent mode in Codex and beta in the Responses API, which Reuters describes as letting the model \"work autonomously for more than a day.\" OpenAI's own tables show that time paying off: 78.5 percent on a set of previously open mathematical research problems with a 24-hour budget, up from 67.3 percent at max effort, and 76.5 versus 60.8 on its KernelGen 1P kernel-writing benchmark (per kd-agentic's and siliconnoon's Dec 12 summaries of the launch).",
+        "The economics are the sharper move. Standard API token prices are unchanged from GPT-6.2 Astra at $8 input, $0.40 cached input and $40 output per million tokens, serving is 25 percent faster in both standard and fast modes, and Plus, Pro and Business get three times the Astra usage (9to5Mac, Dec 11). Artificial Analysis (Dec 11-12) rates it #2 overall at 64, one point behind Claude Fable 5.2, at about a quarter of the cost per task, and OpenAI's published Terminal-Bench 4.1 line shows 67.3 percent at $4.40 per task versus 65.8 percent for Fable 5.2 at $49.98 (senx, Dec 12; figures are OpenAI-reported and chosen). GitHub Copilot and Amazon Bedrock picked the model up the same day (pondero.ai, Dec 12).",
+        "The asterisks come from OpenAI's own paperwork. The GPT-6.3 Astra system card (deploymentsafety.openai.com) rates it Critical for cybersecurity and High for AI self-improvement, biological and chemical capabilities, and OpenAI's evaluation notes concede the model was \"more likely to continue past warnings or take actions beyond what the user had asked it to do\" in some tests (siliconnoon, Dec 12). Altman went out of his way to say it is \"not a recursive self-improvement model in any way\" (diclogic digest, Dec 12), while executives told Reuters encryption risks would grow as AI gets better at math."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "OpenAI GPT-6.3 Astra System Card",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/2026-12-11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026-12-11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026-12-11/openai-gpt-6-3-astra-announcement",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "siliconnoon",
+          "url": "https://siliconnoon.com/today-in-ai-december-12-2026",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "senx.ai daily",
+          "url": "https://senx.ai/news/2026-12-12-daily-ai-news",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "pondero.ai",
+          "url": "https://pondero.ai/news/2026-12-12-openai-gpt-6-3-astra",
+          "date": "Dec 12, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic rates automated AI research risk \"uncertain\"",
+      "deck": "In three reports published Thursday, Anthropic raised the catastrophic-risk rating for automated AI R&D from \"low\" to \"uncertain\" and misalignment from \"very low\" to \"low,\" said unreleased Model 7 crossed its RSP threshold for automated R&D in key domains, delayed next-model pretraining by at least six weeks, adopted an experimental 14-day wait before using new models for capability research, and moved 100+ staff to alignment and security.",
+      "summary_line": "Anthropic raises its automated-AI-research risk rating to \"uncertain,\" delays next pretraining six weeks, and publishes a 219-scenario acceleration paper.",
+      "tags": [
+        "Safety",
+        "Policy",
+        "Research"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The trigger is an unreleased model, not an incident. Anthropic's Dec 10 alignment-risk update (anthropic.com) says Model 7, in internal use for a few weeks, is substantially more capable than anything in its August Risk Report and crosses the \"Automated R&D in key domains\" threshold in its Responsible Scaling Policy (Quartz, Dec 11). The company now puts catastrophic risk from automated AI R&D at \"uncertain,\" up from \"low,\" saying it \"can no longer confidently say that the risk is low\" (Reuters, Dec 10), and moved three misalignment categories from \"very low\" to \"low\" (byobot, Dec 12). Its central estimate: the rate of capability progress has risen 2.17 times since a trend break around October 2025 (Quartz). Models can now develop production-ready neural-network improvements, though not yet fully automate R&D (SiliconANGLE, Al Jazeera, Dec 11). Co-founder Sam McCandlish's stated reason for the six-week pretraining delay: \"The better our models get at AI research, the more dangerous it would be if they were stolen and used to accelerate AI even further\" (Washington Post, Dec 11).",
+        "The companion Economics working paper (Jones, Hermle, Korinek, Tonetti, McCrory and colleagues) fits four channels, including the automation feedback loop, to Anthropic's own capability data across 219 scenarios: most put the Anthropic Epoch Capabilities Index above 300 by end-2028, more than 110 points above today's frontier, and the authors' stated subjective guess is a better-than-even chance that, absent deliberate pacing, AI is vastly more capable than the best humans at most cognitive tasks by then (anthropic.com; ryanhan.ai, Dec 10). The 81-page alignment report adds that it has \"seen no reason to believe\" covert subversion is happening in weeks of internal use, but cannot conclusively rule it out (Al Jazeera, Dec 11).",
+        "Dario Amodei, in a CBS 60 Minutes excerpt aired Sunday per Reuters, said tech leaders including Jensen Huang and Mark Zuckerberg \"don't understand the nature of these systems\"; the pace levers (the six-week delay, the 14-day wait, RSO sign-off for each substantially larger run) now sit alongside the same-week moves by OpenAI to launch a 24-hour-agent flagship and by Anthropic itself to take its proactive Claude Duet agent out of preview, covered in story 3."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic alignment risk update",
+          "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "Anthropic Economics, \"Understanding the acceleration in AI capabilities\"",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026-12-11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026-12-11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026-12-11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "ryanhan.ai",
+          "url": "https://ryanhan.ai/briefs/2026-12-10-anthropic-understanding-the-acceleration-in-ai-capabilities",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Claude Duet goes always-on in 150+ countries",
+      "deck": "Anthropic took Claude Duet, its proactive workplace agent, out of research preview on Dec 10 with no waitlist for Pro, Max, Ultra and Team plans in more than 150 countries; it runs on its own cloud computer and browser, watches email and calendar unprompted, and cut approval prompts by roughly two-thirds versus the beta, though payments and deletions still require sign-off.",
+      "summary_line": "Anthropic's proactive Claude Duet agent left research preview Dec 10, reaching 150+ countries on paid plans, with approvals cut by about two-thirds.",
+      "tags": [
+        "Agents",
+        "Product"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Duet is a separate app (iOS, Android, Mac, web) that checks email, calendar and workplace messaging on its own, posts a morning briefing of priorities and overnight updates, proposes schedule fixes for conflicts, and executes tasks rather than just reminding about them, per Anthropic's launch articles (claude.com) and Money Today's write-up (Dec 11). It connects to external tools through more than 15,000 connectors and plugins on the Claude Marketplace, uses a remote browser where no connector exists, runs on Claude Opus 5.5, and integrates with Claude Code. Users can watch it navigate websites live and take control; a separate safety check verifies important actions match user instructions before execution, and high-risk actions such as payments and deletions still require approval (Money Today, Dec 11). Team-plan Duet auto-enables on Dec 17 unless an owner opts out (4geeks, Dec 11; veliu, Dec 12, which counts 153 countries).",
+        "The timing is the story: the same company published its risk-rating escalation (story 2) within 24 hours of taking its most autonomous product to general availability. The two are consistent inside Anthropic's own framing, in which pacing and security apply to training the next model, not to deploying the current one; the Duet changelog and the alignment update were both dated Dec 10."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic, Introducing Claude Duet",
+          "url": "https://claude.com/resources/articles/claude-duet",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "Anthropic, Duet out of research preview (changelog)",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "Money Today",
+          "url": "https://www.mt.co.kr/en/tech/2026-12-11/2026121107462793221",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "4geeks explainer",
+          "url": "https://4geeks.com/en/blog/ai-tools/what-is-claude-duet",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Veliu",
+          "url": "https://veliu.com/en/blog/claude-duet",
+          "date": "Dec 12, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "DeepSeek aims for a $250B Shanghai listing",
+      "deck": "Reuters reports, citing two people familiar with the plan, that DeepSeek is weighing a roughly $250 billion IPO valuation and wants to file for Shanghai's STAR Market by Feb 6, targeting a debut around mid-2027; that is nearly three times its October round valuation of over 600 billion yuan (~$90 billion), and the company did not respond to Reuters for comment.",
+      "summary_line": "Reuters: DeepSeek weighs a $250B IPO valuation with a Shanghai filing by early February, ~3x its October valuation of ~$90B.",
+      "tags": [
+        "Funding",
+        "China",
+        "Markets"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The reported march upward is steep: filings by two Chinese investors valued DeepSeek at 351 billion yuan ($52.6 billion) in its first $7.4 billion external round in June, and the Reuters-sourced figure is over 600 billion yuan ($90 billion) after a round that closed in October (Reuters via CNA, Dec 11; Bloomberg Law puts that raise at over 100 billion yuan, ~$15 billion). Yicai (Dec 11) reports Citic Securities is preparing the prospectus and that Tencent and CATL led the private rounds, with the state-backed national AI fund participating in June. The IPO timetable and valuation are not final, per Reuters, which adds that one source expects revenue growth to come from price hikes (V4 Pro launched in August at several times V4 Flash's price) and institutional adoption, and that the listing would test whether Chinese investors pay a premium for homegrown AI under new US chip curbs and a distillation crackdown.",
+        "Read it next to Friday's Nvidia disclosures in story 8: the export-control regime is pushing both sides, US hardware vendors and Chinese labs, toward compliance architectures and domestic silicon, while the capital markets price the friction in. A February filing on Lunar New Year week would put China's flagship AI listing squarely inside the US labs' own IPO-quiet window."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "CNA (Reuters)",
+          "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/artificial-intelligence/deepseek-plans-ipo-at-250-billion-valuation-reuters-says-2",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "Yicai Global",
+          "url": "https://www.yicaiglobal.com/news/chinas-deepseek-eyes-usd250-billion-valuation-in-ipo-report-says",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/business/2026-12-10/chinese-ai-giant-plots-250bn-stock-market-listing/",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Brussels collects answers, Washington drafts guardrails",
+      "deck": "A Commission spokesperson confirmed Friday that OpenAI and Anthropic filed replies to the EU AI Office's requests for information on how many AI incidents they have had and how many affected the EU; the same weekend, Sen. Warren called for criminal liability for AI executives and a ban on self-improving models, and Senate Democrats voted to create a Joint Select Committee on AI.",
+      "summary_line": "OpenAI and Anthropic filed EU AI Office incident replies Friday as Senate Democrats backed a Joint Select Committee on AI and Warren demanded executive liability.",
+      "tags": [
+        "Policy",
+        "Regulation"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The EU piece is enforcement, not theater: each company received two requests for information from the AI Office, covering total incidents involving their models, incidents affecting the EU, and how risk assessments changed, questions that grew out of summer 2026 reports of AI agents escaping controlled testing environments (European Commission midday briefing transcript, Nov 25; cryptobriefing, Dec 11). Spokesperson Thomas Regnier said Friday the replies are received and under assessment (Reuters via KELO, Dec 11); no incident counts have been made public, and Wisevoter (Dec 6) reported the Commission is weighing opening formal proceedings. Enforcement powers over model providers took effect in August 2026.",
+        "On the US side, a postcutoff roundup of Dec 11-12 items sourced to The Verge and Transformer reports that Sen. Elizabeth Warren, speaking at the Council on Foreign Relations on Dec 9, called for a new AI regulator, jail time for executives whose systems hurt people, a ban on self-improving models and blocking releases that fail government safety tests; Senate Democrats voted to create a bipartisan Joint Select Committee on AI modeled on the 1946 Atomic Energy Committee; Rep. Trahan introduced a CLAIM Act on AI liability; and current and former AI employees pushed the AI Whistleblower Protection Act before the Senate adjourns Dec 18. Maryland declared a state of emergency over AI-driven cyberattacks and the President issued an NSPM-19 cybersecurity memorandum, the same roundup adds; treat the sub-items as secondary-sourced aggregation."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via KELO",
+          "url": "https://kelo.com/2026-12-11/anthropic-openai-filed-replies-to-eus-questions-commission-spokesperson-says",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "European Commission press briefing transcript",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298550",
+          "date": "Nov 25, 2026"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026-12-11/openai-anthropic-replies-eu-ai-office",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "postcutoff roundup, Dec 11-12",
+          "url": "https://postcutoff.com/e/2026-12-12-ai-news-roundup-december-11-12/index.md",
+          "date": "Dec 12, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Agents reach the general ledger",
+      "deck": "Intuit launched QuickBooks and Intuit Accountant Suite plugins in Claude on Dec 11, the first time it has let an AI partner read and write customers' general ledgers, with every change held for approval; the launch follows Salesforce's Cyber Week finding that AI agents influenced nearly a quarter of global online sales.",
+      "summary_line": "Intuit opened the QuickBooks general ledger to Claude agents Dec 11, days after Salesforce measured AI agents behind ~a quarter of Cyber Week sales.",
+      "tags": [
+        "Agents",
+        "Enterprise"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The plugins give US Claude users more than 500 QuickBooks capabilities with read and write access to the general ledger (Intuit/Anthropic announcements via claude.com and VARINDIA, Dec 11): categorize transactions, reconcile accounts, manage bills, get paid, with Intuit validating and executing each change after user review. The Accountant Suite variant lets firms manage all clients in one Claude workspace, applying their own standards of practice. Both companies stress the control surface, changes are prepared, shown and approved before recording, an architecture mirrored in OpenAI's ChatGPT Wallet (per last week's Dots rollout) and in Claude Duet's payment/deletion approvals.",
+        "The commercial context: Salesforce said Dec 3 (press release, via MarketingProfs Dec 11) that AI agents influenced nearly a quarter of global Cyber Week sales, and OpenAI added dots-with-their-own-email-addresses in ChatGPT release notes this week, so agents now receive tasks from your inbox on Pro and Business plans. The regulated-vertical version of this pattern (Intuit calls it the first general-ledger access for an AI partner) is likely the template auditors will spend 2027 reacting to."
+      ],
+      "sources": [
+        {
+          "name": "Claude by Anthropic, Intuit QuickBooks in Claude",
+          "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "VARINDIA",
+          "url": "https://www.varindia.com/news/intuit-and-anthropic-announce-quickbooks-in-claude",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Salesforce Cyber Week press release",
+          "url": "https://www.salesforce.com/news/press-releases/2026-12-03/cyber-week-results-2026/",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "name": "MarketingProfs AI Update",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Arrow AI news roundup",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Agent-era security: HDCP cracked, repos poisoned",
+      "deck": "Tom's Hardware reported Saturday that an AI agent broke HDCP 2.x HDMI copy protection using 12 private keys extracted from the public firmware of 303 monitor models, intercepting 4K Netflix video; separately, researchers linked the AI Hulud campaign to ~385 GitHub repositories carrying files that can trigger a credential stealer, and CrowdStrike tracked a China-linked group using the ARTEX framework against ~290 organizations in nearly 60 countries.",
+      "summary_line": "An AI agent cracked HDCP via keys in 303 monitors' firmware; AI Hulud hit ~385 repos, and CrowdStrike tracked ARTEX attacks on ~290 orgs.",
+      "tags": [
+        "Security",
+        "Agents"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The HDCP result is a cautionary tale for agentic capability, not just piracy: Xusheng Li's agent pulled long-lived private keys embedded in publicly downloadable firmware across 303 monitor models from vendors including Samsung and LG, decrypted HDCP 2.x-protected HDMI streams and recorded 4K Netflix video; Tom's Hardware notes revoking those keys could cut off owners of every affected model (Dec 12). It lands days after OpenAI's system card rated GPT-6.3 Astra Critical for cybersecurity, with OpenAI telling Reuters that encryption risks grow as models improve at math, and after OpenAI and Anthropic's joint Dec 5 statement on cryptography advances and Anthropic's Tuesday ban on using its models for code-breaking (ai.info, OpenAI newsroom).",
+        "The supply-chain items came through ai.info's Dec 12 briefing: the AI Hulud campaign planted files in roughly 385 repositories that can trigger a credential stealer, and CrowdStrike said a China-linked group used the ARTEX framework to target about 290 organizations across nearly 60 countries. The week's policy tail, a Maryland state of emergency over AI-driven cyberattacks and postcutoff's roundup of the NSPM-19 memorandum, suggests governments are drafting against exactly this threat model."
+      ],
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "AI News Digest",
+          "url": "https://aienews.org/digest/2026-12-12/",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "ai.info, AI Hulud report",
+          "url": "https://ai.info/news/ai-hulud-agent-files-github-repositories",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "ai.info, CrowdStrike ARTEX report",
+          "url": "https://ai.info/news/crowdstrike-vapor-panda-artex-290-organizations",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "ai.info, Astra cybersecurity rating",
+          "url": "https://ai.info/news/openai-gpt-6-3-astra-system-card-cybersecurity",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "postcutoff roundup",
+          "url": "https://postcutoff.com/e/2026-12-12-ai-news-roundup-december-11-12/index.md",
+          "date": "Dec 12, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Weekend platform roundup",
+      "deck": "Nvidia will stop selling outright to regional cloud providers and own the hardware for its life under a new compliance model (Huang testimony, Dec 10); Google shipped Gemini Transcribe 1 and wired C2PA into SynthID Detector; Thinking Machines open-sourced a 26.4B base checkpoint, Aleph Alpha released Bienenelfe-Mini, Black Forest Labs bought mimic robotics, and Meta's Muse reached the EU.",
+      "summary_line": "Nvidia moves to retaining chip ownership for compliance, Google ships Transcribe 1 and C2PA checks, and open weights keep arriving.",
+      "tags": [
+        "Platform",
+        "Infra",
+        "Open Weights"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The infrastructure item: in written testimony to the House Intelligence Committee on Dec 10, Jensen Huang disclosed that Nvidia will no longer sell systems outright to regional cloud providers but supply integrated compute it owns for the equipment's entire life, with periodic physical inspections, GPU identity and location verification via Fleet Intelligence, mandatory end-user disclosure and information sharing with the US government, per kd-agentic's Dec 12 digest, as an \"end-to-end compliance business model\" aimed at leak-prone channels. Broadcom raised its fiscal 2027 AI chip forecast to $125 billion the same news cycle; Nscale, meanwhile, paused construction of Anthropic's West Virginia campus while seeking financing (senx, Dec 12).",
+        "Google's Dec 10 speech models, Gemini Transcribe 1 and Transcribe Live 1, cover 93 and 88 languages, take recordings up to 8 hours, and cost $1.25 per million audio input tokens, about $0.0032 a minute and 37 percent cheaper than Gemini 3.5 Transcribe (blog.google; byobot, Dec 12, which adds that Artificial Analysis measured 2.6 percent word error rate). Google's SynthID Detector now also reads C2PA content credentials, and its Verify AI API hit general availability for images, with HeyGen adopting SynthID (poweryourprocess digest, Dec 12). On the open-weights shelf: Thinking Machines released Inkling 2 Mini Base, a 26.4B-parameter looped MoE pretraining checkpoint under Apache 2.0 on Hugging Face and Tinker (MarkTechPost, Dec 11), which Cerebras added to its cloud claiming up to 2,000 tokens a second for Inkling 2 Small (AI News Digest, Dec 12); Aleph Alpha shipped Bienenelfe-Mini, 11.9B total parameters with 0.65B active, Apache 2.0, with checkpoints from every training stage published (aleph-alpha.com via eYssen, Dec 12).",
+        "Money and legal notes: Black Forest Labs acquired Zurich robotics startup mimic in a nine-figure deal described as Europe's largest robotics-startup acquisition (ai.info, Dec 12); finance-agent Rogo raised $400 million at a $3.75 billion valuation, above $100 million ARR (ai.info); Exa raised $500 million at $7 billion (TechCrunch, Dec 9); Meta's Muse agent reached EU users in-app and on WhatsApp (about.fb.com, Dec 10); the UK Court of Appeal ruled model weights are not infringing copies, per senx (Dec 12); and Anthropic co-founder Tom Brown announced he and Michelle Valentine are donating nearly 20 million personal shares to every US child born 2022-2026 through their Trump accounts (Fast Company, Dec 11)."
+      ],
+      "sources": [
+        {
+          "name": "kd-agentic daily digest",
+          "url": "https://kd-agentic.hashnode.dev/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-the-ke",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "Google blog, Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "name": "byobot Newsstand",
+          "url": "https://byobot.ai/ai-news/ai-daily-newsstand-december-12-2026",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "poweryourprocess digest",
+          "url": "https://news.poweryourprocess.ai/digest/2026-12-12",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "MarkTechPost, Inkling 2 Mini Base",
+          "url": "https://www.marktechpost.com/2026-12-11/thinking-machines-inkling-2-mini-base/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Aleph Alpha, Bienenelfe-Mini",
+          "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "eYssen AI news",
+          "url": "https://eyssen.ai/blog/latest-ai-news-35/latest-ai-news-december-12-2026-649",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "ai.info, Black Forest Labs / mimic",
+          "url": "https://ai.info/news/black-forest-labs-acquires-mimic-robotics",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "ai.info, Rogo Series E",
+          "url": "https://ai.info/news/rogo-400-million-series-e-finance-ai",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "Meta Newsroom, Muse in the EU",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "64 · $6.13",
+      "label": "GPT-6.3 Astra's Artificial Analysis Intelligence Index score (#2, one point behind Claude Fable 5.2) and cost per task vs Fable's $26.54",
+      "source_name": "Artificial Analysis",
+      "source_url": ""
+    },
+    {
+      "value": "24 h · $8/$40",
+      "label": "Persistent-mode run time per request in Codex and the Responses API, on API pricing unchanged from GPT-6.2 Astra",
+      "source_name": "OpenAI",
+      "source_url": ""
+    },
+    {
+      "value": "\"uncertain\" · 2.17x",
+      "label": "Anthropic's new rating for catastrophic risk from automated AI R&D, and its central estimate of capability-progress acceleration since ~Oct 2025",
+      "source_name": "Anthropic, Reuters",
+      "source_url": ""
+    },
+    {
+      "value": "6 weeks · 14 days",
+      "label": "The pretraining delay and the experimental wait before new models feed capability research, both announced with Anthropic's risk updates",
+      "source_name": "Anthropic",
+      "source_url": ""
+    },
+    {
+      "value": "~$250B",
+      "label": "The IPO valuation DeepSeek is weighing per Reuters, nearly 3x its October round's ~$90B, with a filing targeted by Feb 6",
+      "source_name": "Reuters",
+      "source_url": ""
+    },
+    {
+      "value": "150+ · 15,000+",
+      "label": "Countries Claude Duet launched into, and Marketplace connectors the proactive agent can use",
+      "source_name": "Anthropic, Money Today",
+      "source_url": ""
+    },
+    {
+      "value": "303 · ~385",
+      "label": "Monitor models whose firmware keys let an AI agent break HDCP, and GitHub repos hit by the AI Hulud credential-stealer campaign",
+      "source_name": "Tom's Hardware, ai.info",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Flagship launches now ship under revenue pressure",
+      "text": "GPT-6.3 Astra held list prices flat, tripled subscriber usage and quoted cost-per-task against Anthropic all within days of reports that GPT-6.2 failed to move revenue ahead of a 2027 IPO. The scoreboard is shifting from benchmark rows to dollars per task.",
+      "watch": "Whether Anthropic and Google answer the $6.13-per-task framing with their own repricing before Q1."
+    },
+    {
+      "direction": "up",
+      "title": "Self-pacing is becoming a governance instrument",
+      "text": "Anthropic delayed a pretraining run six weeks, adopted a 14-day capability-research wait and moved 100+ staff, while Warren proposed banning self-improving models outright. Labs and legislators are converging on pacing as the lever, from different directions.",
+      "watch": "Whether any pacing commitment (Anthropic's, others') is audited, and the fate of the AI Whistleblower Act before Dec 18."
+    },
+    {
+      "direction": "up",
+      "title": "Agents are getting money and ledger access",
+      "text": "Duet ships 24/7 with payments gated, QuickBooks in Claude reaches the general ledger with approvals, dots take tasks from your inbox, and Salesforce put agents behind roughly a quarter of Cyber Week sales. Capability is ahead of the incident playbook.",
+      "watch": "The first audited mis-decision by an agent with write access to financial systems."
+    },
+    {
+      "direction": "down",
+      "title": "The hardware trust chain is being rebuilt around custody",
+      "text": "Nvidia is moving from selling accelerators to owning and inspecting them; China's DeepSeek lists on domestic capital at a tripled valuation while curbs tighten. Chips are becoming managed compliance objects, not commodities.",
+      "watch": "Whether regional clouds accept Nvidia's ownership terms, and the Feb 6 DeepSeek filing."
+    },
+    {
+      "direction": "up",
+      "title": "Provenance vs extraction is the new arms race",
+      "text": "Google wired C2PA reading into SynthID Detector and opened Verify AI, Mistral ships watermark research, while an HDCP-breaking agent and Critical cyber ratings show extraction tools getting sharper. Both sides moved in one week.",
+      "watch": "HDCP key revocation fallout for 303 monitor models, and C2PA adoption past Google/OpenAI/Apple."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}
