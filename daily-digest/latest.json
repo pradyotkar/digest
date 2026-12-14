@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "date_long": "Sunday, December 13, 2026",
-  "story_count": 8,
+  "date": "2026-12-14",
+  "date_long": "Monday, December 14, 2026",
+  "story_count": 7,
   "headlines": [
-    "GPT-6.3 Astra: OpenAI's correction launch",
-    "Anthropic rates automated AI research risk \"uncertain\"",
-    "Claude Duet goes always-on in 150+ countries"
+    "DeepSeek ships its first Ascend-trained model, with computer use",
+    "GPT-6.3 Astra bets on time: 24-hour persistent mode",
+    "Anthropic's triple weekend: Duet goes GA, cryptanalysis banned, risk ratings raised"
   ],
-  "issue_count": 83
+  "issue_count": 84
 }
