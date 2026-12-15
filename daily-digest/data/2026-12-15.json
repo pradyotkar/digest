@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-15",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "OpenAI's Skydive takes the keyboard",
+      "deck": "Skydive, launched Dec 14 in the ChatGPT desktop app for macOS, operates the computer from spoken or typed instructions on a continuous video feed of the screen instead of screenshot polling; OpenAI's own measurements put response time 17x faster (Default) to 26x (Fastest) than the same model in ChatGPT's existing computer use, with OSWorld 2.1 tasks taking about 2 minutes versus about 11 at similar accuracy.",
+      "summary_line": "OpenAI's Skydive drives a Mac from voice on a live screen feed, claiming 17x faster response and 2-minute OSWorld tasks.",
+      "tags": [
+        "AI Agents",
+        "Product",
+        "Safety"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The announcement (OpenAI, Dec 14) pairs the existing GPT-6.1 Terra model, released Oct 26, with new perception plumbing: the screen streams to the model as continuous video and speech arrives directly as audio tokens, so Skydive can begin acting before the user finishes the sentence. It can also teach rather than do, drawing text, circles and annotations over your apps. Moving the mouse hands control back, Esc twice stops the session, and OpenAI says a real-time safety layer pauses a few seconds before actions like sending a message or permanently deleting files. Images, video and audio from the feed are discarded; if a safety check fires, a transcript, a text summary of the screen and an action log may be retained. The system card OpenAI published with the launch reports 18 human testers, roughly 400 hours of testing and 31 initial findings; of 24 retested after safeguards were updated, 6 were still reproducible (jls42 roundup, Dec 14).",
+        "Rollout: all Pro subscribers outside the EEA, UK and Switzerland (France awaits a separate date), all Business Premium seats worldwide, Windows promised without a date. There is no separate fee, but it draws hard on the new shared ChatGPT and Codex allowance: OpenAI's own table puts a full weekly allowance at about 5 hours of Skydive on Pro 100, 10 on Pro 200, 25 on Pro 500 at Default, and 2.7 hours on Pro 500's Fastest tier (OpenAI, Dec 14). The privacy posture is the open question for business users: the agent sees whatever is on screen, a point several enterprise write-ups flagged for GDPR review."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI, Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "OpenAI Help Center, Using Skydive on your Mac",
+          "url": "https://help.openai.com/articles/20001745",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "jls42 AI news roundup",
+          "url": "https://jls42.org/en/news/ia-actualites-14-dec-2026",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Google's Gemini agent goes free and proactive",
+      "deck": "Google unveiled a redesigned consumer Gemini agent Monday: one persistent conversation in a new Agent tab that makes purchases, calls businesses, signs into sites with Password Manager credentials and pushes unsolicited briefings, rolling out free in the US, Canada, Australia and South Korea, with Gemini Live gaining the ability to act while you speak in 70+ languages.",
+      "summary_line": "Google's redesigned Gemini agent ships free in four countries, with proactive briefings, purchases and calls.",
+      "tags": [
+        "AI Agents",
+        "Consumer",
+        "Platform"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "This is Google's third consumer-agent iteration in seven months, after Spark in May and Tasks, and the redesign kills the toggle between asking questions and assigning tasks (CNBC, Dec 14). The agent runs on Gemini 4 Hydrogen with automatic model selection, syncs across devices, and, with permission, reads Gmail, Calendar, Drive and Photos to prepare a morning briefing, flag unpaid bills, double bookings and missed items; its help page says it temporarily tracks up to 5 confirmed commitments like a flight or delivery (jls42, Dec 14). Purchases use payment info stored with Google, calls build on the old Duplex stack, and Google says users must approve before the agent sends a message, edits a calendar, books or pays. Payments and business calls are US-only at launch, and Google's blog and release notes disagree on whether calls also cover Canada, Australia and New Zealand.",
+        "Gemini Live got the same treatment: several requests in a row, revised mid-sentence, processed in parallel, with work continuing in Gmail, Calendar, Drive, Docs, Sheets and the web after you hang up or lock the phone. The update is free on Android and iOS in more than 70 languages, excluding the EEA, UK, Switzerland and Nigeria (jls42, Dec 14). Company claims in the launch material: Live daily users doubled in six months and voice responses are more than 30% faster, neither independently reproduced. The strategic read from CNBC: Google is consolidating consumer and enterprise agents under one brand, betting its product surface beats Meta's Muse and OpenAI's Dots on ubiquity rather than autonomy."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "jls42 AI news roundup",
+          "url": "https://jls42.org/en/news/ia-actualites-14-dec-2026",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "TechTarget",
+          "url": "https://www.techtarget.com/news/gpt-63-astra-gemini-agent-claude-duet-work-partner/877248/",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "ChatGPT burns the Chat/Work tabs",
+      "deck": "OpenAI removed ChatGPT's separate Chat and Work tabs Dec 14: one conversation now switches itself to higher reasoning, creates and edits files and acts in the built-in browser, the model picker became a six-stop slider from GPT-6.2 Sol to GPT-6.3 Astra Pro, and ChatGPT and Codex share a single token-based usage allowance, with Instant text chats staying unlimited.",
+      "summary_line": "ChatGPT merges Chat and Work into one conversation, adds a model slider, and pools usage with Codex.",
+      "tags": [
+        "Platform",
+        "Pricing",
+        "AI Agents"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The mechanics, from OpenAI's release notes and help documentation as relayed by jls42 (Dec 14) and the Arrow AI tracker (Dec 14): conversations start at Instant; on request, ChatGPT switches to a higher reasoning level on its own or suggests it, and at Medium reasoning or above the Work toolset unlocks in any thread, including creating slides, websites and cloud files and acting through the built-in browser. The slider runs GPT-6.2 Sol at Instant/Medium/High, then GPT-6.3 Astra Light and Medium, then Astra Pro on Pro plans, replacing Work's Ultra level at the same performance per OpenAI. Users who code in Codex now share an allowance with their chat usage, since image generation and reasoning steps triggered from chat draw the same pool; OpenAI expects the vast majority of users to hit limits about as often or less.",
+        "Rollout began Dec 14 on Plus, Pro and Business across web, mobile and desktop, with Enterprise in beta. Plus and Business Standard keep a 5-hour window plus a weekly cap; Pro and Business Premium have a weekly cap only; Instant text chats stay exempt from the allowance subject to abuse safeguards (jls42, Dec 14). Read beside Skydive above, the packaging strategy is explicit: agents are no longer a mode you enter, they are the default surface, and billing follows tokens rather than tabs."
+      ],
+      "sources": [
+        {
+          "name": "jls42 AI news roundup",
+          "url": "https://jls42.org/en/news/ia-actualites-14-dec-2026",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Arrow AI daily tracker",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "Frontier Log event board",
+          "url": "https://frontierlog.ai/events",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Banks and Kim give Commerce a brake pedal",
+      "deck": "The Frontier Model Visibility Act, introduced Dec 14, would require the largest closed-model developers to file quarterly national-security reports with Commerce, notify it within 72 hours of acute incidents, and submit to temporary cease-and-desist orders of up to 30 days; open-weight models are explicitly excluded, and Reason notes the framework closely resembles a proposal Anthropic circulated in October.",
+      "summary_line": "Banks-Kim bill would let Commerce halt frontier model rollouts, echoing the release-blocking framework Anthropic pitched.",
+      "tags": [
+        "Policy",
+        "Governance",
+        "Safety"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The text, from Sen. Jim Banks' press release (Dec 14): covered developers are those with at least $500 million in annual revenue or $1 billion in annual frontier-model development expenditures, and only closed models. Required disclosures run quarterly on cybersecurity, insider threats, unauthorized access or theft, incident response and model evaluations; a 72-hour notification duty attaches to material events posing acute or imminent national-security risk, with Congress alerted within 48 hours; Commerce gets examination powers over records, evaluations and controls, plus narrow emergency authority, subject to written findings and judicial review. Semafor reported the framework first (via Yahoo, Dec 14); The Hill framed the same day as Commerce gaining power to \"temporarily halt the testing or rollout\" of certain models.",
+        "Two connective tissues. First, Reason (Dec 14) laid the bill next to the draft Anthropic circulated to Capitol Hill in October, which would let Commerce block a release over an \"imminent enumerated risk\" with thresholds like more than $1 billion in damages or 50 deaths, and grumbled that a lab lobbying for a regulator with release-blocking power gets to write the mold. Second, Microsoft President Brad Smith told Fox News Sunday (via Bloomberg, Dec 13) that the new Congress should give the administration \"the force of law,\" repeating the company's Dec 8 blog ask for five elements including explicit government authority to halt or delay a model it deems too dangerous (qz, Dec 14). The bill has no companion House vehicle yet and lands in a lame duck that is leaving most of this fight to January's new Congress."
+      ],
+      "sources": [
+        {
+          "name": "Sen. Banks press release",
+          "url": "https://banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Semafor (via Yahoo)",
+          "url": "https://yahoo.com/news/politics/articles/bipartisan-proposal-could-block-ai-095749839.html",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "The Hill (via Yahoo)",
+          "url": "https://yahoo.com/news/politics/articles/bipartisan-lawmakers-unveil-measure-strengthening-184553696.html",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Reason",
+          "url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Microsoft, AI safety can't wait",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "date": "Dec 8, 2026"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/microsoft-brad-smith-congress-ai-safety-rules-121426",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "A live-exploited Vite flaw is hunting agent credentials",
+      "deck": "Lupovis reported Dec 13 that attackers plant a /_sw_rpc backdoor via CVE-2026-140097 (CVSS 9.1), an improper-escaping bug in the Vite build tool that CISA flagged as actively exploited days earlier, specifically harvesting Claude Code, Codex and Antigravity credentials, installing SSH keys and seeking root on developer machines.",
+      "summary_line": "Attackers exploit the actively exploited Vite flaw CVE-2026-140097 to steal AI coding-agent credentials from dev machines.",
+      "tags": [
+        "Security",
+        "AI Agents",
+        "Supply Chain"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The sequence, per Lupovis researcher Xavier Bellekens' write-up (Dec 13) and coverage by Infosecurity Magazine and CSO Online (Dec 14): the flaw sits in Vite, the JavaScript build tool that ships inside a large share of web developer environments; attacks hit Lupovis sensors Dec 12, within a day of CISA listing CVE-2026-140097 as actively exploited. The implant is stealthy rather than destructive: it reads saved login artifacts for Anthropic Claude Code, OpenAI Codex and Google Antigravity, writes attacker SSH keys for persistence, and attempts privilege escalation, giving whoever holds those tokens the ability to run billed agent sessions and push code through trusted pipelines. CSO Online notes researchers stress this campaign is distinct from an earlier Vite backdoor effort Lupovis has tracked since November; Aviatrix's analysis (Dec 2026) details the /_sw_rpc request handler embedded in build output.",
+        "Context from our own archive: the npm hijack of Axios earlier this month, reported by Socket and Huntress via a16z (Dec 2026), executed and phoned home within 89 seconds on 135 monitored endpoints. The pattern across both incidents is that autonomous agents widen blast radius, since a stolen credential is also a pre-authorized operator, and the rotation-and-scoping advice for coding-agent tokens is now the same as for production keys."
+      ],
+      "sources": [
+        {
+          "name": "Lupovis research",
+          "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "name": "Infosecurity Magazine",
+          "url": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "CSO Online",
+          "url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Aviatrix Threat Research",
+          "url": "https://aviatrix.ai/threat-research-center/attackers-exploit-critical-vite-bug-cve-2026-140097-backdoor-claude-code-codex-2026/",
+          "date": "Dec 2026"
+        }
+      ]
+    },
+    {
+      "headline": "The other side of the hill: hotlines, hubs and turf",
+      "deck": "Rep. Liccardo's bipartisan International AI Safety Act (Dec 14) would direct State to negotiate verifiable US-China AI safeguards and a government-level \"red phone,\" authorize $20 million for CAISI, and protect experts who engage Chinese counterparts; the same lame duck, the House made NSF's AI research center NAIRR permanent, while incoming E&C leaders rejected a separate AI select committee.",
+      "summary_line": "House members push a US-China AI safety hotline and permanent research hub while rejecting a rival AI committee.",
+      "tags": [
+        "Policy",
+        "International",
+        "Research"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "From Liccardo's press release (Dec 14), co-lead members Reps. Kevin Kiley, Nathaniel Moran and Yassamin Ansari: the bill runs two tracks, clearing legal barriers for American AI-safety experts to work with Chinese counterparts on narrowly defined issues (with State Department registration, government observation rights, and explicit prohibitions on sharing proprietary IP, distillation-relevant information or sensitive cyber data), and directing diplomatic engagement on shared testing and evaluation standards, third-party auditing, incident reporting and verification. The negotiation targets are loss-of-control and alignment failures, AI-enabled CBRN threats and major cyber risks, plus a formal US-China hotline for urgent incidents. Moran's rationale cites CIA Director Ratcliffe's comparison of frontier AI to digital nuclear weapons made the prior week. Rep. Liccardo's line: \"We talk to the Chinese because, as with the USSR during the Cold War, all of our lives depend on it.\"",
+        "Around it: Bloomberg Law (Dec 14) reported the House approved, in voice votes, the Create AI Act making the National Artificial Intelligence Research Center inside NSF permanent, alongside bills banning certain companies from buying chipmaking equipment from US rivals. And the turf war previewed: incoming and outgoing House Energy & Commerce chairs Frank Pallone and Brett Guthrie issued a joint statement Monday rejecting calls for a new AI select committee, insisting their committee will pass \"national AI legislation with common-sense, enforceable guardrails\" (Politico live updates, Dec 14), while Senate Democrats moved this month to advance Sen. Slotkin's Joint-Committee-on-AI-Atomic-Energy-style proposal (Politico, Dec 14)."
+      ],
+      "sources": [
+        {
+          "name": "Rep. Liccardo press release",
+          "url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/artificial-intelligence/house-approves-ai-chip-control-legislation-in-lame-duck-push",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Politico live updates",
+          "url": "https://politico.com/live-updates/2026/12/14/congress/top-e-c-lawmakers-reject-calls-for-ai-select-committee-01211334",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Politico West Wing Playbook",
+          "url": "https://politico.com/newsletters/west-wing-playbook-remaking-government/2026/12/14/could-congress-override-trump-on-ai-01210631",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic folds design, plugins and routing into one Claude",
+      "deck": "Anthropic's Dec 14 changelog: Claude Design is now built into ordinary conversations and the standalone claude.ai/design site closed; the Plugins API went generally available for Claude Enterprise; eligible orgs got Auto, a beta model router that picks Haiku, Sonnet or Opus 5.5 per chat; and Claude can now generate live home-screen widgets on Pro, Max and Ultra.",
+      "summary_line": "Anthropic buries the design app, ships a Plugins API and an Auto model router, and adds self-made phone widgets.",
+      "tags": [
+        "Platform",
+        "Enterprise",
+        "Agents"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The changelog reading, via Arrow AI's tracker and Frontier Log (Dec 14): design started as its own product (claude.ai/design) now lives inside the same conversation as chat, so an idea-to-mockup flow never leaves Claude; the Plugins API GA lets enterprise admins manage organization plugins from their own tools and release pipelines, formalizing Claude as a distribution channel for internal software; and Auto reads a chat's first message to choose model and effort level, keeping that model for the thread because switching would discard the prompt cache (jls42, Dec 14). The widgets feature, on Pro/Max/Ultra in beta, builds small living interfaces from natural-language prompts that read from one connected app or approved sites, can query Claude themselves, and refresh roughly every 15 to 60 minutes even when the app is closed (Hellobro, Dec 14).",
+        "Strategically this is the same consolidation OpenAI shipped the same day with ChatGPT's merged tabs: fewer surfaces, more standing permissions, and the admin console becoming where governance actually lives. The Unwind's week-in-review (Dec 14) pairs it with Claude Explore, launched Dec 10, which surfaced as \"a new kind of app store for enterprises,\" a place to find, fork and customize coworkers' artifacts."
+      ],
+      "sources": [
+        {
+          "name": "Arrow AI daily tracker",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "Frontier Log event board",
+          "url": "https://frontierlog.ai/events",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "jls42 AI news roundup",
+          "url": "https://jls42.org/en/news/ia-actualites-14-dec-2026",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Hellobro.ai",
+          "url": "https://hellobro.ai/en/ai/r/2026-12-14/gpt-6-3-astra-skydive-gemini-agent-lvmh-openai",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "The Unwind AI",
+          "url": "https://www.theunwindai.com/p/google-anthropic-and-openai-all-shipped-big-this-week",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "LVMH goes direct with OpenAI",
+      "deck": "At Adopt AI Paris on Dec 14, LVMH's Group IT director Franck Le Moal and OpenAI EMEA chief Emmanuel Marill announced a group-wide partnership giving the 75-Maison luxury group direct access to OpenAI's latest models and forward-deployed engineers, on top of the November media-division deal; LVMH says its internal agent MaIA already runs 60,000 to 70,000 weekly users.",
+      "summary_line": "LVMH signs a group-wide OpenAI partnership at Adopt AI, adding forward-deployed engineers to its MaIA agent stack.",
+      "tags": [
+        "Business",
+        "Enterprise",
+        "Partnership"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The announcement was made on stage and in OpenAI's published video description (Dec 14): LVMH moves from Azure-mediated access to a direct partnership, taking model access plus its product, R&D and forward-deployed engineering resources, while keeping its own platform so each maison builds agents for its own business (New Runtime field note, Dec 14). LVMH's numbers, all company estimates with no independent audit: MaIA has 60,000-70,000 weekly users across the group, more than 1,000 technology-team employees use Codex, and the group spans 75 maisons, 6,000+ stores and 60,000+ sales advisers. Maison-level retail agents include Gaston at Louis Vuitton and George at Tiffany, positioned as behind-the-scenes tools for clienteling, what Le Moal called \"quiet AI.\"",
+        "It layers on the November 16 agreement under which LVMH's Media Division (Les Echos, Le Parisien, Paris Match and other titles) deployed ChatGPT Enterprise and gained sourced summaries and excerpts of its journalism inside ChatGPT (OpenAI, Nov 16). The pattern matches the month's enterprise-agent arc: labs selling depth of relationship, not API volume, while customers keep sovereignty language in the pitch and Chinese-market access in the architecture, since LVMH says it also routes to Chinese partners and Chinese models for its China business."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI on YouTube, LVMH and OpenAI",
+          "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "OpenAI, LVMH Media Division partnership",
+          "url": "https://openai.com/index/lvmh-media-division-partnership/",
+          "date": "Nov 16, 2026"
+        },
+        {
+          "name": "New Runtime field note",
+          "url": "https://newruntime.com/posts/lvmh-and-openai-bringing-ai-to-every-maison-4c8faf/",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Distribution board",
+      "deck": "Mistral Cloud added GLM-5.4, Z.ai's flagship coding and agentic model with image input and a 1M-token context, per Mistral's news page; the EU is debating a first-of-its-kind workplace AI law covering \"algorithmic management,\" with a draft estimating about one in five EU workers already face two or more forms of AI monitoring, direction or evaluation, and the S&D group calling the current text \"not acceptable.\"",
+      "summary_line": "Mistral adds GLM-5.4 to its cloud catalog as the EU drafts the first law limiting AI's role in managing workers.",
+      "tags": [
+        "Open Weights",
+        "Policy",
+        "Platform"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The model shelf (Mistral news page, Dec 2026): hosting Z.ai's flagship keeps the pattern of Western clouds carrying Chinese open-flagship weights as a default offering, the same ground last week's MiniMax and Qwen releases pressed. The EU item (Politico, Dec 2026): the Commission's draft would regulate algorithms that assign tasks, assess work and reward or fire employees, with no other major jurisdiction attempting the same; the pushback comes from the Parliament's own original supporters, who say it does not go far enough, while unions such as ETUC argue guardrails would actually speed adoption. Worth watching as the counterweight to this week's Washington stories: the EU is regulating the deployment side while the US drafts the release side."
+      ],
+      "sources": [
+        {
+          "name": "Mistral news",
+          "url": "https://mistral.ai/news/",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "Politico Europe",
+          "url": "https://politico.eu/article/eu-seeks-limits-ai-running-workplace",
+          "date": "Dec 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "17× · 26×",
+      "label": "OpenAI's claimed Skydive response-time gains vs the same model in ChatGPT computer use, Default and Fastest tiers, its own measurements",
+      "source_name": "OpenAI",
+      "source_url": ""
+    },
+    {
+      "value": "2 min · 11 min",
+      "label": "Skydive vs the prior computer-use feature, time per OSWorld 2.1 task at similar accuracy; reported human average 1.6 hours",
+      "source_name": "OpenAI",
+      "source_url": ""
+    },
+    {
+      "value": "$500M · $1B",
+      "label": "The Banks-Kim bill's coverage thresholds, annual revenue or frontier-model spend, on closed models only; open weights excluded",
+      "source_name": "Sen. Banks press release",
+      "source_url": ""
+    },
+    {
+      "value": "72 hrs · 30 days",
+      "label": "Incident-notification deadline and the maximum length of a Commerce cease-and-desist order under the Frontier Model Visibility Act",
+      "source_name": "Sen. Banks press release",
+      "source_url": ""
+    },
+    {
+      "value": "CVE 9.1",
+      "label": "The CVSS score on Vite flaw CVE-2026-140097, actively exploited to backdoor developer machines and lift coding-agent credentials",
+      "source_name": "Lupovis, CSO Online",
+      "source_url": ""
+    },
+    {
+      "value": "60-70k",
+      "label": "Weekly users LVMH says its MaIA flagship agent has across 75 maisons, an unaudited company estimate",
+      "source_name": "OpenAI on YouTube",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Agent modes are dissolving into the default app",
+      "text": "Same-day moves: OpenAI deleted the Chat/Work tabs, Google moved its consumer agent into one persistent Gemini thread, Anthropic folded design into Claude proper. The agent is no longer a surface you open; it is the surface.",
+      "watch": "Whether pooled token allowances change developer behavior as much as benchmark scores do."
+    },
+    {
+      "direction": "up",
+      "title": "Washington converges on a pre-release brake",
+      "text": "The Banks-Kim cease-and-desist authority tracks what Anthropic pitched in October and what Brad Smith asked for Sunday; the EU, meanwhile, drafts worker-facing deployment rules. Release gating is becoming bipartisan and cross-Atlantic.",
+      "watch": "Whether the new Congress adopts a select committee over E&C's objection, and any House companion to FMVA."
+    },
+    {
+      "direction": "down",
+      "title": "Coding-agent credentials are now named loot",
+      "text": "The active Vite campaign harvests Claude Code, Codex and Antigravity tokens specifically, weeks after the Axios hijack phoned home in under 90 seconds. Agent tokens are pre-authorized operators, and build-tool supply chains reach them.",
+      "watch": "Provider guidance on short-lived agent credentials and a CISA advisory naming the AI-tooling sector."
+    },
+    {
+      "direction": "flat",
+      "title": "Enterprise deals buy depth, not volume",
+      "text": "LVMH's direct OpenAI partnership bundles forward-deployed engineers; Anthropic's Plugins API GA and Auto router make the admin console the governance point. Contracts keep emphasizing relationship and control over token price.",
+      "watch": "The first disclosed dollar terms; MaIA-scale internal-agent user counts that survive audit."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Skydive weekly ceilings, per OpenAI's own estimates (Dec 14)",
+      "note": "No separate fee; usage draws on the new shared ChatGPT and Codex allowance. Fastest tier is Pro 500 only.",
+      "columns": [
+        "Plan",
+        "Skydive hours per week if entire allowance spent on it"
+      ],
+      "rows": [
+        [
+          "Pro 100",
+          "~5 hours (Default speed)"
+        ],
+        [
+          "Pro 200",
+          "~10 hours (Default speed)"
+        ],
+        [
+          "Pro 500",
+          "~25 hours (Default) / ~2.7 hours (Fastest)"
+        ],
+        [
+          "Business Premium",
+          "~5 hours per license"
+        ]
+      ]
+    }
+  ],
+  "extras": []
+}

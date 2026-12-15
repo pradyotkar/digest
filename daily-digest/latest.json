@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-14",
-  "date_long": "Monday, December 14, 2026",
-  "story_count": 7,
+  "date": "2026-12-15",
+  "date_long": "Tuesday, December 15, 2026",
+  "story_count": 9,
   "headlines": [
-    "DeepSeek ships its first Ascend-trained model, with computer use",
-    "GPT-6.3 Astra bets on time: 24-hour persistent mode",
-    "Anthropic's triple weekend: Duet goes GA, cryptanalysis banned, risk ratings raised"
+    "OpenAI's Skydive takes the keyboard",
+    "Google's Gemini agent goes free and proactive",
+    "ChatGPT burns the Chat/Work tabs"
   ],
-  "issue_count": 84
+  "issue_count": 85
 }
