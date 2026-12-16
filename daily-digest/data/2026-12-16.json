@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-16",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "An AI-agent campaign web-shelled 81 US government servers in 13 hours",
+      "deck": "Infrawatch says a Chinese-speaking actor using the open-source ARTEX agentic framework exploited the NemesIIS IIS flaw (CVE-2026-142748, severity 9.8) starting hours after Microsoft's Dec 8 patch, leaving working web shells on 81 federal, state and local servers; Reuters' review of the attacker's records named NASA, the Energy Department and the National Park Service among the victims.",
+      "summary_line": "Infrawatch says an ARTEX-using actor planted web shells on 81 US government servers in under 13 hours after the NemesIIS patch; Microsoft says it directly observed ARTEX.",
+      "tags": [
+        "Security",
+        "AI Agents",
+        "Offense"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Per Infrawatch's report, published Dec 11 after disclosure to CISA, the first exploit attempt ran 07:28 UTC on Dec 9 (the same day CISA added the flaw to its KEV list); by Dec 10, 02:09 UTC the actor's own register showed working web shells on 81 US government servers across 65 entities: 10 federal agencies and courts, 10 state agencies and 45 municipal bodies, with full NT AUTHORITY\\SYSTEM control on 31 servers. The task counter advanced 928 in under 13 hours, more than one automated task per minute; Infrawatch rates the framework as ARTEX or a fork as 'almost certain' and calls the actor Chinese-speaking from partly-Chinese working notes, without state attribution.",
+        "Corroboration is unusually strong for an AI-driven intrusion: Vectra (Dec 15) reports Microsoft's Threat Intelligence directly observed ARTEX in many of the attacks, Sophos confirmed ARTEX orchestrating multiple attack chains, and Rapid7 recovered an attacker file containing a server's full auto-generated machine key. Patching does not revoke stolen ASP.NET machine keys, and CrowdStrike assesses actors will likely use them to re-enter patched servers.",
+        "Scale of exposure: Infrawatch counted about 510,000 internet-facing IIS servers running classic ASP.NET on Dec 11, roughly 110,000 in the US. Reuters' review (via TechCrunch, Dec 14) identified NASA, the National Park Service and the Department of Energy among breached domains; the US Patent Office confirmed a 'very limited' breach, and Kentucky said it detected and isolated malicious activity. Whether data was exfiltrated at scale remains unestablished; esecurityplanet notes the figures are the researchers' assessment, not a government-confirmed tally."
+      ],
+      "sources": [
+        {
+          "name": "Infrawatch",
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Vectra AI",
+          "url": "https://www.vectra.ai/blog/nemesiis-artex-ran-full-attack-chains-hours-after-the-first-exploit",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "eSecurityPlanet",
+          "url": "https://www.esecurityplanet.com/threats/news-nemesiis-us-government-server-backdoors/",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Deltaday (ZDNET item)",
+          "url": "https://www.readdeltaday.com/news/2026-12-15",
+          "date": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia keeps the chips and rents out the racks",
+      "deck": "In prepared testimony to the House Permanent Select Committee on Intelligence on Dec 10, Jensen Huang said Nvidia will supply regional cloud providers with complete integrated systems, retain ownership 'for their entire useful life', and offer Vera Rubin abroad only on those terms, with end-user disclosure, Commerce licenses and physical inspections; Reuters tallied about 40% of Nvidia revenue from overseas customers.",
+      "summary_line": "Huang told a House intelligence committee Nvidia will lease, not sell, Vera Rubin systems to regional cloud providers, keeping ownership, inspections and end-user disclosure.",
+      "tags": [
+        "Infra",
+        "Policy",
+        "Business"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The framework, relayed by Reuters (Dec 11), The Verge and DataCenterDynamics: Nvidia retains title, performs periodic physical inspections, deploys 'Fleet Intelligence' telemetry to verify GPU identity and location, requires providers to disclose end users and obtain US Department of Commerce licenses before granting access, and shares intelligence with authorities to detect unauthorized use. 'A cloud provider cannot resell systems it does not own,' Huang said. Hyperscalers are reportedly excluded, and Nvidia has not defined 'regional cloud providers'; DCD notes the treatment of already-sold Blackwell systems is unstated.",
+        "The business-model read: upfront sales trade for recurring revenue while Nvidia absorbs depreciation on aging hardware; analysts told Reuters the real driver is control, with Moor Insights' Patrick Moorhead adding 'recurring revenue isn't the reason it's doing this. Control is.' The same reporting ties the move to funding strain in the neocloud tier: Britain's Nscale paused construction at a West Virginia data center meant to supply Anthropic. deVere's Nigel Green warned that overseas providers running Nvidia-owned hardware 'become a tenant. And tenants don't set the rent.'",
+        "The regulatory floor underneath it: BIS's interim final rule on remote access to advanced chips took effect Nov 19, 2026, requiring licenses to ship to data centers in Indonesia, Malaysia, Singapore, Thailand and Brazil that serve China-headquartered customers beyond roughly 760 H100-equivalents, with existing arrangements needing a license by Feb 17, 2027 (Technspire, via Latham & Watkins). A Japanese analysis (Timewell, Dec 15) stresses that Nvidia's ownership alone does not change EAR licensing triggers, that the written testimony was not yet officially published as of Dec 15, and that the widely quoted impact estimate (about 4.2% of projected fiscal-2028 revenue shifting to rentals, ~3.3% net, per StoneX analyst Cody Acree) is one analyst's model."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "DataCenterDynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+          "date": "Dec 11, 2026"
+        },
+        {
+          "name": "Technspire",
+          "url": "https://technspire.com/en/blog/who-holds-title-to-the-gpus-in-europes-sovereign-ai-clouds",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "name": "Timewell",
+          "url": "https://timewell.jp/columns/nvidia-business-model-gpu-rental-impact-2026",
+          "date": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Google ships Decision 2 for machine judgment and Lyria 4 for editable music",
+      "deck": "On Dec 15 Google launched Gemini Decision 2, a model that answers many yes/no, multiple-choice and rubric questions against one shared input and returns calibrated probabilities for agent routing, policy checks and triage (79 on the Artificial Analysis Decision Index, tied for first; $0.10 per million input tokens with no output charge; 256K context; 120-170 ms latency), and Lyria 4, which plans a timestamped song structure before generating 48kHz audio.",
+      "summary_line": "Google's Gemini Decision 2 outputs calibrated probabilities for agent routing at $0.10 per million input tokens; Lyria 4 plans songs before generating them.",
+      "tags": [
+        "Models",
+        "AI Agents",
+        "Pricing"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Decision 2 is Google's bet that agents will be won on fast, cheap judgment rather than fluent text: it natively handles text, images, audio, video and PDFs, scores 79 on the Artificial Analysis Decision Index per Google's own claim (up 13 points from Decision 1, tied for first), holds pricing unchanged at $0.10 per million input tokens with no output charge, and is live in AI Studio with a public preview for businesses (Google blog, Dec 15; relayed by TPS Daily, Dec 15).",
+        "Lyria 4 maps out a timestamped plan covering sections, tempo, instrumentation and lyrics before generating tracks from 45 seconds to five minutes at 48kHz; users can anchor to their own recording, a hummed melody or a drum loop, then revise a single section, swap a stem or change genre without restarting, with lyric translation that keeps the singer's timbre. It ships in Flow Music, the Gemini API and AI Studio, an early preview in the Gemini app for Ultra subscribers, and outputs carry a SynthID watermark (Google blog, Dec 15)."
+      ],
+      "sources": [
+        {
+          "name": "Google (via TPS Daily)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "Google (via TPS Daily)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "TPS Daily",
+          "url": "https://www.jtxyh.com/en/daily/2026-12-15/",
+          "date": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Perplexity closes a round at $35 billion with Nvidia behind it",
+      "deck": "CEO Aravind Srinivas said in a Monday LinkedIn post that Perplexity closed a funding round at a $35 billion valuation with 'substantial backing from Nvidia', without disclosing the size; the last disclosed round was $200 million at $20 billion in September 2025.",
+      "summary_line": "Perplexity's CEO said on LinkedIn the company closed a round at a $35 billion valuation with Nvidia backing, without disclosing the amount raised.",
+      "tags": [
+        "Funding",
+        "Business"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "TechCrunch (Dec 14) flagged that the round size remains undisclosed. Srinivas's post bundled the raise with operating claims: enterprise is 48% of revenue, including 52 of the Fortune 100, and 74% of the more than one quadrillion tokens Perplexity has processed year-to-date are agent tasks in Computer or Teammates (relayed by AI2U and Lexo Walker, Dec 14-15). Nvidia's participation continues the chipmaker's pattern of seeding the companies that consume its compute, the same web of investment now under scrutiny as Nvidia shifts overseas regional clouds from sales to rentals (today's story 2)."
+      ],
+      "sources": [
+        {
+          "name": "TokenFeed (via TechCrunch)",
+          "url": "https://tokenfeed.ai/perplexity-hits-35b-valuation-nvidia-helped",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "AI2U (via TechCrunch)",
+          "url": "https://ai2u.net/news/23329330",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Lexo Walker Daily",
+          "url": "https://lexowalker.com/daily/",
+          "date": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "A Senate embargo bill answers the House hotline bill",
+      "deck": "MeriTalk reported Dec 14, two bills landed the same day: Sen. Josh Hawley's would prohibit AI technology exports to China, including chips, and restrict research collaboration and certain investments, while the bipartisan House International AI Safety Act (Liccardo, Kiley, Moran, Ansari) directs the State Department to negotiate verifiable safety standards with Beijing and authorize $20 million for CAISI.",
+      "summary_line": "MeriTalk reports Hawley's Dec 14 Senate bill would ban AI tech exports to China, a restrictive twin to the House hotline bill filed the same day.",
+      "tags": [
+        "Policy",
+        "Geopolitics"
+      ],
+      "top": false,
+      "unverified": true,
+      "topic": "",
+      "body": [
+        "The House bill's mechanics are documented in Rep. Liccardo's press release and bill text (Dec 14): a hotline modeled on the Washington-Moscow Direct Communications Link, negotiations focused on loss of control, CBRN and cybersecurity risks, $20 million for the NIST-based AI standards center (CAISI), and a controlled-exchange regime under which US AI experts may talk to Chinese counterparts only after registering with the State Department 14 days in advance, subject to federal observation, with sharing of distillation-enabling or IP-sensitive information prohibited. MeriTalk (Dec 15) frames Hawley's Senate bill as the opposite lever, sweeping export bans and collaboration restrictions rather than engagement; this digest has not located Hawley's bill text itself, so the Senate side rests on MeriTalk's account alone."
+      ],
+      "sources": [
+        {
+          "name": "MeriTalk",
+          "url": "https://www.meritalk.com/articles/lawmakers-seek-new-guardrails-on-us-china-ai-engagement/",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "Rep. Liccardo press release",
+          "url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "name": "Bill text (H.R., 119th Congress)",
+          "url": "https://liccardo.house.gov/sites/evo-subsites/liccardo.house.gov/files/evo-media-document/international-ai-safety-act.pdf",
+          "date": "Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "China's applied-model shelf crowds a single day",
+      "deck": "PixVerse V7 claims first on Artificial Analysis text-to-video (tied first in image-to-video) with a 60-second single-pass audio-video beta and prices about 75% lower than comparable flagships; Kling 4.5 Preview generates 45-second clips from 16,000-token prompts; SenseTime's SenseNova 6.9 Flash claims top-three on six leaderboards; ByteDance shipped Seed3D 3.0 with editable object parts.",
+      "summary_line": "PixVerse V7, Kling 4.5, SenseNova 6.9 Flash and Seed3D 3.0 landed within a day as Chinese labs pushed video, coding and 3D niches.",
+      "tags": [
+        "Models",
+        "Video",
+        "China"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "AIsphere's PixVerse V7 (Dec 15) adds 0.1-second-granularity timestamp instructions, up to 40 shots in a single 2K-capable pass, and claims median generation of about 70-100 seconds for 480p image-to-video clips, roughly a fifth of the wall-clock time of comparable flagships (PixVerse blog; TPS report, Dec 15). Kuaishou's Kling 4.5 Preview, announced on X (Dec 15, via AIHOT), goes to 45 seconds per generation with a 480p draft tier, 18 new conversation languages and adaptive stereo music, subscriber- and API-first. ByteDance's Seed3D 3.0 (Dec 14, seed.bytedance.com) takes multi-view inputs and allows selective refinement of individual object parts, live in Jimeng with an API planned.",
+        "SenseTime's SenseNova 6.9 Flash (Weibo post, Dec 15, via TLDRadar) claims top-three on six leaderboards and first on two, citing 79.65 on DeepSWE 1.1 and 71.48 on NL2Repo-Bench, with the company saying a recursive self-improvement agent ran a 72-hour training optimization that took end-to-end training speed to 10 times its prior level, and that Moore Threads MTT S5000, Cambricon MLU590 and Iluvatar C500 chips are adapted and carry daily online loads of trillions of tokens. All the scores are the vendors' own; none have been independently reproduced as of this writing."
+      ],
+      "sources": [
+        {
+          "name": "PixVerse blog",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "TPS report",
+          "url": "https://tpsreport.news/news/pixverse-v7-60-second-audio-video-beta",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "AIHOT daily",
+          "url": "https://aihot.news/daily/2026-12-15",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "TLDRadar daily",
+          "url": "https://news.ppvnx.com/tech/en/daily/2026-12-15",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "ByteDance Seed",
+          "url": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
+          "date": "Dec 14, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Day-two scores: OpenRouter swallows DeepSeek, Meta cuts small-model pricing",
+      "deck": "Third-party providers served DeepSeek V4.1-Flash-1214 at roughly a tenth of DeepSeek's own endpoint price and moved 400+ billion tokens on OpenRouter within hours, ai0.news reported; Meta reportedly cut Muse Ember 1.1 list pricing 30% to $0.07 per million input tokens; Sakana AI open-sourced its Sakana Code agent harness under Apache 2.0.",
+      "summary_line": "Meta reportedly cut Muse Ember 1.1 pricing 30%, Sakana open-sourced its code agent, and DeepSeek's 1214 moved 400B+ OpenRouter tokens within hours.",
+      "tags": [
+        "Pricing",
+        "Open Weights",
+        "Developers"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "DeepSeek's day-two receipts (ai0.news, Dec 15): 13.1% on SWE-sweep, ahead of GPT-6.2 Sol's 11.6%, and 83.3% on OSWorld V2.1, with the company crediting parallel tool calling and better computer-use behavior; a TechNode comparison (Dec 15) frames DeepSeek's low-cost long-horizon agents and OpenAI's flagship-performance Astra as 'two different paths.' OpenRouter threads cited by ai0.news say third-party providers undercut DeepSeek's own endpoint by about 10x. Meta's Muse Ember 1.1, a small model aimed at agent subtasks, reportedly drops 30% to $0.07 per million input tokens with the long-prompt surcharge removed and a 1M-token window; Meta claims wins on 11 of 12 benchmark rows against Claude Haiku 5.5 and GPT-6 Luna, including 54.0 on Terminal-Bench 4.1-AA versus 33.3 (AIBriefs, Dec 15; Meta's own numbers).",
+        "Elsewhere on the tools shelf: Sakana AI put its Sakana Code agent core and CLI on GitHub under Apache 2.0, defaulting to Fugu Max v2 at $1 input / $4.50 output per million tokens (ITmedia via TPS, Dec 15); Fish Audio's Realtime1-Mini processes call audio directly with tool calls and interruptions and offers downloadable weights under a community license with commercial restrictions (fish.audio, Dec 15); Tencent published LIVoice-Simul-4B, a streaming speech-to-speech translator across Chinese, English, Japanese and Korean (10 directions) pairing a 4.21B Thinker with a 0.47B Talker (Hugging Face, Dec 15); and Hugging Face merged Google's WeatherNext 2 into Transformers (join.dev, Dec 15). 404 Media reported, per weekend digests, that unsealed filings show Meta once planned to buy and destroy millions of physical books for AI training."
+      ],
+      "sources": [
+        {
+          "name": "ai0.news",
+          "url": "https://ai0.news/posts/2026-12-15-daily-digest/",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "AIBriefs",
+          "url": "https://aibriefs.news/briefing/2026-12-15",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "TPS report (ITmedia)",
+          "url": "https://tpsreport.news/news/sakana-code-open-source-agent-harness-fugu-max-v2",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "join.dev",
+          "url": "https://join.dev/news/ai/2026-12-15",
+          "date": "Dec 15, 2026"
+        },
+        {
+          "name": "TechNode (via TPS)",
+          "url": "https://technode.com/2026/12/15/deepseek-v4-1-flash-1214-vs-gpt-6-3-astra-are-ai-models-evolving-along-two-different-paths/",
+          "date": "Dec 15, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "81 · <13h",
+      "label": "US government servers with working web shells planted by an ARTEX-using actor, Dec 9-10; full system control on 31 of them",
+      "source_name": "Infrawatch",
+      "source_url": ""
+    },
+    {
+      "value": "928 · 9.8",
+      "label": "Automated attack tasks logged in 13 hours, and the severity assigned to NemesIIS (CVE-2026-142748), patched Dec 8",
+      "source_name": "Infrawatch, Vectra",
+      "source_url": ""
+    },
+    {
+      "value": "~40% · Vera Rubin",
+      "label": "Nvidia's overseas revenue share, and the first generation offered to regional clouds only under retain-ownership rentals",
+      "source_name": "Reuters, The Verge",
+      "source_url": ""
+    },
+    {
+      "value": "$35B · 48%",
+      "label": "Perplexity's new valuation per Srinivas, and the enterprise share of revenue he attributes to 52 of the Fortune 100",
+      "source_name": "TechCrunch",
+      "source_url": ""
+    },
+    {
+      "value": "79 · $0.10",
+      "label": "Gemini Decision 2's claimed Artificial Analysis Decision Index score (tied first), and its input price per million tokens with no output charge",
+      "source_name": "Google",
+      "source_url": ""
+    },
+    {
+      "value": "79.65 · 10x",
+      "label": "SenseNova 6.9 Flash's claimed DeepSWE 1.1 score, and the end-to-end training speedup SenseTime credits to a 72-hour self-improvement agent",
+      "source_name": "SenseTime",
+      "source_url": ""
+    },
+    {
+      "value": "~75% · 60s",
+      "label": "PixVerse V7's claimed price cut versus comparable flagship video models, and its single-pass video-with-audio beta length",
+      "source_name": "AIsphere",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Agentic offense industrializes the patch window",
+      "text": "Exploitation began roughly 23 hours after Microsoft's NemesIIS fix, at over one automated task per minute, with stolen machine keys still valid after patching. Defender value shifts to key rotation and telemetry, not CVE closure alone.",
+      "watch": "Whether any US agency confirms data loss, and whether machine-key theft shows up in re-entry incidents."
+    },
+    {
+      "direction": "up",
+      "title": "Compute control moves into the sales contract",
+      "text": "Nvidia's retain-ownership framework, layered on BIS's November remote-access rule, makes the vendor an end-user auditor as well as a supplier. Sovereign-cloud pitch decks now have a US asset owner in the chain.",
+      "watch": "How 'regional cloud provider' gets defined, and whether European GPU clouds disclose the arrangement."
+    },
+    {
+      "direction": "flat",
+      "title": "Washington splits between hotline and embargo",
+      "text": "The House bill seeks negotiated standards and an incident line with Beijing; Hawley's would cut exports and collaboration. Both were filed the same day, and neither has moved.",
+      "watch": "Committee referrals, and whether either text attaches to must-pass vehicles before recess."
+    },
+    {
+      "direction": "up",
+      "title": "China competes on applied verticals, not head-to-head IQ",
+      "text": "Video (PixVerse, Kling), 3D (Seed3D), coding on domestic silicon (SenseNova on Moore Threads, Cambricon, Iluvatar), and cheap agent backbones (DeepSeek day-two pricing undercut even its own endpoints). The claims are vendors' own.",
+      "watch": "Independent Artificial Analysis and Arena prints for SenseNova 6.9 and PixVerse V7."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}

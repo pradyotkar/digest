@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "date_long": "Tuesday, December 15, 2026",
-  "story_count": 9,
+  "date": "2026-12-16",
+  "date_long": "Wednesday, December 16, 2026",
+  "story_count": 7,
   "headlines": [
-    "OpenAI's Skydive takes the keyboard",
-    "Google's Gemini agent goes free and proactive",
-    "ChatGPT burns the Chat/Work tabs"
+    "An AI-agent campaign web-shelled 81 US government servers in 13 hours",
+    "Nvidia keeps the chips and rents out the racks",
+    "Google ships Decision 2 for machine judgment and Lyria 4 for editable music"
   ],
-  "issue_count": 85
+  "issue_count": 86
 }
