@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "date_long": "Wednesday, December 16, 2026",
+  "date": "2026-12-17",
+  "date_long": "Thursday, December 17, 2026",
   "story_count": 7,
   "headlines": [
-    "An AI-agent campaign web-shelled 81 US government servers in 13 hours",
-    "Nvidia keeps the chips and rents out the racks",
-    "Google ships Decision 2 for machine judgment and Lyria 4 for editable music"
+    "Four states sue to halt frontier training",
+    "Google fences its frontier cyber model behind vetting",
+    "Nvidia halts its China-compliant chip trade"
   ],
-  "issue_count": 86
+  "issue_count": 87
 }
