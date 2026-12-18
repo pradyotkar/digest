@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "date_long": "Thursday, December 17, 2026",
+  "date": "2026-12-18",
+  "date_long": "Friday, December 18, 2026",
   "story_count": 7,
   "headlines": [
-    "Four states sue to halt frontier training",
-    "Google fences its frontier cyber model behind vetting",
-    "Nvidia halts its China-compliant chip trade"
+    "Mistral previews its Nvidia-built answer to China's open models",
+    "Anthropic puts $100M behind Claude-generated biology",
+    "The voice race goes full duplex"
   ],
-  "issue_count": 87
+  "issue_count": 88
 }

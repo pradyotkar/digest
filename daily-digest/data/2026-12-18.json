@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-18",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "Mistral previews its Nvidia-built answer to China's open models",
+      "deck": "Mistral 5 Flash (422B total parameters, 24B active) and Mistral 5 Nano (95B total, 7B active) shipped Thursday as open-weight previews under a modified-MIT license, pretrained jointly with Nvidia's Nemotron team; Artificial Analysis independently puts Flash at 40 on the Intelligence Index, third among open weights and the highest non-Chinese model, at $0.21/$0.60 per million input/output tokens.",
+      "summary_line": "Mistral previews Mistral 5 Flash and Nano, co-pretrained with Nvidia, now third-ranked open model on Artificial Analysis' index.",
+      "tags": [
+        "Open Weights",
+        "Model Release",
+        "Pricing"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Mistral billed the pair, internally nicknamed NemoChonks, as weight-for-weight \"the best open models ever released\": Flash said to match DeepSeek V4.1 Flash on coding and Nano runnable on a single Nvidia H100 (Mistral post, Dec 17; Silicon Republic, Dec 18). Artificial Analysis' own figures, relayed by ZeroNoise (Dec 18), score Flash at 40 on the Intelligence Index, behind Kimi K3.1 Pro (47) and DeepSeek V4.1 Flash 1214 (41), at $0.83 per index task, with Nano at 36 at $0.48; preview API pricing is $0.21/$0.60 per million tokens for Flash and $0.105/$0.30 for Nano.",
+        "The license has fine print: a modified MIT license (Mistral Ecosystem Open-Weight 5) that requires a separate commercial license for model-as-a-service hosters and organizations above $1B in annual revenue (Artificial Analysis via ZeroNoise, Dec 18). Mistral's comparisons also run against closed models, on 200 merged pull requests held out from training it says Flash solves 77% of tasks versus 6% for Devstral 2 a year ago, and in third-party Surge AI evaluations it claims win rates of 68% over Kimi K3.1 and 64% over DeepSeek V4.1 Flash; On The Wire (Dec 18) noted it could not load Artificial Analysis' own page for the 40.4 score Mistral cites.",
+        "Pierre Stock, Mistral's VP of Science, told TechCrunch and WIRED that Nano is a tenth the size of standard frontier models and that there is \"no good reason to use the Chinese models anymore,\" pitching European post-training lineage for on-premises customers (ToolSift, Dec 18). The launch follows a 229-million-euro debt financing for French data centers announced earlier this week; Mistral was last valued above 21 billion euros after a 3-billion-euro raise in September (Silicon Republic, Dec 18)."
+      ],
+      "sources": [
+        {
+          "name": "Silicon Republic",
+          "url": "https://www.siliconrepublic.com/machines/frances-mistral-takes-aim-at-chinese-open-ai-models-with-new-launch",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "On The Wire",
+          "url": "https://onthewire.ai/article/daily-update-18-december-2026-mistral-releases-preview-open-weight-mistral-5-mod",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "ZeroNoise",
+          "url": "https://zeronoise.ai/posts/anthropic-offers-100m-for-scientists-to-test-claude-generated-biology-hypotheses-and-mistral-ships-open-weight-models-co-pretrained-with-nvidia-5r86qgmolvzcofs6",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "ToolSift Daily",
+          "url": "https://toolsift.ai/llm-news/2026-12-18/",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "Lounge AI Daily",
+          "url": "https://ai.lounge.ai/newsletters/lounge-daily/2026-12-18",
+          "date": "Dec 18, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic puts $100M behind Claude-generated biology",
+      "deck": "Teams of Claude agents produced \"tens of thousands of possible discoveries\" in fundamental biology in two months from public genomics data, the company says; it published several hundred in an open catalog, Claude Conjectures, and will pay outside labs $120,000 cash plus $100,000 in Claude credits per accepted project, up to $100M total, claiming no IP rights or say over publication.",
+      "summary_line": "Anthropic publishes hundreds of Claude-generated biology conjectures and offers up to $100M in grants for outside labs to test them.",
+      "tags": [
+        "AI for Science",
+        "Agents",
+        "Funding"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The conjectures cover bacteria, viruses, fungi, plants and animals, including evidence that some organisms may read DNA in groups of five or eight letters instead of the usual three, collections of new gene editors, and a possible new process in human cells after viral infections that may help explain some autoimmune conditions (Fortune, Dec 17). Anthropic says its own lab found early evidence supporting four, among them a new family of programmable gene editors and what may be the first self-splicing proteins described in animals; founder Dario Amodei cited an RNA-guided DNA-cutting family, FRIDGE, experimentally validated two weeks after the agents proposed it (ZeroNoise, Dec 18). Nature, relayed by ToolSift (Dec 18), notes a handful have biochemical support but none is confirmed in a living organism.",
+        "The workflow, per Anthropic: agent teams combed public papers, genomic and protein-structure databases (analyzing DNA sequences up to 64,000 base pairs), shared leads with each other until hypotheses formed, then flagged a human; every conjecture went through human-scientist review (ToolSift, Dec 18). Eric Kauderer-Abrams, Anthropic's head of life sciences, told Fortune that \"credit belongs to whoever pursues\" a conjecture; grantees must be academic or nonprofit and have Claude Enterprise or Team access (On The Wire, Dec 18).",
+        "The same day, two more validation checks landed: Google.org said it is establishing a research activation fund and named nine organizations to experimentally validate AI-generated hypotheses, and the UK government announced a Mission One award through UKRI for open datasets and AI models for drug discovery, in an amount the gov.uk release printed as \"34.5 million\" without a currency sign (On The Wire, Dec 18). Scientists quoted by WIRED were split, welcoming new leads in understudied organisms while expressing unease about frontier labs shaping research priorities (ToolSift, Dec 18)."
+      ],
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "On The Wire",
+          "url": "https://onthewire.ai/article/daily-update-18-december-2026-mistral-releases-preview-open-weight-mistral-5-mod",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "ZeroNoise",
+          "url": "https://zeronoise.ai/posts/anthropic-offers-100m-for-scientists-to-test-claude-generated-biology-hypotheses-and-mistral-ships-open-weight-models-co-pretrained-with-nvidia-5r86qgmolvzcofs6",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "ToolSift Daily",
+          "url": "https://toolsift.ai/llm-news/2026-12-18/",
+          "date": "Dec 18, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "The voice race goes full duplex",
+      "deck": "In one 48-hour stretch: Google released Gemini Live Duplex 1, its first full-duplex model, debuting at #1 on Artificial Analysis' Speech-to-Speech Index with 88.4% on Full-Duplex-Bench v1.5; Anthropic launched Quick Write dictation into almost any desktop app and tripled voice-mode languages to 50; Meta opened Muse Realtime Voice to developers at $1.41 per hour of input audio; Thinking Machines shipped Inkling Interaction.",
+      "summary_line": "Google's first full-duplex voice model debuts at #1 on the Speech-to-Speech Index as Anthropic, Meta and Thinking Machines ship rival voice releases.",
+      "tags": [
+        "Voice AI",
+        "AI Agents",
+        "Model Release"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Duplex 1, English-first, drops strict turn-taking: it processes user audio and live video while generating speech, so users can interrupt mid-sentence and it can watch a sketch evolve while talking (Google blog, Dec 17; The Decoder, Dec 17). Gemini Live 1, the production voice-agent engine, supports 70+ languages and 2,000+ voices, lifts Tau-Bench 3.0 Voice task completion to 88.0% from 79.2%, and ranks #3 on the same index; both models are live in AI Studio and the Live Interactions API with a 95% discount on cached input tokens, SynthID watermarks on all audio, and now also on Vercel AI Gateway (Business Standard, Dec 17; rclabs daily, Dec 17). In the Gemini app, Live is gaining agentic behavior, tasks assigned mid-conversation keep running after the chat ends, rolling out free on Android and iOS; DeepMind also introduced a LiveAV-Bench benchmark (Business Standard; AiTopNews, Dec 17).",
+        "Anthropic's Thursday update, which CNBC (Dec 17) framed as a response to OpenAI's Skydive voice-computer-control launch: Quick Write beta on Mac, Windows and Linux dictates into almost any app or website, cleaning corrections as you speak, with dictation languages up from 23 to 60 and voice-mode languages from 15 to 50; live two-way spoken translation is in beta on iOS and Android, and Pro, Max, Ultra and Team subscribers can delegate documents, decks and spreadsheets mid-call while Claude works in the background (Anthropic, talk-instead-of-type, Dec 17; stockanalysis, Dec 17). Anthropic says the tool takes no screenshots, stores no audio, and blocks password fields and terminals.",
+        "Meta made Muse Realtime Voice available through the Meta Model API, with 200+ preset voices and asynchronous delegation that keeps a conversation flowing while a backend model executes work; Artificial Analysis ranks it #5 on the Speech-to-Speech Index (86.6) at the lowest cost of any top-7 model (Minutes of AI, Dec 18; ZeroNoise, Dec 18). Thinking Machines launched Inkling Interaction, which scores 88.4% on Tau-Voice 2, the best agentic speech-to-speech result recorded, though it is #5 on the broader index; the playground is free for US users 18+, with an API waitlist (ZeroNoise, Dec 18)."
+      ],
+      "sources": [
+        {
+          "name": "Google blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/technology/tech-news/google-adds-agentic-capabilities-to-gemini-live-with-new-models-what-s-new-126121700363_1.html",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "Minutes of AI, The Close",
+          "url": "https://minutesofai.com/newsletter/the-close-2026-12-18",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "ZeroNoise",
+          "url": "https://zeronoise.ai/posts/anthropic-offers-100m-for-scientists-to-test-claude-generated-biology-hypotheses-and-mistral-ships-open-weight-models-co-pretrained-with-nvidia-5r86qgmolvzcofs6",
+          "date": "Dec 18, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic in talks for $17B to buy Nvidia chips",
+      "deck": "Reuters, with Bloomberg running a matching story, reported Dec 16 that Anthropic is negotiating about $17 billion from lenders including Blackstone, Apollo and Goldman Sachs to buy Nvidia chips, the first deal out of Nvidia's $500 billion financing platform; a source expects a close in the new year, and Anthropic declined to comment.",
+      "summary_line": "Anthropic is negotiating roughly $17B in debt for Nvidia chips, Reuters reports, the first deal under Nvidia's $500B platform.",
+      "tags": [
+        "Funding",
+        "Chips",
+        "Business"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Nvidia announced the platform in August with six financial firms, aiming to raise more than $500 billion of outside capital for AI infrastructure built on its hardware; Jensen Huang has said Nvidia has the option to backstop up to 25% of the deals (Reuters, Dec 16; Quartz, Dec 17). Anthropic declined to comment and Nvidia, Goldman Sachs, Apollo and Blackstone did not immediately respond, per Reuters; final amount, structure, chip models and closing date remain unconfirmed and neither report describes a signed deal (Shattered.io, Dec 17).",
+        "The financing backdrop: Anthropic listed on Nasdaq last month in a deal in which Nvidia bought about $10 billion of a $26 billion private placement, and it reports roughly $895.4 billion in future commitments, nearly all tied to computing and AI infrastructure (Quartz, Dec 17). CNBC-TV18's market coverage flags the circularity question directly: the chip vendor invests in the lab, the lab borrows to buy the vendor's chips, and the vendor may guarantee part of the loan. Shattered.io (Dec 17) notes a signed facility in early 2027 would let Anthropic place hardware orders against a known funding line instead of negotiating each purchase."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16",
+          "date": "Dec 16, 2026"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/anthropic-talks-raise-17-billion-nvidia-chips-121726",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "WHSV/Reuters via WHBL",
+          "url": "https://whbl.com/2026/12/16/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports",
+          "date": "Dec 16, 2026"
+        },
+        {
+          "name": "Biz.chosun EN",
+          "url": "https://biz.chosun.com/en/en-it/2026/12/17/SAWT2SYFINHBHOLC46TJLZMYAE",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "Shattered.io",
+          "url": "https://shattered.io/anthropic-17-billion-nvidia-chip-financing-talks-three-lenders-dec-17/",
+          "date": "Dec 17, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Lutnick tells the Senate blocking Megaspeed was not his job",
+      "deck": "Commerce Secretary Howard Lutnick spent more than three hours under combative questioning Thursday before the Senate Banking Committee on the Nvidia chip-diversion scandal, saying Treasury Secretary Bessent owns China export-control policy and he is an \"implementer,\" and insisting it was not his job to block Singapore-based Megaspeed; he said his department approved 127,000 \"powerful\" chips for China for a 25% cut.",
+      "summary_line": "At a fiery Senate hearing, Lutnick deflected blame for Nvidia chip diversions and said he expects a DOJ indictment of a Megaspeed executive.",
+      "tags": [
+        "Policy",
+        "Chips",
+        "Security"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The Associated Press reported Lutnick \"insisted in combative testimony it was not his job\" to block Megaspeed's Nvidia purchases. CBS's live coverage logged him saying Bessent is in charge of China export-control policy while he is an \"implementer,\" and that his department approved 127,000 \"powerful\" chips to China in exchange for a 25% cut (CBS News, Dec 17). NBC reported he said he expects the Justice Department to indict a Megaspeed executive, and that Banking Committee Chairman Scott said he will make Nvidia figures, including Jensen Huang, testify, signaling what could become a months-long or years-long inquiry into chip transfers (NBC News, Dec 17).",
+        "The Washington Post characterized the session as Lutnick deflecting blame in a fiery hearing (Dec 17). On PBS NewsHour the same day, GOP Sen. Banks said the U.S. \"can no longer trust corporations to keep AI chips out of China\" (PBS, Dec 17). The testimony extends the thread this digest has been tracking since early December: Nvidia's late 10-Q, internal-control admissions, and the board's investigation touching Megaspeed ties and possible export-control violations."
+      ],
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+          "date": "Dec 17, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI puts dots on the wrist and into the org chart",
+      "deck": "OpenAI launched a ChatGPT Apple Watch app that brings dots to watchOS 26+ for Plus, Pro and Business users, reading messages, dictating replies and calling the dot, the same day it introduced Managed Authorization, letting workspace admins auto-connect their teams to 20+ plugins using OpenAI-issued identity and Okta Cross App Access.",
+      "summary_line": "OpenAI ships a ChatGPT Apple Watch app for dots and admin-managed authorization for 20+ enterprise plugins across ChatGPT, dots and Codex.",
+      "tags": [
+        "AI Agents",
+        "Enterprise",
+        "Consumer"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The watch app carries only the dot, not ordinary ChatGPT conversations; it requires an active dot, watchOS 26 or later and a paired iPhone, and excludes Enterprise, Edu, Healthcare and single-sign-on workspaces plus accounts with Advanced Account Security (OpenAI release notes, Dec 17; The Verge, Dec 18). The same announcement thread added dots working with iPhone apps starting with Reminders, Home, Contacts and Alarms, and a menu-bar presence on Mac (ChatGPT on X, Dec 17; AI Tracker, Dec 18).",
+        "On the enterprise side, OpenAI's Daniyal Mohammed announced managed authorization on Dec 17: admins can auto-connect teams to more than 20 supported plugins across ChatGPT, dots and Codex, including Slack, Notion and Figma, via OpenAI-issued identity or Okta Cross App Access, with Microsoft Entra Agent ID support coming and Supabase's MCP supporting it from day one (OpenAI Help Center, Dec 17; Advance Intelligence, Dec 17). The pitch is removing per-employee sign-ins as the friction blocking agent rollouts, while keeping underlying permissions unchanged.",
+        "The access fight behind all of this moved too: Glen Coates, OpenAI's head of app platform, told Bloomberg (published Dec 16) that bot-blocking of ChatGPT agents fell \"more than in half\" across the top 1,000 websites over a couple of weeks in November, with OpenAI in talks with Shopify about checkout approvals that would attest explicit user consent; Bloomberg notes Amazon, eBay and United Airlines still ban outside agents outright, and the blocking figure is OpenAI's own unaudited number (AI Explorers Hub, Dec 17)."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058982/openais-dots-now-work-on-apple-watches",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "ChatGPT on X",
+          "url": "https://x.com/ChatGPT/status/2133750211990425714",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001752-setting-up-managed-authorization-with-okta-in-chatgpt",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "AI Explorers Hub (Bloomberg)",
+          "url": "https://aiexplorershub.com/news/2026-12-17-openai-says-the-top-1-000-websites-cut-blocking-of-its-chatgpt-agents-by-more-th/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "DailyCited",
+          "url": "https://dailycited.com/stories/openai/",
+          "date": "Dec 17, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Friday ledger: 1.2B weekly users claimed, Meta's media prices",
+      "deck": "OpenAI published its first Public Benefit Impact Report, self-reporting 1.2 billion weekly users across four goals on an annual cadence, alongside a 2026 Global Post-Election Report; Meta priced Muse Video 2 at $0.08 per second and Muse Image 2 at $0.01 per image; ChatGPT added Sheets in Space and Codex CLI 0.179.0.",
+      "summary_line": "OpenAI self-reports 1.2 billion weekly users in its first impact report as Meta prices its new Muse video and image models.",
+      "tags": [
+        "Platform",
+        "Consumer",
+        "Business"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The impact report (OpenAI, Dec 17) is OpenAI's first as a public benefit corporation and self-reports 1.2 billion weekly users; the companion Global Post-Election Report says ChatGPT added roughly one billion weekly active users over the past two years and reviews voter support, misuse countermeasures and election-system protections across the 2026 elections (OpenAI, Dec 17; DailyCited, Dec 17). Both figures are company self-reports. ChatGPT Enterprise gained multi-identity-provider single sign-on plus Zendesk and OneNote plugin betas (OpenAI Enterprise release notes via BriefPanel, Dec 17).",
+        "Meta launched Muse Video 2, generating 4-30 second 720p clips with sound at $0.08 per second each for video input and video output, and Muse Image 2 with better text legibility at $0.01 per image, in Muse and via API (AI Radar, Dec 18). On the tooling shelf: ChatGPT Sheets lets users and ChatGPT co-edit spreadsheets inside ChatGPT Space, and Codex CLI 0.179.0 adds a focus mode, Vim-style transcript copying and pinned Cloud tasks (AI/TLDR, Dec 17). Google also began graying in Sign in with ChatGPT client configuration as an OAuth apps tab for some OpenAI Platform organizations (OpenAI developers docs via DailyCited, Dec 17)."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/pbc-impact-report-2026/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/global-post-election-report",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "DailyCited",
+          "url": "https://dailycited.com/stories/openai/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "AI Radar",
+          "url": "https://airadar.day/daily/2026-12-18",
+          "date": "Dec 18, 2026"
+        },
+        {
+          "name": "AI/TLDR",
+          "url": "https://ai-tldr.dev/releases/org/openai/",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "name": "BriefPanel",
+          "url": "https://briefpanel.com/radar/chatgpt-release-notes",
+          "date": "Dec 17, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "40 · $0.21/$0.60",
+      "label": "Mistral 5 Flash's Artificial Analysis Intelligence Index score (third among open weights) and preview per-M-token rates",
+      "source_name": "Artificial Analysis, Mistral",
+      "source_url": ""
+    },
+    {
+      "value": "$100M · $120K",
+      "label": "Anthropic's up-to funding for testing Claude Conjectures, and the cash award per accepted outside project plus $100K in credits",
+      "source_name": "Fortune, Anthropic",
+      "source_url": ""
+    },
+    {
+      "value": "~$17B · 25%",
+      "label": "The Nvidia-chip financing Anthropic is reportedly negotiating, and the backstop share Huang has said Nvidia could take of platform deals",
+      "source_name": "Reuters, Quartz",
+      "source_url": ""
+    },
+    {
+      "value": "127,000 · 25%",
+      "label": "Chips to China Lutnick said Commerce approved, in exchange for a revenue cut, under Senate Banking questioning Thursday",
+      "source_name": "CBS News",
+      "source_url": ""
+    },
+    {
+      "value": "88.4% · #1",
+      "label": "Gemini Live Duplex 1's Full-Duplex-Bench v1.5 average, and its debut rank on the Artificial Analysis Speech-to-Speech Index",
+      "source_name": "Google, Artificial Analysis",
+      "source_url": ""
+    },
+    {
+      "value": "23 to 60 · 15 to 50",
+      "label": "Anthropic's dictation and voice-mode language counts, before and after Thursday's Claude voice update",
+      "source_name": "Anthropic, CNBC",
+      "source_url": ""
+    },
+    {
+      "value": "1.2B weekly",
+      "label": "ChatGPT weekly users, self-reported in OpenAI's first Public Benefit Impact Report (Dec 17)",
+      "source_name": "OpenAI",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Voice becomes the interface war",
+      "text": "Within 48 hours Google shipped a full-duplex model, Anthropic put dictation into any desktop app, Meta opened a native speech-to-speech API at $1.41 per audio hour, and Thinking Machines launched Inkling Interaction, days after OpenAI's Skydive. Native speech-to-speech has replaced chained STT/TTS pipelines as the shipping standard.",
+      "watch": "Whether speech-to-speech pricing drops below $1 per audio hour, and the first enterprise deal won on latency rather than benchmarks."
+    },
+    {
+      "direction": "up",
+      "title": "Open weights go national champion",
+      "text": "Mistral 5 is explicitly a European answer to DeepSeek and Kimi, co-pretrained with Nvidia's Nemotron team; Amazon's Ergo and Alibaba's Qwen4 made the same move this month on Trainium and Ascend. Capability parity is now marketed with jurisdiction and license terms, not just scores.",
+      "watch": "Whether the modified-MIT, above-$1B-revenue clause becomes the template for Western open-weight licenses."
+    },
+    {
+      "direction": "up",
+      "title": "AI science gets a validation economy",
+      "text": "Anthropic ($100M grants), Google.org (research activation fund, nine organizations) and the UK's Mission One award all landed Dec 17, funding wet-lab tests of machine-generated hypotheses. Generation is cheap; experimental confirmation is the bottleneck being priced.",
+      "watch": "The first Claude Conjecture confirmed in a living organism, and whether journals set disclosure rules for AI-originated hypotheses."
+    },
+    {
+      "direction": "down",
+      "title": "The circular-financing web tightens",
+      "text": "Reuters reports Anthropic borrowing ~$17B to buy Nvidia chips under a platform Nvidia launched, may backstop, and invested alongside in Anthropic's IPO. Lutnick's combative Senate testimony adds a governance overlay to the same chip flow.",
+      "watch": "Whether the facility signs in early 2027 and whether the Nvidia backstop appears in deal terms."
+    },
+    {
+      "direction": "flat",
+      "title": "Agent plumbing normalizes",
+      "text": "Dots reached the Apple Watch and the Mac menu bar, admins got one-click plugin authorization, and OpenAI says top-1,000 websites more than halved agent blocking in November. Agents are becoming account infrastructure rather than demos.",
+      "watch": "The Shopify checkout-consent standard, and the first public dispute over an agent transaction that a site claims was unauthorized."
+    }
+  ],
+  "tables": [
+    {
+      "title": "This week's voice-model releases, as reported",
+      "note": "Scores are as reported by the companies or relayed from Artificial Analysis; prices as listed at launch, Dec 17-18, 2026.",
+      "columns": [
+        "Model",
+        "Maker",
+        "Reported results",
+        "Availability / price"
+      ],
+      "rows": [
+        [
+          "Gemini Live Duplex 1",
+          "Google",
+          "#1 Artificial Analysis Speech-to-Speech Index; 88.4% Full-Duplex-Bench v1.5",
+          "AI Studio, Live Interactions API; 95% cached-input discount"
+        ],
+        [
+          "Gemini Live 1",
+          "Google",
+          "#3 on same index; 88.0% Tau-Bench 3.0 Voice (from 79.2%)",
+          "AI Studio, API, Gemini mobile app; 70+ languages"
+        ],
+        [
+          "Muse Realtime Voice",
+          "Meta",
+          "86.6 on Speech-to-Speech Index (#5); lowest cost of top-7 models",
+          "Meta Model API; $1.41 per hour of input audio"
+        ],
+        [
+          "Inkling Interaction",
+          "Thinking Machines",
+          "88.4% Tau-Voice 2 (best agentic result); #5 on broader index",
+          "Free US playground (18+); API waitlist"
+        ],
+        [
+          "Claude voice suite",
+          "Anthropic",
+          "Dictation 23 to 60 languages; voice mode 15 to 50",
+          "Quick Write beta (Free, Pro, Max, Ultra); live translation beta (Pro+)"
+        ]
+      ]
+    }
+  ],
+  "extras": []
+}
