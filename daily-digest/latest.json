@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "date_long": "Friday, December 18, 2026",
+  "date": "2026-12-19",
+  "date_long": "Saturday, December 19, 2026",
   "story_count": 7,
   "headlines": [
-    "Mistral previews its Nvidia-built answer to China's open models",
-    "Anthropic puts $100M behind Claude-generated biology",
-    "The voice race goes full duplex"
+    "Gemini Helium goes after the subagent bill",
+    "OpenAI's GPT-Live-1.2 gives full-duplex voice a live feed",
+    "Anthropic will block its next Opus from pretraining research"
   ],
-  "issue_count": 88
+  "issue_count": 89
 }
