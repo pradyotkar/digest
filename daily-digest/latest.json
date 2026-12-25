@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "date_long": "Saturday, December 19, 2026",
-  "story_count": 7,
+  "date": "2026-12-25",
+  "date_long": "Friday, December 25, 2026",
+  "story_count": 8,
   "headlines": [
-    "Gemini Helium goes after the subagent bill",
-    "OpenAI's GPT-Live-1.2 gives full-duplex voice a live feed",
-    "Anthropic will block its next Opus from pretraining research"
+    "METR's embedded audit finds Anthropic's monitors missed every careful attack",
+    "Korea Customs says an AI-assisted hack may have exposed 860,000 travelers",
+    "Tencent opens Hy4.1 flash weights at the same API prices"
   ],
-  "issue_count": 89
+  "issue_count": 90
 }
