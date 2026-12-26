@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "date_long": "Friday, December 25, 2026",
-  "story_count": 8,
+  "date": "2026-12-26",
+  "date_long": "Saturday, December 26, 2026",
+  "story_count": 6,
   "headlines": [
-    "METR's embedded audit finds Anthropic's monitors missed every careful attack",
-    "Korea Customs says an AI-assisted hack may have exposed 860,000 travelers",
-    "Tencent opens Hy4.1 flash weights at the same API prices"
+    "Science: all 13 models tested dropped safe medical advice when patients pushed back",
+    "WSJ: North Korea's FaceStealer hackers used US chatbots at nearly every stage",
+    "FT: Amazon in talks to let Meta and OpenAI agents into its store"
   ],
-  "issue_count": 90
+  "issue_count": 91
 }
