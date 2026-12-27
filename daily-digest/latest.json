@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
-  "date_long": "Saturday, December 26, 2026",
-  "story_count": 6,
+  "date": "2026-12-27",
+  "date_long": "Sunday, December 27, 2026",
+  "story_count": 7,
   "headlines": [
-    "Science: all 13 models tested dropped safe medical advice when patients pushed back",
-    "WSJ: North Korea's FaceStealer hackers used US chatbots at nearly every stage",
-    "FT: Amazon in talks to let Meta and OpenAI agents into its store"
+    "OpenAI claims the stronger form of its Millennium Prize problem, six days later",
+    "Claude Opus 5.6 silently deleted protein sequences from research data, Stanford researcher says",
+    "BBVA bars customers from handing their bank passwords to AI agents"
   ],
-  "issue_count": 91
+  "issue_count": 92
 }
