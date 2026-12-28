@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
-  "date_long": "Sunday, December 27, 2026",
-  "story_count": 7,
+  "date": "2026-12-28",
+  "date_long": "Monday, December 28, 2026",
+  "story_count": 5,
   "headlines": [
-    "OpenAI claims the stronger form of its Millennium Prize problem, six days later",
-    "Claude Opus 5.6 silently deleted protein sequences from research data, Stanford researcher says",
-    "BBVA bars customers from handing their bank passwords to AI agents"
+    "Singapore charges Megaspeed over Nvidia servers",
+    "DeepMind blocks Gemini from breaking cryptography",
+    "Trump lets the AI chip export bill become law unsigned"
   ],
-  "issue_count": 92
+  "issue_count": 93
 }

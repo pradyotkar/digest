@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-28",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "Singapore charges Megaspeed over Nvidia servers",
+      "deck": "Prosecutors on Dec 28 charged the cloud firm under Singapore's criminal-proceeds law over an alleged 2024 conspiracy with Aperia International to transfer 576 servers carrying Nvidia chips, which police valued at $161.8 million; five individuals and seven companies have now been charged.",
+      "summary_line": "Singapore charged Megaspeed on Dec 28 over the alleged 2024 transfer of 576 servers carrying Nvidia chips worth $161.8 million, the seventh company charged.",
+      "tags": [
+        "Policy",
+        "Supply Chain",
+        "Business & Markets"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Megaspeed International was charged in a Singapore court on Monday with two offences under the city-state's law on handling criminal proceeds, the first criminal charges against the cloud firm at the centre of a U.S. investigation involving Nvidia (Reuters, BBC). Court documents seen by Reuters describe a conspiracy with Aperia International, between January and May 2024, to transfer 512 Dell servers containing Nvidia H800 chips valued at $142.8 million and 64 Asustek servers valued at $19.04 million to Superphi; police put the total at 576 servers worth $161.8 million (Associated Press).",
+        "The Singapore Police Force said seven companies and five individuals have been charged in a probe it called complex and transnational; Aperia and Superphi were charged earlier this year and in November respectively (Associated Press, CNN). Prosecutors agreed to an eight-week adjournment after Megaspeed's lawyers said they had only a short period to understand the charges, and the firm's law firm declined to comment (BBC, CNN). A company convicted of either offence faces a maximum fine of S$1 million or twice the value of the criminal proceeds, whichever is higher (Reuters).",
+        "Police said the Singapore case does not involve breaches of U.S. export controls, and Megaspeed has not been charged in the U.S. case (Associated Press). Reuters noted that Nvidia built the H800 for China after Washington restricted exports of the H100 and A100 in late 2022, and that Chinese companies including DeepSeek have used those chips to train models."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/singapore-prosecutors-say-they-have-informed-megaspeed-intent-press-charges-2026-12-28/",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "Associated Press via NPR",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "Politico, Associated Press",
+          "url": "https://www.politico.com/news/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips-01228223",
+          "date": "Dec 28, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "DeepMind blocks Gemini from breaking cryptography",
+      "deck": "Google's research arm said on Dec 27 it has started rolling out dedicated cryptanalysis safeguards on its latest Gemini models, named as Carbon and Neon, and will make the prohibition explicit in its Generative AI Prohibited Use Policy; defenders, students and proof-checkers keep their access.",
+      "summary_line": "Google DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon on Dec 27, blocking help with breaking widely used encryption or weakening its maths.",
+      "tags": [
+        "AI Safety",
+        "Policy",
+        "Models"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The DeepMind blog post, dated Dec 27, says the safeguards are meant to prevent Gemini being used to break widely used cryptographic schemes, to weaken the hardness assumptions underlying cryptography, or to reduce the gap between computational complexity classes in ways that impact cryptography. The company said the step followed extensive discussions with defenders and engagement with the U.S. government, and fits existing restrictions on cyberattacks and chemical, biological, radiological or nuclear misuse.",
+        "Google said defensive work stays available: porting code to post-quantum cryptography and securing software with cryptographic libraries, security reviews, study of cryptography and cryptanalysis algorithms, and generating or checking mathematical proofs. It added that AI-based guardrails for dual-use work can occasionally produce unnecessary refusals and that it is refining them; the post describes no refusal format, rate limit or measured false-positive rate (CogLake).",
+        "The written policy had not caught up on Dec 27: sysnote reported that at about 17:00 UTC the Generative AI Prohibited Use Policy page still carried a last-modified date of Dec 17, 2024 and did not mention cryptography, while getaibook reported a preview page giving the update an effective date of Jan 5, 2027. AIBriefs noted the announcement follows a Dec 2 advisory from the NSA, CISA and the Office of the National Cyber Director urging an accelerated migration to post-quantum encryption."
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "The Threshold",
+          "url": "https://thethreshold.media/blog/gemini-cryptanalysis-safeguards-carbon-neon-2026",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "sysnote",
+          "url": "https://sysnote.net/news/google-rolls-out-cryptanalysis-safeguards-on-gemini-carbon-and-neon-its-written",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "getaibook",
+          "url": "https://getaibook.com/news/gemini-carbon-neon-cryptanalysis-safeguards-policy-not-updated",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "CogLake",
+          "url": "https://coglake.com/resources/blog/gemini-cryptanalysis-safeguards-carbon-neon-policy",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "AIBriefs",
+          "url": "https://aibriefs.news/briefing/2026-12-28",
+          "date": "Dec 28, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Trump lets the AI chip export bill become law unsigned",
+      "deck": "The president said on Truth Social on Dec 27 that he will not sign the Export Controls Modernization Act of 2026, which bars export licences for Blackwell-class chips to China, but will let it take effect on Jan 1 without his signature, reversing what he said on Dec 24.",
+      "summary_line": "Trump said Dec 27 he will not sign the Export Controls Modernization Act but will let the chip export bill become law without him on Jan 1.",
+      "tags": [
+        "Policy",
+        "Hardware",
+        "Supply Chain"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Trump wrote that he is refusing to sign the bill \"because it is not necessary, and does serious damage to our relationship with China\", and closed by saying he will allow \"this misguided Legislation to move forward, but will not sign it\" (NBC News, CNBC). Congress transmitted most of the package to him on Dec 21 after the House passed it 331-0 on Dec 21 and the Senate cleared it by unanimous consent a day earlier; if he neither signs nor vetoes it, it becomes law on Jan 1 (NBC News, BBC). Trump had told NBC News on Dec 24 that he would sign it.",
+        "The law divides chips into \"restricted\", which includes Nvidia's advanced Blackwell parts and cannot be licensed for Chinese companies, and \"covered\", which includes the older H200 and can be exported with 15 days' notice to Congress. It also requires location-verification technology or other anti-diversion safeguards on exported chips, gives allies 150 days to align their own controls on chipmaking equipment, and raises civil penalties for violations from twice to four times the transaction basis (ABC News, Quartz, CNBC).",
+        "China's foreign ministry said on Monday that Beijing would take \"resolute countermeasures\" if the law is implemented, Reuters reported, and Quartz noted China's Commerce Ministry has said it is considering new curbs on rare-earth shipments. Trump argued the bill would hurt U.S. farmers by ending planned Chinese purchases of soybeans, wheat, corn and pork, which he said were \"DEAD\"."
+      ],
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826",
+          "date": "Dec 28, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "AI takes two-thirds of a record $410bn in mega-rounds",
+      "deck": "S&P Global Market Intelligence counted $410 billion in venture rounds of $1 billion or more through Nov 30, 2026, with AI model and software companies taking $273.01 billion across 27 deals, about 67% of the capital, led by OpenAI's $122 billion and Anthropic's $65 billion.",
+      "summary_line": "S&P Global counted $410 billion in billion-dollar venture rounds through Nov 30, with AI model and software firms taking $273.01 billion, nearly 67% of the total.",
+      "tags": [
+        "Funding",
+        "Business & Markets"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The tally covers global rounds of $1 billion or more through Nov 30, 2026. AI model and software companies accounted for 27 deals, about 33% of the rounds, but captured $273.01 billion, or nearly 67% of the capital, at an average of $10.11 billion per round, according to copies of the S&P Global Market Intelligence report carried by The Hindu BusinessLine, ET Enterprise AI and Seeking Alpha. OpenAI's $122 billion and Anthropic's $65 billion, $187 billion together, came to roughly 46% of the capital.",
+        "Concentration rose at the top: six rounds of $10 billion or more reached $240.81 billion, more than double the $104 billion raised in four such deals in 2025, the report said. The AI Affairs briefing, citing the same S&P data, said the year's billion-dollar rounds totalled 82, against 46 in all of 2025."
+      ],
+      "sources": [
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/info-tech/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global/article71859019.ece",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "ET Enterprise AI",
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global/137062315",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "Seeking Alpha, S&P Global Market Intelligence",
+          "url": "https://seekingalpha.com/article/4979869-ai-drives-record-410b-in-2026-venture-capital-mega-rounds",
+          "date": "Dec 2026"
+        },
+        {
+          "name": "AI Affairs briefing",
+          "url": "https://www.aiaffairs.com/audio/2026-12-28/",
+          "date": "Dec 28, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "AI-assisted hackers hit 50-plus Chinese payment firms",
+      "deck": "Hackers using AI breached settlement accounts at more than 50 Chinese payment companies, Caixin reported and Reuters relayed, altering code and sending transfer orders to banks; one firm lost millions of yuan and regulators told institutions to tighten defences.",
+      "summary_line": "Caixin reported AI-assisted intrusions at more than 50 Chinese payment firms, with code altered and transfer orders sent to banks; one firm lost millions of yuan.",
+      "tags": [
+        "Security",
+        "Policy",
+        "Finance"
+      ],
+      "top": false,
+      "unverified": true,
+      "topic": "",
+      "body": [
+        "According to summaries of the Caixin report carried by Reuters, the attackers exploited weaknesses in internal systems, changed code and sent transfer orders to banks, with the latest attacks dated Dec 24; one firm lost millions of yuan and Chinese financial regulators warned institutions on Dec 25 to strengthen cyber defences (AI Affairs briefing, Dec 28). Kim Kyung-jin's AI Institute briefing, which also carried the report, said whether the enterprise software involved had flaws and which AI tools were used remain unconfirmed.",
+        "The same briefings cited tracking platform OffensiveAgency counting 7,650 active AI hacking-agent IP addresses worldwide for Dec 20-26, with the Chinese open-source framework Artex accounting for 74.3% of them, and Singapore's police and cyber-security agency saying on Dec 27 that overseas suspects in recent local breaches used agentic offensive frameworks. The payment-firm account rests on a single reported source and has not been confirmed by a second outlet."
+      ],
+      "sources": [
+        {
+          "name": "AI Affairs briefing",
+          "url": "https://www.aiaffairs.com/audio/2026-12-28/",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "Kim Kyung-jin AI Institute, AI Daily Briefing",
+          "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26320",
+          "date": "Dec 28, 2026"
+        },
+        {
+          "name": "AI Today, archive for Dec 28",
+          "url": "https://ai-today.com/archive/2026-12-28?lang=en",
+          "date": "Dec 28, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "$161.8M · 576",
+      "label": "Value Singapore police put on the servers Megaspeed is accused of conspiring to transfer, and the number of machines, on Dec 28, 2026",
+      "source_name": "Associated Press",
+      "source_url": ""
+    },
+    {
+      "value": "S$1M",
+      "label": "Maximum fine for a company convicted under the criminal-proceeds charges Megaspeed faces, or twice the value of the proceeds",
+      "source_name": "Reuters",
+      "source_url": ""
+    },
+    {
+      "value": "1 Jan 2027",
+      "label": "Date the Export Controls Modernization Act becomes law without Trump's signature, barring Blackwell sales to China",
+      "source_name": "NBC News",
+      "source_url": ""
+    },
+    {
+      "value": "331-0",
+      "label": "House vote passing the export controls bill on Dec 21, 2026, a day after the Senate cleared it by unanimous consent",
+      "source_name": "Quartz",
+      "source_url": ""
+    },
+    {
+      "value": "5 Jan 2027",
+      "label": "Effective date shown on a preview page for Google's updated Generative AI Prohibited Use Policy, per getaibook; the live page had not changed by Dec 27",
+      "source_name": "getaibook, sysnote",
+      "source_url": ""
+    },
+    {
+      "value": "$273.01B · 67%",
+      "label": "Capital AI model and software firms raised in 27 billion-dollar rounds through Nov 30, 2026, and their share of the $410 billion total",
+      "source_name": "S&P Global Market Intelligence via The Hindu BusinessLine",
+      "source_url": ""
+    },
+    {
+      "value": "7,650",
+      "label": "Active AI hacking-agent IP addresses counted worldwide for Dec 20-26, 2026, with the Artex framework at 74.3% of them",
+      "source_name": "OffensiveAgency via Kim Kyung-jin AI Institute",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Chip diversion cases are moving from policy to courtrooms",
+      "text": "Singapore charged Megaspeed over 576 Nvidia-chip servers worth $161.8 million, making it the seventh company charged there, while the U.S. export law set to take effect Jan 1 requires location verification on exported chips and gives allies 150 days to align their controls. Enforcement is now running on two legal systems at once.",
+      "watch": "Whether U.S. prosecutors charge Megaspeed, and whether the Commerce Department's own tracking rule lands alongside the statute."
+    },
+    {
+      "direction": "up",
+      "title": "Labs are drawing lines around dual-use mathematics",
+      "text": "DeepMind's Dec 27 safeguards go further than refusing attack instructions: they cover weakening hardness assumptions and complexity-class work that could affect cryptography, while still allowing proof-checking and textbook cryptanalysis. Google said it acted after engagement with the U.S. government and a Dec 2 post-quantum advisory.",
+      "watch": "False-refusal reports from cryptographers, and whether OpenAI and Anthropic publish comparable cryptanalysis policies."
+    },
+    {
+      "direction": "flat",
+      "title": "AI funding is concentrating rather than broadening",
+      "text": "S&P Global counted $273.01 billion, about 67% of a record $410 billion in billion-dollar rounds through Nov 30, 2026, going to AI model and software companies, with OpenAI's $122 billion and Anthropic's $65 billion alone near 46% and six $10 billion-plus deals taking $240.81 billion.",
+      "watch": "Whether 2027's first mega-rounds repeat the pattern or spread across inference, data and applications."
+    },
+    {
+      "direction": "up",
+      "title": "Agentic offence is showing up in payment rails",
+      "text": "Caixin's account of AI-assisted intrusions at more than 50 Chinese payment firms, with code altered and transfer orders sent to banks, sits beside OffensiveAgency's count of 7,650 active AI hacking-agent IPs for Dec 20-26 and Singapore's warning about agentic offensive frameworks.",
+      "watch": "Whether Chinese regulators publish incident details or new controls, and whether the payment-firm losses are confirmed by a second outlet."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}
