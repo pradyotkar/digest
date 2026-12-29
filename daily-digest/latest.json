@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "date_long": "Monday, December 28, 2026",
-  "story_count": 5,
+  "date": "2026-12-29",
+  "date_long": "Tuesday, December 29, 2026",
+  "story_count": 7,
   "headlines": [
-    "Singapore charges Megaspeed over Nvidia servers",
-    "DeepMind blocks Gemini from breaking cryptography",
-    "Trump lets the AI chip export bill become law unsigned"
+    "Anthropic pulls a hidden device check from Claude Desktop",
+    "China's first AI statute gets its first reading",
+    "Mistral says an intruder reached Vibe sandboxes"
   ],
-  "issue_count": 93
+  "issue_count": 94
 }
