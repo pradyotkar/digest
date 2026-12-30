@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
-  "date_long": "Tuesday, December 29, 2026",
-  "story_count": 7,
+  "date": "2026-12-30",
+  "date_long": "Wednesday, December 30, 2026",
+  "story_count": 6,
   "headlines": [
-    "Anthropic pulls a hidden device check from Claude Desktop",
-    "China's first AI statute gets its first reading",
-    "Mistral says an intruder reached Vibe sandboxes"
+    "Google says an attacker copied code from two Gemini 4 models",
+    "Sand AI opens the weights of a 482B audio-video model, on its own terms",
+    "Seven researchers' sworn statements put lab safety rules on the record"
   ],
-  "issue_count": 94
+  "issue_count": 95
 }
