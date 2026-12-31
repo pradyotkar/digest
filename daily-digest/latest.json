@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "date_long": "Wednesday, December 30, 2026",
-  "story_count": 6,
+  "date": "2026-12-31",
+  "date_long": "Thursday, December 31, 2026",
+  "story_count": 7,
   "headlines": [
-    "Google says an attacker copied code from two Gemini 4 models",
-    "Sand AI opens the weights of a 482B audio-video model, on its own terms",
-    "Seven researchers' sworn statements put lab safety rules on the record"
+    "SpaceX reportedly trained Grok on Claude; Musk disputes the account",
+    "Anthropic says it blocked break-in attempts like Google's; Mistral confirms sandbox access",
+    "Anthropic narrows zero data retention for Opus 5.6"
   ],
-  "issue_count": 95
+  "issue_count": 96
 }

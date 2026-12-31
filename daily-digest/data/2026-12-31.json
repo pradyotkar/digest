@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-31",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "SpaceX reportedly trained Grok on Claude; Musk disputes the account",
+      "deck": "The New York Times reported Dec 30 that SpaceX engineers used Anthropic's Claude models to improve Grok for more than a year, drawing Claude answers directly into Grok and working around repeated cutoffs, until Anthropic complained in November and SpaceX disabled access; Musk said on X that he did the cutting off, called the number of Anthropic coding examples \"microscopic\" against Grok's ~130 trillion training tokens, and said Tesla signed a long-term Anthropic deal last week.",
+      "summary_line": "NYT: SpaceX used Claude outputs to train Grok for over a year; Musk says he cut access himself and the effect was minor.",
+      "tags": [
+        "AI Agents",
+        "Legal",
+        "Business & Markets"
+      ],
+      "top": true,
+      "unverified": true,
+      "topic": "",
+      "body": [
+        "The New York Times reported Wednesday that SpaceX engineers used Anthropic's Claude models to improve Grok for more than a year, citing more than a dozen current and former employees; Reuters relayed the report the same day. The practice, known as distillation, uses one model's answers to train another and is prohibited under Anthropic's terms of service without permission, per the report. Anthropic and SpaceX did not respond to Reuters' requests for comment.",
+        "Per the Times account: Anthropic cut the company off repeatedly, and after an earlier cutoff in January some engineers kept using Claude through personal accounts and, once those were disabled, through a third-party service called Blackbox AI that offers encrypted access to other providers' models. In November, SpaceX and Tesla staff were told access was \"disabled, effective immediately\"; projects involving hundreds of workers training Grok on Anthropic's models were shut down, employees had at times uploaded Claude answers directly into Grok, and a project to collect 1 million step-by-step coding examples stopped at 100,000, the report said. Anthropic also secured the right to audit SpaceX's use of its models, Engadget reported.",
+        "Musk disputed the framing in a post on X: \"To be clear, they did not cut us off, I cut them off,\" he wrote, saying Grok trains on about 130 trillion tokens and that \"some microscopic number of Anthropic coding examples is irrelevant.\" He said the dispute was resolved within days, access was restored, and Tesla had signed a long-term agreement to use Anthropic's technology the previous week (Anadolu Agency, Dec 31).",
+        "The commercial tie makes the dispute awkward: Anthropic agreed in May to use SpaceX's Colossus 1 data center in Memphis, Tennessee, which Reuters said houses more than 220,000 Nvidia processors, adding 300 megawatts of capacity, and Anthropic's IPO filings detail payments of up to $120.5 billion through 2029 for that capacity, about $3.1 billion a month once all of it is delivered. SpaceX shares fell more than 3% in morning trading Wednesday (Reuters)."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/musk-disputes-report-on-spacexs-covert-use-of-claude-to-train-grok/4176331",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "ForkLog",
+          "url": "https://forklog.com/en/nyt-spacex-used-anthropics-claude-for-over-a-year-to-train-chatbot-grok/",
+          "date": "Dec 30, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic says it blocked break-in attempts like Google's; Mistral confirms sandbox access",
+      "deck": "Reuters reported Dec 30, citing one source, that Anthropic detected and foiled intrusion attempts similar to Google's Gemini code theft, with no impact to source code, customer and employee data, models or weights, and CEO Dario Amodei said on X the company \"avoided being compromised by this week's attacks\"; Mistral confirmed Dec 27 that an intruder reached its Vibe coding sandboxes in early November, and no link between the three events has been reported.",
+      "summary_line": "Reuters: Anthropic blocked intrusion attempts resembling Google's breach, while Mistral confirms early-November access to its Vibe sandboxes.",
+      "tags": [
+        "Security",
+        "AI Safety"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Anthropic detected and foiled attempts to break into its systems that resembled those Google disclosed on Tuesday, a source familiar with the matter told Reuters on Wednesday, adding that Anthropic has no indication anything was stolen and found no impact to source code, customer and employee data, models or model weights. Anthropic had not commented publicly as of the report, and Reuters could not establish whether the same actor was behind both events. A Cloud Security Alliance research note (Dec 31) says Anthropic CEO Dario Amodei subsequently posted on X that the company had \"avoided being compromised by this week's attacks.\"",
+        "Two days earlier, French developer Mistral confirmed it suffered a security incident affecting its testing environments: unauthorized access in early November to sandbox environments used by its Vibe coding and work products, which Mistral said it contained within hours, revoking compromised credentials and disabling the affected environments. Mistral could not determine exactly which information had been copied, and BleepingComputer reported that the sandboxes could have held source code, uploaded files, conversation histories and credentials (Dec 27). No link to Google's breach has been reported.",
+        "Google's own account leaves the key question open. In an 8-K filed Dec 29 under Item 1.05, Alphabet said an attacker exploited a vulnerability involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment on Dec 24 and 25, and that it found no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. The filing refers to code and does not mention model weights. In a same-day post, Google security leads Heather Adkins and Chris Betz said the company has seen \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.\"",
+        "Background worth weighing: Anthropic said on Dec 10 that it had built highly restricted computing clusters to make model weights harder to steal, and that it does not believe any frontier developer's security is strong enough to stop the most sophisticated, well-resourced attackers from stealing weights, Pivot News noted."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "date": "Dec 29, 2026"
+        },
+        {
+          "name": "Cloud Security Alliance",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-frontier-lab-target-class-correlated-provi",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "date": "Dec 27, 2026"
+        },
+        {
+          "name": "Pivot News",
+          "url": "https://pivotnews.ai/security/anthropic-reportedly-blocked-intrusions-resembling-google",
+          "date": "Dec 31, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic narrows zero data retention for Opus 5.6",
+      "deck": "Claude Opus 5.6 is now a \"Covered Model\" that requires 30-day data retention unless an organization qualifies for zero data retention, applying across the Claude API, Claude Code, AWS Bedrock, Google Cloud and Microsoft Foundry; requests that do not meet the requirement get a 400 error, and The Information reported a customer backlash.",
+      "summary_line": "Anthropic extended 30-day retention to Opus 5.6, ending default zero data retention for business customers unless they qualify.",
+      "tags": [
+        "Policy",
+        "Enterprise"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Anthropic's documentation now lists Claude Opus 5.6 among its Covered Models, which require 30-day data retention unless an organization qualifies to use them with zero data retention. The policy has been in effect since June 9, 2026 for Fable and Mythos-class models, and Opus 5.6 was added alongside its Dec 21 launch (Anthropic support, Dec 30; The Decoder, Dec 30).",
+        "For organizations with legacy zero data retention, the rule applies whether they use Claude through the Claude API, Claude Code in Claude Enterprise, AWS Bedrock, Google Cloud Agent Platform or Microsoft Foundry, and a request that does not meet the requirement returns a 400 error on the API. Claude Free, Pro, Max and Ultra consumer plans are unaffected. Eligible enterprises can still use Opus 5.6 with legacy ZDR for internal use and products whose users cannot prompt Claude; others can turn on 30-day retention per workspace, move to Opus 5.5, or apply for Enterprise Frontier Safeguards, a public beta in which the customer stores the retained data for 30 days in cloud storage it controls and reviews the resulting safety cases (Anthropic docs, Dec 30).",
+        "Anthropic says retention supports safety work because some attacks, including repeated attempts to get around safety rules, only become visible when many requests are examined together; it says retained data is deleted after 30 days unless a security investigation or legal obligation requires otherwise and is not used for training. The Information reported Tuesday that the change angered business customers who had been promised no storage, and The Next Web noted approved requests can still have flagged messages kept for up to two years, which Anthropic said already applied under the old promise."
+      ],
+      "sources": [
+        {
+          "name": "Anthropic Help Center, Covered Models",
+          "url": "https://support.claude.com/en/articles/15425695-covered-models",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Claude Platform docs, API and data retention",
+          "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Claude changelog",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "date": "Dec 22, 2026"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+          "date": "Dec 30, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "A proposed class action lands over Claude Desktop's telemetry",
+      "deck": "Hall Attorneys announced a proposed class action, Boswell v. Anthropic, on Dec 30 in the Northern District of California, days after an Osano essay described an encrypted Claude Desktop module, \"Umber Finch,\" that a researcher reported assembled a 136-field report; Anthropic's Addy Osmani said per Osano it was an anti-account-farm test on some accounts.",
+      "summary_line": "A proposed class action against Anthropic followed reports of an encrypted telemetry module in Claude Desktop that couldn't be opted out of.",
+      "tags": [
+        "Security",
+        "Policy"
+      ],
+      "top": false,
+      "unverified": true,
+      "topic": "",
+      "body": [
+        "Hall Attorneys announced on Dec 30 that a proposed class action, Boswell v. Anthropic, PBC (No. 3:26-cv-17205, Northern District of California), had been filed as a 56-page complaint. The firm's case page states that the complaint contains allegations only and that no findings have been made and no class has been certified, according to coverage by Malpass (Dec 31).",
+        "The filing follows technical reports about telemetry in Claude Desktop. A Dec 29 essay by privacy-compliance firm Osano describes an encrypted module called \"Umber Finch\" shipped with the app: it cites a Dec 26 breakdown by a researcher posting as @WildVariable01 in which an offline Windows test got the module to run 153 system queries and assemble a report with 136 fields, and a separate project, LiteLoaderCC, that captured a live session in which Anthropic's server sent the client a list of 26 checks and the client returned 20 fields plus an encrypted report. Osano wrote that the check applied to people signing in directly with Anthropic, could be turned on remotely and could not be opted out of.",
+        "On Dec 27, Osano's essay says, Anthropic's Addy Osmani responded that this was a test on some Claude Desktop accounts to catch account farms and people who resold access to Claude. Other threads focused on a second module dubbed \"Glistening Summit\" and on Sift Science fraud-detection telemetry that commenters said included plain-text chat titles; commenters said Sift appears on Anthropic's published subprocessor list. Separately, a computational biology researcher at Seoul National University said in a LinkedIn post, highlighted by John Gruber, that he plans to move his lab off Claude after receiving unsolicited emails from Anthropic employees about research ideas his lab had only discussed in Claude."
+      ],
+      "sources": [
+        {
+          "name": "Malpass",
+          "url": "https://malpass.co/top-ai-stories-2026-12-31/",
+          "date": "Dec 31, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Alibaba's Qwen-Audio-4 tops the English speech leaderboards",
+      "deck": "The Qwen team released three Qwen-Audio-4 models on Dec 30 (full-duplex Live, TTS and ASR), and Artificial Analysis ranks the TTS model first in English on both of its Speech Arena leaderboards; the same day brought Qwen-Image-3.5, which Alibaba says holds a scene together across more than 100 edits.",
+      "summary_line": "Alibaba's Qwen-Audio-4 voice family tops Artificial Analysis English speech leaderboards; Qwen-Image-3.5 handles 100+ image edits.",
+      "tags": [
+        "Model Release",
+        "Pricing"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Alibaba released the Qwen-Audio-4 family on Dec 30: Qwen-Audio-4-Live for full-duplex conversation that listens and speaks simultaneously and uses context, tone and pauses to judge when to answer, Qwen-Audio-4-TTS for speech generation, and Qwen-Audio-4-ASR for recognition. Artificial Analysis ranks the text-to-speech model first in English on both of its Speech Arena leaderboards, saying it is on par with Alibaba's previous Qwen-Audio-3.1-TTS-Plus on one and third in Mandarin; ToolSift and iacompa report the TTS model covers 138 languages and 24 dialects and the ASR model 153 languages. TechNode put real-time conversation at 0.18 yuan, about $0.027, per minute, and Artificial Analysis noted the speech API is for now available only through Aliyun; Alibaba completed part of the models' later training on its own Zhenwu chips.",
+        "The same day, Alibaba released Qwen-Image-3.5 for text-to-image, image-to-image and multi-round editing, supporting up to 10 reference images, native RGBA transparent output and multilingual rendering, and maintaining pixel consistency in unchanged areas across more than 100 successive edits, per the Qwen team. International API pricing is $0.012 per 1K output image and $0.024 per 2K output, up to 60% below Qwen-Image-3.0, while the charge per reference image rises from $0.003 to $0.008 (The Decoder via ToolSift); Alibaba's Model Studio lists 0.0875 yuan for a 1K image and 0.175 yuan for 2K in Singapore. Weights are not public and the model is API-only; Artificial Analysis places it tied for third on its Edit Arena.",
+        "Quiet-wire context: the API release notes of OpenAI, Anthropic, Google and Mistral list no new model for Dec 22 to 30, leaving the year's last release day to Alibaba, OpenBMB, Ant Group's inclusionAI and China Telecom (BeevR, Dec 31)."
+      ],
+      "sources": [
+        {
+          "name": "Artificial Analysis, text-to-speech leaderboard",
+          "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Alibaba Qwen",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Alibaba Model Studio release notes",
+          "url": "https://help.aliyun.com/en/model-studio/newly-released-models",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "ToolSift daily LLM news",
+          "url": "https://toolsift.ai/llm-news/2026-12-31/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "IA Compa",
+          "url": "https://iacompa.com/news/alibaba-qwen-audio-4-live-tts-asr-voice-models",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "New AI Models",
+          "url": "https://newaimodels.org/releases/2026-12",
+          "date": "Dec 30, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Open weights end the year small, cheap and domestic-silicon-first",
+      "deck": "A two-person team's Marlin-4B claims 66.0% across six exams at 2.6 GB and 114.9 tokens/sec on an Apple M4 Max, OpenBMB published the 35B-A3B MiniCPM-o 5.5 under Apache 2.0, China Telecom open-sourced the 285B Xing4.1-Flash trained on 8,192 Ascend 910C chips, and Xiaomi shipped a robot model claiming 200+ tasks without fine-tuning.",
+      "summary_line": "Marlin-4B, MiniCPM-o 5.5 and China Telecom's Xing4.1-Flash close the open-weights year, with Xiaomi's robot model alongside.",
+      "tags": [
+        "Open Weights",
+        "Efficiency"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Marlin's numbers are the project's own and have not been independently benchmarked: the simeronAI/marlin repository, under Apache 2.0, carries the code and evaluation suite for the paper \"Marlin: Recurrent KV Memory for Looped Language Models\" (arXiv:2612.39723, first posted Dec 23, revised Dec 26) by Konstantinos Sarantinos and Gregory Sarantinos of Simeron Technologies. Per the README, Marlin-4B is trained on Qwen3.5-4B with a 256K context window and fits in 2.6 GB at 4-bit quantization (Q4_K_M); it reports a 66.0% average across six exams in BF16, 86.6% on HumanEval and 114.9 tokens per second on an Apple M4 Max, claiming the top score among models under 4 GB and rough parity with Devstral Small 2 24B (65.1%) at about one-fifth the size, with Marlin-9B listed at 62.1% on GPQA Diamond and 90.8% on HumanEval (Malpass, Dec 31).",
+        "OpenBMB published MiniCPM-o 5.5 under Apache 2.0, a mixture-of-experts model with 35 billion total parameters and about 3 billion active per token that performs thinking and tool calling while listening, seeing and speaking, with vLLM and SGLang-Omni shipping day-one support (BeevR, Dec 31; Hugging Face). China Telecom's AI arm published Xing4.1-Flash on Hugging Face under Apache 2.0: 285 billion parameters, 17 billion used per token, a 1-million-token context, trained on 8,192 Ascend 910C chips using the MindSpore framework, and pitched for coding and agent tools including Codex, OpenCode and Claude Code (ToolSift, Dec 31).",
+        "On the embodied side, Xiaomi introduced Xiaomi-Robotics-2 on Dec 30, a general-purpose robot model the company says completed more than 200 tasks in new environments without fine-tuning (Xiaomi Robotics, Dec 30)."
+      ],
+      "sources": [
+        {
+          "name": "Malpass",
+          "url": "https://malpass.co/top-ai-stories-2026-12-31/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Hugging Face, MiniCPM-o 5.5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "BeevR",
+          "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "ToolSift daily LLM news",
+          "url": "https://toolsift.ai/llm-news/2026-12-31/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Xiaomi Robotics",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "Superobserver",
+          "url": "https://superobserver.ai/tracker/ai-model-releases",
+          "date": "Dec 31, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Policy: Washington books five CEOs, Seoul writes rules for calling agents",
+      "deck": "Incoming House Energy and Commerce Chairman Frank Pallone Jr. announced a Feb 9, 2027 hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX; South Korea issued emergency guidelines letting officials hang up on AI calling agents; NEJM AI will cut outside peer reviews from two to one and run AI checks on every manuscript from 2027.",
+      "summary_line": "House Energy and Commerce sets a Feb 9 hearing with AI CEOs, South Korea moves on agent spam calls, and NEJM AI adds AI manuscript checks.",
+      "tags": [
+        "AI Policy",
+        "Governance"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Incoming Energy and Commerce Committee Chairman Frank Pallone, Jr. (D-NJ) announced on Dec 29 that the committee will hold a Feb 9, 2027 hearing with the CEOs of leading frontier AI companies. The listed witnesses are Dario Amodei of Anthropic, Sundar Pichai of Google and Alphabet, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX. \"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,\" Pallone said in the release (House Energy and Commerce Committee Democrats, Dec 29).",
+        "South Korea issued emergency guidelines letting public officials hang up on personal AI agents that call repeatedly, hold the line too long, use abuse or do not say they are AI, according to a summary by My2CentsAI (Dec 31). The government said helplines are struggling with spam calls from personal AI agents, citing the agent app Pickle at about 1.17 million weekly users by early December, 50 times its late-October level; officials can now end such calls without it affecting performance ratings, and calls involving a risk to life are routed immediately without identity checks. The government is urging providers to disclose when an AI agent is calling and to filter abuse, with broader measures planned for 2027 on the legal status of AI agents and liability for their actions.",
+        "NEJM AI editor Isaac S. Kohane wrote in the journal that it cannot find enough experts to keep up with a surge in submissions, so starting in 2027 each manuscript sent for peer review will get at least one outside expert instead of two, sometimes a statistical reviewer, with the handling editor using AI to look for statistical errors and overlooked confounding factors. Editors may use only licensed enterprise AI tools whose providers are contractually barred from storing unpublished manuscripts or training on them, must assess each manuscript themselves before using AI, must consult more than one AI system, and may not let AI make recommendations; the policy applies only to NEJM AI (My2CentsAI, Dec 31)."
+      ],
+      "sources": [
+        {
+          "name": "House Energy and Commerce Committee Democrats",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "date": "Dec 29, 2026"
+        },
+        {
+          "name": "My2CentsAI News",
+          "url": "https://www.my2cents.ai/news/2026-12-31/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "AI.info Daily",
+          "url": "https://ai.info/daily/2026-12-31",
+          "date": "Dec 31, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "~130T tokens",
+      "label": "Grok's stated training scale, in Musk's Dec 30 reply calling the Anthropic coding examples \"microscopic\"",
+      "source_name": "Anadolu Agency",
+      "source_url": ""
+    },
+    {
+      "value": "1M → 100,000",
+      "label": "Step-by-step coding examples a SpaceX project sought from Claude, and where it stopped, per the NYT report",
+      "source_name": "Engadget",
+      "source_url": ""
+    },
+    {
+      "value": "$120.5B · 2029",
+      "label": "Maximum Anthropic could pay SpaceX for Nvidia-powered capacity under its IPO filings, about $3.1B a month at full delivery",
+      "source_name": "Reuters",
+      "source_url": ""
+    },
+    {
+      "value": "30 days · 400",
+      "label": "Retention Opus 5.6 requires from zero-retention customers, and the API error a non-compliant request returns",
+      "source_name": "Anthropic docs",
+      "source_url": ""
+    },
+    {
+      "value": "2.6 GB · 114.9 tok/s",
+      "label": "Marlin-4B at 4-bit quantization and its Apple M4 Max speed, by the project's own README",
+      "source_name": "Malpass",
+      "source_url": ""
+    },
+    {
+      "value": "8,192 · Ascend 910C",
+      "label": "Chips China Telecom says trained the open-weights Xing4.1-Flash, a 285B-parameter MoE with 17B active",
+      "source_name": "ToolSift",
+      "source_url": ""
+    },
+    {
+      "value": "Feb 9, 2027",
+      "label": "House Energy and Commerce hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX",
+      "source_name": "House E&C Democrats",
+      "source_url": ""
+    },
+    {
+      "value": "$0.012 / $0.024",
+      "label": "Qwen-Image-3.5 price per 1K and 2K output image, up to 60% below Qwen-Image-3.0; reference images rose to $0.008",
+      "source_name": "The Decoder, Model Studio",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "The frontier's soft target is code in test environments",
+      "text": "Google's 8-K puts a Dec 24-25 code copy on the record as material, Mistral's Vibe sandboxes were reached in early November, and Reuters reports Anthropic foiled similar attempts the same week. Anthropic said Dec 10 that no frontier developer can currently stop a well-resourced attacker from stealing weights.",
+      "watch": "An amended 8-K/A from Alphabet and whether any disclosure moves from code to weights."
+    },
+    {
+      "direction": "up",
+      "title": "Distillation is the hidden term of the compute trade",
+      "text": "The NYT's account has SpaceX using Claude outputs to train Grok while paying Anthropic's way into its data centers, an arrangement worth up to $120.5B through 2029. The same week, OpenAI's earlier pullback from Cursor shows model access is now used as leverage.",
+      "watch": "Whether Anthropic's audit right produces a public finding, and how other labs' terms are enforced."
+    },
+    {
+      "direction": "flat",
+      "title": "Open weights finish the year small and domestic-chip-native",
+      "text": "Marlin-4B at 2.6 GB, MiniCPM-o 5.5 at 3B active and Xing4.1-Flash trained on 8,192 Ascend 910C chips all arrived in the last few days, while Alibaba says it did part of Qwen-Audio-4's later training on its own Zhenwu silicon.",
+      "watch": "Independent benchmarks for Marlin-4B, and whether Xing4.1-Flash reproduces its claims on non-Ascend hardware."
+    },
+    {
+      "direction": "up",
+      "title": "Retention terms are becoming the enterprise AI battleground",
+      "text": "Anthropic extended mandatory 30-day retention to Opus 5.6 over zero-retention objections and pointed customers to a beta where they hold the data themselves; NEJM AI, meanwhile, will only let editors use enterprise AI tools barred from storing or training on manuscripts.",
+      "watch": "How many zero-retention customers move to Opus 5.5, and adoption of Enterprise Frontier Safeguards."
+    },
+    {
+      "direction": "flat",
+      "title": "The backlash argument closed out the year",
+      "text": "Nate Silver's final 2026 newsletter predicted a \"massive backlash\" in 2027, written after NYT-verified remarks by Meta's chief AI officer drew an apology, and a Seoul National University researcher said he is moving his lab off Claude over privacy concerns.",
+      "watch": "Whether the Feb 9 hearing turns public sentiment into statutory text."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}
