@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "date_long": "Thursday, December 31, 2026",
-  "story_count": 7,
+  "date": "2027-01-01",
+  "date_long": "Friday, January 1, 2027",
+  "story_count": 9,
   "headlines": [
-    "SpaceX reportedly trained Grok on Claude; Musk disputes the account",
-    "Anthropic says it blocked break-in attempts like Google's; Mistral confirms sandbox access",
-    "Anthropic narrows zero data retention for Opus 5.6"
+    "SpaceXSI puts Grok 5 into beta: fourth on Artificial Analysis behind Opus 5.6 and GPT-6.3",
+    "River AI publishes River-1-Base, a 2.66-trillion-parameter open base model built by four people in 60 days",
+    "Anthropic says Claude chat titles went to a fraud vendor for two and a half years"
   ],
-  "issue_count": 96
+  "issue_count": 97
 }

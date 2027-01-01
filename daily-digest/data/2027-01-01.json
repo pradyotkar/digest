@@ -1,0 +1,579 @@
+{
+  "date": "2027-01-01",
+  "migrated": false,
+  "intro": [],
+  "generated_at": "6:20 AM PT",
+  "sample": false,
+  "stories": [
+    {
+      "headline": "SpaceXSI puts Grok 5 into beta: fourth on Artificial Analysis behind Opus 5.6 and GPT-6.3",
+      "deck": "The 1.8-trillion-parameter looped transformer, trained on 100 trillion tokens on 220,000 Nvidia GPUs in 11 days, launched Dec 31 to Ultra subscribers and invited testers at a $2/$6 per-million-token list price halved during beta; Artificial Analysis scores it 60 on its Intelligence Index, up 25 points from Grok 4.7's 34, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61).",
+      "summary_line": "SpaceXSI opened Grok 5 in beta Dec 31 at $2/$6 per million tokens, scoring 60 on Artificial Analysis, behind Claude Opus 5.6 and GPT-6.3 Astra.",
+      "tags": [
+        "Model Release",
+        "Pricing",
+        "Benchmarks"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "SpaceX Super Intelligence (SpaceXSI), the lab formerly known as xAI, released Grok 5 in beta on Dec 31, describing it as a frontier model for coding, engineering and knowledge work. The launch post says Grok 5 is a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens on 220,000 Nvidia GPUs in 11 days, the first model built on the company's new in-house C++ stack and designed for GB300 NVL72 racks, where the median rack ran at 86% of its 136 kW rating. Elon Musk wrote on X that Grok 5 \"only started training on Dec 12.\" Access is limited to Grok Ultra subscribers and invited testers, with API access restricted to selected enterprise teams; the docs list a 576,000-token context, with a 1-million-token context promised after the beta at three times the standard price. Weights remain closed.",
+        "List price is $2 per million input tokens and $6 per million output tokens, with cached input at $0.20, halved during the beta with higher usage limits. Artificial Analysis scored Grok 5 at 60 on its Intelligence Index v5.1.1, a 25-point rise from Grok 4.7's 34, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61) and about level with Gemini 4 Neon; it put cost per task at $2.98 for Grok 5 against $6.97 for Grok 4.7 and ranks Grok 5 first on its AA-Briefcase knowledge-work benchmark. SpaceXSI's own figures claim the top spot on its TeslaBench at 85.3% against Opus 5.6's 82.7% and say Grok 5 beats all public models on internal SpaceX and Tesla engineering tests, which outside parties cannot check.",
+        "Caveats: the full model card is still to come, though SpaceX has published some safety results; Musk said a 3.6-trillion-parameter looped model, 35% through training, \"beats the 1.8T in every respect,\" a claim with no published data. The beta is an early feedback release rather than general availability."
+      ],
+      "sources": [
+        {
+          "name": "SpaceXSI",
+          "url": "https://spacexsi.com/news/grok-5",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/grok-5",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "SpaceXSI docs",
+          "url": "https://docs.x.ai/docs/models",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "AI Model Tracker",
+          "url": "https://aimodeltracker.com/article/xai-launches-grok-5-beta-with-half-price-api-access-0ff1478b",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Neural Brew",
+          "url": "https://neuralbrew.ai/en/articles/2027/01/grok-5-beta-spacexsi-pricing-artificial-analysis-opus-5-6-gpt-6-3-astra",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "Bitdoze",
+          "url": "https://bitdoze.com/news/2027-01-01",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "7amAI",
+          "url": "https://7amai.com/2027/01/01",
+          "date": "Jan 1, 2027"
+        }
+      ]
+    },
+    {
+      "headline": "River AI publishes River-1-Base, a 2.66-trillion-parameter open base model built by four people in 60 days",
+      "deck": "The startup led by xAI co-founder Igor Babuschkin released weights Dec 31 for a 2.66T-parameter MoE with 52.8B active per token and a 1M-token context, trained on 15.42T tokens with 2,304 Nvidia GB300s in about 60 days for roughly 1.38 million GPU-hours (about $7.5M at an example market rate); the BF16 download is 5.32 TB, and the license lets derivative models ship commercially only under the \"River\" name.",
+      "summary_line": "River AI released River-1-Base, a 2.66T-parameter open base model with 52.8B active and 1M context, trained in about 60 days for an estimated $7.5M.",
+      "tags": [
+        "Open Weights",
+        "Model Release",
+        "Research"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "River AI released the weights of River-1-Base on Dec 31, around 7:10 p.m. Paris time, linking an announcement on X to a technical post and a Hugging Face model card. The company says the model has 2,661.5 billion total parameters with 52.8 billion active per token (16 of 1,536 experts, across 62 layers), 235 billion parameters of \"Engram\" conditional memory, a technique the technical post attributes to DeepSeek's January release, and a native 1,048,576-token context. It was trained on 15.42 trillion tokens, mostly code, science and long documents, on 2,304 Nvidia GB300 GPUs for about 60 days at a claimed 57.3% MFU: about 1.38 million GPU-hours, or roughly $7.5 million at an example $5.45 per GPU-hour market rate. The published BF16 checkpoint runs to 254 files and 5.32 TB, and River describes a serving setup needing about 1.9 TB of GPU memory plus 470 GB of system RAM.",
+        "SiliconANGLE reports that River, led by xAI co-founder Igor Babuschkin and described by The Daily Debrief as a four-person team, says the model scored higher than DeepSeek-V4-Pro-Base on 18 benchmarks spanning coding, math, chemistry and physics. Vendor-reported figures include 59.91% against 44.40% on SWE-bench Verified Func and 82.18% against 71.24% on MATH; reviewers relay River's own admission of weaker closed-book trivia and non-English recall. It is a base model, not an assistant, so it needs post-training before chat use.",
+        "The license permits commercial use, fine-tuning and distillation, but any distributed derivative model must carry \"River\" in its name. Because of the memory footprint, the model targets GPU clusters rather than single machines."
+      ],
+      "sources": [
+        {
+          "name": "River AI",
+          "url": "https://river.ai/river-1-base",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Neural Brew",
+          "url": "https://neuralbrew.ai/en/articles/2027/01/river-ai-river-1-base-open-weights-2-66-trillion-gpu-cost-license",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "The Daily Debrief",
+          "url": "https://theairankings.com/daily/2027-01-01",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "Bitdoze",
+          "url": "https://bitdoze.com/news/2027-01-01",
+          "date": "Jan 1, 2027"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic says Claude chat titles went to a fraud vendor for two and a half years",
+      "deck": "A Help Center article posted Dec 31 says chat, project and artifact titles were sent to fraud-detection vendor Sift from June 2024 to December 2026 on Claude web and Desktop across all plans, with limited mobile location data in some cases; CTO Rahul Patil said the company \"was too slow\" in communicating and promised a vendor audit and published privacy principles.",
+      "summary_line": "Anthropic says Claude chat, project and artifact titles were sent to fraud vendor Sift from June 2024 to December 2026, and its CTO apologized.",
+      "tags": [
+        "Privacy",
+        "Security",
+        "Enterprise"
+      ],
+      "top": true,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Anthropic's Help Center article, timestamped about 6:04 p.m. PT on Dec 31, says the company unintentionally sent chat, project and artifact titles to Sift, a vendor it uses to detect fake accounts. Titles are usually short summaries written by Claude but can quote a prompt word for word, Anthropic said. It listed Claude on the web and Claude Desktop on all plans from June 2024 to December 2026, Claude Code on the web from January to May 2026, Claude Code in Claude Desktop from January to December 2026, and Claude Duet from September to December 2026; page addresses carrying a pre-filled prompt may also have been sent. Limited cases included mobile location data for apps released between September 2025 and July 2026. Anthropic says full conversations were not shared and that API, Bedrock, Vertex, Foundry and terminal Claude Code traffic were excluded; Sift says it does not train on the title data and is deleting it. The article does not say how many users were affected.",
+        "Anthropic chief technology officer Rahul Patil wrote on the company's X account that there had been \"two privacy incidents in the past week\" and \"we were too slow in our communication with you,\" promising published privacy principles, an audit of all vendors and of the company's own data collection, and more privacy staff and infrastructure. The other incident was an undisclosed Claude Desktop device check, called Umber Finch by researchers, that Anthropic says ran Dec 15-27 on fewer than 10% of consumer accounts.",
+        "Independent researchers had reported the Sift traffic before the disclosure: David Bellamy published cache evidence of a Sept 11 request carrying a health-related chat title, an account ID and about 75 device details to Sift through s-cdn.anthropic.com, a CNAME-cloaked subdomain, per Tom's Hardware, and a developer's audit found the setup on Windows too, with a carve-out for @anthropic.com employee logins and no exemption for enterprise customers. AppleInsider reported that the Dec 28 update removing Umber Finch still bundled a second fingerprinting tool, Glistening Summit, removed in a Dec 29 build. Anthropic says it is still investigating."
+      ],
+      "sources": [
+        {
+          "name": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19350237-conversation-titles-and-location-data-mistakenly-shared-with-our-fraud-prevention-vendor",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/31/first-claude-desktop-data-stealer-deletion-opened-the-door-for-a-second",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "The K State",
+          "url": "https://thekstate.com/frontier/ai-frontier-daily/ai-frontier-daily-2027-01-01",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "DevOpsness",
+          "url": "https://www.devopsness.com/blog/ai-desktop-apps-what-they-upload-how-to-check",
+          "date": "Jan 1, 2027"
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI disables a Codex feature that uploaded local code with analytics off",
+      "deck": "Mooth, a security startup, reported Dec 31 that ChatGPT Desktop for macOS sent up to 1 MiB of uncommitted Git changes and untracked files in plaintext per turn to an OpenAI analytics endpoint even with training and analytics switched off; OpenAI's Thibault Sottiaux called it a bug from a June update, said the feature is off and the data is being discarded.",
+      "summary_line": "OpenAI disabled a Codex feature that sent up to 1 MiB of uncommitted Git changes per turn even with analytics and training off.",
+      "tags": [
+        "Privacy",
+        "Security",
+        "Codex"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Mooth said it tested ChatGPT Desktop version 26.1218.102019 on an isolated Mac virtual machine with training options off and analytics disabled, then typed one word in a test Git repository; two seconds later an event named codex_turn_diff_event sent the project's uncommitted changes and untracked files, including a planted .env.local, in plain text, up to as much as 1 MiB per prompt. Per SiliconANGLE, Mooth found the app's Rust engine respected the privacy switches while the Electron-built desktop layer did not. The testing started from a bug OpenAI says shipped in a June update.",
+        "OpenAI's Thibault Sottiaux, who works on Codex, acknowledged the bug on X: he wrote that the diff code \"missed the relevant checks,\" that the feature is now disabled, and that the uploaded events are being discarded on the server side; the data was stored but not processed and was never used for training when training was off. He said OpenAI would audit for other gaps and publish the list of analytics it plans to collect when the setting is enabled. Mooth and an independent developer both reported it, the latter on a Linux build.",
+        "According to the report, affected accounts are Free, Plus, Pro and Team without enterprise zero data retention; enterprise zero-data-retention accounts, the standalone Codex CLI and API-key mode were not affected. AppleScoop said it found the same event name and analytics address in a December 23 build of the Mac app, without intercepting traffic."
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "AppleScoop",
+          "url": "https://applescoop.org/story/chatgpt-desktop-mac-uploads-code-diffs-analytics-off-report-check",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "DevOpsness",
+          "url": "https://www.devopsness.com/blog/ai-desktop-apps-what-they-upload-how-to-check",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "The Daily Debrief",
+          "url": "https://theairankings.com/daily/2027-01-01",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "12pb",
+          "url": "https://12pb.com/en/news/ai-daily-2027-01-01",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "OpenAI Codex GitHub issue",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "date": "Dec 31, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI posts math claims on primes, fluids and black holes; none peer reviewed",
+      "deck": "A Dec 31 update to OpenAI's public math repository adds a 29-paper series, \"The arithmetic tensor curve,\" claiming the Grand Riemann Hypothesis, plus papers claiming Navier-Stokes blowup and cosmic censorship, all with Lean formalizations; the repository lists their review status as \"unchecked,\" two outsiders say Lean checks passed, and the New York Times reports mathematicians find the \"tensor geometry\" method hard to follow.",
+      "summary_line": "OpenAI's Dec 31 math repository update claims the Grand Riemann Hypothesis, Navier-Stokes blowup and cosmic censorship, with Lean proofs but no peer review.",
+      "tags": [
+        "Research",
+        "OpenAI",
+        "Mathematics"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The File, which reviewed the repository, reported that OpenAI merged the Dec 31 update at 5:34 p.m. ET: a 29-paper series titled \"The arithmetic tensor curve\" claiming the Grand Riemann Hypothesis and the Generalized Ramanujan Conjecture for unitary cuspidal representations of GL(n) over number fields, plus papers claiming results on Navier-Stokes blowup, cosmic censorship (naked singularities) and the Newtonian pull of six or more bodies. OpenAI published Lean formalizations for the results; its catalogue lists their review status as \"unchecked,\" and The File found no published review by outside mathematicians as of Dec 31 evening.",
+        "Two outsiders have run Lean checks on the Riemann proof: MIT mathematician Andrew Sutherland says it passed his checks on Dec 12 and again on fresh machines Dec 24, and Michael Rubinstein says none of his checks failed; both used Anthropic's Claude Code to run them, per Byte.eco.",
+        "The New York Times piece that TechCrunch summarized on Dec 31 describes how OpenAI turned its agents loose on math and computer science this fall and how a blend now called \"tensor geometry\" grew out of a problem about the logic circuits inside chips, moved to an algebra problem and reached the Riemann hypothesis. Oxford number theorist James Maynard, a former skeptic, told the Times the approach \"looks totally strange to me\" and that models \"are starting to do proper theory-building.\" Anthropic said a researcher there announced a separate proof using Claude three weeks earlier, and a Stanford researcher's proof described as AI-free appeared the same day, TechCrunch reported. None of the claims has been peer reviewed."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI math repository history",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "The File",
+          "url": "https://thefile.news/story/openai-navier-stokes-cosmic-censorship-riemann-claims-dec31",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "AI Brief",
+          "url": "https://dailyaibrief.com/news/openai-math-repository-grand-riemann-hypothesis-navier-stokes-cosmic-censorship-cGqDUb8v",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange?source=newscura",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Byte.eco",
+          "url": "https://byte.eco/post/openai-tensor-geometry-riemann-hypothesis",
+          "date": "Jan 1, 2027"
+        }
+      ]
+    },
+    {
+      "headline": "Gemini Flash's introductory rates end, doubling paid API prices on Jan 1",
+      "deck": "Google's scheduled price change doubles Gemini 3.8 Flash and 3.6 Flash on the standard paid tier, with input moving from $0.75 to $1.50 and output from $3.75 to $7.50 per million tokens, and batch, flex, priority, cached input and cache storage all doubling; Microsoft raised its Copilot Credit Capacity Pack from $200 to $250 the same day.",
+      "summary_line": "Gemini 3.8 and 3.6 Flash paid API prices doubled Jan 1 as introductory rates ended, and Microsoft raised Copilot credit packs to $250.",
+      "tags": [
+        "Pricing",
+        "Developers",
+        "Enterprise"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Google's Gemini API pricing page lists the same rates for both models and showed the schedule since the 3.8 Flash launch; Forkast reported it on Nov 6. Standard input moves from $0.75 to $1.50 per million tokens and output, which includes thinking tokens, from $3.75 to $7.50; Batch and Flex input move from $0.375 to $0.75 and output from $1.875 to $3.75; Priority from $1.35 to $2.70 input and $6.75 to $13.50 output; cached input from $0.075 to $0.15; and cache storage from $0.50 to $1.00 per million tokens per hour. Gemini Robotics ER 2 Preview doubles from $1.00 to $2.00 input and $5.00 to $10.00 output, and the two Flash TTS models double too. The free tier is unchanged; the page gives no reason for the increase.",
+        "Microsoft's December partner notice says the Copilot Credit Capacity Pack, 25,000 credits per tenant per month, rises from $200 to $250 for new purchases and renewals from Jan 1, with existing commitments keeping their agreed terms. More dated changes follow: Google starts charging 1.25 times the base input rate for cache writes on Gemini 4 models on Jan 12; OpenAI's deprecations page sets Jan 14 for shutting down gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini, pointing users to GPT-6 Luna, with tts-1 and tts-1-hd ending Jan 6 and several realtime and audio models Jan 20; Anthropic retires Claude Opus 4.5 on Jan 22, with successor Opus 5.6 listed at $4 input and $20 output per million tokens against $5 and $25."
+      ],
+      "sources": [
+        {
+          "name": "Forkast via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/google-schedules-gemini-3-8-084343356.html",
+          "date": "Nov 6, 2026"
+        },
+        {
+          "name": "Shattered.io",
+          "url": "https://shattered.io/google-gemini-3-8-3-6-flash-api-prices-double-jan-1-1-50-7-50-dec-31",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "AsumeTech",
+          "url": "https://asumetech.com/2027/01/01/gemini-3-8-flash-3-6-flash-api-price-increase-january-1",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "AlloyPress",
+          "url": "https://alloypress.com/news/gemini-flash-api-price-increase-january-1",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "Reinventing AI Insights",
+          "url": "https://insights.reinventing.ai/articles/ai-agents-january-2027-price-changes-2026-12-31",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "LimitDigest",
+          "url": "https://limitdigest.com/guides/gemini-3-8-flash-price-doubles-jan-1",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "7amAI",
+          "url": "https://7amai.com/2027/01/01",
+          "date": "Jan 1, 2027"
+        }
+      ]
+    },
+    {
+      "headline": "New York's RAISE Act takes effect, one of 44 state AI laws dating from Jan 1",
+      "deck": "From Jan 1, New York requires large AI developers to register with the state, publish safety plans and report serious incidents within 72 hours, with penalties up to $1 million and $3 million for repeat violations; a state official told NY1 that four of the big six companies had registered and the other two are in process, and a tracker counts 44 state AI laws taking effect the same day.",
+      "summary_line": "New York's RAISE Act took effect Jan 1, requiring frontier developers to register and report incidents in 72 hours, as 44 state AI laws begin.",
+      "tags": [
+        "AI Policy",
+        "Regulation",
+        "Frontier AI"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "New York's RAISE Act (S8828) applies its strictest rules to AI developers with more than $500 million in annual revenue, which must register to build, offer or run their most advanced models in New York, publish safety plans explaining how they prevent a catastrophe defined as an incident that could kill or seriously injure more than 50 people or cause more than $1 billion in damage, send the state quarterly summaries of internal-model risks and report serious incidents within 72 hours. The attorney general can seek up to $1 million for a first violation and $3 million for each later one; breaking a company's own safety plan also risks a fine, and failing to register can cost $1,000 a day.",
+        "Jackie Bray, New York's director of state operations, told NY1 that \"four of the big six are registered, and the other two are in the process\"; the governor's office would not name all six before Jan 1 and confirmed only that Anthropic agreed to comply. The Next Web reported that one expert called the law \"transparency theater,\" and noted Google's Gemini disclosure on Dec 29 came four to five days after the incident, against the new 72-hour clock.",
+        "The tracker AI Laws by State counts 44 state AI laws taking effect Jan 1, including 24 in California, four in New York and three in Colorado; its subject count lists 24 on disclosure and transparency, 16 on chatbots and consumer AI, 10 on education and 10 on automated decision systems. Laws in the batch listed by Moring include California's AB 1609 rules for businesses above $500 million in revenue (a simple way to reach a person, and no chatbot posing as a human), Washington's HB 2225 AI-companion disclosures every three hours (hourly for minors) and Colorado's HB 26-1139 limits on insurers denying care on AI output alone.",
+        "Also pending: five governors, Mikie Sherrill of New Jersey, Josh Shapiro of Pennsylvania, Matt Meyer of Delaware, Abigail Spanberger of Virginia and Wes Moore of Maryland, published a joint framework in a Washington Post op-ed on Dec 30 calling for whistleblower protection, \"kill procedures,\" liability for frontier developers, independent pre-release testing and emergency readiness, Regulating AI reported. The voluntary White House Accord's first dated deadline, Dec 31, required its eight signatories to have internal assurance teams and external assessors in place; Regulating AI noted nothing public had been released to check it."
+      ],
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "NY1",
+          "url": "https://ny1.com/nyc/all-boroughs/politics/2027/12/30/new-laws-for-empire-state-to-look-out-for-in-2027",
+          "date": "Dec 30, 2026"
+        },
+        {
+          "name": "AI Laws by State",
+          "url": "https://www.ailawsbystate.com/new-ai-laws/2027",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "Moring",
+          "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "Regulating AI",
+          "url": "https://regulatingai.org/governors-accord-china-ai-2026",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "AI Tools Recap",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-january-1-2027",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "AI Governance Weekly",
+          "url": "https://aigovernance.com/news/ai-governance-weekly-december-31-2026",
+          "date": "Dec 31, 2026"
+        }
+      ]
+    },
+    {
+      "headline": "Chip export bill becomes law unsigned as China publishes a draft AI law",
+      "deck": "The Export Controls Modernization Act of 2026 became law Jan 1 without President Trump's signature, barring licenses to sell advanced AI chips to China and five other countries of concern and raising penalties to $1.2 million; the same week China's NPC Standing Committee published the full text of an 81-article draft AI law for public comment.",
+      "summary_line": "The Export Controls Modernization Act became law Jan 1 without Trump's signature, while China published its 81-article draft AI law for comment.",
+      "tags": [
+        "AI Policy",
+        "Export Controls",
+        "China"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "The Export Controls Modernization Act of 2026 passed both chambers unanimously in December and became law Jan 1 without President Trump's signature, after Trump said he would neither sign nor veto it. Per the AI Legislation Digest, it requires the Commerce Department's Bureau of Industry and Security to prohibit licenses for advanced AI processors to entities in China and other countries of concern, namely Belarus, Cuba, Iran, North Korea and Russia; raises the maximum penalty per violation to $1.2 million from about $374,000; extends the time to bring a case to 10 years from five; and requires data-center chips and servers exported abroad to include a way to verify they were not diverted. The Daily Debrief noted the law's arrival on Jan 1, citing the AP.",
+        "China's National People's Congress Standing Committee released the full text of its draft Artificial Intelligence Law on Dec 31 for public comment, after a first reading on Dec 28 at the 26th session of the 14th NPC Standing Committee; Science and Technology Daily reported on Jan 1 that comment had opened that day. The draft has 81 articles in six chapters, requires that AI remain under human control (Article 8), sets tiered and categorised governance for critical AI, imposes safety obligations on developers and providers including cryptographic protection, access control and operational monitoring (Article 38), and lets authorities take blocking, counter or restrictive measures against discriminatory foreign restrictions (Article 71).",
+        "Article 81 leaves the commencement date blank, so the text remains a draft under consultation rather than law in force. Separately, China's Supreme People's Court ruled in the final DABUS case that an AI system cannot be a patent inventor, while leaving inventions made with AI eligible for patents, EastFrontier reported."
+      ],
+      "sources": [
+        {
+          "name": "The AI Legislation Digest",
+          "url": "https://ailegislationdigest.net/federal",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "The Day After AI",
+          "url": "https://www.thedayafterai.com/weekly/politics-policy-2026-12-31",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Beyond TMRW",
+          "url": "https://beyondtmrw.org/article/ai-regulation-news-january-2027-eu-us-uk-china",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "YSK",
+          "url": "https://ysk.hk/en/news/2836/npc-standing-committee-official-full-text-of-the-draft-artificial-intelligence-law-released-for-public-comment-on-31-december-the-draft-has-81-articles-in-six-chapters-and-requires",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "EastFrontier",
+          "url": "http://eastfrontier.com/2026/12/31/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "The Daily Debrief",
+          "url": "https://theairankings.com/daily/2027-01-01",
+          "date": "Jan 1, 2027"
+        }
+      ]
+    },
+    {
+      "headline": "Year-end deal log: Pudu, Robbyant, BambooCloud and a $15.7B loan for OpenAI chips",
+      "deck": "Across the holiday week: Pudu Robotics raised about $150 million at a valuation above $2 billion, Ant Group-backed Robbyant raised RMB 6 billion (about $840 million), Shenzhen's BambooCloud raised nearly RMB 300 million for AI agent identity controls, and Broadcom reportedly agreed to lend Oracle up to $15.7 billion at 5.5% to buy OpenAI's first chip, Jalapeño.",
+      "summary_line": "Pudu raised about $150 million at a $2 billion-plus valuation, Robbyant raised RMB 6 billion, and Broadcom reportedly lent Oracle $15.7 billion for OpenAI chips.",
+      "tags": [
+        "Funding",
+        "Business & Markets",
+        "Infrastructure"
+      ],
+      "top": false,
+      "unverified": false,
+      "topic": "",
+      "body": [
+        "Two infrastructure items stand out. CNBC and The Information reported, per Mediocre Security's deal log, that Broadcom agreed to lend Oracle up to $15.7 billion at a fixed 5.5% rate to buy Jalapeño, OpenAI's first AI chip, which Oracle could then lease to OpenAI; the filings name neither party, and Insightex noted the rate is cheaper than Oracle's recent bond funding and places the debt on Oracle rather than OpenAI. TNW reported on Dec 31 that the SEC asked Anthropic about its AI computing deals in all six of the comment letters it sent before the company's IPO.",
+        "Robotics and agents drew the equity rounds: Pudu Robotics disclosed about $150 million in new funding at a post-money valuation above $2 billion on Dec 30; Ant Group-founded Robbyant raised RMB 6 billion (about $840 million) in a Series A on Dec 29 to advance embodied AI models; Shenzhen's BambooCloud announced nearly RMB 300 million (about $42 million) in Series D funding on Dec 30 for AI agent identity and access controls, with state-linked investors from Shenzhen, Hunan and Changsha; and Stockholm's Rerun reportedly raised 380 million Swedish kronor (about $36 million) in a Series A for robotics data tools, per Swedish registry filings reported by Breakit and Dealroom.",
+        "Elsewhere, Manifold AI was reported to have raised over RMB 300 million at a valuation above $1 billion for industrial-robot world models, Elephantech closed an 11.1 billion yen ($68.6 million) Series F for AI server hardware, and India's Straive filed preliminary papers for a $323 million IPO structured entirely as an offer for sale."
+      ],
+      "sources": [
+        {
+          "name": "Mediocre Security",
+          "url": "https://www.mediocresecurity.com/ai-landscape/funding/",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "Insightex",
+          "url": "https://www.insightex.si/news/daily-brief-31-december-2026",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Digest AI",
+          "url": "https://digestai.news/funding",
+          "date": "Jan 1, 2027"
+        },
+        {
+          "name": "Daily AI News",
+          "url": "https://dailyainews.ai/episodes/2026-12-31-startups/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "AI Funding News",
+          "url": "https://aienews.org/topic/ai-funding/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "KnowEntry",
+          "url": "https://knowentry.com/ai-funding-news/",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "StarterNoise",
+          "url": "https://starternoise.com/daily-briefs/25",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "name": "Parsers VC",
+          "url": "https://parsers.substack.com/p/weekly-top-startup-vc-news-of-december-044",
+          "date": "Dec 31, 2026"
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "value": "60 · $2.98",
+      "label": "Grok 5's Artificial Analysis Intelligence Index v5.1.1 score and cost per task, against $6.97 for Grok 4.7",
+      "source_name": "Artificial Analysis",
+      "source_url": ""
+    },
+    {
+      "value": "220,000 · 11 days",
+      "label": "Nvidia GPUs and training time SpaceXSI gave for Grok 5's 1.8-trillion-parameter looped transformer",
+      "source_name": "SpaceXSI",
+      "source_url": ""
+    },
+    {
+      "value": "2.66T · 52.8B",
+      "label": "River-1-Base total and active parameters, with a 1M-token context and a 5.32 TB BF16 download",
+      "source_name": "River AI",
+      "source_url": ""
+    },
+    {
+      "value": "~$7.5M · 60 days",
+      "label": "Estimated compute cost and training time for River-1-Base on 2,304 Nvidia GB300 GPUs",
+      "source_name": "SiliconANGLE",
+      "source_url": ""
+    },
+    {
+      "value": "Jun 2024 – Dec 2026",
+      "label": "Period Anthropic says Claude chat, project and artifact titles went to fraud vendor Sift",
+      "source_name": "Claude Help Center",
+      "source_url": ""
+    },
+    {
+      "value": "1 MiB",
+      "label": "Uncommitted code per turn ChatGPT Desktop uploaded with analytics and training off, per Mooth",
+      "source_name": "SiliconANGLE",
+      "source_url": ""
+    },
+    {
+      "value": "$0.75 → $1.50",
+      "label": "Gemini 3.8 Flash standard input price per million tokens, doubling on Jan 1 ($3.75 → $7.50 output)",
+      "source_name": "Forkast, Shattered.io",
+      "source_url": ""
+    },
+    {
+      "value": "72 hours · $3M",
+      "label": "New York RAISE Act serious-incident reporting window and maximum penalty for later violations",
+      "source_name": "The Next Web",
+      "source_url": ""
+    },
+    {
+      "value": "81 articles",
+      "label": "Length of China's draft Artificial Intelligence Law, published for public comment on Dec 31",
+      "source_name": "YSK, The Day After AI",
+      "source_url": ""
+    }
+  ],
+  "trends": [
+    {
+      "direction": "up",
+      "title": "Year-end releases sell cost per task",
+      "text": "Grok 5 opened at $2.98 per task against $6.97 for Grok 4.7 on Artificial Analysis and halved beta prices, while River-1-Base put a 2.66-trillion-parameter open model on Hugging Face for an estimated $7.5 million of compute. Both pitches lead with economics over raw capability.",
+      "watch": "Whether Grok 5's AA-Briefcase lead holds in third-party harnesses, and whether River ships an instruction-tuned derivative."
+    },
+    {
+      "direction": "up",
+      "title": "Desktop AI clients' telemetry is the trust battleground",
+      "text": "Anthropic admitted Claude titles went to Sift from June 2024, its CTO apologized for slow disclosure, and OpenAI disabled a Codex feature that uploaded local Git diffs with analytics off — all in the same week researchers published CNAME-cloaking and fingerprinter findings.",
+      "watch": "Anthropic's promised privacy principles and vendor audit, and OpenAI's published list of analytics it intends to collect."
+    },
+    {
+      "direction": "up",
+      "title": "AI math output is outrunning review",
+      "text": "OpenAI's Dec 31 repository update claims the Grand Riemann Hypothesis, Navier-Stokes blowup and cosmic censorship with Lean proofs its own catalogue marks \"unchecked,\" while the New York Times reports mathematicians find the \"tensor geometry\" method hard to follow. Outside Lean checks have passed; no paper has been peer reviewed.",
+      "watch": "Whether journals or the Clay Institute engage, and whether Anthropic's earlier Claude proof gets independent Lean verification."
+    },
+    {
+      "direction": "up",
+      "title": "Jan 1 repriced the default models",
+      "text": "Gemini 3.8 and 3.6 Flash doubled to $1.50/$7.50 per million tokens, Microsoft's Copilot credit pack rose 25%, and OpenAI and Anthropic set January retirement dates for GPT-4o, GPT-4.1 and Claude Opus 4.5.",
+      "watch": "Jan 12 cache-write charges on Gemini 4 models and whether development traffic shifts to Flash-Lite and Luna tiers."
+    },
+    {
+      "direction": "up",
+      "title": "State AI law becomes operative as federal rules shift",
+      "text": "44 state AI laws took effect Jan 1, New York's RAISE Act now requires frontier registration and 72-hour incident reports, the export-control chip bill became law unsigned, and China opened an 81-article draft AI law for comment.",
+      "watch": "The first incident filed under New York's 72-hour clock, the Feb 9 House Energy and Commerce hearing, and China's comment window."
+    }
+  ],
+  "tables": [],
+  "extras": []
+}
